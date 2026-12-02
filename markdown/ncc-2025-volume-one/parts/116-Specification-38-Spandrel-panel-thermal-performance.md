@@ -1,45 +1,41 @@
 # Specification 38 Spandrel panel thermal performance
 
-*NCC 2025 Volume One - Building Code of Australia Class 2 to 9 buildings › Section J Energy efficiency*
+*NCC 2025 Volume One - Building Code of Australia Class 2 to 9 buildings › J Energy efficiency*
 
 ## S38C1 Scope
 
-*[Previously 2019: Spec J1.5b: 1]*
-
-**(1)** This Specification describes methods of determining the thermal performance of *spandrel panels*.
+**(1)** This Specification describes methods of determining the thermal performance of spandrel panels.
 
 ## S38C2 Spandrel panel R-Value: Calculation method 1
 
-*[Previously 2019: Spec J1.5b: 2]*
-
-**(1)** *Spandrel panels* are deemed to have the thermal properties nominated in Table S38C2, where—
+**(1)** Spandrel panels are deemed to have the thermal properties nominated in Table S38C2, where—
 
 - (a) Configuration 1 consists of—
   - (i) a thermally unbroken (bridged) frame; and
-  - (ii) a centre of *spandrel panel* consisting of—
+  - (ii) a centre of spandrel panel consisting of—
     - (A) a single-glazed opaque or clear face; and
     - (B) a 100 mm air gap; and
     - (C) a 3 mm aluminium, 0.8 mm galvanised steel or zinc back pan; and
 - (b) Configuration 2 consists of—
   - (i) a thermally unbroken (bridged) frame; and
-  - (ii) a centre of *spandrel panel* consisting of—
+  - (ii) a centre of spandrel panel consisting of—
     - (A) a double-glazed opaque face; and
     - (B) a 50 mm air gap; and
     - (C) a 3 mm aluminium, 0.8 mm galvanised steel or zinc back pan; and
 - (c) Configuration 3 consists of—
   - (i) a thermally broken (unbridged) frame; and
-  - (ii) a centre of *spandrel panel* consisting of—
+  - (ii) a centre of spandrel panel consisting of—
     - (A) a double-glazed clear face; and
     - (B) a 50 mm air gap; and
     - (C) a 3 mm aluminium, 0.8 mm galvanised steel or zinc back pan; and
 - (d) Configuration 4 consists of—
   - (i) a thermally broken (unbridged) frame; and
-  - (ii) a centre of *spandrel panel* consisting of—
+  - (ii) a centre of spandrel panel consisting of—
     - (A) a double-glazed low-e clear face; and
     - (B) a 50 mm air gap; and
     - (C) a 3 mm aluminium, 0.8 mm galvanised steel or zinc back pan.
 
-**Table S38C2: Achieved Total R-Value of spandrel panels**
+**Table: Achieved Total R-Value of spandrel panels**
 
 | Type | No insulation | R0.5 insulation | R1.0 insulation | R1.5 insulation | R2.0 insulation |
 | --- | --- | --- | --- | --- | --- |
@@ -50,18 +46,16 @@
 
 ## S38C3 Spandrel panel R-Value: Calculation method 2
 
-*[Previously 2019: Spec J1.5b: 3]*
-
-**(1)** The Total R-Value of a *spandrel panel* is determined in accordance with the following formula:
+**(1)** The Total R-Value of a spandrel panel is determined in accordance with the following formula:
 
 $$R_{sp} = \frac{A_{cs} + ∑A_{es} + ∑A_{fs}}{U_{cs}A_{cs} + ∑U_{es}A_{es} + ∑U_{fs}A_{fs}}$$
 
 **(2)** In the formula at (1)—
 
-- (a) $A_{cs}$ = the area of the centre region of the *spandrel panel*; and
-- (b) $A_{es}$ = the area of the edge region of the *spandrel panel*, where the edge has a defined width of 127 mm; and
-- (c) $A_{fs}$ = the area of the frame region of the *spandrel panel*; and
-- (d) $U_{cs}$ = the U-value of the centre region of the *spandrel panel*; and
-- (e) $U_{es}$ = the U-value of the edge region of the *spandrel panel*, where the edge has a defined width of 127 mm; and
-- (f) $U_{fs}$ = the U-value of the frame region of the *spandrel panel*; and
-- (g) $R_{sp}$ = the Total R-Value of the *spandrel panel*.
+- (a) $A_{cs}$ = the area of the centre region of the spandrel panel; and
+- (b) $A_{es}$ = the area of the edge region of the spandrel panel, where the edge has a defined width of 127 mm; and
+- (c) $A_{fs}$ = the area of the frame region of the spandrel panel; and
+- (d) $U_{cs}$ = the U-value of the centre region of the spandrel panel; and
+- (e) $U_{es}$ = the U-value of the edge region of the spandrel panel, where the edge has a defined width of 127 mm; and
+- (f) $U_{fs}$ = the U-value of the frame region of the spandrel panel; and
+- (g) $R_{sp}$ = the Total R-Value of the spandrel panel.

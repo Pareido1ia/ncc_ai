@@ -1,5 +1,4 @@
-# Livable Housing Design — contents
-
+# Livable Housing Design contents
 
 ## Front matter
 

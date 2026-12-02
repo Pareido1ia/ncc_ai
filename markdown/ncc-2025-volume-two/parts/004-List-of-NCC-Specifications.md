@@ -1,14 +1,12 @@
 # List of NCC Specifications
 
-*NCC 2025 Volume Two - Building Code of Australia Class 1 and 10 buildings › Preface*
+*NCC 2025 Volume Two - Building Code of Australia Class 1 and 10 buildings › Front matter*
 
 Table 1 sets out the number and title of each NCC Specification, along with the clauses in each NCC Volume that refer to the Specification.
 
-Table 1 sets out the number and title of each NCC Specification, along with the clauses in each NCC Volume that refer to the Specification.
+**Table: List of NCC Specifications**
 
-**Table 1: List of NCC Specifications**
-
-| Spec no. | Title | References — Vols. One, Two and Housing Provisions | References — Vol. Three |
+| Spec no. | Title | References â€” Vols. One, Two and Housing Provisions | References â€” Vol. Three |
 | --- | --- | --- | --- |
 | 1 | Fire resistance of building elements | A5G5; A5G6; C4D15; S2C1; S9C2 | A5G5; A5G6 |
 | 2 | Description of materials referred to in Specification 1 | A5G5; A5G6; C4D15; S1C2; S9C2 | A5G5; A5G6 |

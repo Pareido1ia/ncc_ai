@@ -1,6 +1,6 @@
 # SA Part H9 * * * * *
 
-*NCC 2025 Volume Two - Building Code of Australia Class 1 and 10 buildings › Section H Class 1 and 10 buildings*
+*NCC 2025 Volume Two - Building Code of Australia Class 1 and 10 buildings › H Class 1 and 10 buildings*
 
 *[SA variation]*
 

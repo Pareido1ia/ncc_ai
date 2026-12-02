@@ -1,18 +1,8 @@
 # Introduction to the National Construction Code (NCC)
 
-*NCC 2025 Volume Two - Building Code of Australia Class 1 and 10 buildings › Preface*
+*NCC 2025 Volume Two - Building Code of Australia Class 1 and 10 buildings › Front matter*
 
-The primary users of the NCC include architects, builders, plumbers, building surveyors, hydraulic consultants, engineers and other building and plumbing related professions and trades.
-
-The NCC uses building classifications to identify requirements for different intended purposes of buildings or parts of buildings. A building classification relates to the characteristics and the intended use of the building. Information on building classifications is found in Part A6 of the Governing Requirements.
-
-The Governing Requirements provide the rules and instructions for using and complying with the NCC. They are vital in understanding how the technical requirements of the NCC should be applied to any particular situation. The Governing Requirements are also important in understanding how the NCC fits with the building and plumbing regulatory framework within Australia.
-
-The clause Types used in the NCC are as follows:
-
-Informative parts of the NCC (e.g. Introduction to the NCC) are not numbered and do not have numbered paragraphs. This helps make it easy to see that their content is information only and does not contain any regulatory requirements.
-
-## About the NCC
+### About the NCC
 
 The NCC is Australia’s primary set of technical design and construction provisions for buildings. As a performance-based code, it sets the minimum required level for the safety, health, amenity, accessibility and sustainability of certain buildings. It primarily applies to the design and construction of new buildings, and plumbing and drainage systems in new and existing buildings. In some cases it may also apply to structures associated with buildings and new building work or new plumbing and drainage work in existing buildings.
 
@@ -27,11 +17,11 @@ The Australian Building Codes Board (ABCB), on behalf of the Australian Governme
 
 The primary users of the NCC include architects, builders, plumbers, building surveyors, hydraulic consultants, engineers and other building and plumbing related professions and trades.
 
-## Format of the NCC
+### Format of the NCC
 
 The NCC is published in three volumes. The Building Code of Australia (BCA) is Volumes One and Two of the NCC and the Plumbing Code of Australia (PCA) is Volume Three of the NCC.
 
-## Components of the NCC
+### Components of the NCC
 
 The NCC provides the technical provisions for the design and construction of buildings and other structures, and plumbing and drainage systems.
 
@@ -50,13 +40,13 @@ Each volume contains—
 
 The NCC uses building classifications to identify requirements for different intended purposes of buildings or parts of buildings. A building classification relates to the characteristics and the intended use of the building. Information on building classifications is found in Part A6 of the Governing Requirements.
 
-## Legislative arrangements and the NCC
+### Legislative arrangements and the NCC
 
 The NCC is given legal effect through State and Territory, or other statutory authority, building and plumbing legislation. These Acts and Regulations set out the legal framework and administration mechanisms for the NCC to support the design and construction of buildings.
 
 The dates of adoption of the NCC are determined by State and Territory building and plumbing administrations.
 
-## How to use the NCC
+### How to use the NCC
 
 Each volume of the NCC is split into two main sections:
 
@@ -65,7 +55,7 @@ Each volume of the NCC is split into two main sections:
 
 The Governing Requirements provide the rules and instructions for using and complying with the NCC. They are vital in understanding how the technical requirements of the NCC should be applied to any particular situation. The Governing Requirements are also important in understanding how the NCC fits with the building and plumbing regulatory framework within Australia.
 
-## NCC clause numbering system
+### NCC clause numbering system
 
 The NCC uses a uniform clause numbering system across each of its three volumes. This system is called Section-Part-Type-Clause (SPTC). In each clause number—
 

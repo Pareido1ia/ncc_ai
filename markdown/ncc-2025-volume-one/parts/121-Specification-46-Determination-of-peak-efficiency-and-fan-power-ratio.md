@@ -1,6 +1,6 @@
 # Specification 46 Determination of peak efficiency and fan power ratio
 
-*NCC 2025 Volume One - Building Code of Australia Class 2 to 9 buildings › Section J Energy efficiency*
+*NCC 2025 Volume One - Building Code of Australia Class 2 to 9 buildings › J Energy efficiency*
 
 ## S46C1 Scope
 
@@ -58,6 +58,6 @@ where—
 - (b) $Q_{dp}$ = the flow (m³/s) at the duty point; and
 - (c) $η_{rf}$ = the efficiency calculated using the equation at J6D5(2) or (3) as applicable with electrical input power $P_{dp}$.
 
-> **Explanatory Information**
+> **Note**
 >
 > Duty point refers to the operating point of the fan when providing the maximum system design flow at the system design pressure. Where the fan is a fixed speed fan, the full speed efficiency and the pressure where the fan curve intersects the system curve may be used.

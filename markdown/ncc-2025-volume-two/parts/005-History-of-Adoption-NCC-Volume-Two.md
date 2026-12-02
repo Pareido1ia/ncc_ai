@@ -1,12 +1,12 @@
 # History of Adoption - NCC Volume Two
 
-*NCC 2025 Volume Two - Building Code of Australia Class 1 and 10 buildings › Preface*
+*NCC 2025 Volume Two - Building Code of Australia Class 1 and 10 buildings › Front matter*
 
-## Adoption of NCC Volume Two
+### Adoption of NCC Volume Two
 
 The adoption of each edition of NCC Volume Two (also referred to as BCA Volume Two) is set out in Table 1.
 
-**Table 1: History of adoption of NCC Volume Two**
+**Table: History of adoption of NCC Volume Two**
 
 | Edition | Commonwealth | ACT | NSW | NT | QLD | SA | TAS | VIC | WA |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -46,18 +46,18 @@ The adoption of each edition of NCC Volume Two (also referred to as BCA Volume T
 
 **Table Notes**
 
-- 1. 1 January 2002 (except SA2 - date to be advised).
-- 2. 1 July 2002 (except Australian Capital Territory additions - which was adopted on 21 June 2002).
-- 3. 1 July 2003 (except for Parts 2.6 and 3.12 which are adopted on 1 September 2003).
-- 4. 1 May 2006, except for South Australian variations P2.6.2, V2.6.2.3 and 3.12.5.4 and South Australian addition SA2 which were adopted on 1 July 2006. The adoption of South Australian variation clause 3.7.4.2 is yet to be advised.
-- 5. 1 May 2007, excluding South Australian variation clause 3.7.4.2, (for the purposes of sub-clauses (1) and (2) of Schedule 18 of the Development Regulations 1993): and sub-clause c) of variation clause 3.7.4.2 (for the purpose of sub-clauses (3) and (4) of Schedule 18 of the Development Regulations 1993).
-- 6. 1 May 2010 except for Parts 2.6 and 3.12, which were adopted on 1 September 2010, and the restriction on child resistant door sets in 3.9.3.0 and the additional bushfire requirements for ‘excluded areas’ prescribed in SA 3.7.4.2(d) and (e), which were adopted on 2 December 2010.
+- (a) 1 January 2002 (except SA2 - date to be advised).
+- (b) 1 July 2002 (except Australian Capital Territory additions - which was adopted on 21 June 2002).
+- (c) 1 July 2003 (except for Parts 2.6 and 3.12 which are adopted on 1 September 2003).
+- (d) 1 May 2006, except for South Australian variations P2.6.2, V2.6.2.3 and 3.12.5.4 and South Australian addition SA2 which were adopted on 1 July 2006. The adoption of South Australian variation clause 3.7.4.2 is yet to be advised.
+- (e) 1 May 2007, excluding South Australian variation clause 3.7.4.2, (for the purposes of sub-clauses (1) and (2) of Schedule 18 of the Development Regulations 1993): and sub-clause c) of variation clause 3.7.4.2 (for the purpose of sub-clauses (3) and (4) of Schedule 18 of the Development Regulations 1993).
+- (f) 1 May 2010 except for Parts 2.6 and 3.12, which were adopted on 1 September 2010, and the restriction on child resistant door sets in 3.9.3.0 and the additional bushfire requirements for ‘excluded areas’ prescribed in SA 3.7.4.2(d) and (e), which were adopted on 2 December 2010.
 
-## Adoption of BCA 96 Volume Two
+### Adoption of BCA 96 Volume Two
 
 The 1996 edition of the BCA Volume Two was adopted as set out in Table 1.
 
-## BCA 96 Amendment No. 1
+### BCA 96 Amendment No. 1
 
 Amendment No. 1 of the 1996 edition of the BCA Volume Two was adopted as set out in Table 1.
 
@@ -70,7 +70,7 @@ The purpose of Amendment No. 1 is to—
 
 Note: The revisions contained in Amendment No. 1 to the Housing Provisions have not been marked in the text.
 
-## BCA 96 Amendment No. 2
+### BCA 96 Amendment No. 2
 
 Amendment No. 2 of the 1996 edition of the BCA Volume Two was adopted as set out in Table 1.
 
@@ -80,7 +80,7 @@ The purpose of Amendment No. 2 is to—
 - update references to Standards; and
 - include minor technical changes.
 
-## BCA 96 Amendment No. 3
+### BCA 96 Amendment No. 3
 
 Amendment No. 3 of the 1996 edition of the BCA Volume Two was adopted as set out in Table 1.
 
@@ -90,7 +90,7 @@ The purpose of Amendment No. 3 is to—
 - update references to Standards; and
 - include minor technical changes.
 
-## BCA 96 Amendment No. 4
+### BCA 96 Amendment No. 4
 
 Amendment No. 4 of the 1996 edition of the BCA Volume Two was adopted as set out in Table 1.
 
@@ -99,7 +99,7 @@ The purpose of Amendment No. 4 is to—
 - update references to Standards; and
 - include minor technical changes.
 
-## BCA 96 Amendment No. 5
+### BCA 96 Amendment No. 5
 
 Amendment No. 5 of the 1996 edition of the BCA Volume Two was adopted as set out in Table 1.
 
@@ -111,7 +111,7 @@ The purpose of Amendment No. 5 is to—
 - include additional details in the Acceptable Construction Practice for fencing of swimming pools; and
 - include minor technical changes.
 
-## BCA 96 Amendment No. 6
+### BCA 96 Amendment No. 6
 
 Amendment No. 6 of the 1996 edition of the BCA Volume Two was adopted as set out in Table 1.
 
@@ -122,7 +122,7 @@ The purpose of Amendment No. 6 is to—
 - replace Sound Transmission Class (STC) with weighted sound reduction index (R<sub>w</sub>) within Part 3.8.6; and
 - include minor technical changes.
 
-## BCA 96 Amendment No. 7
+### BCA 96 Amendment No. 7
 
 Amendment No. 7 of the 1996 edition of the BCA Volume Two was adopted as set out in Table 1.
 
@@ -134,7 +134,7 @@ The purpose of Amendment No. 7 is to—
 - change the limitations on winders used in lieu of quarter and half landings within stairways; and
 - include minor technical changes.
 
-## BCA 96 Amendment No. 8
+### BCA 96 Amendment No. 8
 
 Amendment No. 8 of the 1996 edition of the BCA Volume Two was adopted as set out in Table 1.
 
@@ -144,7 +144,7 @@ The purpose of Amendment No. 8 is to—
 - include minor technical changes; and
 - achieve greater consistency between both Volumes of the BCA for stair construction.
 
-## BCA 96 Amendment No. 9
+### BCA 96 Amendment No. 9
 
 Amendment No. 9 of the 1996 edition of the BCA Volume Two was adopted as set out in Table 1.
 
@@ -154,7 +154,7 @@ The purpose of Amendment No. 9 is to—
 - include minor technical changes; and
 - clarify which glazing assemblies must comply with AS 2047 and which must comply with AS 1288.
 
-## BCA 96 Amendment No. 10
+### BCA 96 Amendment No. 10
 
 Amendment No. 10 of the 1996 edition of the BCA Volume Two was adopted as set out in Table 1.
 
@@ -167,7 +167,7 @@ The purpose of Amendment No. 10 is to—
 - replace testing to AS/NZS 1530.3 for timber in bushfire areas with reference to AS/NZS 3837; and
 - include minor technical changes.
 
-## BCA 96 Amendment No. 11
+### BCA 96 Amendment No. 11
 
 Amendment No. 11 of the 1996 edition of the BCA Volume Two was adopted as set out in Table 1.
 
@@ -178,7 +178,7 @@ The purpose of Amendment No. 11 is to—
 - introduce new definitions and more detailed provisions on the installation of flashings and damp-proof courses; and
 - include minor technical changes.
 
-## BCA 96 Amendment No. 12
+### BCA 96 Amendment No. 12
 
 Amendment No. 12 of the 1996 edition of the BCA Volume Two was adopted as set out in Table 1.
 
@@ -191,7 +191,7 @@ The purpose of Amendment No. 12 is to—
 
 Note: Only substantive typographical corrections are noted in the margin.
 
-## BCA 96 Amendment No. 13
+### BCA 96 Amendment No. 13
 
 Amendment No. 13 of the 1996 edition of the BCA Volume Two was adopted as set out in Table 1.
 
@@ -203,7 +203,7 @@ The purpose of Amendment No. 13 is to—
 
 Note: Only substantive typographical corrections are noted in the margin.
 
-## Adoption of BCA 2004 Volume Two
+### Adoption of BCA 2004 Volume Two
 
 The 2004 edition of the BCA was adopted as set out in Table 1.
 
@@ -218,7 +218,7 @@ The purpose of BCA 2004 Volume Two is to—
 - update the Energy Efficiency provisions; and
 - include minor technical changes.
 
-## Adoption of BCA 2005 Volume Two
+### Adoption of BCA 2005 Volume Two
 
 The 2005 edition of the BCA Volume Two was adopted as set out in Table 1.
 
@@ -229,7 +229,7 @@ The purpose of BCA 2005 Volume Two is to—
 - update balustrading provisions to include wire balustrades; and
 - include minor technical changes.
 
-## Adoption of BCA 2006 Volume Two
+### Adoption of BCA 2006 Volume Two
 
 The 2006 edition of the BCA Volume Two was adopted as set out in Table 1.
 
@@ -241,7 +241,7 @@ The purpose of BCA 2006 Volume Two is to—
 - include enhanced energy efficiency provisions; and
 - include minor technical changes.
 
-## Adoption of BCA 2007 Volume Two
+### Adoption of BCA 2007 Volume Two
 
 The 2007 edition of the BCA Volume Two was adopted as set out in Table 1.
 
@@ -254,7 +254,7 @@ The purpose of BCA 2007 Volume Two is to—
 - update Energy Efficiency provisions including providing clarification and additional information; and
 - include minor technical changes.
 
-## Adoption of BCA 2008 Volume Two
+### Adoption of BCA 2008 Volume Two
 
 The 2008 edition of the BCA Volume Two was adopted as set out in Table 1.
 
@@ -265,7 +265,7 @@ The purpose of BCA 2008 Volume Two is to—
 - include provisions for swimming pool water recirculation systems; and
 - include minor technical changes.
 
-## Adoption of BCA 2009 Volume Two
+### Adoption of BCA 2009 Volume Two
 
 The 2009 edition of the BCA Volume Two was adopted as set out in Table 1.
 
@@ -279,7 +279,7 @@ The purpose of BCA 2009 Volume Two is to—
 - further update the energy efficiency provisions; and
 - include minor technical changes.
 
-## Adoption of BCA 2010 Volume Two
+### Adoption of BCA 2010 Volume Two
 
 The 2010 edition of the BCA Volume Two was adopted as set out in Table 1.
 
@@ -293,7 +293,7 @@ The purpose of BCA 2010 Volume Two is to—
   - the deletion of the acceptable construction practice; and
 - include minor technical changes.
 
-## Adoption of NCC 2011 Volume Two
+### Adoption of NCC 2011 Volume Two
 
 The 2011 edition of the NCC Volume Two was adopted as set out in Table 1.
 
@@ -304,7 +304,7 @@ The purpose of NCC 2011 Volume Two is to—
 - revise the definition of Class 1b buildings; and
 - include minor technical changes.
 
-## Adoption of NCC 2012 Volume Two
+### Adoption of NCC 2012 Volume Two
 
 The 2012 edition of the NCC Volume Two was adopted as set out in Table 1.
 
@@ -316,7 +316,7 @@ The purpose of NCC 2012 Volume Two is to—
 - restructure the acceptable construction practice for wet areas; and
 - include minor technical changes.
 
-## Adoption of NCC 2013 Volume Two
+### Adoption of NCC 2013 Volume Two
 
 The 2013 edition of the NCC Volume Two was adopted as set out in Table 1.
 
@@ -327,7 +327,7 @@ The purpose of NCC 2013 Volume Two is to—
 - include a Performance Requirement and reference a Standard for construction in flood hazard areas; and
 - include minor technical changes.
 
-## Adoption of NCC 2014 Volume Two
+### Adoption of NCC 2014 Volume Two
 
 The 2014 edition of the NCC Volume Two was adopted as set out in Table 1.
 
@@ -340,7 +340,7 @@ The purpose of NCC 2014 Volume Two is to—
 - include a new acceptable construction practice for hardboard cladding; and
 - include minor technical changes.
 
-## Adoption of NCC 2015 Volume Two
+### Adoption of NCC 2015 Volume Two
 
 The 2015 edition of the NCC Volume Two was adopted as set out in Table 1.
 
@@ -351,7 +351,7 @@ The purpose of NCC 2015 Volume Two is to—
 - include a Verification Method for weatherproofing of external walls; and
 - include revised Acceptable Construction Practice for termite management systems.
 
-## Adoption of NCC 2016 Volume Two
+### Adoption of NCC 2016 Volume Two
 
 The 2016 edition of NCC Volume Two was adopted as set out in Table 1.
 
@@ -364,7 +364,7 @@ The purpose of NCC 2016 Volume Two is to—
 - include requirements for overflow of eaves gutters; and
 - include minor technical changes.
 
-## Adoption of NCC 2019 Volume Two
+### Adoption of NCC 2019 Volume Two
 
 The 2019 edition of NCC Volume Two was adopted as set out in Table 1.
 
@@ -377,7 +377,7 @@ The purpose of NCC 2019 Volume Two is to—
 - update references to other documents; and
 - include minor technical changes.
 
-## NCC 2019 Amendment No. 1
+### NCC 2019 Amendment No. 1
 
 Amendment No. 1 to the 2019 edition of NCC Volume Two was adopted as set out in Table 1.
 
@@ -387,7 +387,7 @@ The purpose of NCC Volume Two Amendment 1 is to—
 - require labelling of Aluminium Composite Panels; and
 - clarify that anti-ponding board requirements only apply to roofs where sarking is installed.
 
-## NCC 2022
+### NCC 2022
 
 The 2022 edition of NCC Volume Two was adopted as set out in Table 1.
 
@@ -400,7 +400,7 @@ The purpose of NCC Volume Two 2022 is to—
 - update references to other documents; and
 - include other minor technical changes.
 
-## NCC 2022 Amendment No. 1
+### NCC 2022 Amendment No. 1
 
 Amendment No. 1 to the 2022 edition of the NCC was adopted as set out in Table 1.
 
@@ -411,13 +411,13 @@ The purpose of NCC Amendment 1 is to—
 - amend variation for Tasmania regarding Part H8; and
 - correct errors.
 
-## NCC 2022 Amendment No. 2
+### NCC 2022 Amendment No. 2
 
 Amendment No. 2 to the 2022 edition of the NCC was adopted as set out in Table 1.
 
 The purpose of Amendment No. 2 is to align the NCC with the Access Code in the Disability (Access to Premises—Buildings) Standards 2010.
 
-## NCC 2025
+### NCC 2025
 
 The 2025 edition of the NCC was adopted as set out in Table 1.
 

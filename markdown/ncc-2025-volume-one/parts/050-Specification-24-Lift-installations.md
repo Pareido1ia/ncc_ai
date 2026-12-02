@@ -1,16 +1,12 @@
 # Specification 24 Lift installations
 
-*NCC 2025 Volume One - Building Code of Australia Class 2 to 9 buildings › Section E Services and equipment*
+*NCC 2025 Volume One - Building Code of Australia Class 2 to 9 buildings › E Services and equipment*
 
 ## S24C1 Scope
 
-*[Previously 2019: Spec E3.1: 1]*
-
-**(1)** This Specification contains requirements for *electric passenger lift* installations and *electrohydraulic passenger lift* installations.
+**(1)** This Specification contains requirements for electric passenger lift installations and electrohydraulic passenger lift installations.
 
 ## S24C2 Lift cars exposed to solar radiation
-
-*[Previously 2019: Spec E3.1: 2]*
 
 **(1)** A lift car exposed to solar radiation directly, or indirectly by re-radiation, must have—
 
@@ -21,8 +17,6 @@
 
 ## S24C3 Lift car emergency lighting
 
-*[Previously 2019: Spec E3.1: 3]*
-
 **(1)** A lift car must have an emergency lighting system designed—
 
 - (a) to come on automatically upon failure of the normal lighting supply; and
@@ -30,16 +24,12 @@
 
 ## S24C4 Cooling of lift shaft
 
-*[Previously 2019: Spec E3.1: 4]*
+**(1)** While a lift in a lift shaft is in service, the cooling of the lift shaft must—
 
-**(1)** While a lift in a lift *shaft* is in service, the cooling of the lift *shaft* must—
-
-- (a) ensure that the dry bulb air temperature in the lift *shaft* does not exceed 40°C; and
+- (a) ensure that the dry bulb air temperature in the lift shaft does not exceed 40°C; and
 - (b) if the cooling is by a ventilation system, be provided with an air change rate determined using a temperature rise of no more than 5 K.
 
 ## S24C5 Lift foyer access
-
-*[Previously 2019: Spec E3.1: 5]*
 
 **(1)** Where there is a security foyer in a building, access may be via locked security doors provided—
 
@@ -50,11 +40,11 @@
 
 ## S24C6 Emergency access doors in enclosed lift shafts
 
-**(1)** Where lifts are installed in enclosed lift *shafts*, having a distance between normal landing entrances greater than 11 m, emergency access doors must be provided and constructed as follows:
+**(1)** Where lifts are installed in enclosed lift shafts, having a distance between normal landing entrances greater than 11 m, emergency access doors must be provided and constructed as follows:
 
 - (a) The clear opening size of emergency doors must be not less than 600 mm wide x 2 m high.
-- (b) Hinged doors must not open towards the interior of the lift *shaft*.
-- (c) Doors must be *self-closing* and self-locking.
+- (b) Hinged doors must not open towards the interior of the lift shaft.
+- (c) Doors must be self-closing and self-locking.
 - (d) Doors must be marked on the landing side with the following words in letters not less than 35 mm high:
 
   **DANGER LIFTWELL ACCESS**
@@ -64,10 +54,10 @@
 - (e) Doors from the landing side must only be openable by a tool.
 - (f) Each emergency door must be provided with a positive breaking electrical contact, wired into the control circuit to prevent movement of the lift until the emergency door is both closed and locked.
 
-**(2)** Emergency egress from the lift car must be provided in single enclosed lift *shafts* where—
+**(2)** Emergency egress from the lift car must be provided in single enclosed lift shafts where—
 
 - (a) ropes are installed; and
 - (b) the vertical distance between the lift car sill and the landing door head is less than 600 mm; and
 - (c) the counterweight is resting on its fully compressed buffer.
 
-**(3)** Emergency egress *required* by (2) must be in the form of an interlocked door with clear opening dimensions not less than 600 mm x 600 mm, accessible from the lift car entrance or the lift car roof (where the door is located in the wall of the lift *shaft*).
+**(3)** Emergency egress required by (2) must be in the form of an interlocked door with clear opening dimensions not less than 600 mm x 600 mm, accessible from the lift car entrance or the lift car roof (where the door is located in the wall of the lift shaft).

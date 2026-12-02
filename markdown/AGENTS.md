@@ -7,11 +7,11 @@ person can check it against the published NCC at ncc.abcb.gov.au.
 
 ## Volumes in this folder
 
-- `ncc-2025-abcb-housing-provisions/` — ABCB Housing Provisions
-- `ncc-2025-livable-housing-design/` — Livable Housing Design
-- `ncc-2025-volume-one/` — NCC 2025 Volume One - Building Code of Australia Class 2 to 9 buildings
-- `ncc-2025-volume-three/` — NCC 2025 Volume Three - Plumbing Code of Australia
-- `ncc-2025-volume-two/` — NCC 2025 Volume Two - Building Code of Australia Class 1 and 10 buildings
+- `ncc-2025-abcb-housing-provisions/` — ABCB Housing Provisions contents
+- `ncc-2025-livable-housing-design/` — Livable Housing Design contents
+- `ncc-2025-volume-one/` — NCC 2025 Volume One - Building Code of Australia Class 2 to 9 buildings contents
+- `ncc-2025-volume-three/` — NCC 2025 Volume Three - Plumbing Code of Australia contents
+- `ncc-2025-volume-two/` — NCC 2025 Volume Two - Building Code of Australia Class 1 and 10 buildings contents
 
 Clause numbers are only unique within a volume (C2D4 is a fire-resistance clause
 in Volume One and a drainage clause in Volume Three), so always say which volume
@@ -34,7 +34,7 @@ for its detailed requirements; follow that reference into the other folder.
 
 - **Defined terms are in italics** (*required*, *fire wall*). They have a
   specific legal meaning. Look them up in that volume's Glossary file before
-  relying on the everyday meaning: `ncc-2025-abcb-housing-provisions/parts/061-Glossary.md`, `ncc-2025-volume-one/parts/126-Glossary.md`, `ncc-2025-volume-three/parts/039-Glossary.md`, `ncc-2025-volume-two/parts/033-Glossary.md`. Abbreviations and Symbols have
+  relying on the everyday meaning: the Glossary part file. Abbreviations and Symbols have
   their own files beside it.
 - **Clause structure** is written literally: `**(1)**` is a subclause, then list
   items `(a)`, `(i)`, `(A)`. Quote these labels when citing, e.g. D4D6(1)(a)(ii).

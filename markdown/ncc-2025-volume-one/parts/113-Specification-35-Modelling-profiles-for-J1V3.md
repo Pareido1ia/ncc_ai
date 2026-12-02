@@ -1,18 +1,14 @@
 # Specification 35 Modelling profiles for J1V3
 
-*NCC 2025 Volume One - Building Code of Australia Class 2 to 9 buildings › Section J Energy efficiency*
+*NCC 2025 Volume One - Building Code of Australia Class 2 to 9 buildings › J Energy efficiency*
 
 ## S35C1 Scope
-
-*[Previously 2019: Spec JVc: 1]*
 
 **(1)** This Specification contains modelling profiles as referenced in S34C3(6)(g).
 
 ## S35C2 Modelling profiles
 
-*[Previously 2019: Spec JVc: 2]*
-
-**(1)** The *air-conditioning*, must be modelled on the basis of—
+**(1)** The air-conditioning, must be modelled on the basis of—
 
 - (a) the daily occupancy and operation profiles in Tables S35C2b, S35C2c, S35C2d, S35C2e, S35C2f, S35C2g, S35C2h, S35C2i, S35C2j and S35C2k; and
 - (b) the internal heat gains in a building—
@@ -24,13 +20,9 @@
 
 **(3)** The heated water supply, must be modelled on the basis of the consumption rates of Table S35C2m.
 
-**Table * * * * *: This table reference has been deliberately left blank**
+**Table: Occupancy and operation profiles of a Class 3 hotel**
 
-*[Conversion note: the table content is missing from the source download, so it could not be included here. Refer to the published NCC.]*
-
-**Table S35C2b: Occupancy and operation profiles of a Class 3 hotel**
-
-| Time period (local standard time) | Occupancy (Daily) | Artificial lighting (Daily) | Appliances and equipment (Daily) | *Air-conditioning* (Daily) |
+| Time period (local standard time) | Occupancy (Daily) | Artificial lighting (Daily) | Appliances and equipment (Daily) | Air-conditioning (Daily) |
 | --- | --- | --- | --- | --- |
 | 12:00am to 1:00am | 90% | 5% | 20% | On |
 | 1:00am to 2:00am | 90% | 5% | 20% | On |
@@ -59,13 +51,13 @@
 
 **Table Notes**
 
-- 1. The occupancy profile is expressed as a percentage of the maximum number of people that can be accommodated in the Class 3 building.
-- 2. The artificial lighting profile is expressed as a percentage of the maximum *illumination power density* permitted under Part J7.
-- 3. The *air-conditioning* profile is expressed as the plant status.
+- (a) The occupancy profile is expressed as a percentage of the maximum number of people that can be accommodated in the Class 3 building.
+- (b) The artificial lighting profile is expressed as a percentage of the maximum illumination power density permitted under Part J7.
+- (c) The air-conditioning profile is expressed as the plant status.
 
-**Table S35C2c: Weekday occupancy and operation profiles of a Class 5 building, a Class 7 warehouse, a Class 8 Laboratory or a Class 9a clinic, day surgery or procedure unit**
+**Table: Weekday occupancy and operation profiles of a Class 5 building, a Class 7 warehouse, a Class 8 Laboratory or a Class 9a clinic, day surgery or procedure unit**
 
-| Time period (local standard time) | Occupancy (Monday to Friday) | Artificial lighting (Monday to Friday) | Appliances and equipment (Monday to Friday) | *Air-conditioning* (Monday to Friday) |
+| Time period (local standard time) | Occupancy (Monday to Friday) | Artificial lighting (Monday to Friday) | Appliances and equipment (Monday to Friday) | Air-conditioning (Monday to Friday) |
 | --- | --- | --- | --- | --- |
 | 12:00am to 1:00am | 0% | 0% | 25% | Off |
 | 1:00am to 2:00am | 0% | 0% | 25% | Off |
@@ -94,14 +86,14 @@
 
 **Table Notes**
 
-- 1. The occupancy profile is expressed as a percentage of the maximum number of people that can be accommodated in the building.
-- 2. The artificial lighting profile is expressed as a percentage of the maximum *illumination power density* permitted under Part J7.
-- 3. The appliances and equipment profile is expressed as a percentage of the maximum internal heat gain in Table S35C2I.
-- 4. The *air-conditioning* profile is expressed as the plant status.
+- (a) The occupancy profile is expressed as a percentage of the maximum number of people that can be accommodated in the building.
+- (b) The artificial lighting profile is expressed as a percentage of the maximum illumination power density permitted under Part J7.
+- (c) The appliances and equipment profile is expressed as a percentage of the maximum internal heat gain in Table S35C2l.
+- (d) The air-conditioning profile is expressed as the plant status.
 
-**Table S35C2d: Weekend occupancy and operation profiles of a Class 5 building, a Class 7 warehouse, a Class 8 Laboratory or a Class 9a clinic, day surgery or procedure unit**
+**Table: Weekend occupancy and operation profiles of a Class 5 building, a Class 7 warehouse, a Class 8 Laboratory or a Class 9a clinic, day surgery or procedure unit**
 
-| Time period (local standard time) | Occupancy (Saturday, Sunday and holidays) | Artificial lighting (Saturday, Sunday and holidays) | Appliances and equipment (Saturday, Sunday and holidays) | *Air-conditioning* (Saturday, Sunday and holidays) |
+| Time period (local standard time) | Occupancy (Saturday, Sunday and holidays) | Artificial lighting (Saturday, Sunday and holidays) | Appliances and equipment (Saturday, Sunday and holidays) | Air-conditioning (Saturday, Sunday and holidays) |
 | --- | --- | --- | --- | --- |
 | 12:00am to 1:00am | 0% | 0% | 25% | Off |
 | 1:00am to 2:00am | 0% | 0% | 25% | Off |
@@ -130,14 +122,14 @@
 
 **Table Notes**
 
-- 1. The occupancy profile is expressed as a percentage of the maximum number of people that can be accommodated in the building.
-- 2. The artificial lighting profile is expressed as a percentage of the maximum *illumination power density* permitted under Part J7.
-- 3. The appliances and equipment profile is expressed as a percentage of the maximum internal heat gain in Table S35C2l.
-- 4. The *air-conditioning* profile is expressed as the plant status.
+- (a) The occupancy profile is expressed as a percentage of the maximum number of people that can be accommodated in the building.
+- (b) The artificial lighting profile is expressed as a percentage of the maximum illumination power density permitted under Part J7.
+- (c) The appliances and equipment profile is expressed as a percentage of the maximum internal heat gain in Table S35C2l.
+- (d) The air-conditioning profile is expressed as the plant status.
 
-**Table S35C2e: Occupancy and operation profiles of a Class 6 shop or shopping centre**
+**Table: Occupancy and operation profiles of a Class 6 shop or shopping centre**
 
-| Time period (local standard time) | Occupancy (Daily) | Artificial lighting (Daily) | Appliances and equipment (Daily) | *Air-conditioning* (Daily) |
+| Time period (local standard time) | Occupancy (Daily) | Artificial lighting (Daily) | Appliances and equipment (Daily) | Air-conditioning (Daily) |
 | --- | --- | --- | --- | --- |
 | 12:00am to 1:00am | 0% | 0% | 25% | Off |
 | 1:00am to 2:00am | 0% | 0% | 25% | Off |
@@ -166,14 +158,14 @@
 
 **Table Notes**
 
-- 1. The occupancy profile is expressed as a percentage of the maximum number of people that can be accommodated in the building.
-- 2. The artificial lighting profile is expressed as a percentage of the maximum *illumination power density* permitted under Part J7.
-- 3. The appliances and equipment profile is expressed as a percentage of the maximum internal heat gain in S35C2l.
-- 4. The *air-conditioning* profile is expressed as the plant status.
+- (a) The occupancy profile is expressed as a percentage of the maximum number of people that can be accommodated in the building.
+- (b) The artificial lighting profile is expressed as a percentage of the maximum illumination power density permitted under Part J7.
+- (c) The appliances and equipment profile is expressed as a percentage of the maximum internal heat gain in S35C2l.
+- (d) The air-conditioning profile is expressed as the plant status.
 
-**Table S35C2f: Occupancy and operation profiles of a Class 6 restaurant or cafe**
+**Table: Occupancy and operation profiles of a Class 6 restaurant or cafe**
 
-| Time period (local standard time) | Occupancy (Monday to Saturday) | Artificial lighting (Monday to Saturday) | Appliances and equipment (Monday to Saturday) | *Air-conditioning* (Monday to Saturday) |
+| Time period (local standard time) | Occupancy (Monday to Saturday) | Artificial lighting (Monday to Saturday) | Appliances and equipment (Monday to Saturday) | Air-conditioning (Monday to Saturday) |
 | --- | --- | --- | --- | --- |
 | 12:00am to 1:00am | 0% | 5% | 15% | Off |
 | 1:00am to 2:00am | 0% | 5% | 15% | Off |
@@ -202,15 +194,15 @@
 
 **Table Notes**
 
-- 1. The occupancy profile is expressed as a percentage of the maximum number of people that can be accommodated in the building.
-- 2. The artificial lighting profile is expressed as a percentage of the maximum *illumination power density* permitted under Part J7.
-- 3. The appliances and equipment profile is expressed as a percentage of the maximum internal heat gain in S35C2l.
-- 4. The *air-conditioning* profile is expressed as the plant status.
-- 5. Sunday profile is 5% continuous artificial lighting and 5% continuous appliances and equipment where there is no occupancy and the *air-conditioning* is “off”.
+- (a) The occupancy profile is expressed as a percentage of the maximum number of people that can be accommodated in the building.
+- (b) The artificial lighting profile is expressed as a percentage of the maximum illumination power density permitted under Part J7.
+- (c) The appliances and equipment profile is expressed as a percentage of the maximum internal heat gain in S35C2l.
+- (d) The air-conditioning profile is expressed as the plant status.
+- (e) Sunday profile is 5% continuous artificial lighting and 5% continuous appliances and equipment where there is no occupancy and the air-conditioning is “off”.
 
-**Table S35C2g: Occupancy and operation profiles of a Class 9a ward area**
+**Table: Occupancy and operation profiles of a Class 9a ward area**
 
-| Time period (local standard time) | Occupancy (Daily) | Artificial lighting (Daily) | *Air-conditioning* (Daily) |
+| Time period (local standard time) | Occupancy (Daily) | Artificial lighting (Daily) | Air-conditioning (Daily) |
 | --- | --- | --- | --- |
 | 12:00am to 1:00am | 70% | 5% | On |
 | 1:00am to 2:00am | 70% | 5% | On |
@@ -239,13 +231,13 @@
 
 **Table Notes**
 
-- 1. The occupancy profile is expressed as a percentage of the maximum number of people that can be accommodated in the building.
-- 2. The artificial lighting profile is expressed as a percentage of the maximum *illumination power density* permitted under Part J7.
-- 3. The *air-conditioning* profile is expressed as the plant status.
+- (a) The occupancy profile is expressed as a percentage of the maximum number of people that can be accommodated in the building.
+- (b) The artificial lighting profile is expressed as a percentage of the maximum illumination power density permitted under Part J7.
+- (c) The air-conditioning profile is expressed as the plant status.
 
-**Table S35C2h: Occupancy and operation profiles of a Class 9b theatre or cinema**
+**Table: Occupancy and operation profiles of a Class 9b theatre or cinema**
 
-| Time period (local standard time) | Occupancy (Monday to Friday) | Occupancy (Saturday and Sunday) | Artificial lighting (Monday to Friday) | Artificial lighting (Saturday and Sunday) | *Air-conditioning* (Monday to Friday) | *Air-conditioning* (Saturday and Sunday) |
+| Time period (local standard time) | Occupancy (Monday to Friday) | Occupancy (Saturday and Sunday) | Artificial lighting (Monday to Friday) | Artificial lighting (Saturday and Sunday) | Air-conditioning (Monday to Friday) | Air-conditioning (Saturday and Sunday) |
 | --- | --- | --- | --- | --- | --- | --- |
 | 12:00am to 1:00am | 0% | 0% | 5% | 5% | Off | Off |
 | 1:00am to 2:00am | 0% | 0% | 5% | 5% | Off | Off |
@@ -274,13 +266,13 @@
 
 **Table Notes**
 
-- 1. The occupancy profile is expressed as a percentage of the maximum number of people that can be accommodated in the building.
-- 2. The artificial lighting profile is expressed as a percentage of the maximum *illumination power density* permitted under Part J7.
-- 3. The *air-conditioning* profile is expressed as the plant status.
+- (a) The occupancy profile is expressed as a percentage of the maximum number of people that can be accommodated in the building.
+- (b) The artificial lighting profile is expressed as a percentage of the maximum illumination power density permitted under Part J7.
+- (c) The air-conditioning profile is expressed as the plant status.
 
-**Table S35C2i: Occupancy and operation profiles of a Class 9b conference facility**
+**Table: Occupancy and operation profiles of a Class 9b conference facility**
 
-| Hour | Occupancy (Daily) | Artificial lighting and equipment (Daily) | *Air-conditioning* (DailyMonday to Friday) |
+| Hour | Occupancy (Daily) | Artificial lighting and equipment (Daily) | Air-conditioning (Daily) |
 | --- | --- | --- | --- |
 | 12:00am to 1:00am | 0% | 15% | Off |
 | 1:00am to 2:00am | 0% | 15% | Off |
@@ -309,14 +301,14 @@
 
 **Table Notes**
 
-- 1. The occupancy profile is expressed as a percentage of the maximum number of people that can be accommodated in the building.
-- 2. The artificial lighting profile is expressed as a percentage of the maximum *illumination power density* permitted under Part J7.
-- 3. The appliances and equipment profile is expressed as a percentage of the maximum internal heat gain in S35C2l.
-- 4. The *air-conditioning* profile is expressed as the plant status.
+- (a) The occupancy profile is expressed as a percentage of the maximum number of people that can be accommodated in the building.
+- (b) The artificial lighting profile is expressed as a percentage of the maximum illumination power density permitted under Part J7.
+- (c) The appliances and equipment profile is expressed as a percentage of the maximum internal heat gain in S35C2l.
+- (d) The air-conditioning profile is expressed as the plant status.
 
-**Table S35C2j: Occupancy and operation profiles of a Class 9b school**
+**Table: Occupancy and operation profiles of a Class 9b school**
 
-| Time period (local standard time) | Occupancy (Monday to Friday) | Artificial lighting (Monday to Friday) | Appliances and equipment (Monday to Friday) | *Air-conditioning* (Monday to Friday) |
+| Time period (local standard time) | Occupancy (Monday to Friday) | Artificial lighting (Monday to Friday) | Appliances and equipment (Monday to Friday) | Air-conditioning (Monday to Friday) |
 | --- | --- | --- | --- | --- |
 | 12:00am to 1:00am | 0% | 0% | 5% | Off |
 | 1:00am to 2:00am | 0% | 0% | 5% | Off |
@@ -345,15 +337,15 @@
 
 **Table Notes**
 
-- 1. The occupancy profile is expressed as a percentage of the maximum number of people that can be accommodated in the building.
-- 2. The artificial lighting profile is expressed as a percentage of the maximum *illumination power density* permitted under Part J7.
-- 3. The appliances and equipment profile is expressed as a percentage of the maximum internal heat gain in S35C2l.
-- 4. The *air-conditioning* profile is expressed as the plant status.
-- 5. Saturday and Sunday profiles are 5% continuous artificial lighting and 5% continuous appliances and equipment, where there is no occupancy and the *air-conditioning* is “off”.
+- (a) The occupancy profile is expressed as a percentage of the maximum number of people that can be accommodated in the building.
+- (b) The artificial lighting profile is expressed as a percentage of the maximum illumination power density permitted under Part J7.
+- (c) The appliances and equipment profile is expressed as a percentage of the maximum internal heat gain in S35C2l.
+- (d) The air-conditioning profile is expressed as the plant status.
+- (e) Saturday and Sunday profiles are 5% continuous artificial lighting and 5% continuous appliances and equipment, where there is no occupancy and the air-conditioning is “off”.
 
-**Table S35C2k: Occupancy and operation profiles of a Class 9c aged care facility**
+**Table: Occupancy and operation profiles of a Class 9c aged care facility**
 
-| Time period (local standard time) | Occupancy (Monday to Friday) | Occupancy (Saturday, Sunday and holidays) | Artificial lighting (Daily) | *Air-conditioning* (Monday to Friday) | *Air-conditioning* (Saturday, Sunday and holidays) |
+| Time period (local standard time) | Occupancy (Monday to Friday) | Occupancy (Saturday, Sunday and holidays) | Artificial lighting (Daily) | Air-conditioning (Monday to Friday) | Air-conditioning (Saturday, Sunday and holidays) |
 | --- | --- | --- | --- | --- | --- |
 | 12:00am to 1:00am | 85% | 85% | 5% | On | On |
 | 1:00am to 2:00am | 85% | 85% | 5% | On | On |
@@ -382,51 +374,51 @@
 
 **Table Notes**
 
-- 1. The occupancy profile is expressed as a percentage of the maximum number of people that can be accommodated in the Class 9c building.
-- 2. The artificial lighting profile is expressed as a percentage of the maximum *illumination power density* permitted under Part J7.
-- 3. The *air-conditioning* profile is expressed as the plant status.
+- (a) The occupancy profile is expressed as a percentage of the maximum number of people that can be accommodated in the Class 9c building.
+- (b) The artificial lighting profile is expressed as a percentage of the maximum illumination power density permitted under Part J7.
+- (c) The air-conditioning profile is expressed as the plant status.
 
-**Table S35C2l: Internal heat gains for appliances and equipment**
+**Table: Internal heat gains for appliances and equipment**
 
 | Application | Internal sensible heat gain rate |
 | --- | --- |
-| Class 9a building *ward area* | 5 W/m² averaged for 24 hours per day, 7 days per week, continuous operation |
+| Class 9a building ward area | 5 W/m² averaged for 24 hours per day, 7 days per week, continuous operation |
 | Class 8 laboratory and a Class 9a clinic, day surgery and a procedure unit | 15 W/m² |
-| Class 6 shop and shopping centre, Class 6 cafe and restaurant and Class 9b *school* | 5 W/m² |
+| Class 6 shop and shopping centre, Class 6 cafe and restaurant and Class 9b school | 5 W/m² |
 | Other applications | No load |
-| Class 3 (*sole-occupancy unit*) | 160 W per room |
+| Class 3 (sole-occupancy unit) | 160 W per room |
 | Class 3 dormitories | No load |
 | Class 5 building | 11 W/m² |
 | Class 9c building | 160 W per room |
 | Class 9b (conference facilities only) | 150 W per room plus 10 W per person |
 
-**Table S35C2m: Heated water supply consumption rates**
+**Table: Heated water supply consumption rates**
 
 | Application | Daily consumption rate at 60°C |
 | --- | --- |
-| Residential part of a hotel or motel | 100 L/*sole-occupancy unit* |
+| Residential part of a hotel or motel | 100 L/sole-occupancy unit |
 | Dormitory, boarding house, guest house, hostel, lodging house and backpackers accommodation | 50 L/person |
-| Residential part of a *school*, accommodation for the aged, children or people with a disability and a *detention centre* or a *health-care building* which accommodates members of staff | 50 L/person |
+| Residential part of a school, accommodation for the aged, children or people with a disability and a detention centre or a health-care building which accommodates members of staff | 50 L/person |
 | Class 9c building | 50 L/person |
-| Office, laboratory, shop and *assembly building* | 4 L/person |
+| Office, laboratory, shop and assembly building | 4 L/person |
 | Dining room, restaurant and cafe | 9 L/meal |
-| *Health-care building*, *ward area* | 70 L/patient |
-| *School* | 7 L/person |
+| Health-care building, ward area | 70 L/patient |
+| School | 7 L/person |
 | Other applications | 4 L/person |
 
-**Table S35C2n: Internal heat gains for occupants and hot meals**
+**Table: Internal heat gains for occupants and hot meals**
 
 | Application | Internal heat gains per person |
 | --- | --- |
-| Dining room, restaurant or cafe | 80 W *sensible heat gain* and 80 W *latent heat gain* |
+| Dining room, restaurant or cafe | 80 W sensible heat gain and 80 W latent heat gain |
 | Dining room, restaurant or cafe | The average adjusted metabolic rate for sedentary work from Table 45 of AIRAH-DA09 |
 | Dining room, restaurant or cafe | The heat emission rate for sedentary work from Table 6.3 of CIBSE Guide A |
-| Other applications | 75 W *sensible heat gain* and 55 W *latent heat gain* |
+| Other applications | 75 W sensible heat gain and 55 W latent heat gain |
 | Other applications | An average adjusted metabolic rate from Table 45 of AIRAH-DA09 |
 | Other applications | A heat emission rate from Table 6.3 of CIBSE Guide A |
 
 **Table Notes**
 
-- 1. The number of people must be calculated in accordance with D2D18.
-- 2. For a dining room, restaurant or cafe, the internal heat gains per person account for heat gains from both occupants and hot meals.
-- 3. For other applications, the internal heat gains per person only account for heat gains from occupants.
+- (a) The number of people must be calculated in accordance with D2D18.
+- (b) For a dining room, restaurant or cafe, the internal heat gains per person account for heat gains from both occupants and hot meals.
+- (c) For other applications, the internal heat gains per person only account for heat gains from occupants.

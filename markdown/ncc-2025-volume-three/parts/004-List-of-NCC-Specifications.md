@@ -1,14 +1,12 @@
 # List of NCC Specifications
 
-*NCC 2025 Volume Three - Plumbing Code of Australia › Preface*
+*NCC 2025 Volume Three - Plumbing Code of Australia › Front matter*
 
 Table 1 sets out the number and title of each NCC Specification, along with the clauses in each NCC Volume that refer to the Specification.
 
-Table 1 sets out the number and title of each NCC Specification, along with the clauses in each NCC Volume that refer to the Specification.
+**Table: List of NCC Specifications**
 
-**Table 1: List of NCC Specifications**
-
-| Spec no. | Title | References — Vols. One, Two and Housing Provisions | References — Vol. Three |
+| Spec no. | Title | References â€” Vols. One, Two and Housing Provisions | References â€” Vol. Three |
 | --- | --- | --- | --- |
 | 1 | Fire resistance of building elements | A5G5; A5G6; C4D15; S2C1; S9C2 | A5G5; A5G6 |
 | 2 | Description of materials referred to in Specification 1 | A5G5; A5G6; C4D15; S1C2; S9C2 | A5G5; A5G6 |
@@ -37,8 +35,8 @@ Table 1 sets out the number and title of each NCC Specification, along with the 
 | 25 | Passive photoluminescent exit signs | E4D8 | - |
 | 26 | Waterproofing and water resistance requirements for building elements in wet areas | F1D6 | - |
 | 27 | Accessible adult change facilities | F4D12; S15C1 | - |
-| 28 | Sound insulation for building elements | F7D3; F7D4 | - |
-| 29 | Impact sound — Test of equivalence | F5D4; S28C2 | - |
+| 28 | Sound insulation for building elements | F7D3;F7D4 | - |
+| 29 | Impact sound — Test of equivalence | F5D4;S28C2 | - |
 | 30 | Installation of boilers and pressure vessels | G2D2 | - |
 | 31 | Fire and smoke control in buildings containing atriums | G3D4; G3D8; S14C2 | - |
 | 32 | Construction of proscenium walls | C2D11; I1D3 | - |

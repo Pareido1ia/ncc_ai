@@ -1,6 +1,6 @@
 # List of amendments - NCC 2025 Volume Three
 
-*NCC 2025 Volume Three - Plumbing Code of Australia › Preface*
+*NCC 2025 Volume Three - Plumbing Code of Australia › Front matter*
 
 This list has been prepared by the Australian Building Codes Board to assist National Construction Code (NCC) users in identifying changes incorporated in the 2025 edition of NCC Volume Three.
 
@@ -8,13 +8,7 @@ The notes provide a description of major changes made from the previous edition 
 
 While the Australian Building Codes Board has attempted to include all major changes made from the previous edition of Volume Three, the Board does not give any warranty nor accept any liability in relation to the contents of this list of amendments.
 
-This list has been prepared by the Australian Building Codes Board to assist National Construction Code (NCC) users in identifying changes incorporated in the 2025 edition of NCC Volume Three.
-
-The notes provide a description of major changes made from the previous edition of Volume Three.
-
-While the Australian Building Codes Board has attempted to include all major changes made from the previous edition of Volume Three, the Board does not give any warranty nor accept any liability in relation to the contents of this list of amendments.
-
-**Table 1: List of amendments - NCC 2025 Volume Three**
+**Table: List of amendments - NCC 2025 Volume Three**
 
 | Reference | Changes and commentary |
 | --- | --- |

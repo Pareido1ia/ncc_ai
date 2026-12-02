@@ -1,29 +1,23 @@
 # Specification 6 Structural tests for lightweight construction
 
-*NCC 2025 Volume One - Building Code of Australia Class 2 to 9 buildings › Section C Fire resistance*
+*NCC 2025 Volume One - Building Code of Australia Class 2 to 9 buildings › C Fire resistance*
 
 ## S6C1 Scope
 
-*[Previously 2019: Spec C1.8: 1]*
-
-**(1)** This Specification describes tests to be applied to and criteria to be satisfied by a wall system of *lightweight construction*.
+**(1)** This Specification describes tests to be applied to and criteria to be satisfied by a wall system of lightweight construction.
 
 ## S6C2 Application
 
-*[Previously 2019: Spec C1.8: 2]*
+**(1)** A wall system need not be tested in accordance with this Specification for static pressure or impact if it is designed and constructed in accordance with the Deemed-to-Satisfy Provisions of Part B1 to resist the appropriate pressures and impacts defined in this Specification.
 
-**(1)** A wall system need not be tested in accordance with this Specification for static pressure or impact if it is designed and constructed in accordance with the *Deemed-to-Satisfy Provisions* of Part B1 to resist the appropriate pressures and impacts defined in this Specification.
-
-## Tests
+### Tests
 
 ### S6C3 Walls of certain Class 9b buildings
 
-*[Previously 2019: Spec C1.8: 3.1]*
+**(1)** Lightweight construction forming—
 
-**(1)** *Lightweight construction* forming—
-
-- (a) a wall of a lift *shaft* and stair *s**haft*; and
-- (b) an *external* and *internal wall* bounding a *public corridor*, public lobby or the like, including a *fire-isolated* and non *fire-isolated passageway* or *ramp*,
+- (a) a wall of a lift shaft and stair s haft; and
+- (b) an external wall and internal wall bounding a public corridor, public lobby or the like, including a fire-isolated and non fire-isolated passageway or ramp,
 
 in spectator stand, sports stadium, cinema or theatre, railway or bus station or airport terminal, must be subjected to the tests and must fulfil the criteria set out in (2).
 
@@ -36,9 +30,7 @@ in spectator stand, sports stadium, cinema or theatre, railway or bus station or
 
 ### S6C4 Walls of shafts and fire-isolated exits generally
 
-*[Previously 2019: Spec C1.8: 3.2]*
-
-**(1)** A wall of *lightweight construction* that is required to be *fire-resisting* and which bounds a lift *shaft*, stair *shaft*, or service *shaft*, *fire-isolated passageway* or *fire-isolated ramp* must be subjected to the following tests and must fulfil the following criteria:
+**(1)** A wall of lightweight construction that is required to be fire-resisting and which bounds a lift shaft, stair shaft, or service shaft, fire-isolated passageway or fire-isolated ramp must be subjected to the following tests and must fulfil the following criteria:
 
 - (a) The materials tests of S6C10(a) and the criteria of S6C11(a).
 - (b) A static test by the imposition of a uniformly distributed load of 0.35 kPa (or its equivalent) in accordance with S6C10(b) and the damage and deflection criteria of S6C11(b) and (c) respectively.
@@ -47,9 +39,7 @@ in spectator stand, sports stadium, cinema or theatre, railway or bus station or
 
 ### S6C5 Additional requirements for lift shafts
 
-*[Previously 2019: Spec C1.8: 3.3]*
-
-**(1)** In addition to the requirements of S6C3 and S6C4, a wall system for use in a lift *shaft* that is *required* to be *fire-resisting* must be subjected to dynamic test by the imposition of—
+**(1)** In addition to the requirements of S6C3 and S6C4, a wall system for use in a lift shaft that is required to be fire-resisting must be subjected to dynamic test by the imposition of—
 
 - (a) where the lift car speed is 7 m/s or less — 10⁶ cycles of a uniformly distributed load between 0 and 0.2 kPa (or its equivalent); or
 - (b) where the lift car speed is greater than 7 m/s — 10⁶ cycles of a uniformly distributed load between 0 and 0.35 kPa (or its equivalent) in accordance with S6C10(e) and must fulfil the damage criteria of S6C11(b).
@@ -58,20 +48,16 @@ in spectator stand, sports stadium, cinema or theatre, railway or bus station or
 
 ### S6C6 Walls generally
 
-*[Previously 2019: Spec C1.8: 3.4]*
-
-**(1)** An *external* and *internal wall* of *lightweight construction* that is *required* to be *fire-resisting*, other than one covered by S6C3, S6C4 or S6C5, must be subjected to the following tests and must fulfil the following criteria:
+**(1)** An external wall and internal wall of lightweight construction that is required to be fire-resisting, other than one covered by S6C3, S6C4 or S6C5, must be subjected to the following tests and must fulfil the following criteria:
 
 - (a) The materials tests of S6C10(a) and the criteria of S6C11(a).
 - (b) A static test by the imposition of a uniformly distributed load of 0.25 kPa (or its equivalent) in accordance with S6C10(b) and the damage and deflection criteria of S6C11(b) and (c) respectively.
 - (c) A dynamic test by fall of the impact bag through a height of 100 mm in accordance with S6C10(c) and the damage and deflection criteria of S6C11(b) and (d) respectively.
 - (d) The surface indentation test of S6C10(d) and the surface indentation criterion of S6C11(e).
 
-## Test Specimens
+### Test Specimens
 
 ### S6C7 General requirements for testing
-
-*[Previously 2019: Spec C1.8: 4.1]*
 
 **(1)** Testing must be carried out on either—
 
@@ -80,13 +66,9 @@ in spectator stand, sports stadium, cinema or theatre, railway or bus station or
 
 ### S6C8 Testing in-situ
 
-*[Previously 2019: Spec C1.8: 4.2]*
-
 **(1)** If testing is carried out in-situ, it must be done on that part of the construction least likely, because of the particular combination of the height of the walls, the support conditions and other aspects of the construction, to resist the loads.
 
 ### S6C9 Testing of specimens
-
-*[Previously 2019: Spec C1.8: 4.3]*
 
 **(1)** If a laboratory specimen is tested, the specimen must span only in the direction corresponding to the height of the wall and testing must be done in accordance with either (a) or (b) below:
 
@@ -97,11 +79,9 @@ in spectator stand, sports stadium, cinema or theatre, railway or bus station or
   - (i) the distance between supports must be not less than 3 m; and
   - (ii) forces, reactions and support conditions must be modelled so as to reproduce the behaviour of the actual construction if it were tested in-situ.
 
-## Test Methods and Compliance Criteria
+### Test Methods and Compliance Criteria
 
 ### S6C10 Test methods
-
-*[Previously 2019: Spec C1.8: 5]*
 
 **(1)** Tests must be carried out in accordance with the following:
 
@@ -125,18 +105,16 @@ in spectator stand, sports stadium, cinema or theatre, railway or bus station or
 
 ### S6C11 Criteria for compliance
 
-*[Previously 2019: Spec C1.8: 6]*
-
 **(1)** The wall system or the specimen of it must fulfil the following criteria:
 
 - (a) Materials — Materials must comply with the applicable standard adopted by reference in the NCC.
 - (b) Damage — There must be no crack, penetration or permanent surface-deformation to a depth of more than 0.5 mm or any other non-elastic deformation or fastener failure.
 - (c) Deflection — Static pressure — Under static pressure the deflection must not be more than—
   - (i) 1/240th of the height between supports; or
-  - (ii) for construction other than a lift *shaft* — 30 mm; or
-  - (iii) for a lift *shaft* — 20 mm.
+  - (ii) for construction other than a lift shaft — 30 mm; or
+  - (iii) for a lift shaft — 20 mm.
 - (d) Deflection — Impact — Under impact the instantaneous deflection must not be more than—
   - (i) 1/120th of the height of the wall between supports; or
-  - (ii) for construction other than a lift *shaft* — 30 mm; or
-  - (iii) for a lift *shaft*— 20 mm.
+  - (ii) for construction other than a lift shaft — 30 mm; or
+  - (iii) for a lift shaft — 20 mm.
 - (e) Surface indentation — No impression must be more than 5 mm in diameter.

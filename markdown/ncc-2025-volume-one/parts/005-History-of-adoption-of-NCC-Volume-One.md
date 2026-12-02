@@ -1,12 +1,12 @@
 # History of adoption of NCC Volume One
 
-*NCC 2025 Volume One - Building Code of Australia Class 2 to 9 buildings › Preface*
+*NCC 2025 Volume One - Building Code of Australia Class 2 to 9 buildings › Front matter*
 
-## Adoption of NCC Volume One
+### Adoption of NCC Volume One
 
 The adoption of each edition of NCC Volume One (also referred to as BCA Volume One) is set out in Table 1.
 
-**Table 1: History of adoption of NCC Volume One**
+**Table: History of adoption of NCC Volume One**
 
 | Edition | Commonwealth | ACT | NSW | NT | QLD | SA | TAS | VIC | WA |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -47,15 +47,15 @@ The adoption of each edition of NCC Volume One (also referred to as BCA Volume O
 
 **Table Notes**
 
-- 1. 1 May 2006 (except that the date for mandatory compliance with Section J provisions for Class 5 to 9 buildings is 1 November 2006)
-- 2. 1 May 2006, except for Part I2 and Section J which were adopted on 1 August 2006.
-- 3. 1 May 2010 except for Section J, which was adopted on 1 September 2010, and the restriction on child resistant door sets in G1.1 and the additional bushfire requirements for ‘excluded areas’ prescribed in SA G5.2(d) and (e), which were adopted on 2 December 2010.
+- (a) 1 May 2006 (except that the date for mandatory compliance with Section J provisions for Class 5 to 9 buildings is 1 November 2006)
+- (b) 1 May 2006, except for Part I2 and Section J which were adopted on 1 August 2006.
+- (c) 1 May 2010 except for Section J, which was adopted on 1 September 2010, and the restriction on child resistant door sets in G1.1 and the additional bushfire requirements for ‘excluded areas’ prescribed in SA G5.2(d) and (e), which were adopted on 2 December 2010.
 
-## Adoption of BCA 96 Volume One
+### Adoption of BCA 96 Volume One
 
 The 1996 edition of the BCA Volume One was adopted as set out in Table 1.
 
-## BCA 96 Amendment No. 1
+### BCA 96 Amendment No. 1
 
 Amendment No. 1 of the 1996 edition of the BCA Volume One was adopted as set out in Table 1
 
@@ -68,7 +68,7 @@ The purpose of Amendment No. 1 is to—
 
 Note: Only substantive typographical corrections are noted in the margin.
 
-## BCA 96 Amendment No. 2
+### BCA 96 Amendment No. 2
 
 Amendment No. 2 of the 1996 edition of the BCA Volume One was adopted as set out in Table 1
 
@@ -77,7 +77,7 @@ The purpose of Amendment No. 2 is to—
 - correct minor typographical errors; and
 - update references to Standards.
 
-## BCA 96 Amendment No. 3
+### BCA 96 Amendment No. 3
 
 Amendment No. 3 of the 1996 edition of the BCA Volume One was adopted as set out in Table 1
 
@@ -87,7 +87,7 @@ The purpose of Amendment No. 3 is to—
 - update references to Standards; and
 - include minor technical changes.
 
-## BCA 96 Amendment No. 4
+### BCA 96 Amendment No. 4
 
 Amendment No. 4 of the 1996 edition of the BCA Volume One was adopted as set out in Table 1
 
@@ -98,7 +98,7 @@ The purpose of Amendment No. 4 is to—
 
 Note: Only substantive typographical corrections are noted in the margin.
 
-## BCA 96 Amendment No. 5
+### BCA 96 Amendment No. 5
 
 Amendment No. 5 of the 1996 edition of the BCA Volume One was adopted as set out in Table 1
 
@@ -111,7 +111,7 @@ The purpose of Amendment No. 5 is to—
 
 Note: Only substantive typographical corrections are noted in the margin.
 
-## BCA 96 Amendment No. 6
+### BCA 96 Amendment No. 6
 
 Amendment No. 6 of the 1996 edition of the BCA Volume One was adopted as set out in Table 1
 
@@ -124,7 +124,7 @@ The purpose of Amendment No. 6 is to—
 
 Note: Only substantive typographical corrections are noted in the margin.
 
-## BCA 96 Amendment No. 7
+### BCA 96 Amendment No. 7
 
 Amendment No. 7 of the 1996 edition of the BCA Volume One was adopted as set out in Table 1
 
@@ -136,7 +136,7 @@ The purpose of Amendment No. 7 is to—
 
 Note: Only substantive typographical corrections are noted in the margin.
 
-## BCA 96 Amendment No. 8
+### BCA 96 Amendment No. 8
 
 Amendment No. 8 of the 1996 edition of the BCA Volume One was adopted as set out in Table 1
 
@@ -148,7 +148,7 @@ The purpose of Amendment No. 8 is to—update references to Standards; and
 
 Note: Only substantive typographical corrections are noted in the margin.
 
-## BCA 96 Amendment No. 9
+### BCA 96 Amendment No. 9
 
 Amendment No. 9 of the 1996 edition of the BCA Volume One was adopted as set out in Table 1
 
@@ -160,7 +160,7 @@ The purpose of Amendment No. 9 is to—
 
 Note: Only substantive typographical corrections are noted in the margin.
 
-## BCA 96 Amendment No. 10
+### BCA 96 Amendment No. 10
 
 Amendment No. 10 of the 1996 edition of the BCA Volume One was adopted as set out in Table 1
 
@@ -174,7 +174,7 @@ The purpose of Amendment No. 10 is to—
 
 Note: Only substantive typographical corrections are noted in the margin.
 
-## BCA 96 Amendment No. 11
+### BCA 96 Amendment No. 11
 
 Amendment No. 11 of the 1996 edition of the BCA Volume One was adopted as set out in Table 1
 
@@ -188,7 +188,7 @@ The purpose of Amendment No. 11 is to—
 
 Note: Only substantive typographical corrections are noted in the margin.
 
-## BCA 96 Amendment No. 12
+### BCA 96 Amendment No. 12
 
 Amendment No. 12 of the 1996 edition of the BCA Volume One was adopted as set out in Table 1
 
@@ -201,7 +201,7 @@ The purpose of Amendment No. 12 is to—
 
 Note: Only substantive typographical corrections are noted in the margin.
 
-## BCA 96 Amendment No. 13
+### BCA 96 Amendment No. 13
 
 Amendment No. 13 of the 1996 edition of the BCA Volume One was adopted as set out in Table 1
 
@@ -216,7 +216,7 @@ The purpose of Amendment No. 13 is to—
 
 Note: Only substantive typographical corrections are noted in the margin.
 
-## Adoption of BCA 2004 Volume One
+### Adoption of BCA 2004 Volume One
 
 The 2004 edition of the BCA Volume One was adopted as set out in Table 1.
 
@@ -229,7 +229,7 @@ The purpose of BCA 2004 Volume One is to—
 - reform the maintenance provisions; and
 - include minor technical changes.
 
-## Adoption of BCA 2005 Volume One
+### Adoption of BCA 2005 Volume One
 
 The 2005 edition of the BCA Volume One was adopted as set out in Table 1.
 
@@ -242,7 +242,7 @@ The purpose of BCA 2005 Volume One is to—
 - more closely align the requirements for lifts with those of Occupational Health and Safety legislation; and
 - include minor technical changes.
 
-## Adoption of BCA 2006 Volume One
+### Adoption of BCA 2006 Volume One
 
 The 2006 edition of the BCA Volume One was adopted as set out in Table 1.
 
@@ -254,7 +254,7 @@ The purpose of BCA 2006 Volume One is to—
 - include energy efficiency measures for Class 5 to 9 buildings; and
 - include minor technical changes.
 
-## Adoption of BCA 2007 Volume One
+### Adoption of BCA 2007 Volume One
 
 The 2007 edition of the BCA Volume One was adopted as set out in Table 1.
 
@@ -264,7 +264,7 @@ The purpose of BCA 2007 Volume One is to—
 - update energy efficiency provisions including providing additional information; and
 - include minor technical changes.
 
-## Adoption of BCA 2008 Volume One
+### Adoption of BCA 2008 Volume One
 
 The 2008 edition of the BCA Volume One was adopted as set out in Table 1.
 
@@ -279,7 +279,7 @@ The purpose of BCA 2008 Volume One is to—
 - include suitable provisions for swimming pool water recirculation systems; and
 - include minor technical changes.
 
-## Adoption of BCA 2009 Volume One
+### Adoption of BCA 2009 Volume One
 
 The 2009 edition of the BCA Volume One was adopted as set out in Table 1.
 
@@ -295,7 +295,7 @@ The purpose of BCA 2009 Volume One is to—
 - further update the energy efficiency provisions; and
 - include minor technical changes.
 
-## Adoption of BCA 2010 Volume One
+### Adoption of BCA 2010 Volume One
 
 The 2010 edition of the BCA Volume One was adopted as set out in Table 1.
 
@@ -307,7 +307,7 @@ The purpose of BCA 2010 Volume One is to—
 - update Part G5, as a consequence of referencing the 2009 edition of AS 3959 construction in bushfire-prone areas, to include provisions which apply to a Class 10a building or deck associated with a Class 2 or 3 building located in a designated bushfire prone area; and
 - include minor technical changes.
 
-## Adoption of NCC 2011 Volume One
+### Adoption of NCC 2011 Volume One
 
 The 2011 edition of the NCC Volume One was adopted as set out in Table 1.
 
@@ -318,7 +318,7 @@ The purpose of NCC 2011 Volume One is to—
 - restructure the fire hazard property provisions; and
 - include minor technical changes.
 
-## Adoption of NCC 2012 Volume One
+### Adoption of NCC 2012 Volume One
 
 The 2012 edition of the NCC Volume One was adopted as set out in Table 1.
 
@@ -331,7 +331,7 @@ The purpose of NCC 2012 Volume One is to—
 - include exemptions for Class 8 electricity network substations; and
 - include minor technical changes.
 
-## Adoption of NCC 2013 Volume One
+### Adoption of NCC 2013 Volume One
 
 The 2013 edition of the NCC Volume One was adopted as set out in Table 1.
 
@@ -344,7 +344,7 @@ The purpose of NCC 2013 Volume One is to—
 - enhance the egress provisions for people with disability; and
 - include minor technical changes.
 
-## Adoption of NCC 2014 Volume One
+### Adoption of NCC 2014 Volume One
 
 The 2014 edition of the NCC Volume One was adopted as set out in Table 1.
 
@@ -357,7 +357,7 @@ The purpose of NCC 2014 Volume One is to—
 - remove the requirement for fire hose reels in a Class 2 or Class 3 building or a Class 4 part of a building; and
 - include minor technical changes.
 
-## Adoption of NCC 2015 Volume One
+### Adoption of NCC 2015 Volume One
 
 The 2015 edition of the NCC Volume One was adopted as set out in Table 1.
 
@@ -370,7 +370,7 @@ The purpose of NCC 2015 Volume One is to—
 - include a Verification Method for weatherproofing of external walls; and
 - improve the usability of energy efficiency provisions for air-conditioning and ventilation systems.
 
-## Adoption of NCC 2016 Volume One
+### Adoption of NCC 2016 Volume One
 
 The 2016 edition of NCC Volume One was adopted as set out in Table 1.
 
@@ -383,7 +383,7 @@ The purpose of NCC 2016 Volume One is to—
 - include requirements for farm-type buildings; and
 - include minor technical changes.
 
-## NCC 2016 Volume One Amendment No. 1
+### NCC 2016 Volume One Amendment No. 1
 
 Amendment No. 1 to the 2016 edition of NCC Volume One was adopted as set out in Table 1.
 
@@ -394,7 +394,7 @@ The purpose of Amendment No. 1 is to—
 - clarify provisions relating to the use of external wall claddings and attachments; and
 - revise the evidence of suitability provisions.
 
-## Adoption of NCC 2019 Volume One
+### Adoption of NCC 2019 Volume One
 
 The 2019 edition of NCC Volume One was adopted as set out in Table 1.
 
@@ -412,7 +412,7 @@ The purpose of NCC 2019 Volume One is to—
 - update references to other documents; and
 - include minor technical changes.
 
-## NCC 2019 Amendment No. 1
+### NCC 2019 Amendment No. 1
 
 Amendment No. 1 to the 2019 edition of NCC Volume One was adopted as set out in Table 1.
 
@@ -423,7 +423,7 @@ The purpose of Amendment No. 1 is to—
 - require labelling of Aluminium Composite Panels; and
 - clarify the concession that permits timber framing for low-rise Class 2 and 3 buildings.
 
-## NCC 2022
+### NCC 2022
 
 The 2022 edition of NCC Volume One was adopted as set out in Table 1.
 
@@ -438,7 +438,7 @@ The purpose of NCC Volume One 2022 is to—
 - update references to other documents; and
 - include other minor technical changes.
 
-## NCC 2022 Amendment No. 1
+### NCC 2022 Amendment No. 1
 
 Amendment No. 1 to the 2022 edition of the NCC was adopted as set out in Table 1.
 
@@ -449,13 +449,13 @@ The purpose of NCC Amendment 1 is to—
 - amend variation for Tasmania regarding Part H8; and
 - correct errors.
 
-## NCC 2022 Amendment No. 2
+### NCC 2022 Amendment No. 2
 
 Amendment No. 2 to the 2022 edition of the NCC was adopted as set out in Table 1.
 
 The purpose of Amendment No. 2 is to align the NCC with the Access Code in the Disability (Access to Premises—Buildings) Standards 2010.
 
-## NCC 2025
+### NCC 2025
 
 The 2025 edition of the NCC was adopted as set out in Table 1.
 

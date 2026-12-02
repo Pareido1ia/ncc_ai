@@ -1,16 +1,12 @@
 # Specification 40 Lighting and power control devices
 
-*NCC 2025 Volume One - Building Code of Australia Class 2 to 9 buildings › Section J Energy efficiency*
+*NCC 2025 Volume One - Building Code of Australia Class 2 to 9 buildings › J Energy efficiency*
 
 ## S40C1 Scope
-
-*[Previously 2019: Spec J6: 1]*
 
 **(1)** This Specification contains the requirements for lighting and power control devices including manual switches, time switches, demand-operated controls and daylight control devices.
 
 ## S40C2 Manual switch
-
-*[Previously 2019: Spec J6: 2]*
 
 **(1)** An artificial lighting manual switch must be located in a visible and easily accessed position—
 
@@ -18,8 +14,6 @@
 - (b) in an adjacent room or space from where at least 90% of the lighting being controlled is visible.
 
 ## S40C3 Time switch
-
-*[Previously 2019: Spec J6: 3]*
 
 **(1)** A time switch must—
 
@@ -37,22 +31,18 @@
 
 ## S40C4 Demand-operated control
 
-*[Previously 2019: Spec J6: 4]*
-
 **(1)** A demand-operated control must—
 
 - (a) activate artificial lighting upon detecting the presence or movement of an occupant; and
 - (b) deactivate artificial lighting immediately or after a run-on period not more than 15 minutes after the space is vacated.
 
-**(2)** A demand-operated control in a *fire-isolated stairway*, *fire-isolated passageway* or *fire-isolated ramp* must be configured so that a minimum of 30% of the full design illumination is provided when deactivation required by (1)(b) has occurred.
+**(2)** A demand-operated control in a fire-isolated stairway, fire-isolated passageway or fire-isolated ramp must be configured so that a minimum of 30% of the full design illumination is provided when deactivation required by (1)(b) has occurred.
 
-> **Notes**
+> **Note**
 >
 > For the purposes of S40C4, demand-operated controls may detect the presence or movement of an occupant via a motion detector, key card, security system or the like.
 
 ## S40C5 Daylight sensor and dynamic lighting control device
-
-*[Previously 2019: Spec J6: 5]*
 
 **(1)** A daylight sensor and dynamic control device for artificial lighting must, in response to the measured level of available daylight in the range 50–1000 lux—
 

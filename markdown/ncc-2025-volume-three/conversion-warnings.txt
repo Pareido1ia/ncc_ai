@@ -1,4 +1,0 @@
-Gaps found while converting ncc-2025-volume-three.zip. Each is also marked inline with a
-'Conversion note' in the markdown.
-
-- unresolved clause reference: ERROR_IN_RESOLVING_URI:C3P10-domestic-on-site-wastewater-treatment-systems-TAS.xml

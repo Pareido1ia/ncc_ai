@@ -1,16 +1,12 @@
 # Specification 15 Braille and tactile signs
 
-*NCC 2025 Volume One - Building Code of Australia Class 2 to 9 buildings › Section D Access and egress*
+*NCC 2025 Volume One - Building Code of Australia Class 2 to 9 buildings › D Access and egress*
 
 ## S15C1 Scope
 
-*[Previously 2019: Spec D3.6: 1]*
-
-**(1)** This Specification sets out the requirements for the design and installation of braille and tactile signage as *required* by D3D26, D4D7 and Specification 27.
+**(1)** This Specification sets out the requirements for the design and installation of braille and tactile signage as required by D3D26, D4D7 and Specification 27.
 
 ## S15C2 Location of braille and tactile signs
-
-*[Previously 2019: Spec D3.6: 2]*
 
 **(1)** Signs including symbols, numbering and lettering must be designed and installed as follows:
 
@@ -19,20 +15,18 @@
 - (c) Signs identifying rooms containing features or facilities listed in D4D7 must be located—
   - (i) on the wall on the latch side of the door with the leading edge of the sign located between 50 mm and 300 mm from the architrave; and
   - (ii) where (i) is not possible, the sign may be placed on the door itself.
-- (d) Signs identifying a door *required* by E4D5 to be provided with an *exit* sign must be located—
+- (d) Signs identifying a door required by E4D5 to be provided with an exit sign must be located—
   - (i) on the side that faces a person seeking egress; and
   - (ii) on the wall on the latch side of the door with the leading edge of the sign located between 50 mm and 300 mm from the architrave; and
   - (iii) where (ii) is not possible, the sign may be placed on the door itself.
 
 ## S15C3 Braille and tactile sign specification
 
-*[Previously 2019: Spec D3.6: 3]*
-
 **(1)** Tactile characters must be raised or embossed to a height of not less than 1 mm and not more than 1.5 mm.
 
 **(2)** Title case must be used for all tactile characters, and—
 
-- (a) upper case tactile characters must have a height of not less than 15 mm and not more than 55 mm, except that the upper case tactile characters on a sign identifying a door *required* by E4D5 to be provided with an *exit* sign must have a height of not less than 20 mm and not more than 55 mm; and
+- (a) upper case tactile characters must have a height of not less than 15 mm and not more than 55 mm, except that the upper case tactile characters on a sign identifying a door required by E4D5 to be provided with an exit sign must have a height of not less than 20 mm and not more than 55 mm; and
 - (b) lower case tactile characters must have a minimum height of 50% of the related upper case characters.
 
 **(3)** Tactile characters, symbols, and the like, must have rounded edges.
@@ -55,23 +49,17 @@
 
 ## S15C4 Luminance contrast
 
-*[Previously 2019: Spec D3.6: 4]*
+**(1)** The following applies to luminance contrast:
 
-**(1)** The following applies to *luminance contrast*:
-
-- (a) The background, negative space, fill of a sign or border with a minimum width of 5 mm must have a *luminance contrast* with the surface on which it is mounted of not less than 30%.
-- (b) Tactile characters, icons and symbols must have a minimum *luminance contrast* of 30% to the surface on which the characters are mounted.
-- (c) *Luminance contrasts* must be met under the lighting conditions in which the sign is to be located.
+- (a) The background, negative space, fill of a sign or border with a minimum width of 5 mm must have a luminance contrast with the surface on which it is mounted of not less than 30%.
+- (b) Tactile characters, icons and symbols must have a minimum luminance contrast of 30% to the surface on which the characters are mounted.
+- (c) Luminance contrasts must be met under the lighting conditions in which the sign is to be located.
 
 ## S15C5 Lighting
 
-*[Previously 2019: Spec D3.6: 5]*
-
-**(1)** Braille and tactile signs must be illuminated to ensure *luminance contrast* requirements are met at all times during which the sign is required to be read.
+**(1)** Braille and tactile signs must be illuminated to ensure luminance contrast requirements are met at all times during which the sign is required to be read.
 
 ## S15C6 Braille
-
-*[Previously 2019: Spec D3.6: 6]*
 
 **(1)** The following applies to braille:
 

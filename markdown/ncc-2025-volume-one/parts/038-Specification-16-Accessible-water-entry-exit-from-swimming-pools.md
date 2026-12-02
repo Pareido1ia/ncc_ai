@@ -1,16 +1,12 @@
 # Specification 16 Accessible water entry/exit from swimming pools
 
-*NCC 2025 Volume One - Building Code of Australia Class 2 to 9 buildings › Section D Access and egress*
+*NCC 2025 Volume One - Building Code of Australia Class 2 to 9 buildings › D Access and egress*
 
 ## S16C1 Scope
 
-*[Previously 2019: Spec D3.10: 1]*
-
-**(1)** This Specification sets out the requirements for types of *accessible* water entry/exit for *swimming pools*.
+**(1)** This Specification sets out the requirements for types of accessible water entry/exit for swimming pools.
 
 ## S16C2 Fixed or moveable ramp
-
-*[Previously 2019: Spec D3.10: 2]*
 
 **(1)** A fixed or moveable ramp must—
 
@@ -23,8 +19,6 @@
 
 ## S16C3 Zero depth entry
 
-*[Previously 2019: Spec D3.10: 3]*
-
 **(1)** A zero depth entry must have—
 
 - (a) a slip-resistant surface; and
@@ -36,43 +30,37 @@
 
 ## S16C4 Platform swimming pool lift
 
-*[Previously 2019: Spec D3.10: 4]*
+**(1)** A platform swimming pool lift must be—
 
-**(1)** A platform *swimming pool* lift must be—
-
-- (a) capable of being operated from the *swimming pool* surround, within the *swimming pool*, and on the platform; and
+- (a) capable of being operated from the swimming pool surround, within the swimming pool, and on the platform; and
 - (b) located where the water depth is not more than 1300 mm; and
 - (c) designed to withstand a weight capacity of not less than 160 kg and be capable of sustaining a static load of not less than 1.5 times the rated load.
 
 ## S16C5 Sling-style swimming pool lift
 
-*[Previously 2019: Spec D3.10: 5]*
-
 **(1)** A sling lift must comply with the following:
 
 - (a) A sling lift must be located where the water depth is not more than 1300 mm.
-- (b) When the sling is in the raised position and in the transfer position, the centreline of the sling must be located over the *swimming pool* surround and not less than 450 mm from the *swimming pool* edge.
-- (c) The surface of the *swimming pool* surround between the centreline of the sling and the *swimming pool* edge must have a gradient of not more than 1:50 and must be slip-resistant.
-- (d) A clear space must be provided on the *swimming pool* surround parallel with the *swimming pool* edge on the side remote from the water (see Figure S16C5a and Figure S16C5b) and must—
+- (b) When the sling is in the raised position and in the transfer position, the centreline of the sling must be located over the swimming pool surround and not less than 450 mm from the swimming pool edge.
+- (c) The surface of the swimming pool surround between the centreline of the sling and the swimming pool edge must have a gradient of not more than 1:50 and must be slip-resistant.
+- (d) A clear space must be provided on the swimming pool surround parallel with the swimming pool edge on the side remote from the water (see Figure S16C5a and Figure S16C5b) and must—
   - (i) be not less than 900 mm x 1300 mm; and
   - (ii) have a gradient of not more than 1:50; and
   - (iii) have a slip-resistant surface; and
   - (iv) be located so that the centreline of the space is directly below the lifting point for the sling.
-- (e) A sling lift must be capable of being operated from the *swimming pool* surround, within the *swimming pool* and from the sling.
+- (e) A sling lift must be capable of being operated from the swimming pool surround, within the swimming pool and from the sling.
 - (f) A sling must be designed so that it will submerge to a water depth of not less than 500 mm below the stationary water level.
 - (g) A sling lift must be designed to withstand a weight of not less than 136 kg and be capable of sustaining a static load not less than 1.5 times the rated load.
 
-![Figure S16C5a: Clear swimming pool surround space for sling lift in the transfer position — Plan view](../images/image-S16C5a-clear-swimming-pool-surround-for-sling-lift-transfer-position-plan-view.svg)
+![Figure: Clear swimming pool surround space for sling lift in the transfer position — Plan view](../images/image-S16C5a-clear-swimming-pool-surround-for-sling-lift-transfer-position-plan-view.svg)
 
-**Figure S16C5a: Clear swimming pool surround space for sling lift in the transfer position — Plan view**
+**Figure: Clear swimming pool surround space for sling lift in the transfer position — Plan view**
 
-![Figure S16C5b: Clear swimming pool surround space for sling lift in the transfer position — Sectional elevation](../images/image-S16C5b-clear-swimming-pool-surround-for-sling-lift-transfer.svg)
+![Figure: Clear swimming pool surround space for sling lift in the transfer position — Sectional elevation](../images/image-S16C5b-clear-swimming-pool-surround-for-sling-lift-transfer.svg)
 
-**Figure S16C5b: Clear swimming pool surround space for sling lift in the transfer position — Sectional elevation**
+**Figure: Clear swimming pool surround space for sling lift in the transfer position — Sectional elevation**
 
 ## S16C6 Aquatic wheelchair
-
-*[Previously 2019: Spec D3.10: 6]*
 
 **(1)** An aquatic wheelchair must comply with the following:
 

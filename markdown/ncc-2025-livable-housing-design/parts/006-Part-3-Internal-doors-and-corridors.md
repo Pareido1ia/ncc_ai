@@ -6,20 +6,20 @@
 
 Internal doorways must provide a minimum clear opening width of 820 mm, measured in accordance with Figure 2.1.
 
-> **Applications**
+> **Note**
 >
 > Clause 3.1 only applies to a doorway that connects to, or is in the path of travel to, any of the following:
 >
-> - (a) *Habitable room* or laundry on the ground or entry level.
+> - (a) Habitable room or laundry on the ground or entry level.
 > - (b) Attached Class 10a garage or carport that forms part of an access path required by Clause 1.1.
-> - (c) *Sanitary compartment* on the ground or entry level complying with Parts 4 and 6.
+> - (c) Sanitary compartment on the ground or entry level complying with Parts 4 and 6.
 > - (d) Room containing a shower complying with Parts 5 and 6.
 
-> **Explanatory Information: Clear opening width**
+> **Note: Clear opening width**
 >
 > An 820 mm clear opening width, for a single swinging door, can generally be achieved using an 870 mm door leaf.
 
-> **Explanatory Information: Split level designs**
+> **Note: Split level designs**
 >
 > The requirements of 3.1 do not prevent the use of split levels within the dwelling, including on the ground or entrance level. However, where a split level is used in the path of travel to one or more of the doors listed in the Application, those doors will still need to comply with 3.1.
 
@@ -38,11 +38,11 @@ The threshold of an internal doorway that is subject to Clause 3.1 must—
 
 Internal corridors, hallways, passageways or the like, if connected to a door that is subject to Clause 3.1, must have a minimum clear width of 1000 mm, measured between the finished surfaces of opposing walls.
 
-> **Applications**
+> **Note**
 >
 > Clause 3.3 does not apply to a stairway that is in the path of travel to a shower complying with Parts 5 and 6 that is on a level other than the ground or entry level.
 
-> **Explanatory Information**
+> **Note**
 >
 > Skirting boards, architraves, timber mouldings, skirting tiles, door stops, conduits, general power outlets and the like may be disregarded for the purposes of compliance with Clause 3.3.
 >

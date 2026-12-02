@@ -1,7 +1,6 @@
-# NCC 2025 Volume Three - Plumbing Code of Australia — contents
+# NCC 2025 Volume Three - Plumbing Code of Australia contents
 
-
-## Preface
+## Front matter
 
 - [Copyright, Licence Notice and Acknowledgment of Country](parts/001-Copyright-Licence-Notice-and-Acknowledgment-of-Country.md)
 - [Introduction to the National Construction Code (NCC)](parts/002-Introduction-to-the-National-Construction-Code-NCC.md)
@@ -10,7 +9,7 @@
 - [History of adoption of NCC Volume Three](parts/005-History-of-adoption-of-NCC-Volume-Three.md)
 - [List of amendments - NCC 2025 Volume Three](parts/006-List-of-amendments-NCC-2025-Volume-Three.md)
 
-## Section A Governing requirements
+## A Governing requirements
 
 - [Part A1 Interpreting the NCC](parts/007-Part-A1-Interpreting-the-NCC.md)
 - [Part A2 Compliance with the NCC](parts/008-Part-A2-Compliance-with-the-NCC.md)
@@ -23,7 +22,7 @@
 - [Specification 2 Descriptions of elements referred to in Specification 1](parts/015-Specification-2-Descriptions-of-elements-referred-to-in-Specification.md)
 - [Specification 3 Fire hazard properties](parts/016-Specification-3-Fire-hazard-properties.md)
 
-## Section B Water services
+## B Water services
 
 - [Part B1 Cold water services](parts/017-Part-B1-Cold-water-services.md)
 - [Part B2 Heated water services](parts/018-Part-B2-Heated-water-services.md)
@@ -33,7 +32,7 @@
 - [Part B6 Rainwater services](parts/022-Part-B6-Rainwater-services.md)
 - [Part B7 Rainwater storage](parts/023-Part-B7-Rainwater-storage.md)
 
-## Section C Sanitary plumbing and drainage systems
+## C Sanitary plumbing and drainage systems
 
 - [Part C1 Sanitary plumbing systems](parts/024-Part-C1-Sanitary-plumbing-systems.md)
 - [Part C2 Sanitary drainage systems](parts/025-Part-C2-Sanitary-drainage-systems.md)
@@ -41,11 +40,11 @@
 - [TAS Part C4 On-site liquid trade waste systems](parts/027-TAS-Part-C4-On-site-liquid-trade-waste-systems.md)
 - [VIC Part C4 Low risk on-site liquid trade waste systems](parts/028-VIC-Part-C4-Low-risk-on-site-liquid-trade-waste-systems.md)
 
-## Section D Excessive noise
+## D Excessive noise
 
 - [Part D1 Excessive noise](parts/029-Part-D1-Excessive-noise.md)
 
-## Section E Facilities and ancillary additions
+## E Facilities and ancillary additions
 
 - [Part E1 Facilities](parts/030-Part-E1-Facilities.md)
 - [TAS Part E2 Heating, cooling and ventilation systems](parts/031-TAS-Part-E2-Heating-cooling-and-ventilation-systems.md)
@@ -55,33 +54,48 @@
 - [VIC Part E3 Stormwater - Roof drainage systems](parts/035-VIC-Part-E3-Stormwater-Roof-drainage-systems.md)
 - [VIC Part E4 Stormwater - Surface drainage systems](parts/036-VIC-Part-E4-Stormwater-Surface-drainage-systems.md)
 
-## Schedule 1 Definitions
+## 2 Referenced documents
 
-- [Abbreviations](parts/037-Abbreviations.md)
-- [Symbols](parts/038-Symbols.md)
-- [Glossary](parts/039-Glossary.md)
+- [Referenced documents](parts/037-Referenced-documents.md)
 
-## Schedule 2 Referenced documents
+## 3 Commonwealth of Australia
 
-- [Referenced documents](parts/040-Referenced-documents.md)
+- [Footnote: Other legislation affecting buildings](parts/038-Footnote-Other-legislation-affecting-buildings.md)
 
-## Introduction
+## 4 Australian Capital Territory
 
-- [ACT Introduction](parts/041-ACT-Introduction.md)
-- [NT Introduction](parts/042-NT-Introduction.md)
-- [QLD Introduction](parts/043-QLD-Introduction.md)
-- [SA Introduction](parts/044-SA-Introduction.md)
-- [TAS Introduction](parts/045-TAS-Introduction.md)
-- [VIC Introduction](parts/046-VIC-Introduction.md)
-- [WA Introduction](parts/047-WA-Introduction.md)
+- [ACT ACT Introduction](parts/039-ACT-ACT-Introduction.md)
+- [ACT ACT Footnote: Other legislation affecting water and plumbing systems](parts/040-ACT-ACT-Footnote-Other-legislation-affecting-water-and-plumbing-system.md)
 
-## Footnote
+## 5 New South Wales
 
-- [Footnote: Other legislation affecting buildings](parts/048-Footnote-Other-legislation-affecting-buildings.md)
-- [ACT Footnote: Other legislation affecting water and plumbing systems](parts/049-ACT-Footnote-Other-legislation-affecting-water-and-plumbing-systems.md)
-- [NSW Footnote: Other legislation affecting buildings](parts/050-NSW-Footnote-Other-legislation-affecting-buildings.md)
-- [NT Footnote: Other legislation affecting buildings](parts/051-NT-Footnote-Other-legislation-affecting-buildings.md)
-- [SA Footnote: Other legislation affecting buildings](parts/052-SA-Footnote-Other-legislation-affecting-buildings.md)
-- [TAS Footnote: Other legislation affecting buildings](parts/053-TAS-Footnote-Other-legislation-affecting-buildings.md)
-- [VIC Footnote: Other legislation affecting buildings](parts/054-VIC-Footnote-Other-legislation-affecting-buildings.md)
-- [WA Footnote: Other legislation affecting buildings](parts/055-WA-Footnote-Other-legislation-affecting-buildings.md)
+- [NSW NSW Footnote: Other legislation affecting buildings](parts/041-NSW-NSW-Footnote-Other-legislation-affecting-buildings.md)
+
+## 6 Northern Territory
+
+- [NT NT Introduction](parts/042-NT-NT-Introduction.md)
+- [NT NT Footnote: Other legislation affecting buildings](parts/043-NT-NT-Footnote-Other-legislation-affecting-buildings.md)
+
+## 7 Queensland
+
+- [QLD QLD Introduction](parts/044-QLD-QLD-Introduction.md)
+
+## 8 South Australia
+
+- [SA SA Introduction](parts/045-SA-SA-Introduction.md)
+- [SA SA Footnote: Other legislation affecting buildings](parts/046-SA-SA-Footnote-Other-legislation-affecting-buildings.md)
+
+## 9 Tasmania
+
+- [TAS TAS Introduction](parts/047-TAS-TAS-Introduction.md)
+- [TAS TAS Footnote: Other legislation affecting buildings](parts/048-TAS-TAS-Footnote-Other-legislation-affecting-buildings.md)
+
+## 10 Victoria
+
+- [VIC VIC Introduction](parts/049-VIC-VIC-Introduction.md)
+- [VIC VIC Footnote: Other legislation affecting buildings](parts/050-VIC-VIC-Footnote-Other-legislation-affecting-buildings.md)
+
+## 11 Western Australia
+
+- [WA WA Introduction](parts/051-WA-WA-Introduction.md)
+- [WA WA Footnote: Other legislation affecting buildings](parts/052-WA-WA-Footnote-Other-legislation-affecting-buildings.md)

@@ -4,9 +4,7 @@
 
 The documents listed in Table 2 are referenced in this Standard.
 
-The documents listed in Table 2 are referenced in this Standard.
-
-**Table 2: Referenced documents**
+**Table: Referenced documents**
 
 | Number | Date | Title | References |
 | --- | --- | --- | --- |

@@ -1,41 +1,37 @@
 # Specification 14 Non-required stairways, ramps and escalators
 
-*NCC 2025 Volume One - Building Code of Australia Class 2 to 9 buildings › Section D Access and egress*
+*NCC 2025 Volume One - Building Code of Australia Class 2 to 9 buildings › D Access and egress*
 
 ## S14C1 Scope
 
-*[Previously 2019: Spec D1.12: 1]*
+**(1)** This Specification contains the requirements to allow non-required stairways, ramps or escalators to connect any number of storeys in a Class 5 or 6 building.
 
-**(1)** This Specification contains the requirements to allow non-*required* stairways, ramps or escalators to connect any number of *storeys* in a Class 5 or 6 building.
-
-**(2)** The requirements do not apply in an *atrium* or outside a building.
+**(2)** The requirements do not apply in an atrium or outside a building.
 
 ## S14C2 Requirements
 
-*[Previously 2019: Spec D1.12: 2]*
+**(1)** An escalator, moving walkway or non-required non-fire-isolated stairway or pedestrian ramp must comply with the following:
 
-**(1)** An escalator, moving walkway or non-*required* non-*fire-isolated stairway* or pedestrian ramp must comply with the following:
-
-- (a) The escalator, walkway, stairway or ramp must be bounded by a *shaft* of—
-  - (i) construction with an FRL of not less than 120/120/120 if *loadbearing* or –/120/120 if non-*loadbearing* and, if of *lightweight construction*, must comply with Specification 6; or
+- (a) The escalator, walkway, stairway or ramp must be bounded by a shaft of—
+  - (i) construction with an FRL of not less than 120/120/120 if load bearing or –/120/120 if non-load bearing and, if of lightweight construction, must comply with Specification 6; or
   - (ii) glazed construction with an FRL of not less than –/60/30 protected by a wall wetting system in accordance with S31C2 to S31C6.
-- (b) The void of each non-*required* stairway, ramp or escalator must not connect more than 2 *storeys*.
-- (c) Rising and descending escalators, walkways, stairways and ramps within one *shaft* must be separated by construction with an FRL of not less than –/60/30.
-- (d) Openings into the *shaft* must be protected by fire doors with an FRL not less than –/60/30.
-- (e) When the fire door is in the closed position, the floor or any covering over the floor beneath the fire door must not be *combustible*.
+- (b) The void of each non-required stairway, ramp or escalator must not connect more than 2 storeys.
+- (c) Rising and descending escalators, walkways, stairways and ramps within one shaft must be separated by construction with an FRL of not less than –/60/30.
+- (d) Openings into the shaft must be protected by fire doors with an FRL not less than –/60/30.
+- (e) When the fire door is in the closed position, the floor or any covering over the floor beneath the fire door must not be combustible.
 - (f) Fire doors must be fitted with smoke seals and the assembly must be tested in accordance with AS 1530.4.
 - (g) Fire doors must be—
   - (i) closed and locked for security reasons; or
-  - (ii) held open and be *automatic* closing.
+  - (ii) held open and be automatic closing.
 - (h) Smoke detectors must be installed on both sides of the opening, not more than 1.5 m horizontal distance from the opening.
-- (i) In the closed position, fire doors must be openable on a single hand downward action or horizontal pushing action on a single device within the shaft and by key only from outside the *shaft*.
-- (j) A warning sign must be displayed where it can readily be seen outside the *shaft* near all fire doors opening to the *shaft*, and must comply with the details and dimensions of Figure S14C2.
-- (k) All doors opening into the *shaft* must be within 20 m of a *required* *exit*.
-- (l) Signs showing the direction of the nearest *required* *exit* must be installed where they can be readily seen.
-- (m) Materials attached to any wall, ceiling or floor within the *shaft* must comply with Specification 7.
-- (n) Emergency lighting must be installed in the *shaft* in accordance with E4D4.
+- (i) In the closed position, fire doors must be openable on a single hand downward action or horizontal pushing action on a single device within the shaft and by key only from outside the shaft.
+- (j) A warning sign must be displayed where it can readily be seen outside the shaft near all fire doors opening to the shaft, and must comply with the details and dimensions of Figure S14C2.
+- (k) All doors opening into the shaft must be within 20 m of a required exit.
+- (l) Signs showing the direction of the nearest required exit must be installed where they can be readily seen.
+- (m) Materials attached to any wall, ceiling or floor within the shaft must comply with Specification 7.
+- (n) Emergency lighting must be installed in the shaft in accordance with E4D4.
 - (o) No step or ramp may be closer to the threshold of the doorway than the width of the door leaf.
 
-![Figure S14C2: Warning sign for non-required stairway, ramp or escalator](../images/image-S14C2-warning-sign-for-non-required-stairway-ramp-or-escalator.svg)
+![Figure: Warning sign for non-required stairway, ramp or escalator](../images/image-S14C2-warning-sign-for-non-required-stairway-ramp-or-escalator.svg)
 
-**Figure S14C2: Warning sign for non-required stairway, ramp or escalator**
+**Figure: Warning sign for non-required stairway, ramp or escalator**

@@ -1,38 +1,32 @@
 # Specification 23 Residential fire safety systems
 
-*NCC 2025 Volume One - Building Code of Australia Class 2 to 9 buildings › Section E Services and equipment*
+*NCC 2025 Volume One - Building Code of Australia Class 2 to 9 buildings › E Services and equipment*
 
 ## S23C1 Scope
-
-*[Previously 2019: Spec E2.2d: 1]*
 
 **(1)** This Specification describes the requirements for residential fire safety systems referenced in Specification 18.
 
 ## S23C2 Application
 
-*[Previously 2019: Spec E2.2d: 1]*
+**(1)** Clauses S23C3 to S23C7 —
 
-**(1)** Clauses S23C3 to S23C7—
-
-- (a) apply to Class 3 *residential care buildings*; and
+- (a) apply to Class 3 residential care buildings; and
 - (b) cover installation requirements for local fire indicator panels (or alarm panels) that provide information to staff when a fire alarm is activated.
 
-**(2)** Clauses S23C8 and S23C9 describe requirements for connecting residential sprinkler systems in Class 2 and 3 buildings, or a *residential care building*, to a fire station or other approved monitoring service.
+**(2)** Clauses S23C8 and S23C9 describe requirements for connecting residential sprinkler systems in Class 2 and 3 buildings, or a residential care building, to a fire station or other approved monitoring service.
 
 ## S23C3 General requirements
 
-*[Previously 2019: Spec E2.2d: 2(a)]*
-
 **(1)** The installation of a residential local fire alarm system must consist of a system of smoke alarms powered either—
 
-- (a) directly from the *low voltage* supply mains; or
-- (b) from an *extra-low voltage* power source originating at a local fire indicator panel with a battery back-up facility.
+- (a) directly from the low voltage supply mains; or
+- (b) from an extra-low voltage power source originating at a local fire indicator panel with a battery back-up facility.
 
 **(2)** A smoke detector complying with AS 1670.1 Clause 2.1.2(a)(ii), (xi) or (xv) may be substituted for a smoke alarm, provided an audible alarm device is associated with each detector.
 
-**(3)** The sound pressure level provided by a warning device must be equivalent to that required in Clause 3.22 of AS 1670.1, except that the sound pressure level need not be measured inside a *sole-occupancy unit*, provided that a level of not less than 85 dB(A) is attained at the access door to the unit.
+**(3)** The sound pressure level provided by a warning device must be equivalent to that required in Clause 3.22 of AS 1670.1, except that the sound pressure level need not be measured inside a sole-occupancy unit, provided that a level of not less than 85 dB(A) is attained at the access door to the unit.
 
-**(4)** The alarm system must be wired for *low voltage* or *extra-low voltage* wiring.
+**(4)** The alarm system must be wired for low voltage or extra-low voltage wiring.
 
 **(5)** The system must be designed so—
 
@@ -40,40 +34,38 @@
 - (b) visible and audible indication of an alarm is provided at the local fire indicator panel; and
 - (c) an audible alarm is given in any area (including sleeping quarters and staff outbuildings) set aside for staff use.
 
-**(6)** The maximum number of smoke alarms on any one *alarm zone* must—
+**(6)** The maximum number of smoke alarms on any one alarm zone must—
 
 - (a) be determined by the maximum current output rating of the system source; and
 - (b) not exceed 10.
 
-**(7)** Each *alarm zone* must be located around a single central access passageway, corridor or similar thoroughfare, to enable staff to readily identify the source of the alarm.
+**(7)** Each alarm zone must be located around a single central access passageway, corridor or similar thoroughfare, to enable staff to readily identify the source of the alarm.
 
 **(8)** Where the smoke alarm is functionally dependent on an external power source—
 
 - (a) an audible fault signal must sound at the local fire indicator panel if that power source fails; and
-- (b) the local fire indicator panel must be permanently connected to a reliable 240 V separate *low voltage* final sub-circuit; and
+- (b) the local fire indicator panel must be permanently connected to a reliable 240 V separate low voltage final sub-circuit; and
 - (c) source power must be protected by a separate circuit breaker, or fuse, supplied from the live side of the main switch.
 
 **(9)** The smoke alarm system is not required to be connected to a fire alarm monitoring system (refer to S18C3(2)(c)).
 
 ## S23C4 Local fire indicator panel
 
-*[Previously 2019: Spec E2.2d: 2(b)]*
-
 **(1)** The local fire indicator panel must be located in a central area, such as a reception area, so that it is readily accessible by staff at all times.
 
-**(2)** The local fire indicator panel must be *fixed wired*.
+**(2)** The local fire indicator panel must be fixed wired.
 
 **(3)** The local fire indicator panel must incorporate the following:
 
-- (a) A suitable mains power supply with battery back-up (capable of operating the system for 12 hours) for the local fire indicator panel and *extra-low voltage* smoke alarms supplied directly from the local fire indicator panel.
-- (b) Terminals for input signal conductors from the smoke alarm and residential sprinkler system and, if the signal source is from a *low voltage* smoke alarm, external isolation must be provided.
-- (c) Visible indication of the *alarm zone* in which the actuating device is located.
-- (d) *Automatic* audible and visible indication of the following faults:
-  - (i) A break in the wiring of any circuit between smoke alarms or *sprinkler alarm switch* and the local fire indicator panel.
+- (a) A suitable mains power supply with battery back-up (capable of operating the system for 12 hours) for the local fire indicator panel and extra-low voltage smoke alarms supplied directly from the local fire indicator panel.
+- (b) Terminals for input signal conductors from the smoke alarm and residential sprinkler system and, if the signal source is from a low voltage smoke alarm, external isolation must be provided.
+- (c) Visible indication of the alarm zone in which the actuating device is located.
+- (d) Automatic audible and visible indication of the following faults:
+  - (i) A break in the wiring of any circuit between smoke alarms or sprinkler alarm switch and the local fire indicator panel.
   - (ii) Low battery condition.
 - (e) Automatic visible indication of mains power failure.
 - (f) Initiation of any ancillary control facilities such as smoke door release or air-conditioning shut-down.
-- (g) Local operation of individual smoke alarms, in the event of *alarm zone* isolation at the local fire indicator panel.
+- (g) Local operation of individual smoke alarms, in the event of alarm zone isolation at the local fire indicator panel.
 
 **(4)** If the local fire indicator panel is also used for other non-fire related purposes such as security, then these functions—
 
@@ -82,25 +74,21 @@
 
 **(5)** The local fire indicator panel must comply with AS 1670.1.
 
-**(6)** The local fire indicator panel must have the capacity to incorporate heat detectors deemed suitable in accordance with AS 1670.1 on either the same or separate *alarm zones* as the smoke alarms.
+**(6)** The local fire indicator panel must have the capacity to incorporate heat detectors deemed suitable in accordance with AS 1670.1 on either the same or separate alarm zones as the smoke alarms.
 
 ## S23C5 Smoke alarms
 
-*[Previously 2019: Spec E2.2d: 2(c)]*
+**(1)** Extra-low voltage smoke alarms must be compatible with the local fire indicator panel.
 
-**(1)** *Extra-low voltage* smoke alarms must be compatible with the local fire indicator panel.
+**(2)** Low voltage smoke alarms must be configured to send an output alarm signal to the local fire indicator panel.
 
-**(2)** *Low voltage* smoke alarms must be configured to send an output alarm signal to the local fire indicator panel.
-
-**(3)** Unless there is internal isolation of the signal output conductors, they must at all times be treated as *low voltage* conductors.
+**(3)** Unless there is internal isolation of the signal output conductors, they must at all times be treated as low voltage conductors.
 
 ## S23C6 Signal isolation interface units
 
-*[Previously 2019: Spec E2.2d: 2(d)]*
+**(1)** Signal isolation interface units must isolate any low voltage connected to the smoke alarms from the local fire indicator panel.
 
-**(1)** Signal isolation interface units must isolate any *low voltage* connected to the smoke alarms from the local fire indicator panel.
-
-**(2)** Signal isolation interface units must be certified by an *Accredited Testing Laboratory* as compatible with the specific types of smoke alarms used in the system.
+**(2)** Signal isolation interface units must be certified by an Accredited Testing Laboratory as compatible with the specific types of smoke alarms used in the system.
 
 **(3)** Signal isolation interface units must be accepted by the electricity supply authority.
 
@@ -112,11 +100,9 @@
 
 ## S23C7 Wiring
 
-*[Previously 2019: Spec E2.2d: 2(e)]*
+**(1)** Smoke alarms and associated equipment must be fixed wired for low voltage or extra-low voltage wiring systems, as applicable.
 
-**(1)** Smoke alarms and associated equipment must be *fixed wired* for *low voltage* or *extra-low voltage* wiring systems, as applicable.
-
-**(2)** All *extra-low voltage* wiring must be red sheathed 0.6/1 kV stranded, with conductors having a cross sectional area of not less than 0.75 mm².
+**(2)** All extra-low voltage wiring must be red sheathed 0.6/1 kV stranded, with conductors having a cross sectional area of not less than 0.75 mm².
 
 **(3)** Clear and concise "as-installed" single line drawings to a suitable scale, showing rooms, external and internal walls, fixed partitions, doorways etc., are to be provided for each installation at the local fire indicator panel.
 
@@ -124,35 +110,33 @@
 
 **(5)** Symbols used in the drawings referred to in (4) must be as shown in Figures S23C7a, S23C7b, S23C7c, S23C7d, S23C7e or S23C7f.
 
-![Figure S23C7a: Flow switch symbol](../images/image-S23C7a-flow-switch-symbol.svg)
+![Figure: Flow switch symbol](../images/image-S23C7a-flow-switch-symbol.svg)
 
-**Figure S23C7a: Flow switch symbol**
+**Figure: Flow switch symbol**
 
-![Figure S23C7b: Heat detector symbol](../images/image-S23C7b-heat-detector-symbol.svg)
+![Figure: Heat detector symbol](../images/image-S23C7b-heat-detector-symbol.svg)
 
-**Figure S23C7b: Heat detector symbol**
+**Figure: Heat detector symbol**
 
-![Figure S23C7c: Smoke detector symbol](../images/image-S23C7c-smoke-detector-symbol.svg)
+![Figure: Smoke detector symbol](../images/image-S23C7c-smoke-detector-symbol.svg)
 
-**Figure S23C7c: Smoke detector symbol**
+**Figure: Smoke detector symbol**
 
-![Figure S23C7d: End-of-line device symbol](../images/image-S23C7d-end-of-line-device-symbol.svg)
+![Figure: End-of-line device symbol](../images/image-S23C7d-end-of-line-device-symbol.svg)
 
-**Figure S23C7d: End-of-line device symbol**
+**Figure: End-of-line device symbol**
 
-![Figure S23C7e: Fire indicator panel symbol](../images/image-S23C7e-fire-indicator-panel-symbol.svg)
+![Figure: Fire indicator panel symbol](../images/image-S23C7e-fire-indicator-panel-symbol.svg)
 
-**Figure S23C7e: Fire indicator panel symbol**
+**Figure: Fire indicator panel symbol**
 
-![Figure S23C7f: Smoke alarm symbol](../images/image-S23C7f-smoke-alarm-symbol.svg)
+![Figure: Smoke alarm symbol](../images/image-S23C7f-smoke-alarm-symbol.svg)
 
-**Figure S23C7f: Smoke alarm symbol**
+**Figure: Smoke alarm symbol**
 
 ## S23C8 Connection to monitoring service
 
-*[Previously 2019: Spec E2.2d: 3(a)]*
-
-**(1)** Connection of a residential sprinkler system to a fire station or other approved monitoring service must be via a *sprinkler alarm switch*, connected to alarm signalling equipment.
+**(1)** Connection of a residential sprinkler system to a fire station or other approved monitoring service must be via a sprinkler alarm switch, connected to alarm signalling equipment.
 
 **(2)** The connection from the alarm signalling equipment must be in accordance with AS 1670.3.
 
@@ -163,7 +147,5 @@
 - (c) not more than 500 mm from the system flow switch.
 
 ## S23C9 Indication at the fire indicator panel
-
-*[Previously 2019: Spec E2.2d: 3(b)]*
 
 **(1)** The fire signal from the alarm signalling equipment must be mimicked by an audible and visible signal at the fire indicator panel.

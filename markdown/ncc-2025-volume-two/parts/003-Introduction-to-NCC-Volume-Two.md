@@ -1,18 +1,18 @@
 # Introduction to NCC Volume Two
 
-*NCC 2025 Volume Two - Building Code of Australia Class 1 and 10 buildings › Preface*
+*NCC 2025 Volume Two - Building Code of Australia Class 1 and 10 buildings › Front matter*
 
-## About NCC Volume Two
+### About NCC Volume Two
 
 NCC Volume Two contains technical design and construction requirements for certain residential and non-habitable buildings and structures.
 
 Volume Two contains the requirements for—
 
 - Class 1 and 10a buildings (other than access requirements for people with a disability in Class 1b and 10a buildings); and
-- certain Class 10b structures (other than access requirements for people with a disability in Class 10b *swimming pools*); and
-- Class 10c *private bushfire shelters*.
+- certain Class 10b structures (other than access requirements for people with a disability in Class 10b swimming pools); and
+- Class 10c private bushfire shelters.
 
-## Components of NCC Volume Two
+### Components of NCC Volume Two
 
 NCC Volume Two contains the following Sections:
 

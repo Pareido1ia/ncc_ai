@@ -1,26 +1,20 @@
 # Specification 13 Penetration of walls, floors and ceilings by services
 
-*NCC 2025 Volume One - Building Code of Australia Class 2 to 9 buildings › Section C Fire resistance*
+*NCC 2025 Volume One - Building Code of Australia Class 2 to 9 buildings › C Fire resistance*
 
 ## S13C1 Scope
 
-*[Previously 2019: Spec C3.15: 1]*
-
-**(1)** This Specification prescribes materials and methods of installation for services that penetrate walls, floors and ceilings *required* to have an FRL.
+**(1)** This Specification prescribes materials and methods of installation for services that penetrate walls, floors and ceilings required to have an FRL.
 
 ## S13C2 Application
 
-*[Previously 2019: Spec C3.15: 2]*
+**(1)** This Specification applies to installations permitted under the Deemed-to-Satisfy Provisions of the NCC as alternatives to systems that have been demonstrated by test to fulfil the requirements of C4D15(2)(a).
 
-**(1)** This Specification applies to installations permitted under the *Deemed-to-Satisfy Provisions* of the NCC as alternatives to systems that have been demonstrated by test to fulfil the requirements of C4D15(2)(a).
-
-**(2)** This Specification does not apply to installations in ceilings *required* to have a *resistance to the incipient spread of fire* nor to the installation of piping that contains or is intended to contain a flammable liquid or gas.
+**(2)** This Specification does not apply to installations in ceilings required to have a resistance to the incipient spread of fire nor to the installation of piping that contains or is intended to contain a flammable liquid or gas.
 
 ## S13C3 Metal pipe systems
 
-*[Previously 2019: Spec C3.15: 3]*
-
-**(1)** A pipe system comprised entirely of metal (excluding pipe seals or the like) that is not normally filled with liquid must not be located within 100 mm, for a distance of 2 m from the penetration, of any *combustible* building element or a position where *combustible* material may be located, and must be constructed of—
+**(1)** A pipe system comprised entirely of metal (excluding pipe seals or the like) that is not normally filled with liquid must not be located within 100 mm, for a distance of 2 m from the penetration, of any combustible building element or a position where combustible material may be located, and must be constructed of—
 
 - (a) copper alloy or stainless steel with a wall thickness of at least 1 mm; or
 - (b) cast iron or steel (other than stainless steel) with a wall thickness of at least 2 mm.
@@ -37,16 +31,12 @@
 
 ## S13C4 Pipes penetrating sanitary compartments
 
-*[Previously 2019: Spec C3.15: 4]*
-
-**(1)** If a pipe of metal or UPVC penetrates the floor of a *sanitary compartment* in accordance with C4D15(2)(c)(ii)—
+**(1)** If a pipe of metal or UPVC penetrates the floor of a sanitary compartment in accordance with C4D15(2)(c)(ii) —
 
 - (a) the opening must be neatly formed and no larger than is necessary to accommodate the pipe or fitting; and
 - (b) the gap between pipe and floor must be fire-stopped in accordance with S13C7.
 
 ## S13C5 Wires and cables
-
-*[Previously 2019: Spec C3.15: 5]*
 
 **(1)** If a wire or cable or cluster of wires or cables penetrates a floor, wall or ceiling—
 
@@ -58,8 +48,6 @@
 
 ## S13C6 Electrical switches and outlets
 
-*[Previously 2019: Spec C3.15: 6]*
-
 **(1)** If an electrical switch, outlet, socket or the like is accommodated in an opening or recess in a wall, floor or ceiling—
 
 - (a) the opening or recess must not—
@@ -69,12 +57,10 @@
 
 ## S13C7 Fire-stopping
 
-*[Previously 2019: Spec C3.15: 7]*
-
 **(1)** Material: The material used for the fire-stopping of service penetrations must be concrete, high-temperature mineral fibre, high-temperature ceramic fibre or other material that does not flow at a temperature below 1120°C when tested in accordance with ISO 540, and must have—
 
-- (a) demonstrated in a system tested in accordance with C4D15(2)(a) that it does not impair the *fire-resisting* performance of the building element in which it is installed; or
-- (b) demonstrated in a test in accordance with (5) that it does not impair the *fire-resisting* performance of the test slab.
+- (a) demonstrated in a system tested in accordance with C4D15(2)(a) that it does not impair the fire-resisting performance of the building element in which it is installed; or
+- (b) demonstrated in a test in accordance with (5) that it does not impair the fire-resisting performance of the test slab.
 
 **(2)** Installation: Fire-stopping material must be packed into the gap between the service and wall, floor or ceiling in a manner, and compressed to the same degree, as adopted for testing under (1)(a) or (b).
 
@@ -90,8 +76,8 @@
 
 **(5)** Test: The test to demonstrate compliance of a fire-stopping material with this Specification must be conducted as follows:
 
-- (a) The test specimen must comprise a concrete slab not less than 1 m square and not more than 100 mm thick, and appropriately reinforced if necessary for *structural adequacy* during manufacture, transport and testing.
+- (a) The test specimen must comprise a concrete slab not less than 1 m square and not more than 100 mm thick, and appropriately reinforced if necessary for structural adequacy during manufacture, transport and testing.
 - (b) The slab must have a hole 50 mm in diameter through the centre and the hole must be packed with the fire-stopping material.
 - (c) The slab must be conditioned in accordance with AS 1530.4.
 - (d) Two thermocouples complying with AS 1530.4 must be attached to the upper surface of the packing each about 5 mm from its centre.
-- (e) The slab must be tested on flat generally in accordance with Section 10 of AS 1530.4 and must achieve an FRL of 60/60/60 or as otherwise *required*.
+- (e) The slab must be tested on flat generally in accordance with Section 10 of AS 1530.4 and must achieve an FRL of 60/60/60 or as otherwise required.

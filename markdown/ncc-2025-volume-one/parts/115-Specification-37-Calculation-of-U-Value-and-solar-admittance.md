@@ -1,18 +1,14 @@
 # Specification 37 Calculation of U-Value and solar admittance
 
-*NCC 2025 Volume One - Building Code of Australia Class 2 to 9 buildings › Section J Energy efficiency*
+*NCC 2025 Volume One - Building Code of Australia Class 2 to 9 buildings › J Energy efficiency*
 
 ## S37C1 Scope
 
-*[Previously 2019: Spec J1.5a: 1]*
-
-**(1)** This specification describes the methods of calculating the U-Value and *solar admittance* of a *wall-glazing construction*.
+**(1)** This specification describes the methods of calculating the U-Value and solar admittance of a wall-glazing construction.
 
 ## S37C2 General
 
-*[Previously 2019: Spec J1.5a: 2]*
-
-**(1)** For determining the aspect of a *wall-glazing construction*—
+**(1)** For determining the aspect of a wall-glazing construction —
 
 - (a) the northern aspect is within 45° of true north; and
 - (b) the southern aspect is within 45° of true south; and
@@ -21,77 +17,69 @@
 
 ## S37C3 U-Value — Method 1 (Single Aspect)
 
-*[Previously 2019: Spec J1.5a: 3]*
+**(1)** For the purposes of this method, a wall-glazing construction only includes the walls and glazing facing a single aspect.
 
-**(1)** For the purposes of this method, a *wall-glazing construction* only includes the walls and *glazing* facing a single aspect.
-
-**(2)** The *Total System U-Value* of the wall component of a *wall-glazing construction* must be calculated as the inverse of the *Total R-Value*, including allowance for thermal bridging, in accordance with—
+**(2)** The Total System U-Value of the wall component of a wall-glazing construction must be calculated as the inverse of the Total R-Value, including allowance for thermal bridging, in accordance with—
 
 - (a) AS/NZS 4859.2; or
-- (b) Specification 38 for *spandrel panels*.
+- (b) Specification 38 for spandrel panels.
 
-**(3)** The *Total System U-Value* of a *wall-glazing construction* must be calculated as the area-weighted average of the *Total System U-Value* of each of the components of the *wall-glazing construction*.
+**(3)** The Total System U-Value of a wall-glazing construction must be calculated as the area-weighted average of the Total System U-Value of each of the components of the wall-glazing construction.
 
 ## S37C4 U-Value — Method 2 (Multiple Aspects)
 
-*[Previously 2019: Spec J1.5a: 4]*
+**(1)** For the purposes of this method, a wall-glazing construction only includes the walls and glazing facing multiple aspects.
 
-**(1)** For the purposes of this method, a *wall-glazing construction* only includes the walls and *glazing* facing multiple aspects.
-
-**(2)** The *Total System U-Value* of the wall component of a *wall-glazing construction* must be calculated as the inverse of the *Total R-Value*, including allowance for thermal bridging, in accordance with—
+**(2)** The Total System U-Value of the wall component of a wall-glazing construction must be calculated as the inverse of the Total R-Value, including allowance for thermal bridging, in accordance with—
 
 - (a) AS/NZS 4859.2; or
-- (b) Specification 38 for *spandrel panels*.
+- (b) Specification 38 for spandrel panels.
 
-**(3)** The *Total System U-Value* of a *wall-glazing construction* must be calculated as the area-weighted average of the *Total System U-Value* of each of the components of the *wall-glazing construction*.
+**(3)** The Total System U-Value of a wall-glazing construction must be calculated as the area-weighted average of the Total System U-Value of each of the components of the wall-glazing construction.
 
 ## S37C5 Solar admittance — Method 1 (Single Aspect)
 
-*[Previously 2019: Spec J1.5a: 5]*
-
-**(1)** The *solar admittance* of a *wall-glazing construction* must be calculated in accordance with the following formula:
+**(1)** The solar admittance of a wall-glazing construction must be calculated in accordance with the following formula:
 
 $$SA = \frac{A_{W1} × S_{W1} × SHGC_{W1}}{A_{WALL}} + \frac{A_{W2} × S_{W2} × SHGC_{W2}}{A_{WALL}} + ...$$
 
 **(2)** In the formula at (1)—
 
-- (a) $SA$ = the *wall-glazing construction* *solar admittance*; and
-- (b) $A_{W1},A_{W2},...$ = the area of each *glazing* element; and
-- (c) $S_{W1},S_{W2,...}$= the shading multiplier for each *glazing* element in accordance with S37C7; and
-- (d) $SHGC_{W1,W2,...}$= the *total system SHGC* of each *glazing* element; and
-- (e) $A_{WALL}$ = the total *wall-glazing construction* area.
+- (a) $SA$ = the wall-glazing construction solar admittance; and
+- (b) $A_{W1},A_{W2},...$ = the area of each glazing element; and
+- (c) $S_{W1},S_{W2,...}$= the shading multiplier for each glazing element in accordance with S37C7; and
+- (d) $SHGC_{W1,W2,...}$= the total system SHGC of each glazing element; and
+- (e) $A_{WALL}$ = the total wall-glazing construction area.
 
 ## S37C6 Solar admittance — Method 2 (Multiple Aspects)
 
-*[Previously 2019: Spec J1.5a: 6]*
-
-**(1)** The *solar admittance* of *wall-glazing construction* must achieve a representative *air-conditioning* energy value less than that achieved by the reference *solar admittance*, when using the following formula:
+**(1)** The solar admittance of wall-glazing construction must achieve a representative air-conditioning energy value less than that achieved by the reference solar admittance, when using the following formula:
 
 $$E_{R} = A_{N}α_{N}SA_{N} + A_{E}α_{E}SA_{E} + A_{S}α_{S}SA_{S} + A_{W}α_{W}SA_{W}$$
 
 **(2)** In the formula at (1)—
 
-- (a) $E_{R}$ = the representative *air-conditioning* energy value; and
-- (b) $A_{N,E,S,W}$ = the area of the *wall-glazing construction* facing each aspect; and
-- (c) $α_{N,E,S,W}$ = the *solar admittance* weighting coefficient of each aspect equal to—
-  - (i) where the *glazing* area on an aspect is less than 20% of the *wall-glazing construction* area, 0; and
+- (a) $E_{R}$ = the representative air-conditioning energy value; and
+- (b) $A_{N,E,S,W}$ = the area of the wall-glazing construction facing each aspect; and
+- (c) $α_{N,E,S,W}$ = the solar admittance weighting coefficient of each aspect equal to—
+  - (i) where the glazing area on an aspect is less than 20% of the wall-glazing construction area, 0; and
   - (ii) the values in Table S37C6a and Table S37C6b; and
-- (d) $SA_{N,E,S,W}$ = the *wall-glazing construction* *solar admittance* of each aspect—
+- (d) $SA_{N,E,S,W}$ = the wall-glazing construction solar admittance of each aspect—
   - (i) equal to the applicable value in J4D6(5) in the reference case; and
   - (ii) calculated in accordance with S37C5(1) in the proposed case.
 
-**Table S37C6a: Solar admittance weighting coefficient — Class 5, 6, 7, 8 or 9b building or Class 9a building other than a ward area**
+**Table: Solar admittance weighting coefficient — Class 5, 6, 7, 8 or 9b building or Class 9a building other than a ward area**
 
-| Aspect | *Climate zone* 1 | *Climate zone* 2 | *Climate zone* 3 | *Climate zone* 4 | *Climate zone* 5 | *Climate zone* 6 | *Climate zone* 7 | *Climate zone* 8 |
+| Aspect | Climate zone 1 | Climate zone 2 | Climate zone 3 | Climate zone 4 | Climate zone 5 | Climate zone 6 | Climate zone 7 | Climate zone 8 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Northern | 1.47 | 1.95 | 1.95 | 2.05 | 2.28 | 2.12 | 2.40 | 1.88 |
 | Southern | 1.00 | 1.00 | 1.00 | 1.00 | 1.00 | 1.00 | 1.00 | 1.00 |
 | Eastern | 1.39 | 1.58 | 1.63 | 1.72 | 1.72 | 1.62 | 1.84 | 1.92 |
 | Western | 1.41 | 1.68 | 1.65 | 1.69 | 1.75 | 1.67 | 1.92 | 1.25 |
 
-**Table S37C6b: Solar admittance weighting coefficient — Class 3 or 9c building or Class 9a ward area**
+**Table: Solar admittance weighting coefficient — Class 3 or 9c building or Class 9a ward area**
 
-| Aspect | *Climate zone* 1 | *Climate zone* 2 | *Climate zone* 3 | *Climate zone* 4 | *Climate zone* 5 | *Climate zone* 6 | *Climate zone* 7 | *Climate zone* 8 |
+| Aspect | Climate zone 1 | Climate zone 2 | Climate zone 3 | Climate zone 4 | Climate zone 5 | Climate zone 6 | Climate zone 7 | Climate zone 8 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Northern | 1.42 | 1.77 | 1.72 | 1.55 | 1.88 | 1.52 | 1.60 | 1.24 |
 | Southern | 1.00 | 1.00 | 1.00 | 1.00 | 1.00 | 1.00 | 1.00 | 1.00 |
@@ -100,14 +88,12 @@ $$E_{R} = A_{N}α_{N}SA_{N} + A_{E}α_{E}SA_{E} + A_{S}α_{S}SA_{S} + A_{W}α_{W
 
 ## S37C7 Shading
 
-*[Previously 2019: Spec J1.5a: 7]*
+**(1)** For the purpose of calculating solar admittance, the shading multiplier for each glazing element is the lesser of—
 
-**(1)** For the purpose of calculating *solar admittance*, the shading multiplier for each *glazing* element is the lesser of—
-
-- (a) for shading provided by an external permanent projection that extends horizontally on both sides of the *glazing* for the same project distance P, as shown in Figure S37C7a—
+- (a) for shading provided by an external permanent projection that extends horizontally on both sides of the glazing for the same project distance P, as shown in Figure S37C7a —
   - (i) the value in Table S37C7a for shading on the northern, eastern or western aspects; or
   - (ii) the value in Table S37C7b for shading on the southern aspect; or
-- (b) for shading provided by an external permanent projection that extends vertically for the height of the *glazing* for the same projection distance D, as shown in Figure S37C7b—
+- (b) for shading provided by an external permanent projection that extends vertically for the height of the glazing for the same projection distance D, as shown in Figure S37C7b —
   - (i) the value in Table S37C7c for shading on the northern aspect; or
   - (ii) the value in Table S37C7d for shading on the western aspect; or
   - (iii) the value in Table S37C7e for shading on the eastern aspect; or
@@ -116,7 +102,7 @@ $$E_{R} = A_{N}α_{N}SA_{N} + A_{E}α_{E}SA_{E} + A_{S}α_{S}SA_{S} + A_{W}α_{W
   - (i) is capable of restricting at least 80% of summer solar radiation; and
   - (ii) if adjustable, will operate automatically in response to the level of solar radiation.
 
-**Table S37C7a: Horizontal shading multipliers — Northern, eastern and western aspects**
+**Table: Horizontal shading multipliers — Northern, eastern and western aspects**
 
 | G/H | P/H = 0 | P/H = 0.1 | P/H = 0.2 | P/H = 0.3 | P/H = 0.4 | P/H = 0.5 | P/H = 0.6 | P/H = 0.7 | P/H = 0.8 | P/H = 0.9 | P/H = 1 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -127,7 +113,7 @@ $$E_{R} = A_{N}α_{N}SA_{N} + A_{E}α_{E}SA_{E} + A_{S}α_{S}SA_{S} + A_{W}α_{W
 | 0.4 | 1.00 | 1.00 | 0.99 | 0.97 | 0.94 | 0.90 | 0.86 | 0.82 | 0.77 | 0.73 | 0.68 |
 | 0.5 | 1.00 | 1.00 | 1.00 | 0.99 | 0.97 | 0.95 | 0.92 | 0.90 | 0.86 | 0.83 | 0.79 |
 
-**Table S37C7b: Horizontal shading multipliers — Southern aspect**
+**Table: Horizontal shading multipliers — Southern aspect**
 
 | G/H | P/H = 0 | P/H = 0.1 | P/H = 0.2 | P/H = 0.3 | P/H = 0.4 | P/H = 0.5 | P/H = 0.6 | P/H = 0.7 | P/H = 0.8 | P/H = 0.9 | P/H = 1 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -138,9 +124,9 @@ $$E_{R} = A_{N}α_{N}SA_{N} + A_{E}α_{E}SA_{E} + A_{S}α_{S}SA_{S} + A_{W}α_{W
 | 0.4 | 1.00 | 1.00 | 0.99 | 0.98 | 0.96 | 0.94 | 0.91 | 0.89 | 0.86 | 0.84 | 0.81 |
 | 0.5 | 1.00 | 1.00 | 0.99 | 0.99 | 0.98 | 0.96 | 0.95 | 0.93 | 0.91 | 0.90 | 0.88 |
 
-**Table S37C7c: Vertical shading multipliers — Northern aspect**
+**Table: Vertical shading multipliers — Northern aspect**
 
-| *Climate zone* | D | W = 1.7 H | W = H | W = 0.7 H | W = 0.5 H |
+| Climate zone | D | W = 1.7 H | W = H | W = 0.7 H | W = 0.5 H |
 | --- | --- | --- | --- | --- | --- |
 | 1, 2, 3, 5, 6 | 0.1 W | 0.91 | 0.90 | 0.90 | 0.90 |
 | 1, 2, 3, 5, 6 | 0.3 W | 0.85 | 0.83 | 0.82 | 0.81 |
@@ -159,9 +145,9 @@ $$E_{R} = A_{N}α_{N}SA_{N} + A_{E}α_{E}SA_{E} + A_{S}α_{S}SA_{S} + A_{W}α_{W
 | 8 | 0.5 W | 0.91 | 0.87 | 0.85 | 0.83 |
 | 8 | 0.7 W | 0.91 | 0.88 | 0.86 | 0.84 |
 
-**Table S37C7d: Vertical shading multipliers — Western aspect**
+**Table: Vertical shading multipliers — Western aspect**
 
-| *Climate zone* | D | W = 1.7 H | W = H | W = 0.7 H | W = 0.5 H |
+| Climate zone | D | W = 1.7 H | W = H | W = 0.7 H | W = 0.5 H |
 | --- | --- | --- | --- | --- | --- |
 | 1, 2, 3, 5, 6 | 0.1 W | 0.93 | 0.91 | 0.90 | 0.90 |
 | 1, 2, 3, 5, 6 | 0.3 W | 0.87 | 0.85 | 0.84 | 0.84 |
@@ -180,9 +166,9 @@ $$E_{R} = A_{N}α_{N}SA_{N} + A_{E}α_{E}SA_{E} + A_{S}α_{S}SA_{S} + A_{W}α_{W
 | 8 | 0.5 W | 0.90 | 0.88 | 0.87 | 0.86 |
 | 8 | 0.7 W | 0.90 | 0.89 | 0.87 | 0.86 |
 
-**Table S37C7e: Vertical shading multipliers — Eastern aspect**
+**Table: Vertical shading multipliers — Eastern aspect**
 
-| *Climate zone* | D | W = 1.7 H | W = H | W = 0.7 H | W = 0.5 H |
+| Climate zone | D | W = 1.7 H | W = H | W = 0.7 H | W = 0.5 H |
 | --- | --- | --- | --- | --- | --- |
 | 1, 2, 3, 5, 6 | 0.1 W | 0.94 | 0.94 | 0.93 | 0.93 |
 | 1, 2, 3, 5, 6 | 0.3 W | 0.90 | 0.89 | 0.88 | 0.87 |
@@ -201,10 +187,10 @@ $$E_{R} = A_{N}α_{N}SA_{N} + A_{E}α_{E}SA_{E} + A_{S}α_{S}SA_{S} + A_{W}α_{W
 | 8 | 0.5 W | 0.95 | 0.94 | 0.93 | 0.92 |
 | 8 | 0.7 W | 0.95 | 0.95 | 0.94 | 0.93 |
 
-![Figure S37C7a: Permanent external horizontal shading – measurement of P, G and H](../images/image-S37C7-permanent-external-shading-measurment-of-P-G-and-H.svg)
+![Figure: Permanent external horizontal shading – measurement of P, G and H](../images/image-S37C7-permanent-external-shading-measurment-of-P-G-and-H.svg)
 
-**Figure S37C7a: Permanent external horizontal shading – measurement of P, G and H**
+**Figure: Permanent external horizontal shading – measurement of P, G and H**
 
-**Figure S37C7b: Permanent external vertical shading – measurement of D, W and H**
+![Figure: Permanent external vertical shading – measurement of D, W and H](../images/image-S37C7b-permanent-external-vertical-shading-measurement-of-D-X-and-H.svg)
 
-*[Conversion note: the figure content is missing from the source download, so it could not be included here. Refer to the published NCC.]*
+**Figure: Permanent external vertical shading – measurement of D, W and H**

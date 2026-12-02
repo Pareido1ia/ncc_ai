@@ -1,18 +1,21 @@
 # Part J6 Air-conditioning and ventilation
 
-*NCC 2025 Volume One - Building Code of Australia Class 2 to 9 buildings › Section J Energy efficiency*
+*NCC 2025 Volume One - Building Code of Australia Class 2 to 9 buildings › J Energy efficiency*
 
-> **NT variation — this Part does not apply in NT**
+> **NT variation - this Part does not apply in NT**
+>
+>
+> This Part has deliberately been left blank.
 >
 > For a Class 2 building and Class 4 part of a building, Section J is replaced with Section J of BCA 2009 (without NT variation). For Class 3 and Class 5-9 buildings, Section J of NCC 2025 does not apply and is replaced with Section J of NCC 2019 (without NT variation).
 
-This Part contains *Deemed-to-Satisfy Provisions* for compliance with Part J1. It sets out the provisions for the efficiency and control of *air-conditioning*, space heating and ventilation equipment, the efficiency, sealing and insulation requirements for ductwork systems containing fans, and for the efficiency and insulation of pipework and pump systems.
+This Part contains Deemed-to-Satisfy Provisions for compliance with Part J1. It sets out the provisions for the efficiency and control of air-conditioning, space heating and ventilation equipment, the efficiency, sealing and insulation requirements for ductwork systems containing fans, and for the efficiency and insulation of pipework and pump systems.
 
 ## Deemed-to-Satisfy Provisions
 
 ### J6D1 Deemed-to-Satisfy Provisions
 
-**(1)** Where a *Deemed-to-Satisfy Solution* is proposed, *Performance Requirements* J1P1 to J1P4 are satisfied by complying with—
+**(1)** Where a Deemed-to-Satisfy Solution is proposed, Performance Requirements J1P1 to J1P4 are satisfied by complying with—
 
 - (a) J2D2; and
 - (b) J3D2 to J3D15; and
@@ -25,7 +28,7 @@ This Part contains *Deemed-to-Satisfy Provisions* for compliance with Part J1. I
 
 > **NSW variation — replaces subclause (1)**
 >
-> **(1)** Where a *Deemed-to-Satisfy Solution* is proposed, *Performance Requirements* NSW J1P1 and NSW J1P4 are satisfied by complying with—
+> Where a Deemed-to-Satisfy Solution is proposed, Performance Requirements NSW J1P1 and NSW J1P4 are satisfied by complying with—
 >
 > - (a) NSW J2D2; and
 >
@@ -36,32 +39,30 @@ This Part contains *Deemed-to-Satisfy Provisions* for compliance with Part J1. I
 > - (e) NSW J8D2 to J8D5; and
 > - (f) NSW J9D2 to J9D5.
 
-**(2)** Where a *Performance Solution* is proposed, the relevant *Performance Requirements* must be determined in accordance with A2G2(3) and A2G4(3) as applicable.
+**(2)** Where a Performance Solution is proposed, the relevant Performance Requirements must be determined in accordance with A2G2(3) and A2G4(3) as applicable.
 
 ### J6D2 Application of Part
 
-*[Previously 2019: J5.1]*
-
-**(1)** The *Deemed-to-Satisfy Provisions* of this Part do not apply to a Class 8 *electricity network substation*.
+**(1)** The Deemed-to-Satisfy Provisions of this Part do not apply to a Class 8 electricity network substation.
 
 ### J6D3 Air-conditioning system control
 
-**(1)** An *air-conditioning* system—
+**(1)** An air-conditioning system—
 
 - (a) must be capable of being deactivated when the building or part of a building served by that system is not occupied; and
-- (b) must not use a single heating coil or a single cooling coil in an air-handling unit to serve more than one *air-conditioning* zone where one zone will require heating at the same time another requires cooling; and
-- (c) when serving more than one *air-conditioning* zone or area with different heating or cooling needs, must—
+- (b) must not use a single heating coil or a single cooling coil in an air-handling unit to serve more than one air-conditioning zone where one zone will require heating at the same time another requires cooling; and
+- (c) when serving more than one air-conditioning zone or area with different heating or cooling needs, must—
   - (i) thermostatically control the temperature of each zone or area; and
   - (ii) not control the temperature by mixing actively heated air and actively cooled air; and
   - (iii) serve diverse loads through modulating airflow to the maximum extent practicable; and
   - (iv) limit zone-level reheating of air cooled by equipment upstream of the zone to not more than 7.5°C at any intended airflow rate; and
   - (v) limit zone-level re-cooling of air heated by equipment upstream of the zone to not more than 7.5°C at any intended airflow rate; and
-- (d) which provides the *required* mechanical ventilation, other than in *climate zone* 1 or where dehumidification control is needed, must have an *outdoor air economy cycle* if the total air flow rate of any airside component of an *air-conditioning* system is greater than or equal to the flow rates in Table J6D3; and
+- (d) which provides the required mechanical ventilation, other than in climate zone 1 or where dehumidification control is needed, must have an outdoor air economy cycle if the total air flow rate of any airside component of an air-conditioning system is greater than or equal to the flow rates in Table J6D3; and
 - (e) which contains more than one water heater, chiller or coil, must be capable of stopping the flow of water to those not operating; and
-- (f) when serving a *sole-occupancy unit* in a Class 3 building, must not operate when any external door of the *sole-occupancy unit* is open for more than one minute; and
+- (f) when serving a sole-occupancy unit in a Class 3 building, must not operate when any external door of the sole-occupancy unit is open for more than one minute; and
 - (g) must have the ability to use direct signals from the control components responsible for the delivery of comfort conditions in the building to regulate the operation of central plant; and
-- (h) must have a control dead band of not less than 2°C, except where a smaller range is *required* for specialised applications; and
-- (i) must be provided with balancing dampers and balancing valves, as *required* to meet the needs of the system at its maximum operating condition, that ensure the maximum design air or fluid flow is achieved but not exceeded by more than 15% above design at each—
+- (h) must have a control dead band of not less than 2°C, except where a smaller range is required for specialised applications; and
+- (i) must be provided with balancing dampers and balancing valves, as required to meet the needs of the system at its maximum operating condition, that ensure the maximum design air or fluid flow is achieved but not exceeded by more than 15% above design at each—
   - (i) component; or
   - (ii) group of components operating under a common control in a system containing multiple components; and
 - (j) must ensure that each independently operating space of more than 1000 m² and every separate floor of the building has provision to terminate airflow independently of the remainder of the system sufficient to allow for different operating times; and
@@ -70,12 +71,12 @@ This Part contains *Deemed-to-Satisfy Provisions* for compliance with Part J1. I
 - (m) must be capable of automatic variable temperature operation of chilled water circuits; and
 - (n) where fitted with a cooling tower, must automatically vary the condenser water set point temperature across the full range of condenser water inlet temperatures permitted by the equipment being served.
 
-**(2)** When two or more *air-conditioning* systems serve the same space they must use control sequences that prevent the systems from operating in opposing heating and cooling modes.
+**(2)** When two or more air-conditioning systems serve the same space they must use control sequences that prevent the systems from operating in opposing heating and cooling modes.
 
 **(3)** A time switch must be provided to control—
 
-- (a) an *air-conditioning* system of more than 2 kWr; and
-- (b) a heater of more than 1 kW<sub>heating</sub> used for *air-conditioning*.
+- (a) an air-conditioning system of more than 2 kWr; and
+- (b) a heater of more than 1 kW<sub>heating</sub> used for air-conditioning.
 
 **(4)** A time switch under (3) must—
 
@@ -88,21 +89,21 @@ This Part contains *Deemed-to-Satisfy Provisions* for compliance with Part J1. I
 
 **(5)** The requirements of (3) and (4) do not apply to—
 
-- (a) an *air-conditioning* system that serves—
-  - (i) only one *sole-occupancy unit* in a Class 3 or 9c building; or
+- (a) an air-conditioning system that serves—
+  - (i) only one sole-occupancy unit in a Class 3 or 9c building; or
   - (ii) only a Class 4 part of a building; or
-- (b) a *conditioned space* where *air-conditioning* is needed for 24 hour continuous use.
+- (b) a conditioned space where air-conditioning is needed for 24 hour continuous use.
 
 > **NSW variation — replaces subclause (5)**
 >
-> **(5)** The requirements of (3) and (4) do not apply to—
+> The requirements of (3) and (4) do not apply to—
 >
-> - (a) an *air-conditioning* system that serves only one sole-occupancy unit in a Class 3 or 9c building; or
-> - (b) a *conditioned space* where *air-conditioning* is needed for 24 hour continuous use.
+> - (a) an air-conditioning system that serves only one sole-occupancy unit in a Class 3 or 9c building; or
+> - (b) a conditioned space where air-conditioning is needed for 24 hour continuous use.
 
-**Table J6D3: Requirement for an outdoor air economy cycle**
+**Table: Requirement for an outdoor air economy cycle**
 
-| *Climate zone* | Total air flow rate *requiring* an economy cycle (L/s) |
+| Climate zone | Total air flow rate requiring an economy cycle (L/s) |
 | --- | --- |
 | 2 | 9000 |
 | 3 | 7500 |
@@ -112,38 +113,38 @@ This Part contains *Deemed-to-Satisfy Provisions* for compliance with Part J1. I
 | 7 | 2500 |
 | 8 | 2000 |
 
-> **Explanatory Information**
+> **Note**
 >
 > In J6D3(1)(c)(iii) airflow should not be modulated—
 >
-> - 1. below the level needed for *required* ventilation; or
-> - 2. beyond a level of pressurisation appropriate to the use of the space, in accordance with AS 1668.2; or
-> - 3. so that it interferes with the operation of the *air-conditioning* unit.
+> - (a) below the level needed for required ventilation; or
+> - (b) beyond a level of pressurisation appropriate to the use of the space, in accordance with AS 1668.2; or
+> - (c) so that it interferes with the operation of the air-conditioning unit.
 
 ### J6D4 Mechanical ventilation system control
 
-**(1)** A mechanical ventilation system, including one that is part of an *air-conditioning* system, except where the mechanical system serves only a Class 4 part of a building, must be capable of being deactivated when the building or part of the building served by that system is not occupied.
+**(1)** A mechanical ventilation system, including one that is part of an air-conditioning system, except where the mechanical system serves only a Class 4 part of a building, must be capable of being deactivated when the building or part of the building served by that system is not occupied.
 
 > **NSW variation — replaces subclause (1)**
 >
-> **(1)** A mechanical ventilation system, including one that is part of an *air-conditioning* system, must be capable of being deactivated when the building or part of the building served by that system is not occupied.
+> A mechanical ventilation system, including one that is part of an air-conditioning system, must be capable of being deactivated when the building or part of the building served by that system is not occupied.
 
-**(2)** When serving a *conditioned space*, except in periods when evaporative cooling is being used, a mechanical ventilation system must—
+**(2)** When serving a conditioned space, except in periods when evaporative cooling is being used, a mechanical ventilation system must—
 
 - (a) where specified in Table J6D4, have—
   - (i) an energy reclaiming system that—
-    - (A) preconditions *outdoor air* at a minimum sensible heat transfer effectiveness of 60%; and
-    - (B) is capable of allowing *outdoor air* to bypass the heat reclaiming system when the conditions do not provide a heat reclaim benefit; or
+    - (A) preconditions outdoor air at a minimum sensible heat transfer effectiveness of 60%; and
+    - (B) is capable of allowing outdoor air to bypass the heat reclaiming system when the conditions do not provide a heat reclaim benefit; or
   - (ii) indirect evaporative cooling that—
     - (A) incorporates an energy reclaiming system meeting the requirements of (i); and
     - (B) has a minimum humidification efficiency of 85%; or
   - (iii) demand control ventilation in accordance with AS 1668.2 if appropriate to the application; and
-- (b) not exceed the minimum *outdoor air* quantity *required* by Part F6 by more than 20%, except—
-  - (i) when additional unconditioned *outdoor air* is supplied for free cooling; or
-  - (ii) where additional mechanical ventilation is needed to balance the *required* exhaust or process exhaust; or
-  - (iii) where an energy reclaiming system meeting the requirements of (2)(a)(i) preconditions all the *outdoor air*.
+- (b) not exceed the minimum outdoor air quantity required by Part F6 by more than 20%, except—
+  - (i) when additional unconditioned outdoor air is supplied for free cooling; or
+  - (ii) where additional mechanical ventilation is needed to balance the required exhaust or process exhaust; or
+  - (iii) where an energy reclaiming system meeting the requirements of (2)(a)(i) preconditions all the outdoor air.
 
-**(3)** An exhaust system with an air flow rate of more than 1000 L/s must be capable of stopping the motor when the system is not needed, except for an exhaust system in a *sole-occupancy unit* in a Class 3 or 9c building.
+**(3)** An exhaust system with an air flow rate of more than 1000 L/s must be capable of stopping the motor when the system is not needed, except for an exhaust system in a sole-occupancy unit in a Class 3 or 9c building.
 
 **(4)** A time switch must be provided to a mechanical ventilation system with an air flow rate of more than 1000 L/s.
 
@@ -158,50 +159,48 @@ This Part contains *Deemed-to-Satisfy Provisions* for compliance with Part J1. I
 
 **(6)** The requirements of (2), (4) and (5) do not apply to a mechanical ventilation system that serves—
 
-- (a) only one *sole-occupancy unit* in a Class 3 or 9c building; or
+- (a) only one sole-occupancy unit in a Class 3 or 9c building; or
 - (b) only a Class 4 part of a building.
 
 > **NSW variation — replaces subclause (6)**
 >
-> **(6)** The requirements of (2), (4) and (5) do not apply to a mechanical ventilation system that serves only one *sole-occupancy unit* in a Class 3 or 9c building.
+> The requirements of (2), (4) and (5) do not apply to a mechanical ventilation system that serves only one sole-occupancy unit in a Class 3 or 9c building.
 
 **(7)** The requirements of (4) and (5) do not apply to—
 
 - (a) a building where mechanical ventilation is needed for 24 hour occupancy; or
-- (b) a *carpark* exhaust system; or
+- (b) a carpark exhaust system; or
 - (c) a mechanical ventilation system that is required to operate 24/7 to manage air contaminants, maintain pressurisation or the like.
 
-**Table J6D4: Required outdoor air treatment**
+**Table: Required outdoor air treatment**
 
-| *Climate zone* | *Outdoor air* flow (L/s) | *Required* measure - where demand control ventilation is appropriate | *Required* measure - where demand control ventilation is not appropriate |
+| Climate zone | Outdoor air flow (L/s) | Required measure - where demand control ventilation is appropriate | Required measure - where demand control ventilation is not appropriate |
 | --- | --- | --- | --- |
-| 1 | ≤120 | No *required* measure | No *required* measure |
-| 1 | >120 to ≤2000 | Modulating control | No *required* measure |
+| 1 | ≤120 | No required measure | No required measure |
+| 1 | >120 to ≤2000 | Modulating control | No required measure |
 | 1 | >2000 | Modulating control | Indirect evaporative cooling system |
-| 2 | ≤400 | No *required* measure | No *required* measure |
-| 2 | >400 | Modulating control | No *required* measure |
-| 3 | ≤400 | No *required* measure | No *required* measure |
-| 3 | >400 to ≤2000 | Modulating control | No *required* measure |
+| 2 | ≤400 | No required measure | No required measure |
+| 2 | >400 | Modulating control | No required measure |
+| 3 | ≤400 | No required measure | No required measure |
+| 3 | >400 to ≤2000 | Modulating control | No required measure |
 | 3 | >2000 | Modulating control | Indirect evaporative cooling system |
-| 4 | ≤400 | No *required* measure | No *required* measure |
-| 4 | >400 to ≤500 | Modulating control | No *required* measure |
+| 4 | ≤400 | No required measure | No required measure |
+| 4 | >400 to ≤500 | Modulating control | No required measure |
 | 4 | >500 | Modulating control | Energy reclaiming system |
-| 5 | ≤400 | No *required* measure | No *required* measure |
-| 5 | >400 to ≤1000 | Modulating control | No *required* measure |
+| 5 | ≤400 | No required measure | No required measure |
+| 5 | >400 to ≤1000 | Modulating control | No required measure |
 | 5 | >1000 | Modulating control | Energy reclaiming system |
-| 6 | ≤500 | No *required* measure | No *required* measure |
+| 6 | ≤500 | No required measure | No required measure |
 | 6 | >500 | Modulating control | Energy reclaiming system |
-| 7 | ≤250 | No *required* measure | No *required* measure |
+| 7 | ≤250 | No required measure | No required measure |
 | 7 | >250 | Modulating control | Energy reclaiming system |
-| 8 | ≤100 | No *required* measure | No *required* measure |
-| 8 | >100 to ≤250 | Modulating control | No *required* measure |
+| 8 | ≤100 | No required measure | No required measure |
+| 8 | >100 to ≤250 | Modulating control | No required measure |
 | 8 | >250 | Modulating control | Energy reclaiming system |
 
 ### J6D5 Fans and duct systems
 
-*[Previously 2019: J5.4]*
-
-**(1)** Fans, ductwork and duct components that form part of an *air-conditioning* system or mechanical ventilation system must—
+**(1)** Fans, ductwork and duct components that form part of an air-conditioning system or mechanical ventilation system must—
 
 - (a) separately comply with (2) to (12); or
 - (b) achieve a fan motor input power per unit of flowrate lower than the fan motor input power per unit of flowrate achieved when applying (2) to (12) together.
@@ -213,17 +212,14 @@ This Part contains *Deemed-to-Satisfy Provisions* for compliance with Part J1. I
 - (c) $N$ = the minimum performance grade obtained from Table J6D5a; and
 - (d) $a$ = regression coefficient a, obtained from Table J6D5b; and
 - (e) $b$ = regression coefficient b, obtained from Table J6D5c; and
-- (f) $ln$ = natural logarithm.
+- (f) $ln$= natural logarithm.
 
 **(3)** Subject to (6), roof mounted ventilation fans with cowlings must—
 
-- (a) where the electrical input power of the fan at peak efficiency point, including any integrated motor control equipment, is less than or equal to 30 kW, have peak efficiency, determined in accordance with Specification 46, of not less than, $n_{minroof} = 0.062 × In(P) + 0.35$ where—
-  - (i) $n_{minroof}$ = the minimum *required* system static efficiency for installation type A or C or the minimum *required* system total efficiency for installation type B or D; and
-  - (ii) $P$ = the electrical input power of the fan (kW) at peak efficiency point, including any integrated motor control equipment; and
-  - (iii) $In$ = natural logarithm; and
-- (b) where the electrical input power of the fan at peak efficiency point, including any integrated motor control equipment, is greater than 30 kW—
-  - (i) have a peak system static efficiency of not less than 56% for installation type A or C; or
-  - (ii) a peak system total efficiency of not less than 56% for installation type B or D.
+- (a) where the electrical input power of the fan at peak efficiency point, including any integrated motor control equipment, is less than or equal to 30 kW, have peak efficiency, determined in accordance withSpecification 46, of not less than,$n_{minroof} = 0.062 × In(P) + 0.35$where—
+  - (i) $n_{minroof}$= the minimumrequiredsystem static efficiency for installation type A or C or the minimumrequiredsystem total efficiency for installation type B or D; and
+  - (ii) $P$= the electrical input power of the fan (kW) at peak efficiency point, including any integrated motor control equipment; and
+  - (iii) $In$= natural logarithm; and
 
 **(4)** Subject to (6), fans must either—
 
@@ -242,7 +238,7 @@ This Part contains *Deemed-to-Satisfy Provisions* for compliance with Part J1. I
 
 - (a) with electrical input power less than or equal to 125 W; or
 - (b) that need to explosion proof; or
-- (c) that are supply fans inside unitary *air-conditioning* equipment.
+- (c) that are supply fans inside unitary air-conditioning equipment.
 
 **(7)** The pressure drop in the index run across all straight sections of rigid ductwork and all sections of flexible ductwork must not exceed 1 Pa/m when averaged over the entire length of straight rigid duct and flexible duct. The pressure drop of flexible ductwork sections may be calculated as if the flexible ductwork is laid straight.
 
@@ -284,16 +280,16 @@ This Part contains *Deemed-to-Satisfy Provisions* for compliance with Part J1. I
 
 **(12)** The requirements of (1) to (11) do not apply to—
 
-- (a) fans in unducted *air-conditioning* systems with a supply air capacity of less than 1000 L/s; and
+- (a) fans in unducted air-conditioning systems with a supply air capacity of less than 1000 L/s; and
 - (b) fans which are dedicated solely to fire and smoke control; and
 - (c) the power for process-related components; and
 - (d) kitchen exhaust systems.
 
-> **Explanatory Information**
+> **Note**
 >
-> For the purposes of (1)(b), fan motor input power per unit of flowrate may be calculated for *air-conditioning* systems and mechanical ventilation systems together.
+> For the purposes of (1)(b), fan motor input power per unit of flowrate may be calculated for air-conditioning systems and mechanical ventilation systems together.
 
-**Table J6D5a: Minimum fan performance grade**
+**Table: Minimum fan performance grade**
 
 | Fan type | Installation type A or C | Installation type B or D |
 | --- | --- | --- |
@@ -306,12 +302,12 @@ This Part contains *Deemed-to-Satisfy Provisions* for compliance with Part J1. I
 
 **Table Notes**
 
-- 1. Installation type A means an arrangement where the fan is installed with free inlet and outlet conditions.
-- 2. Installation type B means an arrangement where the fan is installed with a free inlet and a duct at its outlet.
-- 3. Installation type C means an arrangement where the fan is installed with a duct fitted to its inlet and with free outlet conditions.
-- 4. Installation type D means an arrangement where the fan is installed with a duct fitted to its inlet and outlet.
+- (a) Installation type A means an arrangement where the fan is installed with free inlet and outlet conditions.
+- (b) Installation type B means an arrangement where the fan is installed with a free inlet and a duct at its outlet.
+- (c) Installation type C means an arrangement where the fan is installed with a duct fitted to its inlet and with free outlet conditions.
+- (d) Installation type D means an arrangement where the fan is installed with a duct fitted to its inlet and outlet.
 
-**Table J6D5b: Fan regression coefficient a**
+**Table: Fan regression coefficient a**
 
 | Fan type | Fan motor input power < 10 kW | Fan motor input power ≥ 10 kW |
 | --- | --- | --- |
@@ -321,7 +317,7 @@ This Part contains *Deemed-to-Satisfy Provisions* for compliance with Part J1. I
 | Centrifugal radial bladed | 2.74 | 0.78 |
 | Centrifugal backward-curved | 4.56 | 1.1 |
 
-**Table J6D5c: Fan regression coefficient b**
+**Table: Fan regression coefficient b**
 
 | Fan type | Fan motor input power < 10 kW | Fan motor input power ≥ 10 kW |
 | --- | --- | --- |
@@ -331,7 +327,7 @@ This Part contains *Deemed-to-Satisfy Provisions* for compliance with Part J1. I
 | Centrifugal radial bladed | 6.33 | 1.88 |
 | Centrifugal backward-curved | 10.5 | 2.6 |
 
-**Table J6D5d: Maximum coil pressure drop**
+**Table: Maximum coil pressure drop**
 
 | Number of rows | Maximum pressure drop (Pa) |
 | --- | --- |
@@ -342,7 +338,7 @@ This Part contains *Deemed-to-Satisfy Provisions* for compliance with Part J1. I
 | 8 | 175 |
 | 10 | 220 |
 
-**Table J6D5e: Maximum clean filter pressure drop**
+**Table: Maximum clean filter pressure drop**
 
 | Filter minimum efficiency reporting value | Maximum pressure drop (Pa) |
 | --- | --- |
@@ -353,10 +349,10 @@ This Part contains *Deemed-to-Satisfy Provisions* for compliance with Part J1. I
 
 ### J6D6 Ductwork insulation
 
-**(1)** Ductwork and fittings in an *air-conditioning* system must be provided with insulation—
+**(1)** Ductwork and fittings in an air-conditioning system must be provided with insulation—
 
 - (a) complying with AS/NZS 4859.1; and
-- (b) having an insulation *R-Value* greater than or equal to—
+- (b) having an insulation R-Value greater than or equal to—
   - (i) for flexible ductwork, 1.0; or
   - (ii) for cushion boxes, that of the connecting ductwork; or
   - (iii) that specified in Table J6D6.
@@ -376,20 +372,20 @@ This Part contains *Deemed-to-Satisfy Provisions* for compliance with Part J1. I
 **(3)** The requirements of (1) do not apply to—
 
 - (a) ductwork and fittings located within the only or last room served by the system; or
-- (b) fittings that form part of the interface with the *conditioned space*; or
-- (c) return air ductwork in, or passing through, a *conditioned space*; or
-- (d) ductwork for *outdoor air* and exhaust air associated with an *air-conditioning* system; or
+- (b) fittings that form part of the interface with the conditioned space; or
+- (c) return air ductwork in, or passing through, a conditioned space; or
+- (d) ductwork for outdoor air and exhaust air associated with an air-conditioning system; or
 - (e) the floor of an in-situ air-handling unit; or
 - (f) flexible fan connections.
 
 **(4)** For the purposes of (1), (2) and (3), ductwork and fittings—
 
 - (a) include non-active components of a ductwork system such as cushion boxes; and
-- (b) exclude active components such as air-handling unit components, fan coil units of *air-conditioning* or the like.
+- (b) exclude active components such as air-handling unit components, fan coil units of air-conditioning or the like.
 
-**Table J6D6: Ductwork and fittings – Minimum insulation R-Value**
+**Table: Ductwork and fittings – Minimum insulation R-Value**
 
-| Location of ductwork and fittings | *Climate zone* 1, 2, 3, 4, 5, 6 or 7 | *Climate zone* 8 |
+| Location of ductwork and fittings | Climate zone 1, 2, 3, 4, 5, 6 or 7 | Climate zone 8 |
 | --- | --- | --- |
 | Within a conditioned space | 1.2 | 2.0 |
 | Where exposed to direct sunlight | 3.0 | 3.0 |
@@ -397,13 +393,11 @@ This Part contains *Deemed-to-Satisfy Provisions* for compliance with Part J1. I
 
 ### J6D7 Ductwork sealing
 
-*[Previously 2019: J5.6]*
-
-**(1)** Ductwork in an *air-conditioning* system with a capacity of 3000 L/s or greater, not located within the only or last room served by the system, must be sealed against air loss in accordance with the duct sealing requirements of AS 4254.1 and AS 4254.2 for the static pressure in the system.
+**(1)** Ductwork in an air-conditioning system with a capacity of 3000 L/s or greater, not located within the only or last room served by the system, must be sealed against air loss in accordance with the duct sealing requirements of AS 4254.1 and AS 4254.2 for the static pressure in the system.
 
 ### J6D8 Pump systems
 
-**(1)** General — Pumps and pipework that form part of an *air-conditioning* system must either—
+**(1)** General — Pumps and pipework that form part of an air-conditioning system must either—
 
 - (a) separately comply with (2), (3), (4), (5), (6) and (7); or
 - (b) achieve a pump motor power per unit of flowrate lower than the pump motor power per unit of flowrate achieved when applying (2), (3), (4), (5), (6) and (7) together.
@@ -424,14 +418,14 @@ This Part contains *Deemed-to-Satisfy Provisions* for compliance with Part J1. I
 
 **(4)** The requirements of (3)(b) do not apply to a distributive system with a single chiller, including a chiller used for space heating, that serves—
 
-- (a) *air-conditioning* systems with a total co-incident design load of less than 200 kW; or
+- (a) air-conditioning systems with a total co-incident design load of less than 200 kW; or
 - (b) only one heating coil or one cooling coil.
 
 **(5)** Circulator pumps — A glandless impeller pump, with a rated hydraulic power output of less than 2.5 kW and that is used in closed loop systems must have an energy efficiency index (EEI) not more than 0.27 calculated in accordance with European Union Commission Regulation No. 622/2012.
 
 **(6)** Other pumps — Pumps that are in accordance with Articles 1 and 2 of European Union Commission Regulation No. 547/2012 must have a minimum efficiency index (MEI) of 0.4 or more when calculated in accordance with European Union Commission Regulation No. 547/2012.
 
-**(7)** Pipework — Straight segments of pipework along the index run, forming part of an *air-conditioning* system—
+**(7)** Pipework — Straight segments of pipework along the index run, forming part of an air-conditioning system—
 
 - (a) in pipework systems that do not have branches and have the same flow rate throughout the entire pipe network, must achieve an average pressure drop of not more than—
   - (i) for constant flow systems, the values nominated in Table J6D8a; or
@@ -445,7 +439,7 @@ This Part contains *Deemed-to-Satisfy Provisions* for compliance with Part J1. I
 - (a) to valves and fittings; or
 - (b) where the smallest pipe size compliant with (7) results in a velocity of 0.7 m/s or less at design flow.
 
-**Table J6D8a: Maximum pipework pressure drop – Non-distributive constant flow systems**
+**Table: Maximum pipework pressure drop – Non-distributive constant flow systems**
 
 | Nominal pipe diameter (mm) | Maximum pressure drop in systems operating 5000 hours/annum or less (Pa/m) | Maximum pressure drop in systems operating more than 5000 hours/annum (Pa/m) |
 | --- | --- | --- |
@@ -460,7 +454,7 @@ This Part contains *Deemed-to-Satisfy Provisions* for compliance with Part J1. I
 | 125 | 400 | 200 |
 | 150 or more | 400 | 200 |
 
-**Table J6D8b: Maximum pipework pressure drop – Non-distributive variable flow systems**
+**Table: Maximum pipework pressure drop – Non-distributive variable flow systems**
 
 | Nominal pipe diameter (mm) | Maximum pressure drop in systems operating 5000 hours/annum or less (Pa/m) | Maximum pressure drop in systems operating more than 5000 hours/annum (Pa/m) |
 | --- | --- | --- |
@@ -475,7 +469,7 @@ This Part contains *Deemed-to-Satisfy Provisions* for compliance with Part J1. I
 | 125 | 400 | 300 |
 | 150 or more | 400 | 300 |
 
-**Table J6D8c: Maximum pipework pressure drop – Distributive constant flow systems**
+**Table: Maximum pipework pressure drop – Distributive constant flow systems**
 
 | Nominal pipe diameter (mm) | Maximum pressure drop in systems operating 2000 hours/annum or less (Pa/m) | Maximum pressure drop in systems operating between 2000 hours/annum and 5000 hrs/yr (Pa/m) | Maximum pressure drop in systems operating more than 5000 hours/annum (Pa/m) |
 | --- | --- | --- | --- |
@@ -490,7 +484,7 @@ This Part contains *Deemed-to-Satisfy Provisions* for compliance with Part J1. I
 | 125 | 400 | 400 | 170 |
 | 150 or more | 400 | 400 | 170 |
 
-**Table J6D8d: Maximum pipework pressure drop – Distributive variable flow systems**
+**Table: Maximum pipework pressure drop – Distributive variable flow systems**
 
 | Nominal pipe diameter (mm) | Maximum pressure drop in systems operating 5000 hours/annum or less (Pa/m) | Maximum pressure drop in systems operating more than 5000 hours/annum (Pa/m) |
 | --- | --- | --- |
@@ -507,25 +501,25 @@ This Part contains *Deemed-to-Satisfy Provisions* for compliance with Part J1. I
 
 ### J6D9 Pipework insulation
 
-**(1)** *Piping*, vessels, heat exchangers and tanks containing heating or cooling fluid, where the fluid is held at a heated or cooled temperature, that are part of an *air-conditioning* system, other than within appliances covered by *MEPS*, must be provided with insulation—
+**(1)** Piping, vessels, heat exchangers and tanks containing heating or cooling fluid, where the fluid is held at a heated or cooled temperature, that are part of an air-conditioning system, other than within appliances covered by MEPS, must be provided with insulation—
 
 - (a) complying with AS/NZS 4859.1; and
-- (b) for *piping* of heating and cooling fluids, having an insulation *R-Value* in accordance with Table J6D9a; and
-- (c) for vessels, heat exchangers or tanks, having an insulation *R-Value* in accordance with Table J6D9b; and
-- (d) for refill or pressure relief *piping*, having an insulation *R-Value* equal to the *required* insulation *R-Value* of the connected pipe, vessel or tank within 500 mm of the connection.
+- (b) for piping of heating and cooling fluids, having an insulation R-Value in accordance with Table J6D9a; and
+- (c) for vessels, heat exchangers or tanks, having an insulation R-Value in accordance with Table J6D9b; and
+- (d) for refill or pressure relief piping, having an insulation R-Value equal to the required insulation R-Value of the connected pipe, vessel or tank within 500 mm of the connection.
 
 **(2)** Insulation must—
 
 - (a) be protected against the effects of weather and sunlight; and
-- (b) be able to withstand the temperatures within the *piping*, vessel, heat exchanger or tank.
+- (b) be able to withstand the temperatures within the piping, vessel, heat exchanger or tank.
 
-**(3)** Insulation provided to *piping*, vessels, heat exchangers or tanks containing cooling fluid must be protected by a vapour barrier on the outside of the insulation.
+**(3)** Insulation provided to piping, vessels, heat exchangers or tanks containing cooling fluid must be protected by a vapour barrier on the outside of the insulation.
 
-**(4)** The requirements of (1) and (2) do not apply to *piping*, vessels or heat exchangers—
+**(4)** The requirements of (1) and (2) do not apply to piping, vessels or heat exchangers—
 
 - (a) located within the only or last room served by the system and downstream of the control device for the regulation of heating or cooling service to that room; or
 - (b) encased within a concrete slab or panel which is part of a heating or cooling system; or
-- (c) supplied as an integral part of a chiller, *boiler* or unitary air-conditioner complying with the requirements of J6D10, J6D11 and J6D12; or
+- (c) supplied as an integral part of a chiller, boiler or unitary air-conditioner complying with the requirements of J6D10, J6D11 and J6D12; or
 - (d) inside an air-handling unit, fan-coil unit, or the like.
 
 **(5)** For the purposes of (1), (2), (3) and (4)—
@@ -533,9 +527,9 @@ This Part contains *Deemed-to-Satisfy Provisions* for compliance with Part J1. I
 - (a) heating fluids include heated water, steam and condensate; and
 - (b) cooling fluids include refrigerant, chilled water, brines and glycol mixtures, but do not include condenser cooling water.
 
-**Table J6D9a: Piping — Minimum insulation R-Value**
+**Table: Piping — Minimum insulation R-Value**
 
-| Fluid temperature | Minimum insulation *R-Value* nominal pipe diameter ≤ 40 mm | Minimum insulation *R-Value* — nominal pipe diameter > 40 mm and ≤ 80 mm | Minimum insulation *R-Value* — nominal pipe diameter between > 80 mm and ≤ 150 mm | Minimum insulation *R-Value* — nominal pipe diameter > 150 mm |
+| Fluid temperature | Minimum insulation R-Value nominal pipe diameter ≤ 40 mm | Minimum insulation R-Value — nominal pipe diameter > 40 mm and ≤ 80 mm | Minimum insulation R-Value — nominal pipe diameter between > 80 mm and ≤ 150 mm | Minimum insulation R-Value — nominal pipe diameter > 150 mm |
 | --- | --- | --- | --- | --- |
 | Low temperature chilled — ≤ 2°C | 1.3 | 1.7 | 2.0 | 2.7 |
 | Chilled — > 2°C but ≤ 20°C | 1.0 | 1.5 | 2.0 | 2.0 |
@@ -544,11 +538,11 @@ This Part contains *Deemed-to-Satisfy Provisions* for compliance with Part J1. I
 
 **Table Notes**
 
-The minimum *required* *R-Value* may be halved for *piping* penetrating a structural member.
+The minimum required R-Value may be halved for piping penetrating a structural member.
 
-**Table J6D9b: Vessels, heat exchangers and tanks — Minimum insulation R-Value**
+**Table: Vessels, heat exchangers and tanks — Minimum insulation R-Value**
 
-| Fluid temperature range | Minimum insulation *R-Value* |
+| Fluid temperature range | Minimum insulation R-Value |
 | --- | --- |
 | Low temperature chilled — ≤ 2°C | 2.7 |
 | Chilled — > 2°C but ≤ 20°C | 1.8 |
@@ -557,7 +551,7 @@ The minimum *required* *R-Value* may be halved for *piping* penetrating a struct
 
 ### J6D10 Space heating
 
-**(1)** A heater used for *air-conditioning* or as part of an *air-conditioning* system must be—
+**(1)** A heater used for air-conditioning or as part of an air-conditioning system must be—
 
 - (a) a solar heater; or
 - (b) a gas heater; or
@@ -565,9 +559,9 @@ The minimum *required* *R-Value* may be halved for *piping* penetrating a struct
 - (d) a heater using reclaimed heat from another process such as reject heat from a refrigeration plant; or
 - (e) an electric resistance heater if—
   - (i) the heating capacity is not more than—
-    - (A) 40 W/m² of the *floor area* of the *conditioned space* in *climate zones* 1 or 2; or
-    - (B) the value specified in Table J6D10 in *climate zones* 3 to 8; or
-  - (ii) the annual energy consumption for heating is not more than 15 kWh/m² of the *floor area* of the *conditioned space* in *climate zones* 1, 2, 3, 4 and 5; or
+    - (A) 40 W/m² of the floor area of the conditioned space in climate zones 1 or 2; or
+    - (B) the value specified in Table J6D10 in climate zones 3 to 8; or
+  - (ii) the annual energy consumption for heating is not more than 15 kWh/m² of the floor area of the conditioned space in climate zones 1, 2, 3, 4 and 5; or
   - (iii) the in-duct heater complies with J6D3(1)(c)(iv);or
 - (f) any combination of (a) to (e).
 
@@ -585,7 +579,7 @@ The minimum *required* *R-Value* may be halved for *piping* penetrating a struct
   - (iii) the space served has reached the design temperature for heating; or
   - (iv) the space served has reached the design temperature for 30 minutes for cooling.
 
-**(4)** A gas water heater, that is used as part of an *air-conditioning* system, must achieve a minimum gross thermal efficiency of 90%.
+**(4)** A gas water heater, that is used as part of an air-conditioning system, must achieve a minimum gross thermal efficiency of 90%.
 
 **(5)** A building with gas space heating must be provided with—
 
@@ -598,27 +592,27 @@ The minimum *required* *R-Value* may be halved for *piping* penetrating a struct
 
 > **QLD variation — replaces subclause (5)**
 >
-> **(5)** This sub-clause has deliberately been left blank.
+> This sub-clause has deliberately been left blank.
 
-**(6)** Where reserved capacity for air-source heat pump water heating equipment is *required* by (5), the building must be provided with—
+**(6)** Where reserved capacity for air-source heat pump water heating equipment is required by (5), the building must be provided with—
 
 - (a) reserved space for an open-roofed plant room or rooftop plant area with—
   - (i) an area of at least 36 m² plus 0.04 m²/kW of heating capacity to facilitate future installation of air-source heat pump water heating equipment; and
   - (ii) sufficient ventilation openings to achieve airflow of at least 100 L/s per kW of heating capacity to facilitate future air-source heat pump equipment, with no recirculation of air; and
   - (iii) connection to the space heating hot water system; and
-- (b) a hot water circulation system that can deliver the design *heating load* at a peak temperature of less than 50°C.
+- (b) a hot water circulation system that can deliver the design heating load at a peak temperature of less than 50°C.
 
 > **QLD variation — replaces subclause (6)**
 >
-> **(6)** This sub-clause has deliberately been left blank.
+> This sub-clause has deliberately been left blank.
 
-**(7)** Capacity and space *required* by (5) and (6) must be sufficient to serve all of the *conditioned space* with the same design load used to specify the gas space heater equipment.
+**(7)** Capacity and space required by (5) and (6) must be sufficient to serve all of the conditioned space with the same design load used to specify the gas space heater equipment.
 
 > **QLD variation — replaces subclause (7)**
 >
-> **(7)** This sub-clause has deliberately been left blank.
+> This sub-clause has deliberately been left blank.
 
-**(8)** A connected group of one or more air-source heat pump water heaters, including 4-pipe chillers used as part of an *air-conditioning* system, must—
+**(8)** A connected group of one or more air-source heat pump water heaters, including 4-pipe chillers used as part of an air-conditioning system, must—
 
 - (a) when operating in heating mode have a capacity-weighted average coefficient of performance of not less than 3.14 at intermediate temperature and standard rating conditions as specified in Table 13 of EN 14511-2; and
 - (b) when operating in cooling mode—
@@ -639,9 +633,9 @@ where—
 - (b) $Ci$ = the capacity of each heater, $i$, in either heating or cooling mode as applicable; and
 - (c) $Efficiency_{i}$ = the rated coefficient of performance, energy efficiency ratio, or integrated part load value of each heater, $i$ as applicable.
 
-  **Table J6D10: Maximum electric resistance heating capacity**
+  **Table: Maximum electric resistance heating capacity**
 
-  | *Floor area* of the *conditioned space* | W/m² of *floor area* in *climate zone* 3 | W/m² of *floor area* in *climate zone* 4 | W/m² of *floor area* in *climate zone* 5 | W/m² of *floor area* in *climate zone* 6 | W/m² of *floor area* in *climate zone* 7 |
+  | Floor area of the conditioned space | W/m² of floor area in climate zone 3 | W/m² of floor area in climate zone 4 | W/m² of floor area in climate zone 5 | W/m² of floor area in climate zone 6 | W/m² of floor area in climate zone 7 |
   | --- | --- | --- | --- | --- | --- |
   | ≤ 500 m² | 50 | 60 | 55 | 65 | 70 |
   | > 500 m² | 40 | 50 | 45 | 55 | 60 |
@@ -656,18 +650,18 @@ where—
 **(2)** When assessed in accordance with AHRI 551/591, a chiller must—
 
 - (a) where air-cooled—
-  - (i) in *climate zones* 1 or 3, achieve a full load operation energy efficiency ratio of not less than 3.1; and
-  - (ii) in *climate zones* 2, 4, 5, 6 or 7 achieve a full load operation energy efficiency ratio and an integrated part load value such that the sum of the two is not less than—
+  - (i) in climate zones 1 or 3, achieve a full load operation energy efficiency ratio of not less than 3.1; and
+  - (ii) in climate zones 2, 4, 5, 6 or 7 achieve a full load operation energy efficiency ratio and an integrated part load value such that the sum of the two is not less than—
     - (A) 8.1, where the rated cooling capacity of the chiller is not greater than 550 kW; and
     - (B) 8.5, where the rated cooling capacity of the chiller is greater than 550 kW; and
-  - (iii) in *climate zone* 8, achieve an integrated part load value of not less than—
+  - (iii) in climate zone 8, achieve an integrated part load value of not less than—
     - (A) 5.1, where the rated cooling capacity of the chiller is not greater than 550 kW; or
     - (B) 5.4, where the rated cooling capacity of the chiller is greater than 550 kW; and
 - (b) where water-cooled—
-  - (i) in *climate zones* 1 or 2, achieve full load operation energy efficiency ratio of not less than the value specified in Table J6D11a; and
-  - (ii) in *climate zones* 3 to 8, achieve a full load operation energy efficiency ratio and an integrated part load value such that the sum of the two is not less than the sum of the full load and integrated part load values specified in Table J6D11a, as applicable.
+  - (i) in climate zones 1 or 2, achieve full load operation energy efficiency ratio of not less than the value specified in Table J6D11a; and
+  - (ii) in climate zones 3 to 8, achieve a full load operation energy efficiency ratio and an integrated part load value such that the sum of the two is not less than the sum of the full load and integrated part load values specified in Table J6D11a, as applicable.
 
-**(3)** A connected group of one or more refrigerant chillers, used as part of an *air-conditioning* system, must achieve a *climate specific part load value*, determined in accordance with Specification 47, greater than—
+**(3)** A connected group of one or more refrigerant chillers, used as part of an air-conditioning system, must achieve a climate specific part load value, determined in accordance with Specification 47, greater than—
 
 - (a) the applicable value specified in Table J6D11b, where all chillers in the group are water-cooled; or
 - (b) the applicable value specified in Table J6D11c, where all chillers in the group are air-cooled; or
@@ -678,9 +672,9 @@ where—
 - (a) 4-pipe chillers; or
 - (b) air-source heat pump water heaters.
 
-**Table J6D11a: Minimum energy efficiency ratio or integrated part load value for water-cooled refrigerant chillers other than 4-pipe chillers**
+**Table: Minimum energy efficiency ratio or integrated part load value for water-cooled refrigerant chillers other than 4-pipe chillers**
 
-| *Climate zone* | Chiller rated cooling capacity kW | Full load energy efficiency ratio | Integrated part load value |
+| Climate zone | Chiller rated cooling capacity kW | Full load energy efficiency ratio | Integrated part load value |
 | --- | --- | --- | --- |
 | 1, 2 | 0 to 250 | 5.0 | — |
 | 1, 2 | > 250 to ≤ 500 | 5.6 | — |
@@ -695,9 +689,9 @@ where—
 | 4, 5, 6, 7 or 8 | > 500 to ≤ 1,500 | 6.0 | 10.4 |
 | 4, 5, 6, 7 or 8 | > 1,500 | 6.3 | 11.4 |
 
-**Table J6D11b: Minimum climate specific part load value for a connected group of water-cooled chiller plant**
+**Table: Minimum climate specific part load value for a connected group of water-cooled chiller plant**
 
-| *Climate zone* | Design load not greater than 450 kW | Design load greater than 450 kW to 900 kW | Design load greater than 900 kW to 2,400 kW | Design load greater than 2,400 kW |
+| Climate zone | Design load not greater than 450 kW | Design load greater than 450 kW to 900 kW | Design load greater than 900 kW to 2,400 kW | Design load greater than 2,400 kW |
 | --- | --- | --- | --- | --- |
 | 1 | 5.2 | 6.2 | 6.4 | 6.8 |
 | 2 | 5.7 | 7.0 | 7.8 | 8.4 |
@@ -708,9 +702,9 @@ where—
 | 7 | 6.2 | 8.2 | 9.4 | 10.9 |
 | 8 | 6.4 | 9.0 | 10.6 | 12.8 |
 
-**Table J6D11c: Minimum climate specific part load value for a connected group of air-cooled chiller plant**
+**Table: Minimum climate specific part load value for a connected group of air-cooled chiller plant**
 
-| *Climate zone* | Design load not greater than 900 kW | Design load greater than 900 kW |
+| Climate zone | Design load not greater than 900 kW | Design load greater than 900 kW |
 | --- | --- | --- |
 | 1 | 4.1 | 3.9 |
 | 2 | 4.8 | 4.5 |
@@ -725,19 +719,19 @@ where—
 
 **(1)** Water-to-air unitary air-conditioners with a rated capacity greater than or equal to 65 kW, including packaged air-conditioners, split systems, and variable refrigerant flow units, must have a minimum energy efficiency ratio of 4.0 Wr/W<sub>input power</sub> for cooling when tested in accordance with AS/NZS ISO 13256.1 at test condition C3, where input power includes both compressor and fan input power.
 
-**(2)** Assessed individually or collectively, a building’s air-cooled unitary *air-conditioning* equipment, including packaged air-conditioners, split systems, and variable refrigerant flow units, must have a weighted efficiency index greater than 1—
+**(2)** Assessed individually or collectively, a building’s air-cooled unitary air-conditioning equipment, including packaged air-conditioners, split systems, and variable refrigerant flow units, must have a weighted efficiency index greater than 1—
 
 - (a) calculated using the following formula, based on the energy efficiency ratio, $WEI_{EER} = \frac{∑_{Allapplicableunitaryconditioners}_{,i}EER_{i}D_{i}}{∑_{Allapplicableunitaryairconditioners,i}EER_{i}^{min}D_{i}}$, where—
   - (i) $WEI_{EER}$ = the weighted efficiency index of the unitary air-conditioners serving a building, assessed based on their rated Energy Efficiency Ratios; and
   - (ii) for each air-conditioner, $i$—
-    - (A) $EER_{i}$ = the tested energy efficiency ratio, determined in accordance with *MEPS*; and
-    - (B) $D_{i}$ = the rated cooling capacity determined in accordance with *MEPS*; and
+    - (A) $EER_{i}$ = the tested energy efficiency ratio, determined in accordance with MEPS; and
+    - (B) $D_{i}$ = the rated cooling capacity determined in accordance with MEPS; and
     - (C) $EER_{i}^{min}$ = the applicable nominal minimum energy efficiency ratio in Table J6D12a; or
 - (b) calculated using the following formula, based on the Total Cooling Seasonal Performance Factor, $WEI_{TCSPF} = \frac{∑_{Allapplicableunitaryairconditioners,j}TCSPF_{j}D_{j}}{∑_{Allapplicableunitaryairconditioners,j}TCSPF_{j}^{min}D_{j}}$, where—
   - (i) $WEI_{TCSPF}$ = the weighted efficiency index of the unitary air-conditioners serving a building, assessed based on their rated Total Cooling Seasonal Performance Factors; and
   - (ii) for each air-conditioner, $j$—
-    - (A) $TCSPF_{j}$ = the mixed zone Total Cooling Seasonal Performance Factor, determined in accordance with *MEPS* for the commercial based use of the product; and
-    - (B) $D_{j}$ = the rated cooling capacity determined in accordance with *MEPS*; and
+    - (A) $TCSPF_{j}$ = the mixed zone Total Cooling Seasonal Performance Factor, determined in accordance with MEPS for the commercial based use of the product; and
+    - (B) $D_{j}$ = the rated cooling capacity determined in accordance with MEPS; and
     - (C) $TCSPF_{j}^{min}$ = the applicable nominal minimum energy efficiency ratio in Table J6D12b.
 
 **(3)** Where the weighted efficiency index contribution of an air-conditioner is assessed using the formula at (2)(a), air-cooled unitary air-conditioners, including packaged air-conditioners, split systems and variable refrigerant flow units, must have—
@@ -747,7 +741,7 @@ where—
   - (i) digital scroll compressor; or
   - (ii) inverter driven compressor.
 
-**(4)** The compressor *required* by 3(b) must be sized sufficiently to allow the unit to modulate across 50% to 100% of its rated cooling capacity.
+**(4)** The compressor required by 3(b) must be sized sufficiently to allow the unit to modulate across 50% to 100% of its rated cooling capacity.
 
 **(5)** The requirements of (2) to (4) do not apply to—
 
@@ -756,23 +750,23 @@ where—
 
 > **NSW variation — replaces subclause (5)**
 >
-> **(5)** The requirements of (2) to (4) do not apply to unitary air-conditioners with a rated cooling capacity of less than 10kW.
+> The requirements of (2) to (4) do not apply to unitary air-conditioners with a rated cooling capacity of less than 10kW.
 
-**Table J6D12a: Nominal minimum energy efficiency ratio figures for air-cooled unitary air-conditioning systems**
+**Table: Nominal minimum energy efficiency ratio figures for air-cooled unitary air-conditioning systems**
 
 | Rated cooling capacity | Unitary systems other than variable refrigerant flow units | Variable refrigerant flow units |
 | --- | --- | --- |
 | ≤ 39 kW | 3.3 | 3.8 |
 | > 39 kW | 3.1 | 3.4 |
 
-**Table J6D12b: Nominal minimum TCSPF figures for air-cooled unitary air-conditioning systems**
+**Table: Nominal minimum TCSPF figures for air-cooled unitary air-conditioning systems**
 
 | Rated cooling capacity | Unitary systems other than variable refrigerant flow units |
 | --- | --- |
 | ≤ 30 kW | 3.6 |
 | > 30 kW | 3.5 |
 
-> **Explanatory Information**
+> **Note**
 >
 > Variable refrigerant flow and multi-split units are tested as representative combination.
 
@@ -786,11 +780,11 @@ where—
 
 **(4)** The requirements of (2) and (3) do not apply to—
 
-- (a) a fan in a refrigerant chiller of an *air-conditioning* system that complies with J6D11; and
-- (b) fans in unitary *air-conditioning* equipment, such as a packaged air-conditioners, a split system or a variable refrigerant flow unit that complies with J6D12; and
-- (c) a fan in a 4-pipe chiller or air source heat pump water heater that complies with J6D10(8).
+- (a) a fan in a refrigerant chiller of an air-conditioning system that complies with J6D11; and
+- (b) fans in unitary air-conditioning equipment, such as a packaged air-conditioners, a split system or a variable refrigerant flow unit that complies with J6D12; and
+- (c) a fan in a 4-pipe chiller or air source heat pump water heater that complies with J6D10 (8).
 
-**Table J6D13: Maximum fan motor power – Cooling towers, closed circuit coolers and evaporative condensers**
+**Table: Maximum fan motor power – Cooling towers, closed circuit coolers and evaporative condensers**
 
 | Type | Cooling tower maximum fan motor input power (W/kW) | Closed circuit cooler maximum fan motor input power (W/kW) | Evaporative condenser maximum fan motor input power (W/kW) |
 | --- | --- | --- | --- |

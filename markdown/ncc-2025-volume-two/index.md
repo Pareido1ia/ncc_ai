@@ -1,7 +1,6 @@
-# NCC 2025 Volume Two - Building Code of Australia Class 1 and 10 buildings — contents
+# NCC 2025 Volume Two - Building Code of Australia Class 1 and 10 buildings contents
 
-
-## Preface
+## Front matter
 
 - [Copyright, Licence Notice and Acknowledgment of Country](parts/001-Copyright-Licence-Notice-and-Acknowledgment-of-Country.md)
 - [Introduction to the National Construction Code (NCC)](parts/002-Introduction-to-the-National-Construction-Code-NCC.md)
@@ -10,7 +9,7 @@
 - [History of Adoption - NCC Volume Two](parts/005-History-of-Adoption-NCC-Volume-Two.md)
 - [List of amendments - NCC 2025 Volume Two](parts/006-List-of-amendments-NCC-2025-Volume-Two.md)
 
-## Section A Governing requirements
+## A Governing requirements
 
 - [Part A1 Interpreting the NCC](parts/007-Part-A1-Interpreting-the-NCC.md)
 - [Part A2 Compliance with the NCC](parts/008-Part-A2-Compliance-with-the-NCC.md)
@@ -23,7 +22,7 @@
 - [Specification 2 Descriptions of elements referred to in Specification 1](parts/015-Specification-2-Descriptions-of-elements-referred-to-in-Specification.md)
 - [Specification 3 Fire hazard properties](parts/016-Specification-3-Fire-hazard-properties.md)
 
-## Section H Class 1 and 10 buildings
+## H Class 1 and 10 buildings
 
 - [Part H1 Structure](parts/017-Part-H1-Structure.md)
 - [Part H2 Damp and weatherproofing](parts/018-Part-H2-Damp-and-weatherproofing.md)
@@ -40,31 +39,46 @@
 - [Specification 42 House energy rating software](parts/029-Specification-42-House-energy-rating-software.md)
 - [Specification 44 Calculation of heating load limit, cooling load limit and thermal energy load limit](parts/030-Specification-44-Calculation-of-heating-load-limit-cooling-load-limit.md)
 
-## Schedule 1 Definitions
+## 2 Referenced documents
 
-- [Abbreviations](parts/031-Abbreviations.md)
-- [Symbols](parts/032-Symbols.md)
-- [Glossary](parts/033-Glossary.md)
+- [Referenced documents](parts/031-Referenced-documents.md)
 
-## Schedule 2 Referenced documents
+## 3 Commonwealth of Australia
 
-- [Referenced documents](parts/034-Referenced-documents.md)
+- [Footnote: Other legislation and policies affecting buildings](parts/032-Footnote-Other-legislation-and-policies-affecting-buildings.md)
 
-## Introduction
+## 4 Australian Capital Territory
 
-- [ACT Introduction](parts/035-ACT-Introduction.md)
-- [NSW Introduction](parts/036-NSW-Introduction.md)
-- [QLD Introduction](parts/037-QLD-Introduction.md)
-- [WA Introduction](parts/038-WA-Introduction.md)
+- [ACT ACT Introduction](parts/033-ACT-ACT-Introduction.md)
+- [ACT ACT Footnote: Other legislation affecting buildings](parts/034-ACT-ACT-Footnote-Other-legislation-affecting-buildings.md)
 
-## Footnote
+## 5 New South Wales
 
-- [Footnote: Other legislation and policies affecting buildings](parts/039-Footnote-Other-legislation-and-policies-affecting-buildings.md)
-- [ACT Footnote: Other legislation affecting buildings](parts/040-ACT-Footnote-Other-legislation-affecting-buildings.md)
-- [NSW Footnote: Other legislation affecting buildings](parts/041-NSW-Footnote-Other-legislation-affecting-buildings.md)
-- [NT Footnote: Other legislation affecting buildings](parts/042-NT-Footnote-Other-legislation-affecting-buildings.md)
-- [QLD Footnote: Other legislation affecting buildings](parts/043-QLD-Footnote-Other-legislation-affecting-buildings.md)
-- [SA Footnote: Other legislation affecting buildings](parts/044-SA-Footnote-Other-legislation-affecting-buildings.md)
-- [TAS Footnote: Other legislation affecting buildings](parts/045-TAS-Footnote-Other-legislation-affecting-buildings.md)
-- [VIC Footnote: Other legislation affecting buildings](parts/046-VIC-Footnote-Other-legislation-affecting-buildings.md)
-- [WA Footnote: Other legislation affecting buildings](parts/047-WA-Footnote-Other-legislation-affecting-buildings.md)
+- [NSW NSW Introduction](parts/035-NSW-NSW-Introduction.md)
+- [NSW NSW Footnote: Other legislation affecting buildings](parts/036-NSW-NSW-Footnote-Other-legislation-affecting-buildings.md)
+
+## 6 Northern Territory
+
+- [NT NT Footnote: Other legislation affecting buildings](parts/037-NT-NT-Footnote-Other-legislation-affecting-buildings.md)
+
+## 7 Queensland
+
+- [QLD QLD Introduction](parts/038-QLD-QLD-Introduction.md)
+- [QLD QLD Footnote: Other legislation affecting buildings](parts/039-QLD-QLD-Footnote-Other-legislation-affecting-buildings.md)
+
+## 8 South Australia
+
+- [SA SA Footnote: Other legislation affecting buildings](parts/040-SA-SA-Footnote-Other-legislation-affecting-buildings.md)
+
+## 9 Tasmania
+
+- [TAS TAS Footnote: Other legislation affecting buildings](parts/041-TAS-TAS-Footnote-Other-legislation-affecting-buildings.md)
+
+## 10 Victoria
+
+- [VIC VIC Footnote: Other legislation affecting buildings](parts/042-VIC-VIC-Footnote-Other-legislation-affecting-buildings.md)
+
+## 11 Western Australia
+
+- [WA WA Introduction](parts/043-WA-WA-Introduction.md)
+- [WA WA Footnote: Other legislation affecting buildings](parts/044-WA-WA-Footnote-Other-legislation-affecting-buildings.md)

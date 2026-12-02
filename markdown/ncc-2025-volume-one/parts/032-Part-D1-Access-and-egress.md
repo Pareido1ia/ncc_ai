@@ -1,14 +1,12 @@
 # Part D1 Access and egress
 
-*NCC 2025 Volume One - Building Code of Australia Class 2 to 9 buildings › Section D Access and egress*
+*NCC 2025 Volume One - Building Code of Australia Class 2 to 9 buildings › D Access and egress*
 
-This Part focuses on specifying the number and location of *exits*, construction of *exits* to enable safe evacuation and providing access to and within buildings for people with disability. It also includes measures intended to reduce slips, trips and falls.
+This Part focuses on specifying the number and location of exits, construction of exits to enable safe evacuation and providing access to and within buildings for people with disability. It also includes measures intended to reduce slips, trips and falls.
 
 ## Objectives
 
 ### D1O1 Objective
-
-*[Previously 2019: DO1]*
 
 **(1)** The Objective of this Section is to—
 
@@ -21,8 +19,6 @@ This Part focuses on specifying the number and location of *exits*, construction
 
 ### D1F1 Access
 
-*[Previously 2019: DF1]*
-
 **(1)** A building is to provide, as far as is reasonable—
 
 - (a) safe; and
@@ -30,35 +26,31 @@ This Part focuses on specifying the number and location of *exits*, construction
 
 access for people to the services and facilities within.
 
-> **Limitations**
+> **Note**
 >
 > D1F1(b) does not apply to a Class 4 part of a building.
 
 ### D1F2 Egress
 
-*[Previously 2019: DF2]*
-
 **(1)** A building is to be provided with means of evacuation which allow occupants time to evacuate safely without being overcome by the effects of an emergency.
 
-> **Limitations**
+> **Note**
 >
-> D1F2 does not apply to the internal parts of a *sole-occupancy unit* in a Class 2 or 3 building or Class 4 part of a building.
+> D1F2 does not apply to the internal parts of a sole-occupancy unit in a Class 2 or 3 building or Class 4 part of a building.
 
 ## Performance Requirements
 
 ### D1P1 Access for people with a disability
 
-*[Previously 2019: DP1]*
-
 **(1)** Access must be provided, to the degree necessary, to enable—
 
 - (a) people to—
-  - (i) approach the building from the road boundary and from any *accessible* carparking spaces associated with the building; and
-  - (ii) approach the building from any *accessible* associated building; and
+  - (i) approach the building from the road boundary and from any accessible carparking spaces associated with the building; and
+  - (ii) approach the building from any accessible associated building; and
   - (iii) access work and public spaces, accommodation and facilities for personal hygiene; and
-- (b) identification of *accessways* at appropriate locations which are easy to find.
+- (b) identification of accessways at appropriate locations which are easy to find.
 
-> **Limitations**
+> **Note**
 >
 > D1P1 does not apply to a Class 4 part of a building.
 
@@ -79,25 +71,23 @@ access for people to the services and facilities within.
   - (iv) landings where a door opens from or onto the stairway or ramp so that the door does not create an obstruction; and
   - (v) in the case of a stairway, suitable safe passage in relation to the nature, volume and frequency of likely usage.
 
-> **Limitations**
+> **Note**
 >
-> D1P2(c) does not apply to *threshold ramps*, except D1P2(c)(i)(A) applies to *threshold ramps* provided for people with a disability.
+> D1P2(c) does not apply to threshold ramps, except D1P2(c)(i)(A) applies to threshold ramps provided for people with a disability.
 
 ### D1P3 Fall prevention barriers
-
-*[Previously 2019: DP3]*
 
 **(1)** A barrier must be provided where people could fall—
 
 - (a) 1 m or more—
-  - (i) from a floor or roof or through an opening (other than through an openable window) in the *external wall* of a building; or
+  - (i) from a floor or roof or through an opening (other than through an openable window) in the external wall of a building; or
   - (ii) due to a sudden change of level within or associated with a building; or
 - (b) 2 m or more from a floor through an openable window—
   - (i) in a bedroom in a Class 2 or 3 building or a Class 4 part of a building; or
-  - (ii) in a Class 9b *early childhood centre*; or
+  - (ii) in a Class 9b early childhood centre; or
 - (c) 4 m or more from a floor through an openable window not covered by (b).
 
-**(2)** A barrier *required* by (1) must be—
+**(2)** A barrier required by (1) must be—
 
 - (a) continuous and extend for the full extent of the hazard; and
 - (b) of a height to protect people from accidentally falling from the floor or roof or through the opening or openable window; and
@@ -107,75 +97,65 @@ access for people to the services and facilities within.
   - (i) the foreseeable impact of people; and
   - (ii) where appropriate, the static pressure of people pressing against it.
 
-> **Limitations**
+> **Note**
 >
-> - 1. D1P3 does not apply where such barrier would be incompatible with the intended use of an area such as a stage, loading dock or the like.
-> - 2. D1P3(2)(d) does not apply to—
->   - (a) *fire-isolated stairways*, *fire-isolated ramps*, and other areas used primarily for emergency purposes, excluding external stairways and ramps; and
->   - (b) Class 7 (other than *carparks*) and Class 8 buildings and parts of buildings containing those classifications.
+> - (a) D1P3 does not apply where such barrier would be incompatible with the intended use of an area such as a stage, loading dock or the like.
+> - (b) D1P3(2)(d) does not apply to—
+>   - (i) fire-isolated stairways, fire-isolated ramps, and other areas used primarily for emergency purposes, excluding external stairways and ramps; and
+>   - (ii) Class 7 (other than carparks) and Class 8 buildings and parts of buildings containing those classifications.
 
 ### D1P4 Exits
 
-*[Previously 2019: DP4]*
-
-**(1)** *Exits* must be provided from a building to allow occupants to evacuate safely, with their number, location and dimensions being appropriate to—
+**(1)** Exits must be provided from a building to allow occupants to evacuate safely, with their number, location and dimensions being appropriate to—
 
 - (a) the travel distance; and
 - (b) the number, mobility and other characteristics of occupants; and
 - (c) the function or use of the building; and
 - (d) the height of the building; and
-- (e) whether the *exit* is from above or below ground level.
+- (e) whether the exit is from above or below ground level.
 
 ### D1P5 Fire-isolated exits
 
-*[Previously 2019: DP5]*
+**(1)** To protect evacuating occupants from a fire in the building exits must be fire-isolated, to the degree necessary, appropriate to—
 
-**(1)** To protect evacuating occupants from a fire in the building *exits* must be fire-isolated, to the degree necessary, appropriate to—
-
-- (a) the number of storeys connected by the *exits*; and
-- (b) the *fire safety system* installed in the building; and
+- (a) the number of storeys connected by the exits; and
+- (b) the fire safety system installed in the building; and
 - (c) the function or use of the building; and
-- (d) the number of *storeys* passed through by the *exits*; and
-- (e) *fire brigade* intervention.
+- (d) the number of storeys passed through by the exits; and
+- (e) fire brigade intervention.
 
 ### D1P6 Paths of travel to exits
 
-*[Previously 2019: DP6]*
-
-**(1)** So that occupants can safely evacuate the building, paths of travel to *exits* must have dimensions appropriate to—
+**(1)** So that occupants can safely evacuate the building, paths of travel to exits must have dimensions appropriate to—
 
 - (a) the number, mobility and other characteristics of occupants; and
 - (b) the function or use of the building.
 
-> **Limitations**
+> **Note**
 >
-> D1P6 does not apply to the internal parts of a *sole-occupancy unit* in a Class 2 or 3 building or Class 4 part of a building.
+> D1P6 does not apply to the internal parts of a sole-occupancy unit in a Class 2 or 3 building or Class 4 part of a building.
 
 ### D1P7 Evacuation lifts
 
-*[Previously 2019: DP7]*
-
-**(1)** Where a lift is intended to be used in addition to the *required* *exits* to assist occupants to evacuate a building safely, the type, number, location and fire-isolation must be appropriate to—
+**(1)** Where a lift is intended to be used in addition to the required exits to assist occupants to evacuate a building safely, the type, number, location and fire-isolation must be appropriate to—
 
 - (a) the travel distance to the lift; and
 - (b) the number, mobility and other characteristics of occupants; and
 - (c) the function or use of the building; and
-- (d) the number of *storeys* connected by the lift; and
-- (e) the *fire safety system* installed in the building; and
+- (d) the number of storeys connected by the lift; and
+- (e) the fire safety system installed in the building; and
 - (f) the waiting time, travel time and capacity of the lift; and
 - (g) the reliability and availability of the lift; and
 - (h) the emergency procedures for the building.
 
 ### D1P8 Carparking for people with a disability
 
-*[Previously 2019: DP8]*
-
 **(1)** Carparking spaces for use by people with a disability must be—
 
 - (a) provided, to the degree necessary, to give equitable access for carparking; and
 - (b) designated and easy to find.
 
-> **Limitations**
+> **Note**
 >
 > D1P8 does not apply to a building where—
 >
@@ -184,11 +164,9 @@ access for people to the services and facilities within.
 
 ### D1P9 Communication systems for people with hearing impairment
 
-*[Previously 2019: DP9]*
-
 **(1)** An inbuilt communication system for entry, information, entertainment, or for the provision of a service, must be suitable for occupants who are deaf or hearing impaired.
 
-> **Limitations**
+> **Note**
 >
 > D1P9 does not apply to—
 >
@@ -200,19 +178,17 @@ access for people to the services and facilities within.
 **(1)** Wayfinding signage must be provided in a building to the degree necessary to assist egress and emergency services personnel activities appropriate to—
 
 - (a) the height of the building; and
-- (b) the number of below ground *storeys*.
+- (b) the number of below ground storeys.
 
-### TAS D1P10 Standards made under the Disability Discrimination Act
-
-*[TAS variation; Previously 2019: Tas DP10]*
-
-**(1)** A building or part of a building must be *accessible* in accordance with the requirements of a Standard made under the Disability Discrimination Act 1992 (Cth).
+> **TAS variation - D1P10 varies the national provision**
+>
+> > **TAS variation — varies subclause (1)**
+> >
+> > **(1)** A building or part of a building must be accessible in accordance with the requirements of a Standard made under the Disability Discrimination Act 1992 (Cth).
 
 ## Verification Methods
 
 ### D1V1 Wire barriers
-
-*[Previously 2019: DV1]*
 
 **(1)** Compliance with D1P3(2)(c) and (d) for wire barriers is verified when the wire barrier passes the test described below:
 
@@ -233,7 +209,7 @@ access for people to the services and facilities within.
     - (A) increase the tension in the wires and repeat (ii) until such time as the cone will not pull through; or
     - (B) if it does not pull through, reduce the tension in the wires and repeat step (ii); and
   - (iv) When the cone is just prevented from pulling through the gap, the wires are at the correct tension in which case the cone is withdrawn and the tension recorded.
-  - (v) Reduce the tension in the wires and repeat steps (ii) to (iv) twice more, recording the tension in each case after the cone has been removed and then calculate the average of the three tensions as the *required* tension for each wire.
+  - (v) Reduce the tension in the wires and repeat steps (ii) to (iv) twice more, recording the tension in each case after the cone has been removed and then calculate the average of the three tensions as the required tension for each wire.
   - (vi) For prototype tests of horizontal or near horizontal wires, record the deflection of each wire at the average tension calculated in accordance with (v) when a 2 kg mass is hung at mid-span between supports.
 - (d) Test report — the test report must include the following information:
   - (i) The name and address of the person supervising the test.
@@ -241,41 +217,37 @@ access for people to the services and facilities within.
   - (iii) The date of the test.
   - (iv) The wire manufacturer’s name and address, and specifications of the wires used in the test including the safe load limit of the wires.
   - (v) The construction details of the test specimen, including a description and drawings and details of the components including supports, post or railing spacings and wire spacings.
-  - (vi) For a prototype test, the *required* tension calculated in accordance with (c)(v).
+  - (vi) For a prototype test, the required tension calculated in accordance with (c)(v).
   - (vii) For prototype tests of horizontal or near horizontal wires, the deflection measured in accordance with (c)(vi).
 
-![Figure D1V1: Apparatus for testing wire barriers](../images/image-D1V1-apparatus-for-testing-wire-barriers.svg)
+![Figure: Apparatus for testing wire barriers](../images/image-D1V1-apparatus-for-testing-wire-barriers.svg)
 
-**Figure D1V1: Apparatus for testing wire barriers**
+**Figure: Apparatus for testing wire barriers**
 
 ### D1V2 Access to and within a building
 
-*[Previously 2019: DV2]*
-
 **(1)** Compliance with D1P1, D1P2, D1P6, E3P4 and/or F4P1, for access, is verified when it is determined that the proposed building provides an equivalent level of access as a reference building when using the following process:
 
-- (a) A *performance-based design brief* is completed to define the following:
-  - (i) The occupant profile and *characteristics* based on the type and use of the building.
+- (a) A performance-based design brief is completed to define the following:
+  - (i) The occupant profile and characteristics based on the type and use of the building.
   - (ii) The appropriate method for determining the level of access.
   - (iii) The appropriate modelling method and tool.
   - (iv) The measurable acceptance criteria.
-- (b) Using the appropriate method, the level of access *required* is determined by first modelling a reference building using the relevant *Deemed-to-Satisfy Provisions* of Sections D, E and F and the occupant profile and *characteristics* to determine the—
+- (b) Using the appropriate method, the level of access required is determined by first modelling a reference building using the relevant Deemed-to-Satisfy Provisions of Sections D, E and F and the occupant profile and characteristics to determine the—
   - (i) needs of the occupants that the reference building addresses; and
-  - (ii) facilities *required* to be accessed by each occupant profile; and
+  - (ii) facilities required to be accessed by each occupant profile; and
   - (iii) baseline measurable acceptance criteria.
 - (c) The proposed building and access solution must be modelled using a modelling method and approach consistent with that used for the reference building, and the same critical features including the following:
-  - (i) Occupant profile and *characteristics*.
+  - (i) Occupant profile and characteristics.
   - (ii) Building location and orientation.
-  - (iii) Locations of all entrances and *exits*.
+  - (iii) Locations of all entrances and exits.
   - (iv) Locations of facilities important to the solution, including sanitary facilities, lifts, stairwells, etc.
   - (v) The number and range of facilities.
-- (d) The proposed solution’s level of access is assessed by modelling occupant performance using *characteristics*, whereby the proposed building provides for equivalent access appropriate to the needs of each occupant profile.
+- (d) The proposed solution’s level of access is assessed by modelling occupant performance using characteristics, whereby the proposed building provides for equivalent access appropriate to the needs of each occupant profile.
 
 ### D1V3 Ramp gradient, crossfall, surface profile and slip resistance for ramps used by wheelchairs
 
-*[Previously 2019: DV3]*
-
-**(1)** Compliance with *Performance Requirement* D1P2, relating to gradient, crossfall, surface profile and slip resistance of a ramp for the use of wheelchairs is verified when—
+**(1)** Compliance with Performance Requirement D1P2, relating to gradient, crossfall, surface profile and slip resistance of a ramp for the use of wheelchairs is verified when—
 
 - (a) the ramp has a gradient that is not steeper than 1:8; and
 - (b) the pushing force required to accelerate a wheelchair and user during ascent is in accordance with (2); and
@@ -345,7 +317,7 @@ $N_{1},N_{2}$ = the normal force between wheelchair wheels and ramp surface, for
 
 **(5)** The crossfall must be no steeper than, the surface profile must be no rougher than, and the slip resistance must be no less than, the values nominated in Table D1V3 for the gradient of the ramp.
 
-**Table D1V3: Ramp crossfall, surface profile and slip resistance**
+**Table: Ramp crossfall, surface profile and slip resistance**
 
 | Gradient | Crossfall | Surface profile (mm) | Slip resistance |
 | --- | --- | --- | --- |
@@ -355,7 +327,5 @@ $N_{1},N_{2}$ = the normal force between wheelchair wheels and ramp surface, for
 | 1:8 | 1:100 | 0.5 | P5/R12 |
 
 ### D1V4 Fire Safety Verification Method
-
-*[Previously 2019: DV4]*
 
 **(1)** Compliance with D1P4, D1P5, D1P6 and D1P7 is verified when a building is designed in accordance with C1V4.

@@ -1,7 +1,6 @@
-# NCC 2025 Volume One - Building Code of Australia Class 2 to 9 buildings — contents
+# NCC 2025 Volume One - Building Code of Australia Class 2 to 9 buildings contents
 
-
-## Preface
+## Front matter
 
 - [Copyright, Licence Notice and Acknowledgment of Country](parts/001-Copyright-Licence-Notice-and-Acknowledgment-of-Country.md)
 - [Introduction to the National Construction Code (NCC)](parts/002-Introduction-to-the-National-Construction-Code-NCC.md)
@@ -10,7 +9,7 @@
 - [History of adoption of NCC Volume One](parts/005-History-of-adoption-of-NCC-Volume-One.md)
 - [List of amendments—NCC 2025—Volume One](parts/006-List-of-amendments-NCC-2025-Volume-One.md)
 
-## Section A Governing Requirements
+## A Governing Requirements
 
 - [Part A1 Interpreting the NCC](parts/007-Part-A1-Interpreting-the-NCC.md)
 - [Part A2 Compliance with the NCC](parts/008-Part-A2-Compliance-with-the-NCC.md)
@@ -23,12 +22,12 @@
 - [Specification 2 Descriptions of elements referred to in Specification 1](parts/015-Specification-2-Descriptions-of-elements-referred-to-in-Specification.md)
 - [Specification 3 Fire hazard properties](parts/016-Specification-3-Fire-hazard-properties.md)
 
-## Section B Structure
+## B Structure
 
 - [Part B1 Structural provisions](parts/017-Part-B1-Structural-provisions.md)
 - [Specification 4 Design of buildings in cyclonic areas](parts/018-Specification-4-Design-of-buildings-in-cyclonic-areas.md)
 
-## Section C Fire resistance
+## C Fire resistance
 
 - [Part C1 Fire resistance](parts/019-Part-C1-Fire-resistance.md)
 - [Part C2 Fire resistance and stability](parts/020-Part-C2-Fire-resistance-and-stability.md)
@@ -44,7 +43,7 @@
 - [Specification 12 Fire doors, smoke doors, fire windows and shutters](parts/030-Specification-12-Fire-doors-smoke-doors-fire-windows-and-shutters.md)
 - [Specification 13 Penetration of walls, floors and ceilings by services](parts/031-Specification-13-Penetration-of-walls-floors-and-ceilings-by-services.md)
 
-## Section D Access and egress
+## D Access and egress
 
 - [Part D1 Access and egress](parts/032-Part-D1-Access-and-egress.md)
 - [Part D2 Provision for escape](parts/033-Part-D2-Provision-for-escape.md)
@@ -54,7 +53,7 @@
 - [Specification 15 Braille and tactile signs](parts/037-Specification-15-Braille-and-tactile-signs.md)
 - [Specification 16 Accessible water entry/exit from swimming pools](parts/038-Specification-16-Accessible-water-entry-exit-from-swimming-pools.md)
 
-## Section E Services and equipment
+## E Services and equipment
 
 - [Part E1 Fire fighting equipment](parts/039-Part-E1-Fire-fighting-equipment.md)
 - [Part E2 Smoke hazard management](parts/040-Part-E2-Smoke-hazard-management.md)
@@ -70,7 +69,7 @@
 - [Specification 24 Lift installations](parts/050-Specification-24-Lift-installations.md)
 - [Specification 25 Passive photoluminescent exit signs](parts/051-Specification-25-Passive-photoluminescent-exit-signs.md)
 
-## Section F Health and amenity
+## F Health and amenity
 
 - [Part F1 Water management](parts/052-Part-F1-Water-management.md)
 - [Part F2 Wet areas and overflow protection](parts/053-Part-F2-Wet-areas-and-overflow-protection.md)
@@ -86,7 +85,7 @@
 - [Specification 28 Sound insulation for building elements](parts/063-Specification-28-Sound-insulation-for-building-elements.md)
 - [Specification 29 Impact sound – test of equivalence](parts/064-Specification-29-Impact-sound-test-of-equivalence.md)
 
-## Section G Ancillary provisions
+## G Ancillary provisions
 
 - [Part G1 Minor structures and components](parts/065-Part-G1-Minor-structures-and-components.md)
 - [Part G2 Boilers, pressure vessels, heating appliances, fireplaces, chimneys and flues](parts/066-Part-G2-Boilers-pressure-vessels-heating-appliances-fireplaces-chimney.md)
@@ -101,7 +100,7 @@
 - [Specification 31 Fire and smoke control systems in buildings containing atriums](parts/075-Specification-31-Fire-and-smoke-control-systems-in-buildings-containin.md)
 - [Specification 43 Bushfire protection for certain Class 9 buildings](parts/076-Specification-43-Bushfire-protection-for-certain-Class-9-buildings.md)
 
-## Section I Special use buildings
+## I Special use buildings
 
 - [Part I1 Class 9b buildings](parts/077-Part-I1-Class-9b-buildings.md)
 - [Part I2 Public transport buildings](parts/078-Part-I2-Public-transport-buildings.md)
@@ -129,7 +128,7 @@
 - [WA Part I4 Public buildings](parts/100-WA-Part-I4-Public-buildings.md)
 - [Specification 32 Construction of proscenium walls](parts/101-Specification-32-Construction-of-proscenium-walls.md)
 
-## Section J Energy efficiency
+## J Energy efficiency
 
 - [Part J1 Energy efficiency performance requirements](parts/102-Part-J1-Energy-efficiency-performance-requirements.md)
 - [Part J2 Energy efficiency](parts/103-Part-J2-Energy-efficiency.md)
@@ -154,35 +153,50 @@
 - [Specification 47 Calculation of climate specific part load value for chillers](parts/122-Specification-47-Calculation-of-climate-specific-part-load-value-for-c.md)
 - [Specification 48 Comparison of zone loads in proposed building and reference building](parts/123-Specification-48-Comparison-of-zone-loads-in-proposed-building-and-ref.md)
 
-## Schedule 1 Definitions
+## 2 Referenced documents
 
-- [Abbreviations](parts/124-Abbreviations.md)
-- [Symbols](parts/125-Symbols.md)
-- [Glossary](parts/126-Glossary.md)
+- [Referenced documents](parts/124-Referenced-documents.md)
 
-## Schedule 2 Referenced documents
+## 3 Commonwealth of Australia
 
-- [Referenced documents](parts/127-Referenced-documents.md)
+- [Footnote: Other legislation and policies affecting buildings](parts/125-Footnote-Other-legislation-and-policies-affecting-buildings.md)
 
-## Introduction
+## 4 Australian Capital Territory
 
-- [ACT Introduction](parts/128-ACT-Introduction.md)
-- [NSW Introduction](parts/129-NSW-Introduction.md)
-- [NT Introduction](parts/130-NT-Introduction.md)
-- [QLD Introduction](parts/131-QLD-Introduction.md)
-- [SA Introduction](parts/132-SA-Introduction.md)
-- [TAS Introduction](parts/133-TAS-Introduction.md)
-- [VIC Introduction](parts/134-VIC-Introduction.md)
-- [WA Introduction](parts/135-WA-Introduction.md)
+- [ACT ACT Introduction](parts/126-ACT-ACT-Introduction.md)
+- [ACT ACT Footnote: Other legislation affecting buildings](parts/127-ACT-ACT-Footnote-Other-legislation-affecting-buildings.md)
 
-## Footnote
+## 5 New South Wales
 
-- [Footnote: Other legislation and policies affecting buildings](parts/136-Footnote-Other-legislation-and-policies-affecting-buildings.md)
-- [ACT Footnote: Other legislation affecting buildings](parts/137-ACT-Footnote-Other-legislation-affecting-buildings.md)
-- [NSW Footnote: Other legislation affecting buildings](parts/138-NSW-Footnote-Other-legislation-affecting-buildings.md)
-- [NT Footnote: Other legislation affecting buildings](parts/139-NT-Footnote-Other-legislation-affecting-buildings.md)
-- [QLD Footnote: Other legislation affecting buildings](parts/140-QLD-Footnote-Other-legislation-affecting-buildings.md)
-- [SA Footnote: Other legislation affecting buildings](parts/141-SA-Footnote-Other-legislation-affecting-buildings.md)
-- [TAS Footnote: Other legislation affecting buildings](parts/142-TAS-Footnote-Other-legislation-affecting-buildings.md)
-- [VIC Footnote: Other legislation affecting buildings](parts/143-VIC-Footnote-Other-legislation-affecting-buildings.md)
-- [WA Footnote: Other legislation affecting buildings](parts/144-WA-Footnote-Other-legislation-affecting-buildings.md)
+- [NSW NSW Introduction](parts/128-NSW-NSW-Introduction.md)
+- [NSW NSW Footnote: Other legislation affecting buildings](parts/129-NSW-NSW-Footnote-Other-legislation-affecting-buildings.md)
+
+## 6 Northern Territory
+
+- [NT NT Introduction](parts/130-NT-NT-Introduction.md)
+- [NT NT Footnote: Other legislation affecting buildings](parts/131-NT-NT-Footnote-Other-legislation-affecting-buildings.md)
+
+## 7 Queensland
+
+- [QLD QLD Introduction](parts/132-QLD-QLD-Introduction.md)
+- [QLD QLD Footnote: Other legislation affecting buildings](parts/133-QLD-QLD-Footnote-Other-legislation-affecting-buildings.md)
+
+## 8 South Australia
+
+- [SA SA Introduction](parts/134-SA-SA-Introduction.md)
+- [SA SA Footnote: Other legislation affecting buildings](parts/135-SA-SA-Footnote-Other-legislation-affecting-buildings.md)
+
+## 9 Tasmania
+
+- [TAS TAS Introduction](parts/136-TAS-TAS-Introduction.md)
+- [TAS TAS Footnote: Other legislation affecting buildings](parts/137-TAS-TAS-Footnote-Other-legislation-affecting-buildings.md)
+
+## 10 Victoria
+
+- [VIC VIC Introduction](parts/138-VIC-VIC-Introduction.md)
+- [VIC VIC Footnote: Other legislation affecting buildings](parts/139-VIC-VIC-Footnote-Other-legislation-affecting-buildings.md)
+
+## 11 Western Australia
+
+- [WA WA Introduction](parts/140-WA-WA-Introduction.md)
+- [WA WA Footnote: Other legislation affecting buildings](parts/141-WA-WA-Footnote-Other-legislation-affecting-buildings.md)

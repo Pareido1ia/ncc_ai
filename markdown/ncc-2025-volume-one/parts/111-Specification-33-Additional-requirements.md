@@ -1,6 +1,6 @@
 # Specification 33 Additional requirements
 
-*NCC 2025 Volume One - Building Code of Australia Class 2 to 9 buildings › Section J Energy efficiency*
+*NCC 2025 Volume One - Building Code of Australia Class 2 to 9 buildings › J Energy efficiency*
 
 ## S33C1 Scope
 
@@ -13,7 +13,7 @@
 - (a) for general thermal construction, J4D3; and
 - (b) for floor edge insulation, J4D7(3) and J4D7(4); and
 - (c) for building sealing, J1V4 or J5; and
-- (d) for deactivation, control and insulation of *air-conditioning* and mechanical ventilation systems—
+- (d) for deactivation, control and insulation of air-conditioning and mechanical ventilation systems—
   - (i) J6D3(1)(a); and
   - (ii) J6D3(1)(b); and
   - (iii) J6D3(1)(c)(i)
@@ -30,29 +30,27 @@
   - (xiv) J6D5; and
   - (xv) J6D6; and
   - (xvi) J6D9; and
-- (e) for testing water-to-air package *air-conditioning* equipment not less than 65 kW, AS/NZS ISO 13256.1 at test condition C3; and
+- (e) for testing water-to-air package air-conditioning equipment not less than 65 kW, AS/NZS ISO 13256.1 at test condition C3; and
 - (f) for testing a refrigeration chiller, AHRI 551/591; and
 - (g) for interior artificial lighting and power control, J7D4; and
 - (h) for interior decorative and display lighting, J7D5; and
 - (i) for artificial lighting around the exterior of a building, J7D6; and
 - (j) for boiling water and chilled water storage units, J7D7; and
-- (k) for deactivation of *swimming pool* heating and pumping, J8D4(2)(b) and J8D4(3); and
+- (k) for deactivation of swimming pool heating and pumping, J8D4(2)(b) and J8D4(3); and
 - (l) for deactivation of spa pool heating and pumping, J8D5(2)(b) and J8D5(3); and
 - (m) for facilities for energy monitoring, Part J9; and
 - (n) for deactivation of fixed outdoor space heating appliances, clause J6D10(3).
 - (o) for facilitating the future replacement of gas-powered appliances with electrically-powered appliances—
-  - (i) J6D10(5), (6) and (7); and
+  - (i) J6D10 (5), (6) and (7); and
   - (ii) J8D3(3) and (4); and
-  - (iii) J8D4(6) and (7); and
+  - (iii) J8D4 (6) and (7); and
   - (iv) J8D5(6) and (7).
 
 **(2)** In addition to the requirements of (1), a building using J1V1 must comply with J9D5(2) to (4) for facilities for solar photovoltaic panels.
 
 ## S33C3 Additional requirements — Green Star
 
-*[Previously 2019: Spec JVa: 4]*
-
 **(1)** Where not included in the building energy simulation to satisfy J1V2(1), compliance must be achieved with—
 
-- (a) for heating, cooling and ventilation equipment outside the scope of the *Green Star* model, Part J6; and
-- (b) for artificial lighting outside the scope of the *Green Star* model, Part J7.
+- (a) for heating, cooling and ventilation equipment outside the scope of the Green Star model, Part J6; and
+- (b) for artificial lighting outside the scope of the Green Star model, Part J7.

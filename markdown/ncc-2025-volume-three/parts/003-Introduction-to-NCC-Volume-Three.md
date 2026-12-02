@@ -1,14 +1,12 @@
 # Introduction to NCC Volume Three
 
-*NCC 2025 Volume Three - Plumbing Code of Australia › Preface*
+*NCC 2025 Volume Three - Plumbing Code of Australia › Front matter*
 
-Section A contains the mandatory Governing Requirements for the NCC. Sections B to E contain mandatory Performance Requirements and the compliance options to satisfy compliance with the NCC.
-
-## About NCC Volume Three
+### About NCC Volume Three
 
 NCC Volume Three contains technical requirements for the design and construction for plumbing and drainage systems in new and existing buildings. Volume Three applies to these systems in all classes of buildings whenever plumbing work is carried out. Volume Three additionally applies to sites where water services are constructed independent of buildings.
 
-## Components of NCC Volume Three
+### Components of NCC Volume Three
 
 NCC Volume Three contains the following Sections:
 

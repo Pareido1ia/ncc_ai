@@ -1,12 +1,10 @@
 # History of adoption of NCC Volume Three
 
-*NCC 2025 Volume Three - Plumbing Code of Australia › Preface*
+*NCC 2025 Volume Three - Plumbing Code of Australia › Front matter*
 
 The history of adoption of NCC Volume Three is outlined in Table 1.
 
-The history of adoption of NCC Volume Three is outlined in Table 1.
-
-**Table 1: History of adoption of NCC Volume Three**
+**Table: History of adoption of NCC Volume Three**
 
 | Edition | Commonwealth | ACT | NSW | NT | QLD | SA | TAS | VIC | WA |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

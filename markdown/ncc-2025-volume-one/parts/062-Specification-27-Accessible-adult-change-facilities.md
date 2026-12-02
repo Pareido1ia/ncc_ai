@@ -1,23 +1,19 @@
 # Specification 27 Accessible adult change facilities
 
-*NCC 2025 Volume One - Building Code of Australia Class 2 to 9 buildings › Section F Health and amenity*
+*NCC 2025 Volume One - Building Code of Australia Class 2 to 9 buildings › F Health and amenity*
 
 ## S27C1 Scope
 
-*[Previously 2019: Spec F2.9: 1]*
-
-**(1)** This Specification contains the requirements for *accessible* adult change facilities.
+**(1)** This Specification contains the requirements for accessible adult change facilities.
 
 ## S27C2 General requirements
 
-*[Previously 2019: Spec F2.9: 2]*
+**(1)** Each accessible adult change facility must—
 
-**(1)** Each *accessible* adult change facility must—
-
-- (a) be constructed so that all *required* equipment and fixtures are contained within the same room; and
+- (a) be constructed so that all required equipment and fixtures are contained within the same room; and
 - (b) if it is a unisex facility, be located such that it can be entered without crossing an area reserved for one sex only.
 
-**(2)** In each *accessible* adult change facility, the following must be provided:
+**(2)** In each accessible adult change facility, the following must be provided:
 
 - (a) A hoist complying with S27C3.
 - (b) A toilet pan, seat, backrest and grabrails complying with S27C4.
@@ -34,30 +30,28 @@
 
 **(4)** For the purposes of Figures S27C2a, S27C2b and S27C2c, the following applies:
 
-- (a) The Roman numerals shown in Figures S27C2a, S27C2b and S27C2c indicate the following *required* circulation spaces:
+- (a) The Roman numerals shown in Figures S27C2a, S27C2b and S27C2c indicate the following required circulation spaces:
   - (i) Turning space: a full circle of 1125 mm radius.
   - (ii) Each side of the pan: 900 mm (measured from each edge of the pan).
   - (iii) In front of the pan: 2350 mm (measured from the wall behind the pan, and therefore includes the pan itself).
   - (iv) For a washbasin: the width of the basin (450 mm) increasing to a width of 1350 mm measured at a distance of 750 mm out from the wall against which the washbasin is mounted then continuing at that width for a further 800 mm (to a total of 1550 mm out from the wall).
   - (v) For changing rails: the width of the rails increasing to a width of 1350 mm at a distance of 750 mm out from the wall to which the rails are fixed then continuing at that width for a further 800 mm (to a total of 1550 mm out from the wall).
-- (b) All *required* circulation spaces must extend for a minimum height of 2000 mm above finished floor level.
-- (c) *Required* circulation spaces may be overlapped.
+- (b) All required circulation spaces must extend for a minimum height of 2000 mm above finished floor level.
+- (c) Required circulation spaces may be overlapped.
 
-![Figure S27C2a: Required circulation spaces — Turning space, each side of the pan and in front of the pan](../images/image-S27C2a-required-circulation-spaces-turning-space-each-side-of-pan-and-in-front-of-pan.svg)
+![Figure: Required circulation spaces — Turning space, each side of the pan and in front of the pan](../images/image-S27C2a-required-circulation-spaces-turning-space-each-side-of-pan-and-in-front-of-pan.svg)
 
-**Figure S27C2a: Required circulation spaces — Turning space, each side of the pan and in front of the pan**
+**Figure: Required circulation spaces — Turning space, each side of the pan and in front of the pan**
 
-![Figure S27C2b: Required circulation spaces — Turning space and circulation space for a washbasin](../images/image-S27C2b-required-circulation-spaces-turning-space-and-circulation-space-for-washbasin.svg)
+![Figure: Required circulation spaces — Turning space and circulation space for a washbasin](../images/image-S27C2b-required-circulation-spaces-turning-space-and-circulation-space-for-washbasin.svg)
 
-**Figure S27C2b: Required circulation spaces — Turning space and circulation space for a washbasin**
+**Figure: Required circulation spaces — Turning space and circulation space for a washbasin**
 
-![Figure S27C2c: Required circulation spaces — Turning space and circulation space for changing rails](../images/image-S27C2c-required-turning-space-and-circulation-space-for-changing-rails.svg)
+![Figure: Required circulation spaces — Turning space and circulation space for changing rails](../images/image-S27C2c-required-turning-space-and-circulation-space-for-changing-rails.svg)
 
-**Figure S27C2c: Required circulation spaces — Turning space and circulation space for changing rails**
+**Figure: Required circulation spaces — Turning space and circulation space for changing rails**
 
 ## S27C3 Hoist
-
-*[Previously 2019: Spec F2.9: 3]*
 
 **(1)** The hoist must—
 
@@ -68,8 +62,6 @@
 - (e) have a minimum lifting height of 2100 mm.
 
 ## S27C4 Toilet pan, seat, backrest and grabrails
-
-*[Previously 2019: Spec F2.9: 4]*
 
 **(1)** The toilet pan must be of the centrally located ("peninsula-type") design.
 
@@ -85,7 +77,7 @@
 - (b) be securely fixed in position when in use; and
 - (c) have seat fixings that provide lateral stability to the seat when the seat is in use; and
 - (d) be load-rated to 150 kg; and
-- (e) have a minimum *luminance contrast* of 30% against the pan, wall or floor; and
+- (e) have a minimum luminance contrast of 30% against the pan, wall or floor; and
 - (f) remain in the fully upright position when raised.
 
 **(4)** A hand-operated flushing control must—
@@ -93,7 +85,7 @@
 - (a) be located on the centreline of the toilet, at a height above finished floor level of—
   - (i) not less than 600 mm; and
   - (ii) not more than 1100 mm; and
-- (b) not be located within the area *required* for any grabrails or backrest; and
+- (b) not be located within the area required for any grabrails or backrest; and
 - (c) have the button mounted so that it is proud of the wall surface, and activates the flushing operation before the button becomes level with the surrounding surface.
 
 **(5)** An automatically activated flushing system need not comply with the requirements of (4).
@@ -120,13 +112,11 @@
 
 ## S27C5 Washbasin and tap
 
-*[Previously 2019: Spec F2.9: 5]*
-
 **(1)** The washbasin must be installed so that the rim of the basin is between 800 mm and 830 mm above finished floor level.
 
-**(2)** Exposed *heated water* supply pipes must be insulated or located so as not to pose a hazard.
+**(2)** Exposed heated water supply pipes must be insulated or located so as not to pose a hazard.
 
-**(3)** Water supply or sanitary *drainage* pipes must not encroach on the space under the basin.
+**(3)** Water supply or sanitary drainage pipes must not encroach on the space under the basin.
 
 **(4)** The washbasin must have an integrated shelf not less than 300 mm long.
 
@@ -134,11 +124,9 @@
 
 **(6)** Where lever handles are provided, they must be installed with a clear space of not less than 50 mm between the tap and any adjacent surface.
 
-**(7)** *Heated water* must be provided and temperature controlled in accordance with Part B2 of NCC Volume Three.
+**(7)** Heated water must be provided and temperature controlled in accordance with Part B2 of NCC Volume Three.
 
 ## S27C6 Fixtures and fittings
-
-*[Previously 2019: Spec F2.9: 6]*
 
 **(1)** A vertical mirror must be provided at the washbasin, with a reflective surface that—
 
@@ -157,7 +145,7 @@
 - (a) between 900 mm and 1100 mm above finished floor level; and
 - (b) not less than 500 mm from any internal corner.
 
-**(4)** A soap dispenser must be installed above the integrated shelf *required* by S27C5(4).
+**(4)** A soap dispenser must be installed above the integrated shelf required by S27C5(4).
 
 **(5)** A clothing hook must be installed so that it is located—
 
@@ -172,13 +160,11 @@
 - (a) A sanitary disposal bin in the corner adjacent to the toilet pan.
 - (b) An incontinence pad disposal bin in the corner adjacent to the change table.
 
-> **Explanatory Information**
+> **Note**
 >
 > The purpose of the sling hook is to store the sling when it is not in use.
 
 ## S27C7 Change table
-
-*[Previously 2019: Spec F2.9: 7]*
 
 **(1)** The change table must be—
 
@@ -190,15 +176,13 @@
 
 **(2)** The change table must have a maximum safe working load of not less than 180 kg, including when raising or lowering the table.
 
-**(3)** The change table must not encroach on any *required* circulation space.
+**(3)** The change table must not encroach on any required circulation space.
 
 **(4)** A dispenser for sanitary wipes must be provided.
 
 **(5)** A shelf not less than 400 mm long and 150 mm wide must be provided.
 
 ## S27C8 Changing rails
-
-*[Previously 2019: Spec F2.9: 8]*
 
 **(1)** Changing rails must be installed as two horizontal and parallel rails fixed to a wall, not less than 800 mm long, each with a diameter between 30 mm and 40 mm, and—
 
@@ -208,15 +192,13 @@
 
 ## S27C9 Door and door controls
 
-*[Previously 2019: Spec F2.9: 9]*
-
 **(1)** The entrance door and associated door controls must be automated and must comply with the following:
 
 - (a) The threshold must incorporate a smooth transition without a step or lip.
 - (b) The minimum clear opening width must be—
   - (i) 1100 mm in locations where beach wheelchairs are likely to be used; or
   - (ii) 950 mm in all other locations.
-- (c) The doorway must achieve a *luminance contrast* of at least 30% between—
+- (c) The doorway must achieve a luminance contrast of at least 30% between—
   - (i) door leaf and door jamb; or
   - (ii) door leaf and adjacent wall; or
   - (iii) architraves (where used) and adjacent wall; or
@@ -242,24 +224,20 @@
 
 ## S27C10 Signage
 
-*[Previously 2019: Spec F2.9: 10]*
-
 **(1)** External signage must incorporate—
 
 - (a) the symbol shown in Figure S27C10; and
 - (b) the words “Accessible Adult Change Facility”.
 
-**(2)** The symbol *required* by (1)(a) must have a blue (B21, ultramarine) background with the hoist and table elements shown in white.
+**(2)** The symbol required by (1)(a) must have a blue (B21, ultramarine) background with the hoist and table elements shown in white.
 
 **(3)** Signage must be braille and tactile signage complying with Specification 15.
 
-![Figure S27C10: Accessible adult change facility symbol](../images/image-S27C10-accessible-adult-change-facility-symbol.svg)
+![Figure: Accessible adult change facility symbol](../images/image-S27C10-accessible-adult-change-facility-symbol.svg)
 
-**Figure S27C10: Accessible adult change facility symbol**
+**Figure: Accessible adult change facility symbol**
 
 ## S27C11 Operating instructions
-
-*[Previously 2019: Spec F2.9: 11]*
 
 **(1)** Signage provided within the facility must include the following information for the hoist and change table:
 

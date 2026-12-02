@@ -1,6 +1,6 @@
 # List of amendments—NCC 2025—Volume One
 
-*NCC 2025 Volume One - Building Code of Australia Class 2 to 9 buildings › Preface*
+*NCC 2025 Volume One - Building Code of Australia Class 2 to 9 buildings › Front matter*
 
 This list has been prepared by the Australian Building Codes Board to assist National Construction Code (NCC) users in identifying changes incorporated in the 2025 edition of NCC Volume One.
 
@@ -8,22 +8,16 @@ The notes provide a description of major changes made from the previous edition 
 
 While the Australian Building Codes Board has attempted to include all major changes made from the previous edition of Volume One, the Board does not give any warranty nor accept any liability in relation to the contents of this list of amendments.
 
-This list has been prepared by the Australian Building Codes Board to assist National Construction Code (NCC) users in identifying changes incorporated in the 2025 edition of NCC Volume One.
+**Table: List of amendments - NCC 2025 Volume One**
 
-The notes provide a description of major changes made from the previous edition of Volume One. If additional information is required to assist in understanding, interpreting or applying the provisions of the 2025 edition of Volume One, reference should be made to supporting information on the ABCB website (www.abcb.gov.au), including ‘Guide’ material accessed through NCC online (ncc.abcb.gov.au).
-
-While the Australian Building Codes Board has attempted to include all major changes made from the previous edition of Volume One, the Board does not give any warranty nor accept any liability in relation to the contents of this list of amendments.
-
-**Table 1: List of amendments - NCC 2025 Volume One**
-
-| **Section A—Governing requirements** | **Section A—Governing requirements** |
+| Section A—Governing requirements | Section A—Governing requirements |
 | --- | --- |
 | A2G2 | A new sub-clause has been added to specify that Performance Solutions for the structural reliability of components must be at least equivalent to solutions developed using the Deemed-to-Satisfy Provisions. A Note has been included to outline transitional arrangements. |
 | A2G2 | A limitations statement has been added that prohibits the use of A2G2(2)(c)—Expert Judgement—in Performance Solutions for certain Performance Requirements, to the extent these Performance Requirements relate to structural or fire safety. |
 | A4G1 | Multiple amendments, including new Notes and Exemptions, to permit the use of an edition of a document edition found on the register of alternative referenced documents as an alternative to the edition listed in Schedule 2. |
 | A5G6(1) & (3) | Multiple amendments to allow a building material, component or assembly to be deemed to have a fire hazard property where it differs in a minor degree to a tested prototype, as confirmed by an Accredited Testing Laboratory. |
 | A5G6(2) | A new sub-clause has been added to specify methods for determining combustibility. |
-| **Section B—Structure** | **Section B—Structure** |
+| Section B—Structure | Section B—Structure |
 | B1P1 | Various amendments are included that improve the robustness of Performance Solutions regarding structural reliability by necessitating use of B1V1 and appropriate allowances to demonstrate achievement of specific reliability levels. A Note has been included to outline transitional arrangements. |
 | B1P2 | This Performance Requirement has been deleted as a consequence of amendments to B1P1. Following Performance Requirements of Part B1 have been renumbered accordingly. |
 | B1V1 | Revised to incorporate component variability factors, specify further design actions and align with amendments to B1P1. |
@@ -32,7 +26,7 @@ While the Australian Building Codes Board has attempted to include all major cha
 | B1D4(k) | New subclause included referencing AS 1562.1 and Specification 4 for metal roofing for roof construction in cyclonic areas. |
 | B1D4(n)(i)(C) | Reference to ‘small sized, low speed automatic lifts’ has been removed. |
 | S4C1(2) | Amended to reflect revised wind regions. |
-| **Section C—Fire resistance** | **Section C—Fire resistance** |
+| Section C—Fire resistance | Section C—Fire resistance |
 | C1V3 | Amended to require that EW classification testing be undertaken by an Accredited Testing Laboratory. A Note has been included to outline transitional arrangements. |
 | C3D13(2)(b) | Amended to clarify reference to pressurising equipment for all parts of an exit. |
 | C4D3(1) | Amended to clarify extent of external walls to which this provision applies. |
@@ -48,7 +42,7 @@ While the Australian Building Codes Board has attempted to include all major cha
 | S11C2 | Amended to clarify smoke-proof wall specifications, including specification for smoke dampers. |
 | S11C3 | Amended to clarify the specification for smoke dampers. |
 | S11C4 | The concession from smoke reservoir provision for doors serving zone pressurised fire compartments has been removed. |
-| **Section D—Access and egress** | **Section D—Access and egress** |
+| Section D—Access and egress | Section D—Access and egress |
 | D1P2 | A limitation has been introduced to clarify the types of ramps for which handrails and other features must be provided. |
 | D1P10 | A new Performance Requirement has been introduced to require the provision of wayfinding signage. |
 | D2D8 | Amended to include fire compartments served by horizontal exit. |
@@ -57,7 +51,7 @@ While the Australian Building Codes Board has attempted to include all major cha
 | D3D22 | Concessions have been introduced for step ramps, threshold ramps, kerb ramps and handrails provided under D3D22. |
 | D3D27 | Amended to extend application to Class 2, 3, 6 and 7a buildings and enhance re-entry provision. |
 | D3D31 | A new requirement has been introduced for the identification of stairways, floor levels and sole-occupancy units through wayfinding signage. |
-| **Section E—Services and equipment** | **Section E—Services and equipment** |
+| Section E—Services and equipment | Section E—Services and equipment |
 | E1D2(2) | Amended to include reference to AS 2118.6. |
 | E1D2(3) | Amended to require that above ground pipes and fittings meet certain material requirements. |
 | E1D3(1) | New subclause to exempt fire-separated areas less than 100 m2 where certain conditions are met. |
@@ -84,7 +78,7 @@ While the Australian Building Codes Board has attempted to include all major cha
 | S21C7(2), (5) and (7) | ‘Miscellaneous exhaust air systems’ changed to ‘ventilation systems’ and other amendments to align with and clarify application of AS 1668.1. |
 | S24C6 | Dimensions amended to align with other standards and clarification amendments. |
 | Specification 25 | Amended to align with changes to E4D8. |
-| **Section F—Health and amenity** | **Section F—Health and amenity** |
+| Section F—Health and amenity | Section F—Health and amenity |
 | Part F1 title | Part F1 has been re-named as a consequence of Section F restructuring. |
 | F1O1 | Amended to incorporate the new defined term ‘water’. |
 | F1F1 | Revised to reflect the outcomes of project work. |
@@ -117,10 +111,10 @@ While the Australian Building Codes Board has attempted to include all major cha
 | F8D3 | Amended to provide further membrane vapour permeance specifications, dependent on wall construction, and further details for cavity construction. |
 | F8D5 | In NCC 2022, F8D5 applied to all roof spaces. In NCC 2025, F8D5 is amended and applies to roof spaces where the primary insulation layer is not parallel to the roof plane. |
 | F8D6 | Added to specify requirements for roof spaces where the primary insulation layer is parallel to the roof plane. |
-| **Section G—Ancillary provisions** | **Section G—Ancillary provisions** |
+| Section G—Ancillary provisions | Section G—Ancillary provisions |
 | G1D2(1) | Amended such that clause 2.3.1 of AS 1926.1 applies to boundary barriers. |
 | G1D5 | New provision included to provide a Deemed-to-Satisfy Solution for discharge of swimming pool drainage. |
-| **Section J—Energy efficiency** | **Section J—Energy efficiency** |
+| Section J—Energy efficiency | Section J—Energy efficiency |
 | Section J | A new Note is introduced referring to Section J of NCC 2022 Amendment 2 for Class 2 buildings. Accordingly, references to Class 2 buildings throughout Section J of NCC 2025 are removed. |
 | J1P1 | Amended, following project work, to reflect updated performance targets. |
 | J1P4 | Amended to allow for scenarios where the full extent of on-site renewable energy generation or storage is already realised. |
@@ -176,7 +170,7 @@ While the Australian Building Codes Board has attempted to include all major cha
 | Specification 46 | A new specification has been included for specifying the method of calculating fan power ratio for assessing compliance with J6D5. |
 | Specification 47 | A new specification has been included for specifying the method of calculating the climate specific part load value for chillers for assessing compliance with J6D11. |
 | Specification 48 | A new specification has been included for specifying the method of comparison of zone loads in a proposed building and its corresponding reference building. |
-| **Schedule 1—Definitions** | **Schedule 1—Definitions** |
+| Schedule 1—Definitions | Schedule 1—Definitions |
 | Abbreviations | Diameter Nominal (DN) has been added. |
 | Symbols | Carbon dioxide equivalent per square metre hour (CO2-e/m2.hr) has been added. |
 | Symbols | Watt peak per meter squared output of a solar photovoltaic panel (Wp/m2) has been added. |

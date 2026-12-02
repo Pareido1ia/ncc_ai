@@ -1,8 +1,8 @@
 # Part B1 Cold water services
 
-*NCC 2025 Volume Three - Plumbing Code of Australia › Section B Water services*
+*NCC 2025 Volume Three - Plumbing Code of Australia › B Water services*
 
-This Part sets out the requirements for any part of a cold water service of a property that is connected to a *drinking water* supply. It covers from the *point of connection* to the points of discharge.
+This Part sets out the requirements for any part of a cold water service of a property that is connected to a drinking water supply. It covers from the point of connection to the points of discharge.
 
 This part also applies to a cold water service connected to an alternative water source and residential fire sprinklers installed in accordance with FPAA101D Automatic Fire Sprinkler System Design and Installation - Drinking Water Supply.
 
@@ -10,11 +10,9 @@ This part also applies to a cold water service connected to an alternative water
 
 ### B1O1 Objective
 
-*[Previously 2019: BO1]*
-
 **(1)** The Objective of this Part is to—
 
-- (a) safeguard people from illness, injury or *loss* (including *loss* of *amenity*) due to the failure of a cold water installation; and
+- (a) safeguard people from illness, injury or loss (including loss of amenity) due to the failure of a cold water installation; and
 - (b) ensure that a cold water installation is suitable; and
 - (c) conserve water and energy; and
 - (d) safeguard the environment; and
@@ -25,19 +23,13 @@ This part also applies to a cold water service connected to an alternative water
 
 ### B1F1 Cold water supply
 
-*[Previously 2019: BF1.1]*
-
-**(1)** Sanitary fixtures, sanitary appliances and supply outlets providing *drinking water* must have a safe and adequate piped cold water supply.
+**(1)** Sanitary fixtures, sanitary appliances and supply outlets providing drinking water must have a safe and adequate piped cold water supply.
 
 ### B1F2 Cold water service
 
-*[Previously 2019: BF1.2]*
-
-**(1)** The cold water service must be conveyed through *plumbing* installations in a way that minimises any adverse impact on building occupants, the *Network Utility Operator’s* infrastructure, property and the environment.
+**(1)** The cold water service must be conveyed through plumbing installations in a way that minimises any adverse impact on building occupants, the Network Utility Operator’s infrastructure, property and the environment.
 
 ### B1F3 Fire sprinkler systems
-
-*[Previously New for 2022]*
 
 **(1)** Residential fire sprinkler equipment must be provided with adequate water supply and pressure for its intended purpose.
 
@@ -45,32 +37,28 @@ This part also applies to a cold water service connected to an alternative water
 
 ### B1P1 Cold water supply
 
-*[Previously 2019: BP1.1]*
+**(1)** A cold water service must be connected to a drinking water supply.
 
-**(1)** A cold water service must be connected to a *drinking water* supply.
-
-> **Applications**
+> **Note**
 >
-> - 1. B1P1 applies to cold water supplied for human consumption, food preparation, food utensil washing or personal hygiene.
-> - 2. B1P1 applies to automatic fire sprinkler systems when installed in accordance with FPAA101D Automatic Fire Sprinkler System Design and Installation - Drinking Water Supply.
+> - (a) B1P1 applies to cold water supplied for human consumption, food preparation, food utensil washing or personal hygiene.
+> - (b) B1P1 applies to automatic fire sprinkler systems when installed in accordance with FPAA101D Automatic Fire Sprinkler System Design and Installation - Drinking Water Supply.
 
-> **Explanatory Information: Unintentional heating of cold water services**
+> **Note: Unintentional heating of cold water services**
 >
-> - 1. Where installed in a location subjected to extreme summer temperatures (such as the roof space of a building), cold water services have the potential to become unintentionally heated. This can pose a hazard as the cold water supply may reach temperatures in excess of 45° Celsius, increasing the potential for scalding.
-> - 2. To reduce the likelihood of unintentional heating of cold water services, consideration should be given to—
+> - Where installed in a location subjected to extreme summer temperatures (such as the roof space of a building), cold water services have the potential to become unintentionally heated. This can pose a hazard as the cold water supply may reach temperatures in excess of 45° Celsius, increasing the potential for scalding.
+> - To reduce the likelihood of unintentional heating of cold water services, consideration should be given to—
 >   - (a) avoiding long runs of pipework in locations exposed to solar heat gain; or
 >   - (b) applying insulation, either directly to the pipework, or by using additional ceiling insulation material between the pipework and the solar heat source.
-> - 3. Avoidance of unintentional heating of cold water services in known areas of extreme summer temperatures may also assist in reducing water usage through drawing off of water which has become excessively heated.
+> - Avoidance of unintentional heating of cold water services in known areas of extreme summer temperatures may also assist in reducing water usage through drawing off of water which has become excessively heated.
 
 ### B1P2 Velocity
-
-*[Previously 2019: BP1.2]*
 
 **(1)** Water velocity within cold water service pipework must not exceed 3 metres per second for no less than 99% of the time that water is required during the peak hour.
 
 **(2)** Water velocity within cold water valves and devices must ensure the correct functioning of fixtures and appliances.
 
-> **Explanatory Information**
+> **Note**
 >
 > The velocity limit contained in B1P2 is an upper limit value and does not necessarily represent a suitable velocity for water service components, equipment and pipework materials. Confirmation should be sought on suitable velocities for products and any specific design and installation criteria.
 >
@@ -78,11 +66,9 @@ This part also applies to a cold water service connected to an alternative water
 
 ### B1P3 Access
 
-*[Previously 2019: BP1.2]*
-
 **(1)** Access must be provided to components of a cold water service that require maintenance or replacement including mechanical devices and controls.
 
-> **Explanatory Information**
+> **Note**
 >
 > Access to mechanical components may require removal of an access panel, cover, door or similar obstruction.
 
@@ -90,15 +76,13 @@ This part also applies to a cold water service connected to an alternative water
 
 **(1)** A means of isolation must be provided to a cold water service and components that require testing, maintenance or replacement including mechanical devices, appliances and controls.
 
-> **Explanatory Information**
+> **Note**
 >
 > Access to mechanical components may require the removal of an access panel, cover, door or similar obstruction.
 
 ### B1P5 Water efficiency
 
-*[Previously 2019: BP1.2]*
-
-**(1)** Where a cold water service is used, efficient use of *drinking water* must be achieved by—
+**(1)** Where a cold water service is used, efficient use of drinking water must be achieved by—
 
 - (a) incorporation of—
   - (i) a tap or outlet for a shower, basin, kitchen sink or laundry trough, to a flow rate of not more than 9 l/m; and
@@ -108,9 +92,9 @@ This part also applies to a cold water service connected to an alternative water
   - (iii) a dual flush cistern or flushing valve that is connected to a water closet pan to a flush volume of not more than—
     - (A) 6 and 3 litres; or
     - (B) 4.5 and 3 litres; or
-- (b) water saving measures *equivalent* to or greater than those described in (a).
+- (b) water saving measures equivalent to or greater than those described in (a).
 
-> **Applications**
+> **Note**
 >
 > The flush volumes of B1P5 may be within a tolerance of—
 >
@@ -118,13 +102,13 @@ This part also applies to a cold water service connected to an alternative water
 > - (b) +0.5 litres for the reduced flush of a 6/3 litre cistern; or
 > - (c) ±0.2 litres for a 4.5/3 litre cistern.
 
-> **Exemptions**
+> **Note**
 >
-> The requirements of B1P5 do not apply to a vacuum *drainage* system.
+> The requirements of B1P5 do not apply to a vacuum drainage system.
 
-> **NSW variation — NSW B1P5 replaces B1P5 in NSW**
+> **NSW variation - B1P5 replaces the national provision**
 >
-> **(1)** Where a cold water service is used, efficient use of *drinking water* must be achieved by—
+> **(1)** Where a cold water service is used, efficient use of drinking water must be achieved by—
 >
 > - (a) Incorporation of—
 >   - (i) a tap or outlet for a shower, basin, kitchen sink or laundry trough, to a flow rate of not more than 9 l/m; and
@@ -134,13 +118,13 @@ This part also applies to a cold water service connected to an alternative water
 >   - (iii) a dual flush cistern or flushing valve that is connected to a water closet pan to a flush volume of not more than—
 >     - (A) 6 and 3 litres; or
 >     - (B) 4.5 and 3 litres; or
-> - (b) water saving measures *equivalent* to or greater than those described in (a).
+> - (b) water saving measures equivalent to or greater than those described in (a).
 >
-> > **Explanatory Information**
+> > **Note**
 > >
 > > In New South Wales, fixtures, tapware and appliances installed within new Class 1 and 2 Buildings are subject to the water efficiency targets regulated under BASIX
 >
-> > **Applications**
+> > **Note**
 > >
 > > The flush volumes of B1P4 may be within a tolerance of—
 > >
@@ -148,22 +132,20 @@ This part also applies to a cold water service connected to an alternative water
 > > - (b) ±0.5 litres for the reduced flush of a 6/3 litre cistern; or
 > > - (c) ±0.5 litres for a 4.5/3 litre cistern
 >
-> > **Exemptions**
+> > **Note**
 > >
-> > The requirements of B1P4 do not apply to a vacuum *drainage* system
+> > The requirements of B1P4 do not apply to a vacuum drainage system
 
 ### B1P6 Pressure
-
-*[Previously 2019: BP1.2]*
 
 **(1)** The points of discharge for a cold water service must—
 
 - (a) have—
-  - (a) a working pressure of not less than 50 kPa; and
-  - (b) a static pressure within the building of not more than 500 kPa; or
+  - (i) a working pressure of not less than 50 kPa; and
+  - (ii) a static pressure within the building of not more than 500 kPa; or
 - (b) have water pressures suitable for the correct functioning of the fixture or appliance where water pressures outside of (a)(i) and (a)(ii) are required.
 
-> **TAS variation — TAS B1P6 replaces B1P6 in TAS**
+> **TAS variation - B1P6 replaces the national provision**
 >
 > **(1)** The points of discharge for a cold water service must—
 >
@@ -172,21 +154,19 @@ This part also applies to a cold water service connected to an alternative water
 >   - (ii) a static pressure within the building of not more than 500 kPa; or
 > - (b) have water pressures suitable for the correct functioning of the fixture or appliance where water pressures outside of (a)(i) and (a)(ii) are required.
 >
-> > **Exemptions**
+> > **Note**
 > >
 > > B1P5(a)(i) and B1P5(a)(ii) do not apply to existing low-pressure gravity only water services.
 
 ### B1P7 Uncontrolled discharge
 
-*[Previously 2019: BP1.2]*
-
-**(1)** Any failure or *uncontrolled discharge* from a cold water service must be avoided.
+**(1)** Any failure or uncontrolled discharge from a cold water service must be avoided.
 
 ## Verification Methods
 
 ### B1V1 Determination of velocity
 
-**(1)** Compliance with *Performance Requirement* B1P2 is verified for a cold-water service in a Class 2 or Class 3 building when the pipework diameter of that service is greater than or equal to the minimum diameter ($D_{min}$) determined in accordance with the following equation:
+**(1)** Compliance with Performance Requirement B1P2 is verified for a cold-water service in a Class 2 or Class 3 building when the pipework diameter of that service is greater than or equal to the minimum diameter ($D_{min}$) determined in accordance with the following equation:
 
 $D_{min} = \sqrt{\frac{4Q_{99} × 10^{3}}{πv}}$ when: $v = 3m / s,D_{min} ≈ \sqrt{425Q_{99}}$
 
@@ -273,7 +253,7 @@ where—
 - (b) $B$ represents the number of apartments drawing water downstream of the pipe section; and
 - (c) $c_{3},c_{4}$ are coefficients from Table B1V1.
 
-**Table B1V1: Fixture probability coefficients**
+**Table: Fixture probability coefficients**
 
 | Fixture | $P_{k,1}$ | $C_{1}$ | $C_{2}$ | $C_{3}$ | $C_{4}$ |
 | --- | --- | --- | --- | --- | --- |
@@ -288,7 +268,7 @@ where—
 
 The probability coefficient $(P_{k})$ for taps is for all locations (e.g. kitchen, laundry and bathroom).
 
-> **Explanatory Information: Fixture flow rates**
+> **Note: Fixture flow rates**
 >
 > The velocity limit defined by B1P2 is an upper limit value and does not necessarily represent a suitable velocity for water service components, equipment, and pipework materials. Confirmation should be sought on suitable velocities for the products and any specific design and installation criteria.
 >
@@ -307,7 +287,7 @@ The probability coefficient $(P_{k})$ for taps is for all locations (e.g. kitche
 > - Dishwasher: 0.08 L/s.
 > - Bath: 0.3 L/s.
 
-> **Explanatory Information: Building size and occupancy**
+> **Note: Building size and occupancy**
 >
 > Research has shown the probability of fixture use is dependent on building size and occupancy. The following parameters are built into probability of fixture use equations:
 >
@@ -322,19 +302,16 @@ The probability coefficient $(P_{k})$ for taps is for all locations (e.g. kitche
 
 ### B1D1 Deemed-to-Satisfy Provisions
 
-*[Previously 2019: B1.0]*
+**(1)** Performance Requirement B1P1 is satisfied if the cold water service is connected to—
 
-**(1)** Where a *Deemed-to-Satisfy Solution* is proposed, *Performance Requirements* B1P1 to B1P3 are satisfied by complying with B1D2 to B1D6.
+- (a) the Network Utility Operator’s drinking water supply; or
+- (b) an alternative drinking water supply.
 
-> **NSW variation — replaces subclause (1)**
->
-> **(1)** Where a *Deemed-to-Satisfy Solution* is proposed, *Performance Requirements* NSW B1P1, B1P2, B1P3 and NSW B1P4 are satisfied by complying with B1D2 to B1D6.
+**(2)** Where a Deemed-to-Satisfy Solution is proposed, Performance Requirements B1P2 to B1P7 are satisfied by complying with B1D2 to B1D6.
 
-**(2)** Where a *Performance Solution* is proposed, the relevant *Performance Requirements* must be determined in accordance with A2G2(3) and A2G4(3) as applicable.
+**(3)** Where a Performance Solution is proposed, the relevant Performance Requirements must be determined in accordance with A2G2(3) and A2G4(3) as applicable.
 
 ### B1D2 Water efficiency
-
-*[Previously 2019: B1.2]*
 
 **(1)** A tap or outlet used for a shower, basin, kitchen sink or laundry trough must be a minimum of 3 Star WELS rated and discharge not more than 9 litres per minute.
 
@@ -345,7 +322,7 @@ The probability coefficient $(P_{k})$ for taps is for all locations (e.g. kitche
 
 > **QLD variation — replaces subclause (2)**
 >
-> **(2)** For a new Class 1 or Class 2 building, in an area serviced by a *Network Utility Operator* water supply, toilet cisterns must—
+> For a new Class 1 or Class 2 building, in an area serviced by a Network Utility Operator water supply, toilet cisterns must—
 >
 > - (a) have a dual flushing mechanism; and
 > - (b) be a minimum 4 Star WELS rating discharging not more than 4.5 litres for a full flush; and
@@ -363,21 +340,21 @@ The probability coefficient $(P_{k})$ for taps is for all locations (e.g. kitche
   - (ii) 600 mm length of continuous urinal wall; and
 - (b) not be set-cycled or activated by any method other than manual or use activation.
 
-> **Applications**
+> **Note**
 >
-> - 1. B1D2(1) applies to outlets that provide cold water only. The *Deemed-to-Satisfy Provision* for outlets that deliver a combination of cold water and *heated water* is B2D4.
-> - 2. The flush volumes of B1D2(2) and B1D2(3) may be within a tolerance of—
->   - (a) ±0.5 litres for the full flush of a 6/3 litre cistern; or
->   - (b) +0.5 litres for the reduced flush of a 6/3 litre cistern; or
->   - (c) ±0.2 litres for a 4.5/3 litre cistern.
+> - (a) B1D2(1) applies to outlets that provide cold water only. The Deemed-to-Satisfy Provision for outlets that deliver a combination of cold water and heated water is B2D4.
+> - (b) The flush volumes of B1D2(2) and B1D2(3) may be within a tolerance of—
+>   - (i) ±0.5 litres for the full flush of a 6/3 litre cistern; or
+>   - (ii) +0.5 litres for the reduced flush of a 6/3 litre cistern; or
+>   - (iii) ±0.2 litres for a 4.5/3 litre cistern.
 
-> **Exemptions**
+> **Note**
 >
-> - 1. The requirements of B1D2(1) do not apply to a shower intended to provide rapid drenching of a person for emergency purposes, such as chemical removal.
-> - 2. The requirements of B1D2(2) and B1D2(3) do not apply to a vacuum *drainage* system.
-> - 3. The requirements of B1D2(3)(b) do not apply to a programmed solenoid operated flushing system if programmed to shut down during extended periods of non-occupancy of a building.
+> - (a) The requirements of B1D2(1) do not apply to a shower intended to provide rapid drenching of a person for emergency purposes, such as chemical removal.
+> - (b) The requirements of B1D2(2) and B1D2(3) do not apply to a vacuum drainage system.
+> - (c) The requirements of B1D2(3)(b) do not apply to a programmed solenoid operated flushing system if programmed to shut down during extended periods of non-occupancy of a building.
 
-> **Explanatory Information**
+> **Note**
 >
 > Prior to installing a programmed solenoid operated flushing system, further advice should be sought from the authority having jurisdiction.
 >
@@ -385,9 +362,9 @@ The probability coefficient $(P_{k})$ for taps is for all locations (e.g. kitche
 >
 > AS/NZS 6400 Water Efficient Products - Rating and labelling, provides the basis for the rating and labelling of a range of products under the mandatory Water Efficiency Labelling and Standards (WELS) Scheme.
 >
-> B1D2 outlines the minimum level of water efficiency for certain *plumbing* *products* and fixtures, however the adoption of *products* and technologies of greater efficiency should be considered.
+> B1D2 outlines the minimum level of water efficiency for certain plumbing products and fixtures, however the adoption of products and technologies of greater efficiency should be considered.
 
-> **NSW variation — NSW B1D2 replaces B1D2 in NSW**
+> **NSW variation - B1D2 replaces the national provision**
 >
 > **(1)** A tap or outlet used for a shower, basin, kitchen sink or laundry trough must be a minimum of 3 Star WELS rated and discharge not more than 9 litre per minute.
 >
@@ -403,25 +380,25 @@ The probability coefficient $(P_{k})$ for taps is for all locations (e.g. kitche
 >   - (ii) 600mm length of continuous urinal wall; and
 > - (b) Not be set-cycled or activated by any method other than manual or use activation.
 >
-> > **Explanatory Information**
+> > **Note**
 > >
 > > In New South Wales, fixtures, tapware and appliances installed within new Class 1 and 2 Buildings are subject to the water efficiency targets regulated under BASIX
 >
-> > **Applications**
+> > **Note**
 > >
-> > - (a) B1D2(1) applies to outlets that provide cold water only. The *Deemed-to-Satisfy Provision* for outlets that deliver a combination of cold water and *heated water* is B2D4.
+> > - (a) B1D2(1) applies to outlets that provide cold water only. The Deemed-to-Satisfy Provision for outlets that deliver a combination of cold water and heated water is B2D4.
 > > - (b) The flush volumes of B1D2(2) and B1D2(3) may be within a tolerance of—
 > >   - (i) ±0.5 litres for the full flush of a 6/3 litre cistern; or
 > >   - (ii) +0.5 litres for the reduced flush of a 6/3 litre cistern; or
 > >   - (iii) ±0.2 litres for a 4.5/3 litre cistern.
 >
-> > **Exemptions**
+> > **Note**
 > >
 > > - (a) The requirements of B1D2(1) do not apply to a shower intended to provide rapid drenching of a person for emergency purposes, such as chemical removal.
-> > - (b) The requirements of B1D2(2) and B1D2(3) do not apply to a vacuum *drainage* system.
+> > - (b) The requirements of B1D2(2) and B1D2(3) do not apply to a vacuum drainage system.
 > > - (c) The requirements of B1D2(3)(b) do not apply to a programmed solenoid operated flushing system if programmed to shut down during extended periods of non-occupancy of a building.
 >
-> > **Explanatory Information**
+> > **Note**
 > >
 > > Prior to installing a programmed solenoid operated flushing system, further advice should be sought from the authority having jurisdiction.
 > >
@@ -429,11 +406,9 @@ The probability coefficient $(P_{k})$ for taps is for all locations (e.g. kitche
 > >
 > > AS/NZS 6400 Water Efficient Products - Rating and labelling, provides the basis for the rating and labelling of a range of products under the mandatory Water Efficiency Labelling and Standards (WELS) Scheme.
 > >
-> > B1D2 outlines the minimum level of water efficiency for certain *plumbing* *products* and fixtures, however the adoption of *products* and technologies of greater efficiency should be considered.
+> > B1D2 outlines the minimum level of water efficiency for certain plumbing products and fixtures, however the adoption of products and technologies of greater efficiency should be considered.
 
 ### B1D3 General requirements
-
-*[Previously 2019: B1.4]*
 
 **(1)** A cold water service must be in accordance with AS/NZS 3500.1.
 
@@ -441,35 +416,13 @@ The probability coefficient $(P_{k})$ for taps is for all locations (e.g. kitche
 
 > **QLD variation — inserts subclause (3)**
 >
-> **(3)** Notwithstanding (1), Appendix I of AS/NZS 3500.1 is adopted as an Informative appendix.
+> Notwithstanding (1), Appendix I of AS/NZS 3500.1 is adopted as an Informative appendix.
 
 > **QLD variation — inserts subclause (4)**
 >
-> **(4)** For clause 2.5.3(c) of AS/NZS 3500.1, the minimum pressure rating for plastic pipes used in a cold water service is PN 12.
+> For clause 2.5.3(c) of AS/NZS 3500.1, the minimum pressure rating for plastic pipes used in a cold water service is PN 12.
 
-> **VIC variation — VIC B1D3 replaces B1D3 in VIC**
->
-> **(1)** A cold water service must be in accordance with AS/NZS 3500.1.
->
-> **(2)** Notwithstanding (1), all pipes and fittings used above-ground that supply fire hydrant systems, including combined sprinkler and hydrant systems, must comply with the material requirements of AS 2419.1 for above-ground pipework as for hydrant system pipes and fittings.
->
-> **(3)** A hose tap must be provided adjacent to urinals in sanitary facilities that are open to the public.
-
-> **TAS variation — TAS B1D3 replaces B1D3 in TAS**
->
-> **(1)** A cold water service must be in accordance with AS/NZS 3500.1.
->
-> **(2)** Notwithstanding (1), plastic pipes and fittings must not be used above-ground in combined sprinkler and hydrant systems.
->
-> **(3)** Cold water tanks forming part of a *drinking water* supply must comply with TAS B1D7.
->
-> **(4)** Backflow prevention for boundary containment must comply with the *Network Utility Operator* Boundary Backflow Containment Selection Requirements.
->
-> > **Exemptions**
-> >
-> > B1D3(1) does not apply to existing low-pressure gravity only water supply systems.
-
-> **NSW variation — NSW B1D3 replaces B1D3 in NSW**
+> **NSW variation - B1D3 replaces the national provision**
 >
 > **(1)** A cold water service must be in accordance with AS/NZS 3500.1, with the following variations
 >
@@ -477,116 +430,162 @@ The probability coefficient $(P_{k})$ for taps is for all locations (e.g. kitche
 >
 > **(2)** Notwithstanding (1), plastic pipes and fittings must not be used in a cold water service above-ground to supply combined sprinkler and hydrant systems.
 
+> **TAS variation - B1D3 replaces the national provision**
+>
+> **(1)** A cold water service must be in accordance with AS/NZS 3500.1.
+>
+> **(2)** Notwithstanding (1), plastic pipes and fittings must not be used above-ground in combined sprinkler and hydrant systems.
+>
+> **(3)** Cold water tanks forming part of a drinking water supply must comply with TAS B1D7.
+>
+> **(4)** Backflow prevention for boundary containment must comply with the Network Utility Operator Boundary Backflow Containment Selection Requirements.
+>
+> > **Note**
+> >
+> > B1D3(1) does not apply to existing low-pressure gravity only water supply systems.
+
+> **VIC variation - B1D3 replaces the national provision**
+>
+> **(1)** A cold water service must be in accordance with AS/NZS 3500.1.
+>
+> **(2)** Notwithstanding (1), all pipes and fittings used above-ground that supply fire hydrant systems, including combined sprinkler and hydrant systems, must comply with the material requirements of AS 2419.1 for above-ground pipework as for hydrant system pipes and fittings.
+>
+> **(3)** A hose tap must be provided adjacent to urinals in sanitary facilities that are open to the public.
+
 ### B1D4 Bushfire prone areas
 
-*[Previously New for 2022]*
-
-**(1)** A cold water service in a *designated bushfire prone area* must be in accordance with AS 3959.
+**(1)** A cold water service in a designated bushfire prone area must be in accordance with AS 3959.
 
 ### B1D5 Cold water fire sprinkler systems
-
-*[Previously 2019:B4.2]*
 
 **(1)** A cold water service used for fire-fighting must be in accordance with—
 
 - (a) the requirements of E1 of Volume One, where applicable; and
-- (b) FPAA 101D when installed in a Class 2 or Class 3 building with an *effective height* of not more than 25 m and a *rise in storeys* of 4 or more; and
+- (b) FPAA 101D when installed in a Class 2 or Class 3 building with an effective height of not more than 25 m and a rise in storeys of 4 or more; and
 - (c) AS/NZS 3500.1.
 
-> **Exemptions**
+> **Note**
 >
-> B1D5(b) does not apply to a *residential care building*.
+> B1D5(b) does not apply to a residential care building.
 
-> **Explanatory Information**
+> **Note**
 >
 > For all other fire-fighting water services, see Part B4.
 
 ### B1D6 Top-up lines
 
-*[Previously 2019: B6.3]*
-
 **(1)** A cold water service used to top up a rainwater tank must be in accordance with AS/NZS 3500.1.
 
-### TAS B1D7 Cold water storage tanks
-
-*[TAS variation; Previously 2019 TAS B101]*
-
-**(1)** B1D7 applies to tanks — including rainwater tanks — connected to the roof *plumbing* system, or a tank supplied from a nearby stream, bore or well used in *drinking water* services, or a *drinking water* supply in reticulated or non-reticulated areas.
-
-Installation of cold-water storage tanks used to supply water to a *drinking water* service must comply with B1D7.
-
-For connection of cold water tanks where reticulated supply is available refer to Sections 8 and 15 of AS/NZS 3500.1.
-
-**(2)** Cold water storage tanks and their installation must comply with the relevant requirements of the following documents—
-
-- (a) AS 2070 Plastics materials for food contact use
-- (b) AS 3600 Concrete structures
-- (c) AS 3735 Concrete structures retaining liquids
-- (d) AS/NZS 2179.1 Specifications for rainwater goods, accessories and fasteners – Metal shape or sheet rainwater goods, and metal accessories and fasteners
-- (e) AS/NZS 3500.0 Plumbing and drainage
-- (f) AS/NZS 3500.1 Water services
-- (g) AS/NZ 3500.3 Stormwater drainage
-- (h) AS/NZS 4020 Testing of products in contact with drinking water
-- (i) AS/NZS 4130 Polyethylene (PE) pipes for pressure applications
-- (j) AS/NZS 4766 Polyethylene storage tanks for water and chemicals
-- (k) ABCB Procedures for the Certification of Plumbing and Drainage Products Section B Water services Tasmania
-- (l) NCC 2019 Volume Three - Plumbing Code of Australia Page 134
-  - (i) The followings references are for information only— HB 230 Rainwater Tank Design and Installation Handbook and the enHealth Guidance on the use of rainwater tanks
-
-**(3)** Materials and products in contact with water in a drinking water supply must comply with AS/NZS 4020. Linings and coatings must comply with AS/NZS 4020 at a surface area to volume ratio not greater than that specified in the conditions of use. Materials and products used in manufacture of tanks must be selected to ensure fitness for their intended purpose. Tanks must be selected from the relevant Standards listed in this Part. Factors to be taken into account include — but are not limited to—
-
-- (a) the nature and source of the water;
-- (b) the risk of corrosion and tank contamination;
-- (c) the nature of the environment;
-- (d) the physical and chemical characteristics of the materials and products;
-- (e) compatibility of materials and products; and
-- (f) accessibility for monitoring and maintenance.
-
-**(4)** Plastic tanks must comply with AS/NZS 4766
-
-**(5)** Waterstops, joint fillers and sealants used in the manufacture of tanks must be certified under the WaterMark Certification Scheme to AS/NZS 4020.
-
-**(6)** Solders used in the manufacture of tanks must be certified under the WaterMark Certification Scheme to AS/NZS 4020. Soft solder must comply with AS 1834.1 and be lead-free for roof drainage components used for the conveyance of drinking water.
-
-**(7)** Stainless steel sheet must be manufactured from alloy 304 or 316 complying with ASTM A240/A240M.
-
-**(8)** Dezincification resistant (DR) copper alloys Where dezincification resistant copper alloys are specified, they must comply with AS 2345.
-
-**(9)** Steel sheet Hot-dipped zinc-coated or aluminium/zinc-coated sheet steel must comply with AS 1397 and have an internal lining or coating certified to AS/NZS 4020.
-
-**(10)** Concrete tanks must comply with AS 3735 or AS 3600.
-
-**(11)** Tank linings must comply with AS/NZS 4020.
-
-**(12)** In addition to the marking requirements set out in clause 8.9 of AS/NZS 3500.1 all tanks must be permanently marked with the following—
-
-- (a) Manufacturer’s name, brand or trademark, and
-- (b) The Standard which the tank is manufactured to, and
-- (c) The date of manufacture.
-
-**(13)** A sludge valve must be fitted when the capacity of the tank exceeds 500 Litres. The minimum size of the valve must be not less than half the outlet pipe size and not less than DN 40.
-
-**(14)** All openings to tanks must be sealed so that insects, small animals, birds and sunlight cannot enter tanks, in order to minimise the growth of algae and to prevent unauthorised access.
-
-**(15)** Before using the water from a tank for the first time the tank must be cleaned and disinfected (See Appendix I of AS/NZS 3500.1).
-
-**(16)** The manufacturer’s warranty must contain the following statement: “This tank has been manufactured for the storage of drinking water and all materials used are suitable for contact with drinking water.”
-
-> **Explanatory Information**
+> **TAS variation - B1D6 varies the national provision**
 >
-> Information on some of the above items listed in the materials above may be obtainable from the manufacturer or supplier of the product or materials.
+> > **TAS variation — varies subclause (1)**
+> >
+> > **(1)** B1D7 applies to tanks — including rainwater tanks — connected to the roof plumbing system, or a tank supplied from a nearby stream, bore or well used in drinking water services, or a drinking water supply in reticulated or non-reticulated areas.
+> >
+> > Installation of cold-water storage tanks used to supply water to a drinking water service must comply with B1D7.
+> >
+> > For connection of cold water tanks where reticulated supply is available refer to Sections 8 and 15 of AS/NZS 3500.1.
 >
-> Rainwater for drinking purposes should not be collected from recently painted roofs (until after the first few rainfalls), timber roofs preserved with chemicals, roofs coated with lead flashings, lead-based paints or tar-based coatings, or parts of roofs near flues from solid fuel heaters. Rainwater for drinking water purposes may be collected from roof types other than those identified above provided the roof and associated gutters are kept clean of leaves, animal remains, dust and other debris. Gutters must be kept clean by installing screens or leaf diverters between the roof and the water tank. The system should incorporate a ‘first flush system’ or other diversion system that will prevent the first flush of water from entering the tank.
+> > **TAS variation — varies subclause (2)**
+> >
+> > **(2)** Cold water storage tanks and their installation must comply with the relevant requirements of the following documents—
+> >
+> > - (a) AS 2070 Plastics materials for food contact use
+> > - (b) AS 3600 Concrete structures
+> > - (c) AS 3735 Concrete structures retaining liquids
+> > - (d) AS/NZS 2179.1 Specifications for rainwater goods, accessories and fasteners – Metal shape or sheet rainwater goods, and metal accessories and fasteners
+> > - (e) AS/NZS 3500.0 Plumbing and drainage
+> > - (f) AS/NZS 3500.1 Water services
+> > - (g) AS/NZ 3500.3 Stormwater drainage
+> > - (h) AS/NZS 4020 Testing of products in contact with drinking water
+> > - (i) AS/NZS 4130 Polyethylene (PE) pipes for pressure applications
+> > - (j) AS/NZS 4766 Polyethylene storage tanks for water and chemicals
+> > - (k) ABCB Procedures for the Certification of Plumbing and Drainage Products Section B Water services Tasmania
+> > - (l) NCC 2019 Volume Three - Plumbing Code of Australia Page 134
+> >   - (i) The followings references are for information only— HB 230 Rainwater Tank Design and Installation Handbook and the enHealth Guidance on the use of rainwater tanks
 >
-> Tanks should be regularly maintained by cleaning out accumulated sludge from the base every 2 - 3 years. For detailed advice on desludging and maintaining tanks refer to the enHealth Guide – Guidance on the use of rainwater tanks; or HB 230 Rainwater tank design and installation handbook
+> > **TAS variation — varies subclause (3)**
+> >
+> > **(3)** Materials and products in contact with water in a drinking water supply must comply with AS/NZS 4020. Linings and coatings must comply with AS/NZS 4020 at a surface area to volume ratio not greater than that specified in the conditions of use. Materials and products used in manufacture of tanks must be selected to ensure fitness for their intended purpose. Tanks must be selected from the relevant Standards listed in this Part. Factors to be taken into account include — but are not limited to—
+> >
+> > - (a) the nature and source of the water;
+> > - (b) the risk of corrosion and tank contamination;
+> > - (c) the nature of the environment;
+> > - (d) the physical and chemical characteristics of the materials and products;
+> > - (e) compatibility of materials and products; and
+> > - (f) accessibility for monitoring and maintenance.
 >
-> For ongoing maintenance of water quality one or more of the following water quality treatment methods should be adopted: Chlorinating: To commission the tank sufficient chlorine should be added to provide a free chlorine residual of 0.5 mg/L after 30 minutes. To satisfy chlorinating requirements an initial dose of 5 mg/L of chlorine may be necessary. For every kL of water in the tank, add either: 40 mL of liquid pol chlorine (sodium hypochlorite - 12.5% available chlorine); or 8 grams of granular pool chlorine (calcium hypochlorite - 65% available chlorine). To calculate the tank volume in kL for a cylindrical tank the volume in of water in kL = D x D x H x 0.785. Where D = diameter of the tank, and H = depth of water in the tank in metres. To verify this calculation, compare this volume with the maximum capacity of the tank. The chlorine residual may be tested with a swimming pool test kit or dip strips. Water after chlorinating should not be used for 24 hours to enable any harmful microorganisms to be killed off. Filtration: If filters are used in drinking water installations they are to be certified to the relevant Australian Standard under the WaterMark Certification Scheme and should be maintained by following the manufacturer’s maintenance instructions. Ultraviolet Disinfection: Filtration may be required to address water turbidity to enable adequate UV disinfection. Ultraviolet treatment is affected by the levels of turbidity, organic content from suspended solids, pH, hardness and UV transmissivity of the water. The intensity of the UV light and the build-up of suspended solids on the quartz tube affect the disinfection performance. Regular monitoring of the quartz tubes is critical. Lamps also need to be replaced regularly in accordance with the manufacturer’s instructions.
+> > **TAS variation — varies subclause (4)**
+> >
+> > **(4)** Plastic tanks must comply with AS/NZS 4766
+>
+> > **TAS variation — varies subclause (5)**
+> >
+> > **(5)** Waterstops, joint fillers and sealants used in the manufacture of tanks must be certified under the WaterMark Certification Scheme to AS/NZS 4020.
+>
+> > **TAS variation — varies subclause (6)**
+> >
+> > **(6)** Solders used in the manufacture of tanks must be certified under the WaterMark Certification Scheme to AS/NZS 4020. Soft solder must comply with AS 1834.1 and be lead-free for roof drainage components used for the conveyance of drinking water.
+>
+> > **TAS variation — varies subclause (7)**
+> >
+> > **(7)** Stainless steel sheet must be manufactured from alloy 304 or 316 complying with ASTM A240/A240M.
+>
+> > **TAS variation — varies subclause (8)**
+> >
+> > **(8)** Dezincification resistant (DR) copper alloys Where dezincification resistant copper alloys are specified, they must comply with AS 2345.
+>
+> > **TAS variation — varies subclause (9)**
+> >
+> > **(9)** Steel sheet Hot-dipped zinc-coated or aluminium/zinc-coated sheet steel must comply with AS 1397 and have an internal lining or coating certified to AS/NZS 4020.
+>
+> > **TAS variation — varies subclause (10)**
+> >
+> > **(10)** Concrete tanks must comply with AS 3735 or AS 3600.
+>
+> > **TAS variation — varies subclause (11)**
+> >
+> > **(11)** Tank linings must comply with AS/NZS 4020.
+>
+> > **TAS variation — varies subclause (12)**
+> >
+> > **(12)** In addition to the marking requirements set out in clause 8.9 of AS/NZS 3500.1 all tanks must be permanently marked with the following—
+> >
+> > - (a) Manufacturer’s name, brand or trademark, and
+> > - (b) The Standard which the tank is manufactured to, and
+> > - (c) The date of manufacture.
+>
+> > **TAS variation — varies subclause (13)**
+> >
+> > **(13)** A sludge valve must be fitted when the capacity of the tank exceeds 500 Litres. The minimum size of the valve must be not less than half the outlet pipe size and not less than DN 40.
+>
+> > **TAS variation — varies subclause (14)**
+> >
+> > **(14)** All openings to tanks must be sealed so that insects, small animals, birds and sunlight cannot enter tanks, in order to minimise the growth of algae and to prevent unauthorised access.
+>
+> > **TAS variation — varies subclause (15)**
+> >
+> > **(15)** Before using the water from a tank for the first time the tank must be cleaned and disinfected (See Appendix I of AS/NZS 3500.1).
+>
+> > **TAS variation — varies subclause (16)**
+> >
+> > **(16)** The manufacturer’s warranty must contain the following statement: “This tank has been manufactured for the storage of drinking water and all materials used are suitable for contact with drinking water.”
+>
+> > **Note**
+> >
+> > Information on some of the above items listed in the materials above may be obtainable from the manufacturer or supplier of the product or materials.
+> >
+> > Rainwater for drinking purposes should not be collected from recently painted roofs (until after the first few rainfalls), timber roofs preserved with chemicals, roofs coated with lead flashings, lead-based paints or tar-based coatings, or parts of roofs near flues from solid fuel heaters. Rainwater for drinking water purposes may be collected from roof types other than those identified above provided the roof and associated gutters are kept clean of leaves, animal remains, dust and other debris. Gutters must be kept clean by installing screens or leaf diverters between the roof and the water tank. The system should incorporate a ‘first flush system’ or other diversion system that will prevent the first flush of water from entering the tank.
+> >
+> > Tanks should be regularly maintained by cleaning out accumulated sludge from the base every 2 - 3 years. For detailed advice on desludging and maintaining tanks refer to the enHealth Guide – Guidance on the use of rainwater tanks; or HB 230 Rainwater tank design and installation handbook
+> >
+> > For ongoing maintenance of water quality one or more of the following water quality treatment methods should be adopted: Chlorinating: To commission the tank sufficient chlorine should be added to provide a free chlorine residual of 0.5 mg/L after 30 minutes. To satisfy chlorinating requirements an initial dose of 5 mg/L of chlorine may be necessary. For every kL of water in the tank, add either: 40 mL of liquid pol chlorine (sodium hypochlorite - 12.5% available chlorine); or 8 grams of granular pool chlorine (calcium hypochlorite - 65% available chlorine). To calculate the tank volume in kL for a cylindrical tank the volume in of water in kL = D x D x H x 0.785. Where D = diameter of the tank, and H = depth of water in the tank in metres. To verify this calculation, compare this volume with the maximum capacity of the tank. The chlorine residual may be tested with a swimming pool test kit or dip strips. Water after chlorinating should not be used for 24 hours to enable any harmful microorganisms to be killed off. Filtration: If filters are used in drinking water installations they are to be certified to the relevant Australian Standard under the WaterMark Certification Scheme and should be maintained by following the manufacturer’s maintenance instructions. Ultraviolet Disinfection: Filtration may be required to address water turbidity to enable adequate UV disinfection. Ultraviolet treatment is affected by the levels of turbidity, organic content from suspended solids, pH, hardness and UV transmissivity of the water. The intensity of the UV light and the build-up of suspended solids on the quartz tube affect the disinfection performance. Regular monitoring of the quartz tubes is critical. Lamps also need to be replaced regularly in accordance with the manufacturer’s instructions.
 
-> **Explanatory Information: Cross-volume considerations**
+> **Note: Cross-volume considerations**
 >
 > NCC Volumes One and Two deal with a number of areas of on-site construction which are relevant to cold water services. These include, but may not be limited to, those listed in Table B1.
 >
-> **Table B1: Cross-volume considerations**
+> **Table: Cross-volume considerations**
 >
 > | Item | NCC Volume One Class 2 to 9 buildings | NCC Volume Two Class 1 and 10 buildings |
 > | --- | --- | --- |

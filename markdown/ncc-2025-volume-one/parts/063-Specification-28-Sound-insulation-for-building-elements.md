@@ -1,37 +1,33 @@
 # Specification 28 Sound insulation for building elements
 
-*NCC 2025 Volume One - Building Code of Australia Class 2 to 9 buildings › Section F Health and amenity*
+*NCC 2025 Volume One - Building Code of Australia Class 2 to 9 buildings › F Health and amenity*
 
 ## S28C1 Scope
 
-*[Previously 2019: Spec F5.2: 1(a)]*
-
 **(1)** This Specification lists the weighted sound reduction index R<sub>W</sub> for some common forms of construction.
 
-> **NT variation — NT S28C1 replaces S28C1 in NT**
+> **NT variation - S28C1 replaces the national provision**
 >
 > **(1)** This Specification lists the weighted sound reduction index R<sub>W</sub> for some common forms of construction.
 
 ## S28C2 Discontinuous construction
-
-*[Previously 2019: Spec F5.2: 1(b)]*
 
 **(1)** Wall systems listed in S28C4 to S28C7 having a minimum 20 mm cavity between 2 separate leaves are deemed to be discontinuous construction if—
 
 - (a) for masonry, where wall ties are required to connect leaves, the ties are of the resilient type; and
 - (b) for other than masonry, there is no mechanical linkage between leaves except at the periphery.
 
-> **NT variation — NT S28C2 replaces S28C2 in NT**
+> **NT variation - S28C2 replaces the national provision**
 >
 > **(1)** The forms of construction listed in NT S28C3 are considered to have the R<sub>W</sub> stated in that clause if installed as follows:
 >
 > - (a) Masonry: units must be laid with all joints filled solid, including those between the masonry and any adjoining construction.
 > - (b) Concrete slabs: joints between concrete slabs and any adjoining construction must be filled solid.
 > - (c) Plasterboard—
->   - (i) if one layer is *required* under this Specification, it must be screw-fixed to the studs with joints staggered on opposite faces; and
->   - (ii) if 2 layers are *required*, the first layer must be fixed according to (i) and the second layer must be fixed to the first layer with nails, screws or adhesive so that the joints do not coincide with those of the first layer; and
+>   - (i) if one layer is required under this Specification, it must be screw-fixed to the studs with joints staggered on opposite faces; and
+>   - (ii) if 2 layers are required, the first layer must be fixed according to (i) and the second layer must be fixed to the first layer with nails, screws or adhesive so that the joints do not coincide with those of the first layer; and
 >   - (iii) joints between sheets or between sheets and any adjoining construction must be taped and filled solid; and
->   - (iv) fire-protective grade plasterboard must be the special grade manufactured for use in *fire-resisting* construction.
+>   - (iv) fire-protective grade plasterboard must be the special grade manufactured for use in fire-resisting construction.
 > - (d) Steel studs and perimeter members—
 >   - (i) the section of steel must be not less than 0.6 mm thick; and
 >   - (ii) studs must be not less than 63 mm in depth unless another depth is listed in NT S28C3; and
@@ -40,8 +36,6 @@
 
 ## S28C3 Construction Deemed-to-Satisfy
 
-*[Previously 2019: Spec F5.2: 2]*
-
 **(1)** The forms of wall construction described in S28C4 to S28C7 and floor construction described in S28C8 to S28C10, are considered to have the R<sub>w</sub>, R<sub>w</sub> + C<sub>tr</sub>and L<sub>n,w</sub>stated in those clauses.
 
 **(2)** The forms of construction referred to in (1) must be installed as follows:
@@ -49,27 +43,27 @@
 - (a) Masonry units must be laid with all joints filled solid, including those between the masonry and any adjoining construction.
 - (b) Joints between concrete slabs or panels and any adjoining construction must be filled solid.
 - (c) For sheeting materials—
-  - (i) if one layer is *required* on both sides of a wall, it must be fastened to the studs with joints staggered on opposite sides; and
-  - (ii) if two layers are *required*, the second layer must be fastened over the first layer so that the joints do not coincide with those of the first layer; and
+  - (i) if one layer is required on both sides of a wall, it must be fastened to the studs with joints staggered on opposite sides; and
+  - (ii) if two layers are required, the second layer must be fastened over the first layer so that the joints do not coincide with those of the first layer; and
   - (iii) joints between sheets or between sheets and any adjoining construction must be taped and filled solid.
 - (d) Timber or steel-framed construction — perimeter framing members must be securely fixed to the adjoining structure and—
   - (i) bedded in resilient compound; or
   - (ii) the joints must be caulked so that there are no voids between the framing members and the adjoining structure.
 - (e) Services must not be chased into concrete or masonry elements.
-- (f) A door or panel *required* to have a certain R<sub>w</sub> + C<sub>tr</sub> that provides access to a duct, pipe or other service must—
-  - (i) not open into any *habitable room* (other than a kitchen); and
+- (f) A door or panel required to have a certain R<sub>w</sub> + C<sub>tr</sub> that provides access to a duct, pipe or other service must—
+  - (i) not open into any habitable room (other than a kitchen); and
   - (ii) be firmly fixed so as to overlap the frame or rebate of the frame by not less than 10 mm, be fitted with a sealing gasket along all edges and be constructed of—
     - (A) wood, particleboard or blockboard not less than 33 mm thick; or
     - (B) compressed fibre-reinforced cement sheeting not less than 9 mm thick; or
     - (C) other suitable material with a mass per unit area not less than 24.4 kg/m².
 - (g) A water supply pipe must—
-  - (i) only be installed in the *cavity* of discontinuous construction; and
-  - (ii) in the case of a pipe that serves only one *sole-occupancy unit*, not be fixed to the wall leaf on the side adjoining any other *sole-occupancy unit* and have a clearance not less than 10 mm to the other wall leaf.
+  - (i) only be installed in the cavity of discontinuous construction; and
+  - (ii) in the case of a pipe that serves only one sole-occupancy unit, not be fixed to the wall leaf on the side adjoining any other sole-occupancy unit and have a clearance not less than 10 mm to the other wall leaf.
 - (h) Electrical outlets must be offset from each other—
   - (i) in masonry walling, not less than 100 mm; and
   - (ii) in timber or steel-framed walling, not less than 300 mm.
 
-> **NT variation — NT S28C3 replaces S28C3 in NT**
+> **NT variation - S28C3 replaces the national provision**
 >
 > **(1)** Construction in accordance with the following has an R<sup><sub>W</sub></sup> of not less than 45:
 >
@@ -119,20 +113,18 @@
 
 ## S28C4 Acceptable forms of construction for walls — masonry
 
-*[Previously 2019: Spec F5.2: Table 2]*
-
 **(1)** Acceptable forms of construction for masonry walls are set out in (2) to (9).
 
 **(2)** Two leaves of 110 mm clay brick masonry with—
 
-- (a) a *cavity* of not less than 50 mm between leaves; and
-- (b) 50 mm thick glass wool insulation with a density of 11 kg/m³ or 50 mm thick polyester insulation with a density of 20 kg/m³ in the *cavity*,
+- (a) a cavity of not less than 50 mm between leaves; and
+- (b) 50 mm thick glass wool insulation with a density of 11 kg/m³ or 50 mm thick polyester insulation with a density of 20 kg/m³ in the cavity,
 
 has an R<sub>w</sub> + C<sub>tr</sub> of not less than 50 and an R<sub>w</sub> of not less than 50, if constructed as shown in Figure S28C4a.
 
 **(3)** Two leaves of 110 mm clay brick masonry with—
 
-- (a) a *cavity* of not less than 50 mm between leaves; and
+- (a) a cavity of not less than 50 mm between leaves; and
 - (b) 13 mm cement render on each outside face,
 
 has an R<sub>w</sub> + C<sub>tr</sub> of not less than 50 and an R<sub>w</sub> of not less than 50, when constructed as shown in Figure S28C4b.
@@ -147,7 +139,7 @@ has an R<sub>w</sub> + C<sub>tr</sub> of not less than 50 and an R<sub>w</sub> o
 
 **(5)** A single leaf of 90 mm clay brick masonry with—
 
-- (a) a row of 70 mm x 35 mm timber studs or 64 mm steels studs at 600 mm centres, spaced 20 mm from each face of the masonry wall; and
+- (a) a row of 70 mm x 35 mm timber studs or 64 mm steel studs at 600 mm centres, spaced 20 mm from each face of the masonry wall; and
 - (b) 50 mm thick glass or mineral wool insulation with a density of 11 kg/m³ positioned between studs in each row; and
 - (c) one layer of 13 mm plasterboard fixed to studs on each outside face,
 
@@ -161,41 +153,39 @@ has an R<sub>w</sub> + C<sub>tr</sub> of not less than 50 and an R<sub>w</sub> o
 
 **(9)** 110 mm thick concrete brickwork has an R<sub>w</sub> of not less than 45 if constructed as shown in Figure S28C4h.
 
-![Figure S28C4a: Two leaves of 110 mm clay brick masonry (method 1)](../images/image-S28C4a-two-leaves-110-mm-clay-brick-masonry-method-1.svg)
+![Figure: Two leaves of 110 mm clay brick masonry (method 1)](../images/image-S28C4a-two-leaves-110-mm-clay-brick-masonry-method-1.svg)
 
-**Figure S28C4a: Two leaves of 110 mm clay brick masonry (method 1)**
+**Figure: Two leaves of 110 mm clay brick masonry (method 1)**
 
-![Figure S28C4b: Two leaves of 110 mm clay brick masonry (method 2)](../images/image-S28C4b-two-leaves-110-mm-clay-brick-masonry-method-2.svg)
+![Figure: Two leaves of 110 mm clay brick masonry (method 2)](../images/image-S28C4b-two-leaves-110-mm-clay-brick-masonry-method-2.svg)
 
-**Figure S28C4b: Two leaves of 110 mm clay brick masonry (method 2)**
+**Figure: Two leaves of 110 mm clay brick masonry (method 2)**
 
-![Figure S28C4c: Single leaf of 110 mm clay brick masonry](../images/image-S28C4c-single-leaf-110-mm-clay-brick-masonry.svg)
+![Figure: Single leaf of 110 mm clay brick masonry](../images/image-S28C4c-single-leaf-110-mm-clay-brick-masonry.svg)
 
-**Figure S28C4c: Single leaf of 110 mm clay brick masonry**
+**Figure: Single leaf of 110 mm clay brick masonry**
 
-![Figure S28C4d: Single leaf of 90 mm clay brick masonry](../images/image-S28C4d-single-leaf-90-mm-clay-brick-masonry.svg)
+![Figure: Single leaf of 90 mm clay brick masonry](../images/image-S28C4d-single-leaf-90-mm-clay-brick-masonry.svg)
 
-**Figure S28C4d: Single leaf of 90 mm clay brick masonry**
+**Figure: Single leaf of 90 mm clay brick masonry**
 
-![Figure S28C4e: Single leaf of 150 mm brick masonry with 13 mm cement render on each face](../images/image-S28C4e-single-leaf-150-mm-brick-masonry-with-13-mm-cement-render-on-each-face.svg)
+![Figure: Single leaf of 150 mm brick masonry with 13 mm cement render on each face](../images/image-S28C4e-single-leaf-150-mm-brick-masonry-with-13-mm-cement-render-on-each-face.svg)
 
-**Figure S28C4e: Single leaf of 150 mm brick masonry with 13 mm cement render on each face**
+**Figure: Single leaf of 150 mm brick masonry with 13 mm cement render on each face**
 
-![Figure S28C4f: Single leaf of 220 mm brick masonry with 13 mm cement render on each face](../images/image-S28C4f-single-leaf-220-mm-brick-masonry-with-13-mm-cement-render-on-each-face.svg)
+![Figure: Single leaf of 220 mm brick masonry with 13 mm cement render on each face](../images/image-S28C4f-single-leaf-220-mm-brick-masonry-with-13-mm-cement-render-on-each-face.svg)
 
-**Figure S28C4f: Single leaf of 220 mm brick masonry with 13 mm cement render on each face**
+**Figure: Single leaf of 220 mm brick masonry with 13 mm cement render on each face**
 
-![Figure S28C4g: 110 mm thick brick masonry with 13 mm cement render on each face](../images/image-S28C4g-110-mm-thick-brick-masonry-with-13-mm-cement-render-on-each-face.svg)
+![Figure: 110 mm thick brick masonry with 13 mm cement render on each face](../images/image-S28C4g-110-mm-thick-brick-masonry-with-13-mm-cement-render-on-each-face.svg)
 
-**Figure S28C4g: 110 mm thick brick masonry with 13 mm cement render on each face**
+**Figure: 110 mm thick brick masonry with 13 mm cement render on each face**
 
-![Figure S28C4h: 110 mm thick concrete brickwork](../images/image-S28C4h-110-mm-thick-concrete-brickwork.svg)
+![Figure: 110 mm thick concrete brickwork](../images/image-S28C4h-110-mm-thick-concrete-brickwork.svg)
 
-**Figure S28C4h: 110 mm thick concrete brickwork**
+**Figure: 110 mm thick concrete brickwork**
 
 ## S28C5 Acceptable forms of construction for walls — concrete
-
-*[Previously 2019: Spec F5.2: Table 2]*
 
 **(1)** Acceptable forms of construction for concrete walls are set out in (3) to (12).
 
@@ -238,49 +228,47 @@ has an R<sub>w</sub> of not less than 45, if constructed as shown in Figure S28C
 
 **(12)** A concrete panel, 100 mm thick, has an R<sub>w</sub> of not less than 45, if constructed as shown in Figure S28C5j.
 
-![Figure S28C5a: 150 mm thick concrete panel](../images/image-S28C5a-150-mm-thick-concrete-panel.svg)
+![Figure: 150 mm thick concrete panel](../images/image-S28C5a-150-mm-thick-concrete-panel.svg)
 
-**Figure S28C5a: 150 mm thick concrete panel**
+**Figure: 150 mm thick concrete panel**
 
-![Figure S28C5b: 150 mm thick concrete panel with one layer of 10 mm plasterboard fixed to 28 mm metal furring channels on each face](../images/image-S28C5b-150-mm-concrete-panel-10-mm-plasterboard-28-mm-metal-furring-channels.svg)
+![Figure: 150 mm thick concrete panel with one layer of 10 mm plasterboard fixed to 28 mm metal furring channels on each face](../images/image-S28C5b-150-mm-concrete-panel-10-mm-plasterboard-28-mm-metal-furring-channels.svg)
 
-**Figure S28C5b: 150 mm thick concrete panel with one layer of 10 mm plasterboard fixed to 28 mm metal furring channels on each face**
+**Figure: 150 mm thick concrete panel with one layer of 10 mm plasterboard fixed to 28 mm metal furring channels on each face**
 
-![Figure S28C5c: 200 mm thick concrete panel with one layer of 13 mm plasterboard or 13 mm cement render on each face](../images/image-S28C5c-200-mm-concrete-panel-13-mm-plasterboard-or-13-mm-cement-render.svg)
+![Figure: 200 mm thick concrete panel with one layer of 13 mm plasterboard or 13 mm cement render on each face](../images/image-S28C5c-200-mm-concrete-panel-13-mm-plasterboard-or-13-mm-cement-render.svg)
 
-**Figure S28C5c: 200 mm thick concrete panel with one layer of 13 mm plasterboard or 13 mm cement render on each face**
+**Figure: 200 mm thick concrete panel with one layer of 13 mm plasterboard or 13 mm cement render on each face**
 
-![Figure S28C5d: 100 mm thick concrete panel with studs, insulation and plasterboard](../images/image-S28C5d-100-mm-concrete-panel-studs-insulation-plasterboard.svg)
+![Figure: 100 mm thick concrete panel with studs, insulation and plasterboard](../images/image-S28C5d-100-mm-concrete-panel-studs-insulation-plasterboard.svg)
 
-**Figure S28C5d: 100 mm thick concrete panel with studs, insulation and plasterboard**
+**Figure: 100 mm thick concrete panel with studs, insulation and plasterboard**
 
-![Figure S28C5e: 125 mm thick concrete panel with studs, insulation and plasterboard](../images/image-S28C5e-125-mm-concrete-panel-studs-insulation-plasterboard.svg)
+![Figure: 125 mm thick concrete panel with studs, insulation and plasterboard](../images/image-S28C5e-125-mm-concrete-panel-studs-insulation-plasterboard.svg)
 
-**Figure S28C5e: 125 mm thick concrete panel with studs, insulation and plasterboard**
+**Figure: 125 mm thick concrete panel with studs, insulation and plasterboard**
 
-![Figure S28C5f: 125 mm thick concrete panel](../images/image-S28C5f-125-mm-thick-concrete-panel.svg)
+![Figure: 125 mm thick concrete panel](../images/image-S28C5f-125-mm-thick-concrete-panel.svg)
 
-**Figure S28C5f: 125 mm thick concrete panel**
+**Figure: 125 mm thick concrete panel**
 
-![Figure S28C5g: 100 mm concrete panel with 13 mm cement render or one layer of 13 mm plasterboard on each face](../images/image-S28C5g-100-mm-concrete-panel-with-13-mm-cement-render-or-13-mm-plasterboard.svg)
+![Figure: 100 mm concrete panel with 13 mm cement render or one layer of 13 mm plasterboard on each face](../images/image-S28C5g-100-mm-concrete-panel-with-13-mm-cement-render-or-13-mm-plasterboard.svg)
 
-**Figure S28C5g: 100 mm concrete panel with 13 mm cement render or one layer of 13 mm plasterboard on each face**
+**Figure: 100 mm concrete panel with 13 mm cement render or one layer of 13 mm plasterboard on each face**
 
-![Figure S28C5h: 190 mm thick concrete blockwork](../images/image-S28C5h-190-mm-thick-concrete-blockwork.svg)
+![Figure: 190 mm thick concrete blockwork](../images/image-S28C5h-190-mm-thick-concrete-blockwork.svg)
 
-**Figure S28C5h: 190 mm thick concrete blockwork**
+**Figure: 190 mm thick concrete blockwork**
 
-![Figure S28C5i: 140 mm thick concrete blockwork with timber battens and 13 mm plasterboard](../images/image-S28C5i-140-mm-concrete-blockwork-timber-battens-13-mm-plasterboard.svg)
+![Figure: 140 mm thick concrete blockwork with timber battens and 13 mm plasterboard](../images/image-S28C5i-140-mm-concrete-blockwork-timber-battens-13-mm-plasterboard.svg)
 
-**Figure S28C5i: 140 mm thick concrete blockwork with timber battens and 13 mm plasterboard**
+**Figure: 140 mm thick concrete blockwork with timber battens and 13 mm plasterboard**
 
-![Figure S28C5j: 100 mm thick concrete panel](../images/image-S28C5j-100-mm-thick-concrete-panel.svg)
+![Figure: 100 mm thick concrete panel](../images/image-S28C5j-100-mm-thick-concrete-panel.svg)
 
-**Figure S28C5j: 100 mm thick concrete panel**
+**Figure: 100 mm thick concrete panel**
 
 ## S28C6 Acceptable forms of construction for walls — autoclaved aerated concrete
-
-*[Previously 2019: Spec F5.2: Table 2]*
 
 **(1)** Acceptable forms of construction for autoclaved aerated concrete walls are set out in (2) to (5).
 
@@ -315,25 +303,23 @@ has an R<sub>w</sub> + C<sub>tr</sub> of not less than 50 and an R<sub>w</sub> o
 
 has an R<sub>w</sub> of not less than 50, if constructed as shown in Figure S28C6d.
 
-![Figure S28C6a: 75 mm thick autoclaved aerated concrete wall panel (method 1)](../images/image-S28C6a-75-mm-thick-autoclaved-aerated-concrete-wall-panel-method-1.svg)
+![Figure: 75 mm thick autoclaved aerated concrete wall panel (method 1)](../images/image-S28C6a-75-mm-thick-autoclaved-aerated-concrete-wall-panel-method-1.svg)
 
-**Figure S28C6a: 75 mm thick autoclaved aerated concrete wall panel (method 1)**
+**Figure: 75 mm thick autoclaved aerated concrete wall panel (method 1)**
 
-![Figure S28C6b: 75 mm thick autoclaved aerated concrete wall panel (method 2)](../images/image-S28C6b-75-mm-thick-autoclaved-aerated-concrete-wall-panel-method-2.svg)
+![Figure: 75 mm thick autoclaved aerated concrete wall panel (method 2)](../images/image-S28C6b-75-mm-thick-autoclaved-aerated-concrete-wall-panel-method-2.svg)
 
-**Figure S28C6b: 75 mm thick autoclaved aerated concrete wall panel (method 2)**
+**Figure: 75 mm thick autoclaved aerated concrete wall panel (method 2)**
 
-![Figure S28C6c: Two leaves of 75 mm autoclaved aerated concrete wall panel](../images/image-S28C6c-two-leaves-75-mm-autoclaved-aerated-concrete-wall-panel.svg)
+![Figure: Two leaves of 75 mm autoclaved aerated concrete wall panel](../images/image-S28C6c-two-leaves-75-mm-autoclaved-aerated-concrete-wall-panel.svg)
 
-**Figure S28C6c: Two leaves of 75 mm autoclaved aerated concrete wall panel**
+**Figure: Two leaves of 75 mm autoclaved aerated concrete wall panel**
 
-![Figure S28C6d: 75 mm thick autoclaved aerated concrete wall panel (method 3)](../images/image-S28C6d-75-mm-thick-autoclaved-aerated-concrete-wall-panel-method-3.svg)
+![Figure: 75 mm thick autoclaved aerated concrete wall panel (method 3)](../images/image-S28C6d-75-mm-thick-autoclaved-aerated-concrete-wall-panel-method-3.svg)
 
-**Figure S28C6d: 75 mm thick autoclaved aerated concrete wall panel (method 3)**
+**Figure: 75 mm thick autoclaved aerated concrete wall panel (method 3)**
 
 ## S28C7 Acceptable forms of construction for walls — timber and steel framing
-
-*[Previously 2019: Spec F5.2: Table 2]*
 
 **(1)** Acceptable forms of construction for timber and steel framing walls are set out in (2) to (11).
 
@@ -401,55 +387,47 @@ has an R<sub>w</sub> of not less than 45, if constructed as shown in Figure S28C
 
 **(11)** One row of 64 mm steel studs with two layers of 13 mm plasterboard on each face has an R<sub>w</sub> of not less than 45, if constructed as shown in Figure S28C7j.
 
-![Figure S28C7a: Two rows of 70 mm x 35 mm timber studs](../images/image-S28C7a-two-rows-70-mm-x-35-mm-timber-studs.svg)
+![Figure: Two rows of 70 mm x 35 mm timber studs](../images/image-S28C7a-two-rows-70-mm-x-35-mm-timber-studs.svg)
 
-**Figure S28C7a: Two rows of 70 mm x 35 mm timber studs**
+**Figure: Two rows of 70 mm x 35 mm timber studs**
 
-*Image description: Two rows of 70x35 mm timber studs*
+![Figure: One row of 70 mm x 35 mm staggered timber studs without noggings between adjacent studs](../images/image-S28C7b-one-row-of-70-mm-x-35-mm-staggered-timber-studs-without-noggings.svg)
 
-![Figure S28C7b: One row of 70 mm x 35 mm staggered timber studs without noggings between adjacent studs](../images/image-S28C7b-one-row-of-70-mm-x-35-mm-staggered-timber-studs-without-noggings.svg)
+**Figure: One row of 70 mm x 35 mm staggered timber studs without noggings between adjacent studs**
 
-**Figure S28C7b: One row of 70 mm x 35 mm staggered timber studs without noggings between adjacent studs**
+![Figure: One row of 70 mm x 35 mm timber studs at not less than 600 mm centres](../images/image-S28C7c-one-row-of-70-mm-x-35-mm-timber-studs-not-less-than-600-mm-centre.svg)
 
-![Figure S28C7c: One row of 70 mm x 35 mm timber studs at not less than 600 mm centres](../images/image-S28C7c-one-row-of-70-mm-x-35-mm-timber-studs-not-less-than-600-mm-centre.svg)
+**Figure: One row of 70 mm x 35 mm timber studs at not less than 600 mm centres**
 
-**Figure S28C7c: One row of 70 mm x 35 mm timber studs at not less than 600 mm centres**
+![Figure: One row of 70 mm x 35 mm timber studs at not less than 450 mm centres](../images/image-S28C7d-one-row-of-70-mm-x-35-mm-timber-studs-not-less-than-450-mm-centre.svg)
 
-![Figure S28C7d: One row of 70 mm x 35 mm timber studs at not less than 450 mm centres](../images/image-S28C7d-one-row-of-70-mm-x-35-mm-timber-studs-not-less-than-450-mm-centre.svg)
+**Figure: One row of 70 mm x 35 mm timber studs at not less than 450 mm centres**
 
-**Figure S28C7d: One row of 70 mm x 35 mm timber studs at not less than 450 mm centres**
+![Figure: Two rows of 64 mm steel studs at 600 mm centres (Method 1)](../images/image-S28C7e-two-rows-of-64-mm-steel-studs-600-mm-centres.svg)
 
-![Figure S28C7e: Two rows of 64 mm steel studs at 600 mm centres (Method 1)](../images/image-S28C7e-two-rows-of-64-mm-steel-studs-600-mm-centres.svg)
+**Figure: Two rows of 64 mm steel studs at 600 mm centres (Method 1)**
 
-**Figure S28C7e: Two rows of 64 mm steel studs at 600 mm centres (Method 1)**
+![Figure: Two rows of 64 mm steel studs at 600 mm centres (Method 2)](../images/image-S28C7f-two-rows-of-64-mm-steel-studs.svg)
 
-*Image description: Two rows of 64 mm steel studs at 600 mm centres*
+**Figure: Two rows of 64 mm steel studs at 600 mm centres (Method 2)**
 
-![Figure S28C7f: Two rows of 64 mm steel studs at 600 mm centres (Method 2)](../images/image-S28C7f-two-rows-of-64-mm-steel-studs.svg)
+![Figure: One row of 92 mm steel studs](../images/image-S28C7g-one-row-92-mm-steel-studs.svg)
 
-**Figure S28C7f: Two rows of 64 mm steel studs at 600 mm centres (Method 2)**
+**Figure: One row of 92 mm steel studs**
 
-*Image description: Two rows of 64 mm steel studs*
+![Figure: One row of 64 mm steel studs with 2 layers of 16 mm fire-protective grade plasterboard](../images/image-S28C7h-one-row-64-mm-steel-studs-two-layers-16-mm-fire-protective-plasterboard.svg)
 
-![Figure S28C7g: One row of 92 mm steel studs](../images/image-S28C7g-one-row-92-mm-steel-studs.svg)
+**Figure: One row of 64 mm steel studs with 2 layers of 16 mm fire-protective grade plasterboard**
 
-**Figure S28C7g: One row of 92 mm steel studs**
+![Figure: One row of 64 mm steel studs](../images/image-S28C7i-one-row-64-mm-steel-studs.svg)
 
-![Figure S28C7h: One row of 64 mm steel studs with 2 layers of 16 mm fire-protective grade plasterboard](../images/image-S28C7h-one-row-64-mm-steel-studs-two-layers-16-mm-fire-protective-plasterboard.svg)
+**Figure: One row of 64 mm steel studs**
 
-**Figure S28C7h: One row of 64 mm steel studs with 2 layers of 16 mm fire-protective grade plasterboard**
+![Figure: One row of 64 mm steel studs with two layers of 13 mm plasterboard on each face](../images/image-S28C7j-one-row-64-mm-steel-studs-two-layers-13-mm-plasterboard-each-face.svg)
 
-![Figure S28C7i: One row of 64 mm steel studs](../images/image-S28C7i-one-row-64-mm-steel-studs.svg)
-
-**Figure S28C7i: One row of 64 mm steel studs**
-
-![Figure S28C7j: One row of 64 mm steel studs with two layers of 13 mm plasterboard on each face](../images/image-S28C7j-one-row-64-mm-steel-studs-two-layers-13-mm-plasterboard-each-face.svg)
-
-**Figure S28C7j: One row of 64 mm steel studs with two layers of 13 mm plasterboard on each face**
+**Figure: One row of 64 mm steel studs with two layers of 13 mm plasterboard on each face**
 
 ## S28C8 Acceptable forms of construction for floors — concrete
-
-*[Previously 2019: Spec F5.2: Table 3]*
 
 **(1)** Acceptable forms of construction for concrete floors are set out in (2) to (4).
 
@@ -465,27 +443,25 @@ has an R<sub>w</sub> + C<sub>tr</sub> of not less than 50, an L<sub>n,w</sub>of 
 
 **(4)** 100 mm thick concrete slab has an R<sub>w</sub> + C<sub>tr</sub> of not less than 45 and an R<sub>w</sub> of not less than 45, if constructed as shown in Figure S28C8c.
 
-![Figure S28C8a: 150 mm thick concrete slab](../images/image-S28C8a-150-mm-thick-concrete-slab.svg)
+![Figure: 150 mm thick concrete slab](../images/image-S28C8a-150-mm-thick-concrete-slab.svg)
 
-**Figure S28C8a: 150 mm thick concrete slab**
+**Figure: 150 mm thick concrete slab**
 
-![Figure S28C8b: 200 mm thick concrete slab with carpet on underlay](../images/image-S28C8b-200-mm-thick-concrete-slab-carpet-underlay.svg)
+![Figure: 200 mm thick concrete slab with carpet on underlay](../images/image-S28C8b-200-mm-thick-concrete-slab-carpet-underlay.svg)
 
-**Figure S28C8b: 200 mm thick concrete slab with carpet on underlay**
+**Figure: 200 mm thick concrete slab with carpet on underlay**
 
-![Figure S28C8c: 100 mm thick concrete slab](../images/image-S28C8c-100-mm-thick-concrete-slab.svg)
+![Figure: 100 mm thick concrete slab](../images/image-S28C8c-100-mm-thick-concrete-slab.svg)
 
-**Figure S28C8c: 100 mm thick concrete slab**
+**Figure: 100 mm thick concrete slab**
 
 ## S28C9 Acceptable forms of construction for floors — autoclaved aerated concrete
-
-*[Previously 2019: Spec F5.2: Table 3]*
 
 **(1)** An acceptable form of construction for autoclaved aerated concrete floors is set out in (2).
 
 **(2)** 75 mm thick autoclaved aerated concrete floor panel with—
 
-- (a) 8 mm ceramic tiles with flexible adhesive and *waterproof* *membrane*, located above the slab; and
+- (a) 8 mm ceramic tiles with flexible adhesive and waterproof membrane, located above the slab; and
 - (b) timber joists at 600 mm centres; and
 - (c) R1.5 glass wool insulation positioned between timber joists; and
 - (d) 28 mm metal furring channels and resilient mounts fixed to underside of joists; and
@@ -493,13 +469,11 @@ has an R<sub>w</sub> + C<sub>tr</sub> of not less than 50, an L<sub>n,w</sub>of 
 
 has an R<sub>w</sub> + C<sub>tr</sub> of not less than 50, an L<sub>n,w</sub> of not more than 62 and an R<sub>w</sub> of not less than 50, if constructed as shown in Figure S28C9.
 
-![Figure S28C9: 75 mm thick autoclaved aerated concrete floor panel](../images/image-S28C9-75-mm-thick-autoclaved-aerated-concrete-floor-panel.svg)
+![Figure: 75 mm thick autoclaved aerated concrete floor panel](../images/image-S28C9-75-mm-thick-autoclaved-aerated-concrete-floor-panel.svg)
 
-**Figure S28C9: 75 mm thick autoclaved aerated concrete floor panel**
+**Figure: 75 mm thick autoclaved aerated concrete floor panel**
 
 ## S28C10 Acceptable forms of construction for floors — timber
-
-*[Previously 2019: Spec F5.2: Table 3]*
 
 **(1)** Acceptable forms of construction for timber floors are set out in (2) and (3).
 
@@ -521,10 +495,10 @@ has an R<sub>w</sub> + C<sub>tr</sub> of not less than 50, an L<sub>n,w</sub>of 
 
 has an R<sub>w</sub> + C of not less than 45 and an R<sub>w</sub> of not less than 45, if constructed as shown in Figure S28C10b.
 
-![Figure S28C10a: 19 mm thick particleboard floor sheeting](../images/image-S28C10a-19-mm-thick-particleboard-floor-sheeting.svg)
+![Figure: 19 mm thick particleboard floor sheeting](../images/image-S28C10a-19-mm-thick-particleboard-floor-sheeting.svg)
 
-**Figure S28C10a: 19 mm thick particleboard floor sheeting**
+**Figure: 19 mm thick particleboard floor sheeting**
 
-![Figure S28C10b: Timber flooring with minimum 8.5kg/m² mass, over 19 mm thick particleboard floor sheeting](../images/image-S28C10b-timber-flooring-over-19-mm-thick-particleboard-floor-sheeting.svg)
+![Figure: Timber flooring with minimum 8.5kg/m² mass, over 19 mm thick particleboard floor sheeting](../images/image-S28C10b-timber-flooring-over-19-mm-thick-particleboard-floor-sheeting.svg)
 
-**Figure S28C10b: Timber flooring with minimum 8.5kg/m² mass, over 19 mm thick particleboard floor sheeting**
+**Figure: Timber flooring with minimum 8.5kg/m² mass, over 19 mm thick particleboard floor sheeting**

@@ -1,6 +1,6 @@
 # Part A3 Application of the NCC in States and Territories
 
-*NCC 2025 Volume One - Building Code of Australia Class 2 to 9 buildings › Section A Governing Requirements*
+*NCC 2025 Volume One - Building Code of Australia Class 2 to 9 buildings › A Governing Requirements*
 
 This Part explains applying the NCC in accordance with State or Territory legislation. The NCC has legal effect through references in relevant State or Territory building and plumbing legislation.
 
@@ -9,8 +9,6 @@ Although the NCC is a nationally consistent code, there are some situations wher
 ## Governing Requirements
 
 ### A3G1 State and Territory compliance
-
-*[Previously 2019: A3.0]*
 
 **(1)** For application within a particular State or Territory, the volumes of the NCC comprise inclusively of—
 
@@ -36,7 +34,7 @@ Although the NCC is a nationally consistent code, there are some situations wher
 
 **(5)** State and Territory variations and deletions are identified throughout the NCC.
 
-> **Explanatory Information**
+> **Note**
 >
 > The NCC is given legal effect by building regulatory legislation in each State and Territory. This legislation consists of an Act of Parliament and subordinate legislation which empowers the regulation of certain aspects of building and plumbing, and contains the administrative provisions necessary to give effect to the legislation.
 >

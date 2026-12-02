@@ -13,18 +13,17 @@ Each zip is one volume. For every volume the script writes:
     <out>/<volume>/images/*.svg     figures referenced from the markdown
     <out>/AGENTS.md                 how an AI agent should read the output
 
-The source XML zip archives are not included in this repository. To regenerate
-the Markdown, download the relevant ABCB zip files and place them beside this
-script before running it.
+To regenerate the Markdown, place one or more ABCB source ZIP files beside this
+script or pass their paths on the command line. Both the legacy XMLs/
+FlattenedFile.xml format and the current contents.xml format are supported.
 
 The zips are read in place (nothing is extracted except the SVG figures), and a
 volume's output folder is rebuilt from scratch on every run. Standard library
 only; needs Python 3.8+.
 
-How the source is laid out: XMLs/FlattenedFile.xml is the map of the volume. It
-holds the section/part structure and points at clause, table and image files by
-element id. The zip also carries many files belonging to other volumes; only
-what the map reaches is converted.
+Current source ZIPs contain a self-contained contents.xml, schema files and
+images. Legacy ZIPs contain XMLs/FlattenedFile.xml plus referenced XML files.
+The separate schema-only ZIP is not a volume and is ignored during discovery.
 """
 import argparse
 import difflib
@@ -59,6 +58,7 @@ CALLOUT = {
 BLOCK_TAGS = {
     "ol", "ul", "table-reference", "image-reference", "equation-block",
     "signage", "callout", "p", "subclause", "section", "desc-note",
+    "content", "h2", "h3", "subclause-variation",
 }
 SUP = str.maketrans("0123456789+-−()n", "⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻⁻⁽⁾ⁿ")
 SUB = str.maketrans("0123456789+-−()", "₀₁₂₃₄₅₆₇₈₉₊₋₋₍₎")
@@ -181,7 +181,7 @@ def equation(e):
 class Volume:
     def __init__(self, zip_path):
         self.zip_path = Path(zip_path)
-        self.name = self.zip_path.stem
+        self.name = self._default_name(self.zip_path.stem)
         self.warnings = []
         self.by_id = {}        # root element id -> (file stem, root element)
         self.by_file = {}      # file name -> (file stem, root element)
@@ -197,23 +197,40 @@ class Volume:
 
     def _load(self):
         with zipfile.ZipFile(self.zip_path) as z:
-            for name in z.namelist():
+            names = z.namelist()
+            contents_name = next((name for name in names if PurePosixPath(name).name.lower() == "contents.xml"), None)
+            if contents_name:
+                self._load_contents_xml(z, contents_name, names)
+                return
+
+            # Legacy ABCB downloads store a flattened document map and its
+            # referenced XML fragments under XMLs/.
+            xml_map = next((name for name in names
+                           if name.lower().endswith("/xmls/flattenedfile.xml") or
+                           name.lower() == "xmls/flattenedfile.xml"), None)
+            if not xml_map:
+                raise SystemExit(f"{self.zip_path}: no contents.xml or XMLs/FlattenedFile.xml found; "
+                                 "this is not a supported NCC source ZIP")
+            base = xml_map[:-len("XMLs/FlattenedFile.xml")]
+            for name in names:
+                rel_name = name[len(base):] if name.startswith(base) else name
                 low = name.lower()
-                if low.startswith("images/") and not name.endswith("/"):
-                    p = PurePosixPath(name)
+                rel_low = rel_name.lower()
+                if rel_low.startswith("images/") and not name.endswith("/"):
+                    p = PurePosixPath(rel_name)
                     # prefer svg when the same stem exists in several formats
                     if img_key(p.stem) not in self.images or low.endswith(".svg"):
                         self.images[img_key(p.stem)] = name
                     continue
-                if not (low.startswith("xmls/") and low.endswith(".xml")):
+                if not (rel_low.startswith("xmls/") and rel_low.endswith(".xml")):
                     continue
-                rel = name[len("XMLs/"):]
+                rel = rel_name[len("XMLs/"):]
                 try:
                     root = ET.fromstring(z.read(name))
                 except ET.ParseError as ex:
                     self.warn(f"could not parse {name}: {ex}")
                     continue
-                if rel == "FlattenedFile.xml":
+                if rel.lower() == "flattenedfile.xml":
                     self.flat = root
                     continue
                 entry = (rel[:-4], root)
@@ -226,14 +243,58 @@ class Volume:
         if self.flat is None:
             raise SystemExit(f"{self.zip_path}: no XMLs/FlattenedFile.xml found - is this an NCC XML zip?")
 
+    @staticmethod
+    def _default_name(stem):
+        """Remove the release suffix used by recent ABCB source ZIPs."""
+        return re.sub(r"-v\d+(?:\.\d+)*$", "", stem, flags=re.IGNORECASE)
+
+    def _load_contents_xml(self, z, contents_name, names):
+        """Load the current self-contained ABCB XML export format."""
+        try:
+            self.flat = ET.fromstring(z.read(contents_name))
+        except ET.ParseError as ex:
+            raise SystemExit(f"{self.zip_path}: could not parse {contents_name}: {ex}")
+
+        parent = contents_name[:-len("contents.xml")]
+        for name in names:
+            rel_name = name[len(parent):] if name.startswith(parent) else name
+            if rel_name.lower().startswith("images/") and not name.endswith("/"):
+                p = PurePosixPath(rel_name)
+                if img_key(p.stem) not in self.images or name.lower().endswith(".svg"):
+                    self.images[img_key(p.stem)] = name
+
+        for elem in self.flat.iter():
+            if elem.get("id"):
+                self.by_id[elem.get("id")] = (None, elem)
+            if elem.tag in ("part", "specification", "clause"):
+                number = self.plain(elem.find("sptc")) or elem.get("num") or self.plain(elem.find("num"))
+                if number:
+                    self.by_num.setdefault((elem.tag, number), []).append((None, elem))
+
+        publishing_id = self.flat.get("publishing-id", "")
+        if publishing_id in ("vol1", "vol2", "vol3"):
+            volume_name = {"vol1": "one", "vol2": "two", "vol3": "three"}[publishing_id]
+            self.name = f"ncc-{self.flat.get('publishing-year', '2025')}-volume-{volume_name}"
+        elif publishing_id == "housing":
+            self.name = f"ncc-{self.flat.get('publishing-year', '2025')}-abcb-housing-provisions"
+        elif publishing_id == "livable":
+            self.name = f"ncc-{self.flat.get('publishing-year', '2025')}-livable-housing-design"
+        else:
+            self.name = self._default_name(self.zip_path.stem)
+
     # ---- reference resolution -------------------------------------------
 
     def resolve(self, e):
         """Follow a conref. Returns (file stem or None, element holding the content)."""
         ref = e.get("conref")
         if not ref:
+            href = e.get("href") or ""
+            if href.startswith("#") and href[1:] in self.by_id:
+                return self.by_id[href[1:]]
             return None, e
-        hit = self.by_id.get(e.get("id")) or self.by_file.get(ref.replace("\\", "/").split("/")[-1])
+        ref_id = ref.rsplit("#", 1)[-1] if "#" in ref else ""
+        hit = (self.by_id.get(ref_id) or self.by_id.get(e.get("id")) or
+               self.by_file.get(ref.replace("\\", "/").split("/")[-1]))
         if hit:
             return hit
         if len(e.findall("*")) <= 4:
@@ -395,8 +456,20 @@ class Volume:
 
     def b_section(self, e, level):
         title = self.plain(e.find("title"))
-        lines = self.heading(level, title) if title else []
-        return lines + self.blocks(e, level + 1)
+        actual = next((c for c in e if c.tag in ("h2", "h3")), None)
+        lines = self.heading(level, title) if title and actual is None else []
+        return lines + self.blocks(e, level + 1, skip=("title",))
+
+    b_spec_topic = b_section
+
+    def b_content(self, e, level):
+        return self.blocks(e, level)
+
+    def b_h2(self, e, level):
+        return self.heading(level, self.inline(e).strip()) if self.inline(e).strip() else []
+
+    def b_h3(self, e, level):
+        return self.heading(level, self.inline(e).strip()) if self.inline(e).strip() else []
 
     def b_resources(self, e, level):
         lines = [f"- [{squash(l.get('title') or l.get('href'))}]({l.get('href')})"
@@ -457,31 +530,90 @@ class Volume:
             lines.append("|" + " --- |" * len(header))
             lines += ["| " + " | ".join(r) + " |" for r in body]
             lines.append("")
+        if not lines and (e.find("thead") is not None or e.find("tbody") is not None):
+            head = self._grid_html(e.find("thead"))
+            body = self._grid_html(e.find("tbody"))
+            if not head and body:
+                head, body = [body[0]], body[1:]
+            if head:
+                ncols = max(len(head[0]), *(len(row) for row in head + body))
+                head = [row + [""] * (ncols - len(row)) for row in head]
+                body = [row + [""] * (ncols - len(row)) for row in body]
+                header = []
+                for col in zip(*head):
+                    seen = []
+                    for value in col:
+                        if value and value not in seen:
+                            seen.append(value)
+                    header.append(" â€” ".join(seen))
+                lines.append("| " + " | ".join(header) + " |")
+                lines.append("|" + " --- |" * len(header))
+                lines += ["| " + " | ".join(row) + " |" for row in body]
+                lines.append("")
         return lines
+
+    def _grid_html(self, section):
+        """Render the HTML-like table rows used by current ABCB exports."""
+        if section is None:
+            return []
+        rows, carry = [], {}
+        for tr in section.findall("tr"):
+            cells, col, pending = {}, 0, {}
+            for index, (_, text) in carry.items():
+                cells[index] = text
+            for cell in list(tr):
+                if cell.tag not in ("th", "td"):
+                    continue
+                while col in cells:
+                    col += 1
+                text = self.inline(cell).strip()
+                colspan = max(1, int(cell.get("colspan") or 1))
+                rowspan = max(1, int(cell.get("rowspan") or 1))
+                for offset in range(colspan):
+                    index = col + offset
+                    cells[index] = text
+                    if rowspan > 1:
+                        pending[index] = (rowspan - 1, text)
+                col += colspan
+            width = max(cells, default=-1) + 1
+            rows.append([cells.get(index, "") for index in range(width)])
+            for index in list(carry):
+                remaining, text = carry[index]
+                if remaining <= 1:
+                    del carry[index]
+                else:
+                    carry[index] = (remaining - 1, text)
+            carry.update(pending)
+        return rows
 
     def b_table_reference(self, e, level):
         _, src = self.resolve(e)
         num = self.plain(src.find("num")) or self.plain(e.find("num"))
         title = self.plain(src.find("title")) or self.plain(e.find("title"))
-        state = src.get("variation") or e.get("variation")
+        state = src.get("variation") or src.get("state") or e.get("variation") or e.get("state")
         cap = " ".join(x for x in (state, "Table", num) if x)
+        if "deliberately left blank" in title.lower():
+            return []
         lines = [f"**{cap}{': ' + title if title else ''}**", ""]
-        if src.find("table") is None and src.find("table-variation") is None:
+        if src.tag != "table" and src.find("table") is None and src.find("table-variation") is None:
             if not src.get("_unresolved"):
                 self.warn(f"table {num or title} has no content")
             lines += [MISSING.format("table"), ""]
         return lines + self.blocks(src, level)
 
     def b_table_variation(self, e, level):
-        head = f"**{e.get('variation')} variation — replaces the table above**"
-        return self.quote([head, ""] + self.blocks(e, level))
+        state = e.get("variation") or e.get("state") or "State"
+        return self.quote([f"**{state} variation - replaces the table above**", ""] +
+                          self.blocks(e, level, skip=("title",)))
+
+    b_table_reference_variation = b_table_variation
 
     # ---- images ----------------------------------------------------------
 
     def _image_file(self, stem, src):
         cands = [stem] if stem else []
-        for img in src.iter("image"):
-            base = (img.get("href") or "").replace("\\", "/").split("/")[-1].rsplit(".", 1)[0]
+        for img in list(src.iter("image")) + list(src.iter("img")):
+            base = (img.get("href") or img.get("src") or "").replace("\\", "/").split("/")[-1].rsplit(".", 1)[0]
             if base:
                 cands += [base, "image-" + base]
         for c in cands:
@@ -496,10 +628,12 @@ class Volume:
             return []
         num = self.plain(src.find("num")) or self.plain(e.find("num"))
         title = self.plain(src.find("title")) or self.plain(e.find("title"))
-        state = src.get("variation") or e.get("variation")
+        state = src.get("variation") or src.get("state") or e.get("variation") or e.get("state")
         cap = " ".join(x for x in (state, "Figure", num) if x)
         cap += f": {title}" if title else ""
         img = src.find("image")
+        if img is None:
+            img = src.find("img")
         alt = squash(img.get("alt") if img is not None else "").strip()
         member = self._image_file(stem, src)
         lines, missing = [], None
@@ -507,7 +641,7 @@ class Volume:
             out_name = slugify(PurePosixPath(member).stem, 120) + ".svg"
             self.used_images[out_name] = member
             lines += [f"![{cap.replace('[', '(').replace(']', ')')}]({IMG}{out_name})", ""]
-        elif num or title:
+        elif num or title or img is not None:
             self.warn(f"no SVG for {cap} ({member or 'image file not in zip'})")
             missing = MISSING.format("figure")
         if num or title:
@@ -521,6 +655,13 @@ class Volume:
             lines += self.b_desc_note(d, level)
         return lines
 
+    def b_image_reference_variation(self, e, level):
+        return self.b_image_reference(e, level)
+
+    def b_notice(self, e, level):
+        text = self.inline(e).strip()
+        return self.quote([text, ""]) if text else []
+
     # ---- clauses ---------------------------------------------------------
 
     def b_clauseref(self, e, level):
@@ -528,7 +669,7 @@ class Volume:
 
     def b_clause(self, e, level):
         stem, src = self.resolve(e)
-        state = src.get("variation") or e.get("variation")
+        state = src.get("variation") or src.get("state") or e.get("variation") or e.get("state")
         sptc = self.plain(src.find("sptc")) or self.plain(e.find("sptc"))
         title = self.plain(src.find("title")) or self.plain(e.find("title"))
         name = " ".join(x for x in (state, sptc, title) if x)
@@ -553,11 +694,15 @@ class Volume:
             lines += self.b_clause_variation(cv, level + 1)
         return lines
 
+    b_standard_clause = b_clause
+
     def b_subclause(self, e, level):
-        num = self.plain(e.find("num"))
+        num = self.plain(e.find("num")) or e.get("num", "")
+        num = num.strip().strip("()")
         body = self.blocks(e, level)
         label = f"**({num})**" if num else ""
-        state, vtype = e.get("variation"), (e.get("variation-type") or "").upper()
+        state = e.get("variation") or e.get("state")
+        vtype = (e.get("variation-type") or e.get("type") or "").upper()
         if state:
             what = {"REPLACE": "replaces", "INSERT": "inserts", "DELETE": "deletes"}.get(vtype, "varies")
             head = f"**{state} variation — {what} subclause{' (' + num + ')' if num else ''}**"
@@ -565,6 +710,18 @@ class Volume:
                 body = [esc(e.get("deleted-text")), ""] + body
             return self.quote([head, ""] + self._prefix(label, body))
         return self._prefix(label, body)
+
+    def b_subclause_variation(self, e, level):
+        state = e.get("variation") or e.get("state") or "State"
+        vtype = (e.get("variation-type") or e.get("type") or "").upper()
+        num = self.plain(e.find("num")) or e.get("num", "")
+        num = num.strip().strip("()")
+        action = {"REPLACE": "replaces", "INSERT": "inserts", "DELETE": "deletes"}.get(vtype, "varies")
+        label = f" subclause ({num})" if num else " subclause"
+        body = self.blocks(e, level, skip=("title",))
+        if vtype == "DELETE":
+            body = [esc(e.get("deleted-text") or ""), ""] + body
+        return self.quote([f"**{state} variation — {action}{label}**", ""] + body)
 
     @staticmethod
     def _prefix(label, body):
@@ -575,29 +732,36 @@ class Volume:
         return [label, ""] + body
 
     def b_clause_variation(self, e, level):
-        state, vtype = e.get("variation"), (e.get("variation-type") or "").upper()
+        state = e.get("variation") or e.get("state") or "State"
+        vtype = (e.get("variation-type") or e.get("type") or "").upper()
         num = getattr(self, "_clause_num", "")
         if vtype == "DELETE":
-            return self.quote([f"**{state} variation — clause deleted in {state}**", "",
-                               esc(e.get("deleted-text") or "")])
+            return self.quote([f"**{state} variation - clause deleted in {state}**", "",
+                               esc(e.get("deleted-text") or "")] + self.blocks(e, level, skip=("title",)))
+        # Current ABCB ZIPs embed replacement text in the variation element.
+        if list(e):
+            action = "replaces" if vtype == "REPLACE" else "varies"
+            return self.quote([f"**{state} variation - {num} {action} the national provision**", ""] +
+                              self.blocks(e, level, skip=("title",)))
         hit = self.find_variation("clause", e, num, getattr(self, "_clause_stem", None))
         if hit and hit[1].get("id") in self.in_map:
-            return self.quote([f"**{state} variation** — {num} is replaced in {state}; "
+            return self.quote([f"**{state} variation** - {num} is replaced in {state}; "
                                f"see **{state} {num}** in this Part."])
         if hit:
             keep = self._clause_num
             inner = self.blocks(hit[1], 6)
             self._clause_num = keep
-            return self.quote([f"**{state} variation — {state} {num} replaces {num} in {state}**", ""] + inner)
+            return self.quote([f"**{state} variation - {state} {num} replaces {num} in {state}**", ""] + inner)
         self.warn(f"{state} replacement for clause {num} not found in zip")
-        return self.quote([f"**{state} variation** — {num} is replaced in {state} "
-                           f"(replacement text not present in this download)."])
+        return self.quote([f"**{state} variation** - {num} is replaced in {state} "
+                           "(replacement text not present in this download)."])
 
     # ---- parts, specifications, pages ------------------------------------
 
     def _structure_title(self, e):
-        num, title = self.plain(e.find("num")), self.plain(e.find("title"))
-        state = e.get("variation")
+        num = self.plain(e.find("num")) or e.get("num", "")
+        title = self.plain(e.find("title")) or e.get("title", "")
+        state = e.get("variation") or e.get("state")
         kind = {"part": "Part", "specification": "Specification"}.get(e.tag, "")
         if e.tag == "page" or num.lower().startswith(kind.lower()) or title.lower().startswith(kind.lower()):
             kind = ""
@@ -614,7 +778,7 @@ class Volume:
             for c in own[1]:
                 if c.tag in ("intro-part", "callout", "p"):
                     lines += self.block(c, level + 1)
-        self._part_num = self.plain(e.find("num"))
+        self._part_num = self.plain(e.find("num")) or e.get("num", "")
         return lines + self.blocks(e, level + 1)
 
     b_specification = b_part
@@ -625,24 +789,29 @@ class Volume:
         return self.heading(level, SUBTOPIC.get(kind, kind.title())) + self.blocks(e, level + 1)
 
     def b_part_variation(self, e, level):
-        state, vtype = e.get("variation"), (e.get("variation-type") or "").upper()
+        state = e.get("variation") or e.get("state") or "State"
+        vtype = (e.get("variation-type") or e.get("type") or "").upper()
         kind = "specification" if e.tag.startswith("specification") else "part"
-        num = getattr(self, "_part_num", "")
+        num = e.get("num") or getattr(self, "_part_num", "")
         if vtype == "DELETE" or e.get("deleted-text"):
-            return self.quote([f"**{state} variation — this {kind.title()} does not apply in {state}**", "",
-                               esc(e.get("deleted-text") or "")])
+            return self.quote([f"**{state} variation - this {kind.title()} does not apply in {state}**", "",
+                               esc(e.get("deleted-text") or "")] + self.blocks(e, level, skip=("title",)))
+        # Current ABCB ZIPs embed replacement text in the variation element.
+        if list(e):
+            return self.quote([f"**{state} variation - replacement for {kind.title()} {num} in {state}**", ""] +
+                              self.blocks(e, level, skip=("title",)))
         hit = self.find_variation(kind, e, num, getattr(self, "_part_stem", None))
         if hit and hit[1].get("id") in self.in_map:
-            return self.quote([f"**{state} variation** — this {kind.title()} is replaced in {state}; "
+            return self.quote([f"**{state} variation** - this {kind.title()} is replaced in {state}; "
                                f"see **{state} {kind.title()} {num}**."])
         if hit:
             keep = self._part_num
             inner = self.blocks(hit[1], level)
             self._part_num = keep
-            return self.heading(level, f"{state} variation — replacement for {kind.title()} {num} in {state}") + inner
+            return self.heading(level, f"{state} variation - replacement for {kind.title()} {num} in {state}") + inner
         self.warn(f"{state} replacement for {kind} {num} not found in zip")
-        return self.quote([f"**{state} variation** — this {kind.title()} is replaced in {state} "
-                           f"(replacement text not present in this download)."])
+        return self.quote([f"**{state} variation** - this {kind.title()} is replaced in {state} "
+                           "(replacement text not present in this download)."])
 
     b_specification_variation = b_part_variation
 
@@ -671,6 +840,8 @@ class Volume:
             lines = [head, ""] + lines
         return lines
 
+    b_glossentry = b_abcb_glossentry
+
     def b_glossref(self, e, level):
         lines = []
         hit = self.by_id.get(e.get("id")) or self.by_file.get((e.get("href") or "").split("/")[-1])
@@ -690,6 +861,20 @@ class Volume:
 
     def chunks(self):
         """Yield (section heading, element) for each part-sized unit, in order."""
+        if self.flat.tag in ("ncc-volume", "ncc-standard"):
+            for group in self.flat.findall("ncc-section"):
+                nav = self.plain(group.find("title"))
+                num = group.get("num", "").strip()
+                section = " ".join(x for x in (num, nav) if x)
+                if not num and nav.lower() in ("front matter", "preface"):
+                    section = "Front matter"
+                for child in group:
+                    if child.tag in ("part", "specification", "page", "part-variation",
+                                     "specification-variation", "abcb-map"):
+                        yield section, child
+            return
+
+        # Legacy flattened XML map layout.
         for group in self.flat:
             if group.tag not in ("topichead", "topicset"):
                 continue
@@ -832,6 +1017,18 @@ def write_instructions(out_root):
     (out_root / "AGENTS.md").write_text(text, encoding="utf-8")
 
 
+def is_source_zip(path):
+    """Return whether a ZIP contains a converter-supported NCC XML document."""
+    try:
+        with zipfile.ZipFile(path) as z:
+            return any(PurePosixPath(name).name.lower() == "contents.xml" or
+                       name.lower().endswith("/xmls/flattenedfile.xml") or
+                       name.lower() == "xmls/flattenedfile.xml"
+                       for name in z.namelist())
+    except (OSError, zipfile.BadZipFile):
+        return False
+
+
 def main():
     here = Path(__file__).resolve().parent
     ap = argparse.ArgumentParser(description="Convert NCC XML zip downloads to Markdown.")
@@ -840,9 +1037,9 @@ def main():
     ap.add_argument("-v", "--verbose", action="store_true", help="list every warning")
     args = ap.parse_args()
 
-    zips = args.zips or sorted(here.glob("*.zip"))
+    zips = args.zips or [p for p in sorted(here.glob("*.zip")) if is_source_zip(p)]
     if not zips:
-        raise SystemExit(f"no zip files found in {here}")
+        raise SystemExit(f"no supported NCC source ZIP files found in {here}")
     for zp in zips:
         vol = Volume(zp)
         out, count = vol.build(args.out)

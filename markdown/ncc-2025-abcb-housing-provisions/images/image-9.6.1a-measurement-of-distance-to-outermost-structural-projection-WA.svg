@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Drawing_Layer" data-name="Drawing Layer" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 517.21 189.57">
+  <defs>
+    <style>
+      .cls-1, .cls-2 {
+        fill: #231f20;
+      }
+
+      .cls-3 {
+        stroke-width: .75px;
+      }
+
+      .cls-3, .cls-4, .cls-5, .cls-6, .cls-7, .cls-8, .cls-9, .cls-10 {
+        fill: none;
+        stroke: #231f20;
+      }
+
+      .cls-3, .cls-4, .cls-5, .cls-6, .cls-7, .cls-8, .cls-10 {
+        stroke-linejoin: round;
+      }
+
+      .cls-3, .cls-4, .cls-6 {
+        stroke-linecap: round;
+      }
+
+      .cls-11 {
+        letter-spacing: -.06em;
+      }
+
+      .cls-12 {
+        letter-spacing: -.07em;
+      }
+
+      .cls-6, .cls-9 {
+        stroke-width: .5px;
+      }
+
+      .cls-7 {
+        stroke-width: .25px;
+      }
+
+      .cls-8 {
+        stroke-width: 2px;
+      }
+
+      .cls-9 {
+        stroke-miterlimit: 10;
+      }
+
+      .cls-10 {
+        stroke-dasharray: 11.88 5.94;
+      }
+
+      .cls-2 {
+        font-family: ArialMT, Arial;
+        font-size: 12px;
+      }
+
+      .cls-13 {
+        letter-spacing: -.04em;
+      }
+    </style>
+  </defs>
+  <g id="Timber_Section" data-name="Timber Section">
+    <polyline class="cls-5" points="57.44 167.26 57.44 98.49 89.69 98.49 89.69 167.26"/>
+    <polyline class="cls-5" points="7.81 21.35 202.88 112.89 200.75 117.26 7.81 26.63"/>
+    <line class="cls-5" x1="7.81" y1="61.68" x2="189.67" y2="146.21"/>
+    <line class="cls-5" x1="7.81" y1="33.61" x2="189.67" y2="118.86"/>
+    <g>
+      <line class="cls-3" x1="74.92" y1="147.98" x2="89.59" y2="98.49"/>
+      <line class="cls-3" x1="89.59" y1="147.98" x2="74.92" y2="98.49"/>
+      <line class="cls-4" x1="74.92" y1="147.98" x2="89.59" y2="147.98"/>
+      <line class="cls-4" x1="74.92" y1="98.49" x2="74.92" y2="147.98"/>
+      <line class="cls-4" x1="89.59" y1="147.98" x2="89.59" y2="98.49"/>
+      <line class="cls-4" x1="74.92" y1="98.49" x2="89.59" y2="98.49"/>
+    </g>
+    <g>
+      <line class="cls-3" x1="189.67" y1="151.35" x2="196.8" y2="115.56"/>
+      <line class="cls-3" x1="196.8" y1="151.35" x2="189.67" y2="115.56"/>
+      <line class="cls-4" x1="189.67" y1="151.35" x2="196.8" y2="151.35"/>
+      <line class="cls-4" x1="189.67" y1="115.56" x2="189.67" y2="151.35"/>
+      <line class="cls-4" x1="196.8" y1="151.35" x2="196.8" y2="115.56"/>
+      <line class="cls-4" x1="189.67" y1="115.56" x2="196.8" y2="115.56"/>
+    </g>
+    <g>
+      <line class="cls-6" x1="185.9" y1="116.42" x2="174.97" y2="105.84"/>
+      <line class="cls-6" x1="188" y1="111.87" x2="172.86" y2="110.39"/>
+      <line class="cls-4" x1="185.9" y1="116.42" x2="188" y2="111.87"/>
+      <line class="cls-4" x1="172.86" y1="110.39" x2="185.9" y2="116.42"/>
+      <line class="cls-4" x1="188" y1="111.87" x2="174.97" y2="105.84"/>
+      <line class="cls-4" x1="172.86" y1="110.39" x2="174.97" y2="105.84"/>
+    </g>
+    <g>
+      <line class="cls-6" x1="128.52" y1="89.43" x2="117.59" y2="78.85"/>
+      <line class="cls-6" x1="130.62" y1="84.88" x2="115.48" y2="83.4"/>
+      <line class="cls-4" x1="128.52" y1="89.43" x2="130.62" y2="84.88"/>
+      <line class="cls-4" x1="115.48" y1="83.4" x2="128.52" y2="89.43"/>
+      <line class="cls-4" x1="130.62" y1="84.88" x2="117.59" y2="78.85"/>
+      <line class="cls-4" x1="115.48" y1="83.4" x2="117.59" y2="78.85"/>
+    </g>
+    <g>
+      <line class="cls-6" x1="75.79" y1="64.72" x2="64.86" y2="54.14"/>
+      <line class="cls-6" x1="77.89" y1="60.17" x2="62.75" y2="58.69"/>
+      <line class="cls-4" x1="75.79" y1="64.72" x2="77.89" y2="60.17"/>
+      <line class="cls-4" x1="62.75" y1="58.69" x2="75.79" y2="64.72"/>
+      <line class="cls-4" x1="77.89" y1="60.17" x2="64.86" y2="54.14"/>
+      <line class="cls-4" x1="62.75" y1="58.69" x2="64.86" y2="54.14"/>
+    </g>
+    <g>
+      <line class="cls-6" x1="22.05" y1="39.51" x2="11.12" y2="28.94"/>
+      <line class="cls-6" x1="24.15" y1="34.97" x2="9.02" y2="33.48"/>
+      <line class="cls-4" x1="22.05" y1="39.51" x2="24.15" y2="34.97"/>
+      <line class="cls-4" x1="9.02" y1="33.48" x2="22.05" y2="39.51"/>
+      <line class="cls-4" x1="24.15" y1="34.97" x2="11.12" y2="28.94"/>
+      <line class="cls-4" x1="9.02" y1="33.48" x2="11.12" y2="28.94"/>
+    </g>
+    <polyline class="cls-8" points="198.55 118.06 198.55 129.35 211.06 129.35 215.65 118.44"/>
+    <g>
+      <line class="cls-5" x1="197.6" y1="7.75" x2="197.41" y2="13.75"/>
+      <polyline class="cls-10" points="197.22 19.68 196.8 32.71 196.8 105.81"/>
+      <line class="cls-5" x1="196.8" y1="108.78" x2="196.8" y2="114.78"/>
+    </g>
+    <line class="cls-5" x1="356.18" y1="7.75" x2="356.18" y2="167.26"/>
+    <g>
+      <line class="cls-7" x1="206.46" y1="33.48" x2="347.32" y2="33.48"/>
+      <polygon class="cls-1" points="208.45 36.39 197.6 33.48 208.45 30.58 208.45 36.39"/>
+      <polygon class="cls-1" points="345.33 36.39 356.18 33.48 345.33 30.58 345.33 36.39"/>
+    </g>
+    <g>
+      <line class="cls-7" x1="380.47" y1="65.97" x2="365.03" y2="65.97"/>
+      <polygon class="cls-1" points="367.02 63.07 356.18 65.97 367.02 68.88 367.02 63.07"/>
+    </g>
+    <g>
+      <line class="cls-7" x1="221.9" y1="138.87" x2="206.46" y2="138.87"/>
+      <polygon class="cls-1" points="208.45 135.96 197.6 138.87 208.45 141.77 208.45 135.96"/>
+    </g>
+  </g>
+  <polyline class="cls-9" points="44.39 167.07 70 167.07 75.23 159.96 75.23 174.18 80.46 167.07 102.74 167.07"/>
+  <polyline class="cls-9" points="7.81 7.75 7.81 36.54 14.92 42.42 .69 42.42 7.81 48.31 7.81 78.85"/>
+  <text class="cls-2" transform="translate(214.56 10.3)"><tspan x="0" y="0">Separation required by </tspan><tspan class="cls-13" x="0" y="14.4">W</tspan><tspan class="cls-11" x="10.88" y="14.4">A</tspan><tspan x="18.22" y="14.4" xml:space="preserve"> 9.6.2(1)</tspan></text>
+  <text class="cls-2" transform="translate(385.13 71.67)"><tspan x="0" y="0">Allotment boundar</tspan><tspan class="cls-12" x="97.39" y="0">y</tspan><tspan x="102.5" y="0">, the </tspan><tspan x="0" y="14.4">external wall of another </tspan><tspan x="0" y="28.8">building or the outermost</tspan><tspan x="0" y="43.2">structural projection of </tspan><tspan x="0" y="57.6">another roofed outdoor </tspan><tspan x="0" y="72">area</tspan></text>
+  <text class="cls-2" transform="translate(223.87 142.47)"><tspan x="0" y="0">Outermost structural </tspan><tspan x="0" y="14.4">projection of roofed </tspan><tspan x="0" y="28.8">outdoor area complying </tspan><tspan x="0" y="43.2">with </tspan><tspan class="cls-13" x="24.67" y="43.2">W</tspan><tspan class="cls-11" x="35.55" y="43.2">A</tspan><tspan x="42.9" y="43.2" xml:space="preserve"> 9.6.2(1) </tspan></text>
+</svg>
