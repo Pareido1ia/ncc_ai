@@ -1,0 +1,4 @@
+Gaps found while converting ncc-2025-livable-housing-design.zip. Each is also marked inline with a
+'Conversion note' in the markdown.
+
+- no SVG for Figure 6.2a: Location of framing for walls surrounding a bath (Images/image-6-2a-location-of-noggings-for-walls-surrounding-a-bath.eps)

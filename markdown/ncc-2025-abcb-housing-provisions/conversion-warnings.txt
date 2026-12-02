@@ -1,0 +1,17 @@
+Gaps found while converting ncc-2025-abcb-housing-provisions.zip. Each is also marked inline with a
+'Conversion note' in the markdown.
+
+- no SVG for Figure 7.4.4 (explanatory): Valley gutter profile (Images/image-7-4-4-explanatory-valley-gutter-profile.eps)
+- no SVG for Figure 8.2.2 (explanatory): Guidance for the installation of windows and positioning of relevant fixing points (image file not in zip)
+- no SVG for SA Figure 9.2.9: Concession for encroachment of eaves (Images/image-9-2-9-concession-for-encroachment-of-eaves-SA.eps)
+- no SVG for WA Figure 9.6.1a: Measurement of distance to outermost structural projection (Images/image-9.6.1a-measurement-of-distance-to-outermost-structural-projection-WA.eps)
+- no SVG for WA Figure 9.6.1b: Measurement of distance to outermost projection (Images/image-9.6.1b-measurement-of-distance-to-outermost-projection-WA.eps)
+- no SVG for WA Figure 9.6.1c: Measurement of distance — buildings of different heights on the same allotment — roofed outdoor area complying with WA 9.6.2(1) (image file not in zip)
+- no SVG for WA Figure 9.6.2a: Identifying a roofed outdoor area satisfying WA 9.6.2(3)(a) and (b) (image file not in zip)
+- no SVG for WA Figure 9.6.2b: Requirements for non-combustible construction (Images/image-9.6.2b-requirements-for-non-combustible-construction-WA.eps)
+- no SVG for WA Figure 9.6.2c: Requirements for non-combustible infill panels (Images/image-9.6.2c-requirements-for-non-combustible-infill-panels-WA.eps)
+- no SVG for WA Figure 9.6.2d: Separation of roofed outdoor areas from an allotment boundary with a non-combustible fence or screen (image file not in zip)
+- unresolved image-reference reference: ERROR_IN_RESOLVING_URI:10-2-28-typical-shower-construction.xml
+- unresolved table-reference reference: /tmp/QppServer/Publishing/601d5817-38d4-46f4-a9ae-3e54027c73d5/7439_0.2.0.xml
+- no SVG for NT Figure 13.2.5b: Measurement of a projection for wall shading (Images/image-13.2.5b-measurement-of-a-projection-for-wall-shading-NT.eps)
+- no SVG for Figure 13.2.7b (explanatory): Floors of upper storeys of Class 1 buildings projecting beyond the external walls of the ground floor (image file not in zip)

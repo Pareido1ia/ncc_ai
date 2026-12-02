@@ -1,0 +1,5 @@
+Gaps found while converting ncc-2025-volume-one.zip. Each is also marked inline with a
+'Conversion note' in the markdown.
+
+- table * * * * * has no content
+- no SVG for Figure S37C7b: Permanent external vertical shading – measurement of D, W and H (image file not in zip)
