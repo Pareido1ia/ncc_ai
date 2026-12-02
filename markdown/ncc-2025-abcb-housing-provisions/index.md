@@ -1,6 +1,5 @@
 # ABCB Housing Provisions — contents
 
-Whole volume in one file: [ncc-2025-abcb-housing-provisions.md](ncc-2025-abcb-housing-provisions.md)
 
 ## Front matter
 

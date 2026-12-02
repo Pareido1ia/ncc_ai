@@ -1,6 +1,5 @@
 # NCC 2025 Volume One - Building Code of Australia Class 2 to 9 buildings — contents
 
-Whole volume in one file: [ncc-2025-volume-one.md](ncc-2025-volume-one.md)
 
 ## Preface
 

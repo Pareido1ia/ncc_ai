@@ -1,6 +1,5 @@
 # NCC 2025 Volume Three - Plumbing Code of Australia — contents
 
-Whole volume in one file: [ncc-2025-volume-three.md](ncc-2025-volume-three.md)
 
 ## Preface
 

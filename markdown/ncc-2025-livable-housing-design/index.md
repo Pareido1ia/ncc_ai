@@ -1,6 +1,5 @@
 # Livable Housing Design — contents
 
-Whole volume in one file: [ncc-2025-livable-housing-design.md](ncc-2025-livable-housing-design.md)
 
 ## Front matter
 

@@ -8,11 +8,14 @@ Usage:
 
 Each zip is one volume. For every volume the script writes:
 
-    <out>/<volume>/<volume>.md      the whole volume in one file
     <out>/<volume>/index.md         table of contents linking to the part files
     <out>/<volume>/parts/NNN-*.md   one file per Part / Specification / page
     <out>/<volume>/images/*.svg     figures referenced from the markdown
     <out>/AGENTS.md                 how an AI agent should read the output
+
+The source XML zip archives are not included in this repository. To regenerate
+the Markdown, download the relevant ABCB zip files and place them beside this
+script before running it.
 
 The zips are read in place (nothing is extracted except the SVG figures), and a
 volume's output folder is rebuilt from scratch on every run. Standard library
@@ -713,12 +716,10 @@ class Volume:
         title = self.plain(self.flat.find("title")) or self.name
         year = self.flat.get("publishing-year") or ""
         source = f"{title}{' (' + year + ')' if year and year not in title else ''}"
-        full = [f"# {title}", "", f"*Source: {self.zip_path.name}*", ""]
-        index = [f"# {title} — contents", "", f"Whole volume in one file: [{self.name}.md]({self.name}.md)", ""]
+        index = [f"# {title} contents", ""]
         last_section, count = None, 0
         for section, elem in self.chunks():
             if section != last_section:
-                full += self.heading(2, section or "Front matter")
                 index += ["", f"## {section or 'Front matter'}", ""]
                 last_section = section
             count += 1
@@ -727,9 +728,7 @@ class Volume:
             body = self.block(elem, 1)
             crumb = f"*{source}{' › ' + section if section else ''}*"
             self._write(out / "parts" / fname, body[:2] + [crumb, ""] + body[2:], "../images/")
-            full += self.block(elem, 3)
             index.append(f"- [{head}](parts/{fname})")
-        self._write(out / f"{self.name}.md", full, "images/")
         self._write(out / "index.md", index, "images/")
 
         if self.used_images:
@@ -777,8 +776,8 @@ for its detailed requirements; follow that reference into the other folder.
 3. To locate a known clause, search `parts/` for its number (e.g. `D4D6` or
    `10.4.1`); it appears as a heading. Cross-references in the text are plain
    clause numbers, so the same search follows them.
-4. `<volume>.md` is the whole volume in one file. Use it for searching, not for
-   loading whole: it is too large for most context windows.
+4. The volume is split into Part-sized files. Read the relevant files in
+   `parts/` rather than trying to load an entire volume at once.
 
 ## Conventions in the text
 

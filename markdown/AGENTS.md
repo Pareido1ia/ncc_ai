@@ -27,8 +27,8 @@ for its detailed requirements; follow that reference into the other folder.
 3. To locate a known clause, search `parts/` for its number (e.g. `D4D6` or
    `10.4.1`); it appears as a heading. Cross-references in the text are plain
    clause numbers, so the same search follows them.
-4. `<volume>.md` is the whole volume in one file. Use it for searching, not for
-   loading whole: it is too large for most context windows.
+4. The volume is split into Part-sized files. Read the relevant files in
+   `parts/` rather than trying to load an entire volume at once.
 
 ## Conventions in the text
 
