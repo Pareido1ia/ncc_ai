@@ -220,7 +220,7 @@ This Part sets out the requirements for any part of a heated water service of a 
 
 ### B2D1 Deemed-to-Satisfy Provisions
 
-**(1)** Performance Requirement B2P1 is satisfied if heated water is supplied by—
+**(1)** Performance RequirementB2P1 is satisfied if heated water is supplied by—
 
 - (a) the Network Utility Operator’s drinking water supply; or
 - (b) an alternative drinking water supply.
@@ -236,6 +236,8 @@ This Part sets out the requirements for any part of a heated water service of a 
 > There are no Deemed-to-Satisfy Provisions for warm water systems.
 
 ### B2D2 Water heater in a heated water supply system
+
+*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
 
 **(1)** In a new Class 1 or Class 10 building, a water heater in a heated water supply system must be—
 
@@ -295,6 +297,8 @@ This Part sets out the requirements for any part of a heated water service of a 
 
 > **SA variation - B2D2 replaces the national provision**
 >
+> *[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
+>
 > **(1)** In a new or established Class 1 or Class 10 building, a water heater in a heated water supply system must comply with a standard made under section 66 of the Water Industry Act 2012.
 >
 > **(2)** The requirements of (1) do not apply to the following:
@@ -306,13 +310,15 @@ This Part sets out the requirements for any part of a heated water service of a 
 >
 > > **Note: Gas water heaters**
 > >
-> > The energy ratings for natural gas and LPG water heaters are available at: http://www.aga.asn.au/product_directory
+> > The energy ratings for natural gas and LPG water heaters are available at: [http://www.aga.asn.au/product_directory](http://www.aga.asn.au/product_directory)
 >
 > > **Note: Solar water heaters and electric heat pump water heaters**
 > >
-> > STCs are Small-scale Technology Certificates. References to Renewable Energy Certificates (RECs) refer equally to STCs. The number of STCs is provided for each eligible model of solar water heater and electric heat pump water heater at: https://www.cleanenergyregulator.gov.au/RET/Scheme-participants-and-industry/Agents-and-installers/Small-scale-systems-eligible-for-certificates/Register-of-solar-water-heaters.
+> > STCs are Small-scale Technology Certificates. References to Renewable Energy Certificates (RECs) refer equally to STCs. The number of STCs is provided for each eligible model of solar water heater and electric heat pump water heater at: [https://www.cleanenergyregulator.gov.au/RET/Scheme-participants-and-industry/Agents-and-installers/Small-scale-systems-eligible-for-certificates/Register-of-solar-water-heaters](https://www.cleanenergyregulator.gov.au/RET/Scheme-participants-and-industry/Agents-and-installers/Small-scale-systems-eligible-for-certificates/Register-of-solar-water-heaters).
 
 > **TAS variation - B2D2 replaces the national provision**
+>
+> *[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
 >
 > **(1)** In a new Class 1 or Class 10 building—
 >
@@ -390,7 +396,7 @@ This Part sets out the requirements for any part of a heated water service of a 
 > >
 > > AS/NZS 6400 Water Efficient Products - Rating and labelling, provides the basis for the rating and labelling of a range of products under the mandatory Water Efficiency Labelling and Standards (WELS) Scheme.
 > >
-> > B2D4 outlines the minimum level of water efficiency for certain plumbing products and fixtures, however the adoption of products and technologies of greater efficiency should be considered.
+> > B2D4 outlines the minimum level of water efficiency for certain plumbing productsand fixtures, however the adoption ofproducts and technologies of greater efficiency should be considered.
 
 ### B2D5 Maximum delivery temperature
 
@@ -444,7 +450,7 @@ This Part sets out the requirements for any part of a heated water service of a 
 >   - (i) residential part of an aged care building; or
 >   - (ii) patient care area in a health-care building; or
 >   - (iii) part of an early childhood centre, or primary or secondary school, that is used by children; or
->   - (iv) designated accessible facility in a common area of a Class 2 building, or in any part of a Class 3, Class 5, Class 6, Class 7, Class 8, Class 9 a, 9b, 9c or Class 10 building; or
+>   - (iv) designated accessible facility in a common area of a Class 2 building, or in any part of a Class 3, Class 5, Class 6, Class 7, Class 8, Class 9a, 9b, 9c or Class 10 building; or
 > - (b) not more than 50 °C in all other cases.
 >
 > **(2)** All new solar water installations (including solar water heater replacements) shall be in accordance with 1(a) and (b).
@@ -637,6 +643,8 @@ This Part sets out the requirements for any part of a heated water service of a 
 **(1)** A heated water service in a designated bushfire prone area must be in accordance with AS 3959.
 
 ### B2D11 Solar heated water
+
+*[XML climate applicability: Climate zone 4, Climate zone 5, Climate zone 6, Climate zone 7, Climate zone 8]*
 
 **(1)** A solar heated water supply system for food preparation and sanitary purposes, where installed in a new building in climate zones 1, 2 or 3, is not required to comply with Section 8 of AS/NZS 3500.4.
 

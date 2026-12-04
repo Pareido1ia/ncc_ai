@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 25.1.0, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="LINE_18" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 552.76 586.77" style="enable-background:new 0 0 552.76 586.77;" xml:space="preserve">
+<style type="text/css">
+	.st0{fill-rule:evenodd;clip-rule:evenodd;fill:none;}
+	.st1{clip-path:url(#SVGID_2_);fill:none;stroke:#221F1F;stroke-width:0.5;stroke-linejoin:round;}
+	.st2{fill-rule:evenodd;clip-rule:evenodd;fill:url(#SVGID_3_);}
+	.st3{fill:none;stroke:#231F20;stroke-miterlimit:10;stroke-dasharray:5,11,25,11;}
+	.st4{fill:none;stroke:#231F20;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	.st5{font-family:'ArialMT';}
+	.st6{font-size:12px;}
+	.st7{fill:none;stroke:#231F20;stroke-width:0.25;stroke-linecap:round;stroke-linejoin:round;}
+	.st8{fill:#231F20;}
+	.st9{fill:none;stroke:#231F20;stroke-width:0.25;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+</style>
+<pattern  x="-21.26" y="507.51" width="72" height="72" patternUnits="userSpaceOnUse" id="diagonal_cross_hatch" viewBox="6.18 -86.18 72 72" style="overflow:visible;">
+	<g>
+		<rect x="6.18" y="-86.18" class="st0" width="72" height="72"/>
+		<g>
+			<defs>
+				<rect id="SVGID_1_" x="6.18" y="-86.18" width="72" height="72"/>
+			</defs>
+			<clipPath id="SVGID_2_">
+				<use xlink:href="#SVGID_1_"  style="overflow:visible;"/>
+			</clipPath>
+			<line class="st1" x1="0.18" y1="-74.18" x2="18.18" y2="-92.18"/>
+			<line class="st1" x1="0.18" y1="-68.18" x2="24.18" y2="-92.18"/>
+			<line class="st1" x1="0.18" y1="-62.18" x2="30.18" y2="-92.18"/>
+			<line class="st1" x1="0.18" y1="-56.18" x2="36.18" y2="-92.18"/>
+			<line class="st1" x1="0.18" y1="-50.18" x2="42.18" y2="-92.18"/>
+			<line class="st1" x1="0.18" y1="-44.18" x2="48.18" y2="-92.18"/>
+			<line class="st1" x1="0.18" y1="-38.18" x2="54.18" y2="-92.18"/>
+			<line class="st1" x1="0.18" y1="-32.18" x2="60.18" y2="-92.18"/>
+			<line class="st1" x1="0.18" y1="-26.18" x2="66.18" y2="-92.18"/>
+			<line class="st1" x1="0.18" y1="-20.18" x2="72.18" y2="-92.18"/>
+			<line class="st1" x1="0.18" y1="-14.18" x2="78.18" y2="-92.18"/>
+			<line class="st1" x1="0.18" y1="-8.18" x2="84.18" y2="-92.18"/>
+			<line class="st1" x1="6.18" y1="-8.18" x2="84.18" y2="-86.18"/>
+			<line class="st1" x1="12.18" y1="-8.18" x2="84.18" y2="-80.18"/>
+			<line class="st1" x1="18.18" y1="-8.18" x2="84.18" y2="-74.18"/>
+			<line class="st1" x1="24.18" y1="-8.18" x2="84.18" y2="-68.18"/>
+			<line class="st1" x1="30.18" y1="-8.18" x2="84.18" y2="-62.18"/>
+			<line class="st1" x1="36.18" y1="-8.18" x2="84.18" y2="-56.18"/>
+			<line class="st1" x1="42.18" y1="-8.18" x2="84.18" y2="-50.18"/>
+			<line class="st1" x1="48.18" y1="-8.18" x2="84.18" y2="-44.18"/>
+			<line class="st1" x1="54.18" y1="-8.18" x2="84.18" y2="-38.18"/>
+			<line class="st1" x1="52.18" y1="-0.18" x2="94.18" y2="-42.18"/>
+			<line class="st1" x1="58.18" y1="-0.18" x2="94.18" y2="-36.18"/>
+			<line class="st1" x1="64.18" y1="-0.18" x2="94.18" y2="-30.18"/>
+		</g>
+	</g>
+</pattern>
+<g id="HATCH">
+	<pattern  id="SVGID_3_" xlink:href="#diagonal_cross_hatch" patternTransform="matrix(1 0 0 1 129.8158 -118.9)">
+	</pattern>
+	<polygon class="st2" points="424.25,326.07 450.53,296.6 424.25,267.13 	"/>
+</g>
+<g id="LINE">
+	<g>
+		<line class="st3" x1="424.25" y1="75.79" x2="424.25" y2="517.41"/>
+	</g>
+</g>
+<g id="LINE_1_">
+	<line class="st4" x1="485.19" y1="75.79" x2="485.19" y2="517.41"/>
+</g>
+<g>
+	<g id="LINE_2_">
+		<line class="st4" x1="450.53" y1="296.6" x2="244.42" y2="65.41"/>
+	</g>
+	<g id="LINE_3_">
+		<line class="st4" x1="365.74" y1="296.6" x2="159.63" y2="65.41"/>
+	</g>
+	<g id="LINE_4_">
+		<line class="st4" x1="353.82" y1="296.6" x2="147.72" y2="65.41"/>
+	</g>
+	<g id="LINE_5_">
+		<line class="st4" x1="450.53" y1="296.6" x2="244.42" y2="527.79"/>
+	</g>
+	<g id="LINE_6_">
+		<line class="st4" x1="365.74" y1="296.6" x2="159.63" y2="527.79"/>
+	</g>
+	<g id="LINE_7_">
+		<line class="st4" x1="353.82" y1="296.6" x2="147.72" y2="527.79"/>
+	</g>
+</g>
+<g id="MTEXT">
+	<text transform="matrix(1 0 0 1 30.2445 300.5235)" class="st5 st6">Allowable encroachment</text>
+</g>
+<g id="MTEXT_1_">
+	<text transform="matrix(1 0 0 1 29.9534 190.5597)" class="st5 st6">Wall alignment</text>
+</g>
+<g id="MTEXT_2_">
+	<text transform="matrix(1 0 0 1 28.5296 393.6719)" class="st5 st6">Eaves</text>
+</g>
+<g id="MTEXT_3_">
+	<text transform="matrix(0 -1 1 0 520.3299 345.7386)" class="st5 st6">Allotment Boundary</text>
+</g>
+<g id="MTEXT_4_">
+	<text transform="matrix(1 0 0 1 403.1131 42.8855)" class="st5 st6">900 mm</text>
+</g>
+<g id="MTEXT_5_">
+	<text transform="matrix(1 0 0 1 326.2205 548.4085)" class="st5 st6">450 mm</text>
+</g>
+<g id="LEADER">
+	<g>
+		<g>
+			<line class="st7" x1="417.24" y1="296.6" x2="171.06" y2="296.6"/>
+			<g>
+				<polygon class="st8" points="415.76,294.42 423.89,296.6 415.76,298.78 				"/>
+			</g>
+		</g>
+	</g>
+</g>
+<g id="LEADER_1_">
+	<g>
+		<g>
+			<line class="st7" x1="246.88" y1="186.76" x2="114.8" y2="186.76"/>
+			<g>
+				<polygon class="st8" points="245.4,184.58 253.53,186.76 245.4,188.94 				"/>
+			</g>
+		</g>
+	</g>
+</g>
+<g id="LEADER_2_">
+	<g>
+		<g>
+			<line class="st7" x1="358.47" y1="389.75" x2="67.1" y2="389.75"/>
+			<g>
+				<polygon class="st8" points="356.99,387.57 365.12,389.75 356.99,391.93 				"/>
+			</g>
+		</g>
+	</g>
+</g>
+<g id="LINE_10_">
+	<g>
+		<g>
+			<line class="st7" x1="372.38" y1="49.34" x2="478.54" y2="49.34"/>
+			<g>
+				<polygon class="st8" points="373.87,51.52 365.74,49.34 373.87,47.16 				"/>
+			</g>
+			<g>
+				<polygon class="st8" points="477.05,51.52 485.19,49.34 477.05,47.16 				"/>
+			</g>
+		</g>
+	</g>
+</g>
+<g id="LINE_13_">
+	<g>
+		<g>
+			<line class="st7" x1="478.54" y1="555.25" x2="430.9" y2="555.25"/>
+			<g>
+				<polygon class="st8" points="477.05,553.08 485.19,555.25 477.05,557.43 				"/>
+			</g>
+			<g>
+				<polygon class="st8" points="432.38,553.08 424.25,555.25 432.38,557.43 				"/>
+			</g>
+		</g>
+	</g>
+</g>
+<g>
+	<g id="LINE_8_">
+		<line class="st9" x1="365.74" y1="257.83" x2="365.74" y2="41.69"/>
+	</g>
+	<g id="LINE_9_">
+		<line class="st9" x1="485.19" y1="61.59" x2="485.19" y2="41.69"/>
+	</g>
+	<g id="LINE_11_">
+		<line class="st9" x1="485.19" y1="531.61" x2="485.19" y2="562.91"/>
+	</g>
+	<g id="LINE_12_">
+		<line class="st9" x1="424.25" y1="531.61" x2="424.25" y2="562.91"/>
+	</g>
+	<g id="LINE_14_">
+		<line class="st9" x1="424.25" y1="555.25" x2="322.64" y2="555.25"/>
+	</g>
+</g>
+</svg>

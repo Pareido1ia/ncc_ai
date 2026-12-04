@@ -54,48 +54,16 @@
 - [VIC Part E3 Stormwater - Roof drainage systems](parts/035-VIC-Part-E3-Stormwater-Roof-drainage-systems.md)
 - [VIC Part E4 Stormwater - Surface drainage systems](parts/036-VIC-Part-E4-Stormwater-Surface-drainage-systems.md)
 
-## 2 Referenced documents
+## Schedules
 
-- [Referenced documents](parts/037-Referenced-documents.md)
-
-## 3 Commonwealth of Australia
-
-- [Footnote: Other legislation affecting buildings](parts/038-Footnote-Other-legislation-affecting-buildings.md)
-
-## 4 Australian Capital Territory
-
-- [ACT ACT Introduction](parts/039-ACT-ACT-Introduction.md)
-- [ACT ACT Footnote: Other legislation affecting water and plumbing systems](parts/040-ACT-ACT-Footnote-Other-legislation-affecting-water-and-plumbing-system.md)
-
-## 5 New South Wales
-
-- [NSW NSW Footnote: Other legislation affecting buildings](parts/041-NSW-NSW-Footnote-Other-legislation-affecting-buildings.md)
-
-## 6 Northern Territory
-
-- [NT NT Introduction](parts/042-NT-NT-Introduction.md)
-- [NT NT Footnote: Other legislation affecting buildings](parts/043-NT-NT-Footnote-Other-legislation-affecting-buildings.md)
-
-## 7 Queensland
-
-- [QLD QLD Introduction](parts/044-QLD-QLD-Introduction.md)
-
-## 8 South Australia
-
-- [SA SA Introduction](parts/045-SA-SA-Introduction.md)
-- [SA SA Footnote: Other legislation affecting buildings](parts/046-SA-SA-Footnote-Other-legislation-affecting-buildings.md)
-
-## 9 Tasmania
-
-- [TAS TAS Introduction](parts/047-TAS-TAS-Introduction.md)
-- [TAS TAS Footnote: Other legislation affecting buildings](parts/048-TAS-TAS-Footnote-Other-legislation-affecting-buildings.md)
-
-## 10 Victoria
-
-- [VIC VIC Introduction](parts/049-VIC-VIC-Introduction.md)
-- [VIC VIC Footnote: Other legislation affecting buildings](parts/050-VIC-VIC-Footnote-Other-legislation-affecting-buildings.md)
-
-## 11 Western Australia
-
-- [WA WA Introduction](parts/051-WA-WA-Introduction.md)
-- [WA WA Footnote: Other legislation affecting buildings](parts/052-WA-WA-Footnote-Other-legislation-affecting-buildings.md)
+- [Schedule 1 Definitions](parts/037-Schedule-1-Definitions.md)
+- [Schedule 2 Referenced documents](parts/038-Schedule-2-Referenced-documents.md)
+- [Schedule 3 Commonwealth of Australia](parts/039-Schedule-3-Commonwealth-of-Australia.md)
+- [ACT Schedule 4 Australian Capital Territory](parts/040-ACT-Schedule-4-Australian-Capital-Territory.md)
+- [NSW Schedule 5 New South Wales](parts/041-NSW-Schedule-5-New-South-Wales.md)
+- [NT Schedule 6 Northern Territory](parts/042-NT-Schedule-6-Northern-Territory.md)
+- [QLD Schedule 7 Queensland](parts/043-QLD-Schedule-7-Queensland.md)
+- [SA Schedule 8 South Australia](parts/044-SA-Schedule-8-South-Australia.md)
+- [TAS Schedule 9 Tasmania](parts/045-TAS-Schedule-9-Tasmania.md)
+- [VIC Schedule 10 Victoria](parts/046-VIC-Schedule-10-Victoria.md)
+- [WA Schedule 11 Western Australia](parts/047-WA-Schedule-11-Western-Australia.md)

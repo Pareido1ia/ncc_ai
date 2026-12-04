@@ -8,6 +8,8 @@ This Part contains Deemed-to-Satisfy Provisions for Part D1. It covers which bui
 
 ### D4D1 Deemed-to-Satisfy Provisions
 
+*[XML building applicability: Class 1a, Class 4, Class 10c]*
+
 **(1)** Where a Deemed-to-Satisfy Solution is proposed, Performance Requirements D1P1 to D1P6, D1P8 and D1P10 are satisfied by complying with—
 
 - (a) D2D2 to D2D23, D3D2 to D3D31 and D4D2 to D4D13; and
@@ -17,6 +19,8 @@ This Part contains Deemed-to-Satisfy Provisions for Part D1. It covers which bui
 - (e) for public transport buildings, Part I2.
 
 > **NSW variation — replaces subclause (1)**
+>
+> *[XML variation position: middle]*
 >
 > Where a Deemed-to-Satisfy Solution is proposed, Performance Requirements D1P1 to D1P6 and D1P8 to D1P10 are satisfied by complying with—
 >
@@ -28,6 +32,8 @@ This Part contains Deemed-to-Satisfy Provisions for Part D1. It covers which bui
 
 > **TAS variation — replaces subclause (1)**
 >
+> *[XML variation position: start]*
+>
 > Where a Deemed-to-Satisfy Solution is proposed, Performance Requirements D1P1 to D1P6, D1P8, D1P9 and TAS D1P10 are satisfied by complying with—
 >
 > - (a) D2D2 to D2D23, D3D2 to D3D30, D4D2 to D4D13 and TAS D4D14; and
@@ -37,13 +43,17 @@ This Part contains Deemed-to-Satisfy Provisions for Part D1. It covers which bui
 
 **(2)** Where a Performance Solution is proposed, the relevant Performance Requirements must be determined in accordance with A2G2(3) and A2G4(3) as applicable.
 
-**(3)** Performance Requirement D1P7 must be complied with if lifts are to be used to assist occupants to evacuate a building.
+**(3)** Performance RequirementD1P7 must be complied with if lifts are to be used to assist occupants to evacuate a building.
 
 > **TAS variation — replaces subclause (3)**
+>
+> *[XML variation position: middle]*
 >
 > This sub-clause has deliberately been left blank.
 
 ### D4D2 General building access requirements
+
+*[XML building applicability: Class 1a, Class 4, Class 10c]*
 
 **(1)** Buildings and parts of buildings must be accessible as required by this clause, unless exempted by D4D5.
 
@@ -67,6 +77,8 @@ This Part contains Deemed-to-Satisfy Provisions for Part D1. It covers which bui
 - (d) The requirements of (c) only apply where the space referred to in (c)(i) or (ii) is located on the levels served by the lift or ramp.
 
 > **SA variation — replaces subclause (4)**
+>
+> *[XML variation position: middle]*
 >
 > For a Class 2 building, access requirements are as follows:
 >
@@ -151,7 +163,9 @@ This Part contains Deemed-to-Satisfy Provisions for Part D1. It covers which bui
 
 ### D4D3 Access to buildings
 
-**(1)** An accessway must be provided to a building required to be accessible —
+*[XML building applicability: Class 1a, Class 4, Class 10c]*
+
+**(1)** An accessway must be provided to a building required to be accessible—
 
 - (a) from the main points of a pedestrian entry at the allotment boundary; and
 - (b) from another accessible building connected by a pedestrian link; and
@@ -184,7 +198,9 @@ except for pedestrian entrances serving only areas exempted by D4D5.
 
 ### D4D4 Parts of buildings to be accessible
 
-**(1)** In a building required to be accessible —
+*[XML building applicability: Class 1a, Class 4, Class 10c]*
+
+**(1)** In a building required to be accessible—
 
 - (a) every ramp and stairway, except for ramps and stairways in areas exempted by D4D5, must comply with—
   - (i) for a ramp, except a fire-isolated ramp, clause 7 of AS 1428.1; and
@@ -204,6 +220,8 @@ except for pedestrian entrances serving only areas exempted by D4D5.
 
 ### D4D5 Exemptions
 
+*[XML building applicability: Class 1a, Class 4, Class 10c]*
+
 **(1)** The following areas are not required to be accessible:
 
 - (a) An area where access would be inappropriate because of the particular purpose for which the area is used.
@@ -211,6 +229,8 @@ except for pedestrian entrances serving only areas exempted by D4D5.
 - (c) Any path of travel providing access only to an area exempted by (a) or (b).
 
 > **SA variation - D4D5 replaces the national provision**
+>
+> *[XML building applicability: Class 1a, Class 4, Class 10c]*
 >
 > **(1)** The following areas are not required to be accessible:
 >
@@ -220,6 +240,8 @@ except for pedestrian entrances serving only areas exempted by D4D5.
 > - (d) An area in a farm building and a bulk grain storage facility where access would be inappropriate because of the particular purpose for which the area is used.
 
 > **TAS variation - D4D5 replaces the national provision**
+>
+> *[XML building applicability: Class 1a, Class 4, Class 10c]*
 >
 > **(1)** The following areas are not required to be accessible:
 >
@@ -232,6 +254,8 @@ except for pedestrian entrances serving only areas exempted by D4D5.
 >   - (iii) the upper storeys is comprised of two or more Class 2 sole-occupancy units that are not made available for short-term rental.
 
 ### D4D6 Accessible carparking
+
+*[XML building applicability: Class 1a, Class 2, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Accessible carparking spaces—
 
@@ -246,7 +270,7 @@ except for pedestrian entrances serving only areas exempted by D4D5.
 
 - (a) Class 1b and 3 buildings:
   - (i) For a boarding house, guest house, hostel, lodging house, backpackers’ accommodation or the residential part of a hotel or motel, the number of accessible carparking spaces required is to be calculated by multiplying the total number of carparking spaces by the percentage of —
-    - (A) accessible sole-occupancy units to the total number of sole-occupancy units; or
+    - (A) accessiblesole-occupancy units to the total number of sole-occupancy units; or
     - (B) accessible bedrooms to the total number of bedrooms.
   - (ii) For the purposes of (i), the calculated number is taken to the next whole figure.
   - (iii) For a residential part of a school, accommodation for the aged, disabled or children, residential part of a health-care building which accommodates members of staff or the residential part of a detention centre — 1 accessible space for every 100 carparking spaces or part thereof.
@@ -263,13 +287,15 @@ except for pedestrian entrances serving only areas exempted by D4D5.
   - (iv) For a clinic or day surgery not forming part of a hospital — 1 accessible space for every 50 carparking spaces or part thereof.
 - (e) Class 9b buildings:
   - (i) For a school — 1 accessible space for every 100 carparking spaces or part thereof.
-  - (ii) For other assembly buildings —
+  - (ii) For other assembly buildings—
     - (A) with up to 1000 carparking spaces — 1 accessible space for every 50 carparking spaces or part thereof; and
     - (B) for each additional 100 carparking spaces or part thereof in excess of 1000 carparking spaces — 1 accessible space.
 
 ### D4D7 Signage
 
-**(1)** In a building required to be accessible —
+*[XML building applicability: Class 1a, Class 10c]*
+
+**(1)** In a building required to be accessible—
 
 - (a) braille and tactile signage complying with Specification 15 must—
   - (i) incorporate the international symbol of access or deafness, as appropriate, in accordance with AS 1428.1 and identify each—
@@ -295,6 +321,8 @@ except for pedestrian entrances serving only areas exempted by D4D5.
 
 ### D4D8 Hearing augmentation
 
+*[XML building applicability: Class 1a, Class 1b, Class 10c]*
+
 **(1)** A hearing augmentation system must be provided where an inbuilt amplification system, other than one used only for emergency warning, is installed—
 
 - (a) in a room in a Class 9b building; or
@@ -316,6 +344,8 @@ except for pedestrian entrances serving only areas exempted by D4D5.
 
 ### D4D9 Tactile indicators
 
+*[XML building applicability: Class 1a, Class 10c]*
+
 **(1)** For a building required to be accessible, tactile ground surface indicators must be provided to warn people who are blind or have a vision impairment that they are approaching—
 
 - (a) a stairway, other than a fire-isolated stairway; and
@@ -333,6 +363,8 @@ except for areas exempted by D4D5.
 **(3)** A hostel for the aged, nursing home for the aged, a residential aged care building, Class 3 accommodation for the aged, Class 9a health-care building or a Class 9c aged care building need not comply with (1)(a) and (d) if handrails incorporating a raised dome button in accordance with AS/NZS 1428.4.1 are provided to warn people who are blind or have a vision impairment that they are approaching a stairway or ramp.
 
 ### D4D10 Wheelchair seating spaces in Class 9b assembly buildings
+
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Where fixed seating is provided in a Class 9b assembly building, wheelchair seating spaces complying with AS 1428.1 must be provided in accordance with the following:
 
@@ -358,6 +390,8 @@ except for areas exempted by D4D5.
 
 ### D4D11 Swimming pools
 
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10c]*
+
 **(1)** Not less than 1 means of accessible water entry/exit in accordance with Specification 16 must be provided for each swimming pool required by D4D2 to be accessible.
 
 **(2)** An accessible entry/exit must be by means of—
@@ -373,16 +407,22 @@ except for areas exempted by D4D5.
 
 ### D4D12 Ramps
 
-**(1)** On an accessway —
+*[XML building applicability: Class 1a, Class 10c]*
+
+**(1)** On an accessway—
 
 - (a) a series of connected ramps must not have a combined vertical rise of more than 3.6 m; and
 - (b) a landing for a step ramp must not overlap a landing for another step ramp or ramp.
 
 ### D4D13 Glazing on an accessway
 
+*[XML building applicability: Class 1a, Class 10c]*
+
 **(1)** On an accessway, where there is no chair rail, handrail or transom, all frameless or fully glazed doors, sidelights and any glazing capable of being mistaken for a doorway or opening, must be clearly marked in accordance with AS 1428.1.
 
 > **TAS variation - D4D13 varies the national provision**
+>
+> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > > **TAS variation — varies subclause (1)**
 > >

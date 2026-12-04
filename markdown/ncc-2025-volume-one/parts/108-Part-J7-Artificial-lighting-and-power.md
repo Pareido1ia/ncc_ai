@@ -15,6 +15,8 @@ This Part contains Deemed-to-Satisfy Provisions for compliance with Part J1. It 
 
 ### J7D1 Deemed-to-Satisfy Provisions
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** Where a Deemed-to-Satisfy Solution is proposed, Performance Requirements J1P1 to J1P4 are satisfied by complying with—
 
 - (a) J2D2; and
@@ -27,6 +29,8 @@ This Part contains Deemed-to-Satisfy Provisions for compliance with Part J1. It 
 - (h) J9D2 to J9D5.
 
 > **NSW variation — replaces subclause (1)**
+>
+> *[XML variation position: middle]*
 >
 > Where a Deemed-to-Satisfy Solution is proposed, Performance Requirements NSW J1P1 and NSW J1P4 are satisfied by complying with—
 >
@@ -42,9 +46,13 @@ This Part contains Deemed-to-Satisfy Provisions for compliance with Part J1. It 
 
 ### J7D2 Application of Part
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** J7D3, J7D4 and J7D6(1)(b) do not apply to a Class 8 electricity network substation.
 
 ### J7D3 Artificial lighting
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** In a Class 4 part of a building—
 
@@ -56,6 +64,8 @@ This Part contains Deemed-to-Satisfy Provisions for compliance with Part J1. It 
 - (d) halogen lamps must be separately switched from fluorescent lamps.
 
 > **NSW variation — replaces subclause (1)**
+>
+> *[XML variation position: start]*
 >
 > This subclause does not apply in NSW.
 
@@ -75,6 +85,8 @@ This Part contains Deemed-to-Satisfy Provisions for compliance with Part J1. It 
   - (iii) $P$ = the predominant illumination power load.
 
 > **NSW variation — replaces subclause (2)**
+>
+> *[XML variation position: middle]*
 >
 > In a Class 3 or Class 5 to 9 building—
 >
@@ -209,6 +221,8 @@ Includes luminaires that can adjust their CCT to 3500 K or below.
 
 ### J7D4 Interior artificial lighting and power control
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** In a Class 4 part of a building, all artificial lighting of a room or space must be individually operated in accordance with Specification 40 by–
 
 - (a) a manual switch; or
@@ -217,11 +231,15 @@ Includes luminaires that can adjust their CCT to 3500 K or below.
 
 > **NSW variation — replaces subclause (1)**
 >
+> *[XML variation position: start]*
+>
 > This subclause does not apply in NSW.
 
 **(2)** Subject to (3) to (13), other than in a Class 4 part of a building, all artificial lighting must be controlled by demand-operated control devices in accordance with Specification 40.
 
 > **NSW variation — replaces subclause (2)**
+>
+> *[XML variation position: middle]*
 >
 > Subject to (3) to (12), in a Class 3 building and Class 5 to 9 building all artificial lighting must be controlled by demand-operated control devices in accordance with Specification 40.
 
@@ -267,6 +285,8 @@ must be controlled by a daylight sensor and dynamic lighting control device in a
 
 ### J7D5 Interior decorative and display lighting
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** Interior decorative and display lighting, such as for a foyer mural or art display, must be controlled—
 
 - (a) separately from other artificial lighting; and
@@ -276,6 +296,8 @@ must be controlled by a daylight sensor and dynamic lighting control device in a
 **(2)** Window display lighting must be controlled separately from other display lighting.
 
 ### J7D6 Exterior artificial lighting
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Exterior artificial lighting attached to or directed at the facade of a building, must—
 
@@ -294,9 +316,13 @@ must be controlled by a daylight sensor and dynamic lighting control device in a
 
 ### J7D7 Boiling water and chilled water storage units
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** Power supply to a boiling water or chilled water storage unit must be controlled by a time switch in accordance with Specification 40.
 
 ### J7D8 Lifts
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Lifts must—
 
@@ -327,5 +353,7 @@ Applies to the standby power used after 30 minutes.
 | ≥ 5 | D |
 
 ### J7D9 Escalators and moving walkways
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Escalators and moving walkways must have the ability to slow to between 0.2 m/s and 0.05 m/s when unused for more than 15 minutes.

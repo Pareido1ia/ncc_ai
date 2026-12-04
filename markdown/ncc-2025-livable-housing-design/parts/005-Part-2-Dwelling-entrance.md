@@ -56,7 +56,7 @@ The threshold of an entrance door that is subject to Clause 2.1 must—
 
 ## 2.3 Landing area
 
-An entrance door that is subject to Clause 2.1 must have a space of at least 1200 mm x 1200 mm on the external (arrival) side of the door that is—
+An entrance door that is subject to Clause 2.1must have a space of at least 1200 mm x 1200 mm on the external (arrival) side of the door that is—
 
 - (a) unobstructed (other than by a gate or a screen door); and
 - (b) level, or has a gradient not steeper than 1:40 if a gradient is necessary to allow for drainage.
@@ -65,7 +65,7 @@ An entrance door that is subject to Clause 2.1 must have a space of at least 120
 >
 > - (a) Clause 2.3 only applies to a Class 1a building.
 > - (b) Clause 2.3 does not apply to a dwelling that is exempt from compliance with Clause 1.1.
-> - (c) Clause 2.3 does not apply to an entrance door that serves an appurtenant Class 10a garage or carport in accordance with Clause 1.1(1)(b).
+> - (c) Clause 2.3 does not apply to an entrance door that serves an appurtenant Class 10a garage or carport in accordance withClause 1.1(1)(b).
 
 > **Note: Entrance doors to Class 2 sole-occupancy units**
 >

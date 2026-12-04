@@ -8,6 +8,8 @@ This Part focuses on safeguarding people from injury caused by structural failur
 
 ### H1O1 Objective
 
+*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
+
 **(1)** The Objective is to—
 
 - (a) safeguard people from injury caused by structural failure; and
@@ -19,6 +21,8 @@ This Part focuses on safeguarding people from injury caused by structural failur
 
 ### H1F1 Functional Statements
 
+*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
+
 **(1)** A building or structure is to withstand the combination of loads and other actions to which it may be reasonably subjected.
 
 **(2)** Glazing is to be installed in a building to avoid undue risk of injury to people.
@@ -26,6 +30,8 @@ This Part focuses on safeguarding people from injury caused by structural failur
 ## Performance Requirements
 
 ### H1P1 Structural reliability and resistance
+
+*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
 
 **(1)** By resisting the actions to which it may reasonably be expected to be subjected, a building or structure, during construction and use, with appropriate levels of reliability, must—
 
@@ -184,6 +190,8 @@ This Part focuses on safeguarding people from injury caused by structural failur
 
 ### H1P2 Buildings in flood areas
 
+*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
+
 **(1)** A building in a flood hazard area must be designed and constructed, to the degree necessary, to resist flotation, collapse or significant permanent movement resulting from the action of hydrostatic, hydrodynamic, erosion and scour, wind and other actions during the defined flood event.
 
 **(2)** The actions and requirements to be considered to satisfy (1) include but are not limited to—
@@ -215,6 +223,8 @@ This Part focuses on safeguarding people from injury caused by structural failur
 
 > **QLD variation - H1P2 varies the national provision**
 >
+> *[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
+>
 > > **QLD variation — varies subclause (1)**
 > >
 > > **(1)** The risk of primary building element in a Class 1 or 10 building being damaged by subterranean termites must be adequately minimised by the use of a suitable termite management measure that—
@@ -244,6 +254,8 @@ This Part focuses on safeguarding people from injury caused by structural failur
 
 ### H1V1 Structural reliability of components
 
+*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
+
 **(1)** This Verification Method is applicable to components with a resistance coefficient of variation of not more than 40%.
 
 **(2)** Where the calculated resistance coefficient of variation value is less than 10%, then a minimum value of 10% should be used.
@@ -264,8 +276,8 @@ This Part focuses on safeguarding people from injury caused by structural failur
     - (D) $V_{R}$ = coefficient of variation of the resistance; and
   - (iii) where the load action $S$ is due to the combination of multiple structural actions—
     - (A) $S = S_{1} + S_{2} + ... + S_{n}$; and
-    - (B) the mean of the combined load action is calculated in accordance with the equation: $\bar{S} = \bar{S}_{1} + \bar{S}_{2} + ... + \bar{S}_{n}$, where $\bar{S}_{i}$ is the mean of the ith action $S_{i}$; and
-    - (C) the standard deviation of the combined load action is calculated in accordance with the equation: $σ^{2}_{S} = σ^{2}_{S1} + σ^{2}_{S2} + ... + σ^{2}_{Sn}$, where $σ_{si}$ is the standard deviation of the ith action $S_{i}$; and
+    - (B) the mean of the combined load action is calculated in accordance with the equation: $\bar{S} = \bar{S}_{1} + \bar{S}_{2} + ... + \bar{S}_{n}$, where $\bar{S}_{i}$ is the mean of the *i*th action $S_{i}$; and
+    - (C) the standard deviation of the combined load action is calculated in accordance with the equation: $σ^{2}_{S} = σ^{2}_{S1} + σ^{2}_{S2} + ... + σ^{2}_{Sn}$, where $σ_{si}$ is the standard deviation of the *i*th action $S_{i}$; and
     - (D) the coefficient of the variation of the combined action $S$ is calculated in accordance with the equation: $V_{S} = \frac{σ_{S}}{\bar{S}}$.
 
 **Table: Annual action models**
@@ -350,6 +362,8 @@ This Part focuses on safeguarding people from injury caused by structural failur
 
 ### H1V2 Structural robustness
 
+*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
+
 **(1)** Compliance with H1P1(1)(c) is verified for structural robustness if (2) and (3) are complied with.
 
 **(2)** The structure is assessed such that the building remains stable and the resulting collapse does not extend further than the immediately adjacent storeys upon the notional removal in isolation of—
@@ -368,15 +382,21 @@ This Part focuses on safeguarding people from injury caused by structural failur
 
 ### H1D1 Deemed-to-Satisfy Provisions
 
+*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
+
 **(1)** Where a Deemed-to-Satisfy Solution is proposed, Performance Requirements H1P1 and H1P2 are satisfied by complying with H1D2 to H1D11.
 
 > **NSW variation — replaces subclause (1)**
+>
+> *[XML variation position: middle]*
 >
 > Where a Deemed-to-Satisfy Solution is proposed, Performance Requirements NSW H1P1 and H1P2 are satisfied by complying with H1D2 to H1D11.
 
 **(2)** Where a Performance Solution is proposed, the relevant Performance Requirements must be determined in accordance with A2G2(3) and A2G4(3) as applicable.
 
 ### H1D2 Structural provisions
+
+*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
 
 **(1)** A Class 1 or Class 10 building must be constructed in accordance with—
 
@@ -386,13 +406,17 @@ This Part focuses on safeguarding people from injury caused by structural failur
 
 ### H1D3 Site preparation
 
-**(1)** Performance Requirement H1P1 is satisfied for earthworks associated with the construction of a building or structure if they are in accordance with Part 3.2 of the ABCB Housing Provisions, provided that the site is classified as A, S, M, H or E in accordance with 4.2.2 of the ABCB Housing Provisions and the work is undertaken in normal site conditions.
+*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
 
-**(2)** Performance Requirement H1P1 is satisfied for an earth retaining structure associated with the construction of a building or structure if it is designed and constructed in accordance with AS 4678.
+**(1)** Performance RequirementH1P1 is satisfied for earthworks associated with the construction of a building or structure if they are in accordance with Part 3.2 of the ABCB Housing Provisions, provided that the site is classified as A, S, M, H or E in accordance with 4.2.2 of the ABCB Housing Provisions and the work is undertaken in normal site conditions.
+
+**(2)** Performance RequirementH1P1 is satisfied for an earth retaining structure associated with the construction of a building or structure if it is designed and constructed in accordance with AS 4678.
 
 **(3)** Compliance with Part 3.4 of the ABCB Housing Provisions satisfies Performance Requirement H1P1 for termite risk management.
 
 > **QLD variation — replaces subclause (3)**
+>
+> *[XML variation position: middle]*
 >
 > Compliance withPart 3.4of the ABCB Housing Provisions satisfies Performance RequirementH1P1and QLDH1P3.
 
@@ -424,7 +448,9 @@ This Part focuses on safeguarding people from injury caused by structural failur
 
 ### H1D4 Footings and slabs
 
-**(1)** Performance Requirement H1P1 is satisfied for the design and construction of footings and slabs if they comply with either (a) or (b):
+*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 9a, Class 9b, Class 9c, Class 8]*
+
+**(1)** Performance RequirementH1P1 is satisfied for the design and construction of footings and slabs if they comply with either (a) or (b):
 
 - (a) One of the following:
   - (i) AS 2870.
@@ -433,7 +459,9 @@ This Part focuses on safeguarding people from injury caused by structural failur
 
 > **NSW variation — replaces subclause (1)**
 >
-> Performance Requirement H1P1 is satisfied for footings and slabs if they are installed in accordance with either (a) or (b):
+> *[XML variation position: middle]*
+>
+> Performance RequirementH1P1 is satisfied for footings and slabs if they are installed in accordance with either (a) or (b):
 >
 > - (a) One of the following:
 >   - (i) AS 2870 except that for the purposes of Clause 5.3.3.1 of AS 2870 a damp-proofing membrane is required to be provided.
@@ -485,7 +513,9 @@ This Part focuses on safeguarding people from injury caused by structural failur
 
 ### H1D5 Masonry
 
-**(1)** Performance Requirement H1P1 is satisfied for masonry veneer if it is designed and constructed in accordance with—
+*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
+
+**(1)** Performance RequirementH1P1 is satisfied for masonry veneer if it is designed and constructed in accordance with—
 
 - (a) AS 3700; or
 - (b) AS 4773.1 and AS 4773.2; or
@@ -499,7 +529,7 @@ This Part focuses on safeguarding people from injury caused by structural failur
   - (v) the building is not constructed in an alpine area; and
   - (vi) the building is one for which Appendix A of AS 1170.4 contains no specific earthquake design requirements.
 
-**(2)** Performance Requirement H1P1 is satisfied for cavity brick unreinforced masonry if it is designed and constructed in accordance with:
+**(2)** Performance RequirementH1P1 is satisfied for cavity brick unreinforced masonry if it is designed and constructed in accordance with:
 
 - (a) AS 3700; or
 - (b) AS 4773.1 and AS 4773.2; or
@@ -512,7 +542,7 @@ This Part focuses on safeguarding people from injury caused by structural failur
   - (iv) the building is not constructed in an alpine area; and
   - (v) the building is one for which Appendix A of AS 1170.4 contains no specific earthquake design requirements.
 
-**(3)** Performance Requirement H1P1 is satisfied for single leaf unreinforced masonry if it is designed and constructed in accordance with:
+**(3)** Performance RequirementH1P1 is satisfied for single leaf unreinforced masonry if it is designed and constructed in accordance with:
 
 - (a) AS 3700; or
 - (b) AS 4773.1 and AS 4773.2; or
@@ -525,14 +555,14 @@ This Part focuses on safeguarding people from injury caused by structural failur
   - (iv) the building is not constructed in an alpine area; and
   - (v) the building is one for which Appendix A of AS 1170.4 contains no specific earthquake design requirements.
 
-**(4)** Performance Requirement H1P1 is satisfied for reinforced masonry if it is designed and constructed in accordance with:
+**(4)** Performance RequirementH1P1 is satisfied for reinforced masonry if it is designed and constructed in accordance with:
 
 - (a) AS 3700, except—
   - (i) ‘(for piers—isolated or engaged)’ is removed from clause 8.5.1(d); and
   - (ii) where clause 8.5.1 requires design as for unreinforced masonry in accordance with Section 7, the member must also be designed as unreinforced masonry in accordance with Table 10.3 and 4.1(a)(i)(C) of AS 3700; or
 - (b) AS 4773.1 and AS 4773.2.
 
-**(5)** Performance Requirement H1P1 is satisfied for an isolated masonry pier system if it is designed and constructed in accordance with one of the following, as appropriate:
+**(5)** Performance RequirementH1P1 is satisfied for an isolated masonry pier system if it is designed and constructed in accordance with one of the following, as appropriate:
 
 - (a) AS 3700, except—
   - (i) ‘(for piers—isolated or engaged)’ is removed from clause 8.5.1(d); and
@@ -551,7 +581,7 @@ This Part focuses on safeguarding people from injury caused by structural failur
   - (vi) the building is not constructed in an alpine area; and
   - (vii) the building is one for which Appendix A of AS 1170.4 contains no specific earthquake design requirements.
 
-**(6)** Performance Requirement H1P1 is satisfied for masonry accessories if they are constructed and installed in accordance with:
+**(6)** Performance RequirementH1P1 is satisfied for masonry accessories if they are constructed and installed in accordance with:
 
 - (a) AS 3700; or
 - (b) AS 4773.1 and AS 4773.2.
@@ -570,11 +600,13 @@ This Part focuses on safeguarding people from injury caused by structural failur
 
 ### H1D6 Framing
 
+*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
+
 **(1)** Diagrams depicting framing members and associated terminology used to describe them are set out in Figures H1D6c, H1D6d and H1D6e, and in most cases are applicable for both steel and timber frame members.
 
 **(2)** Terminology and spacing for structural steel members are set out in Tables H1D6a and H1D6b, and Figures H1D6a, H1D6b and H1D6f.
 
-**(3)** Performance Requirement H1P1 is satisfied for steel framing if it is designed and constructed in accordance with one of the following:
+**(3)** Performance RequirementH1P1 is satisfied for steel framing if it is designed and constructed in accordance with one of the following:
 
 - (a) Residential and low-rise steel framing:
   - (i) Design: NASH Standard ‘Residential and Low-Rise Steel Framing’ Part 1.
@@ -582,7 +614,7 @@ This Part focuses on safeguarding people from injury caused by structural failur
 - (b) Steel structures: AS 4100.
 - (c) Cold-formed steel structures: AS/NZS 4600.
 
-**(4)** Performance Requirement H1P1 is satisfied for timber framing if it is designed and constructed in accordance with the following, as appropriate:
+**(4)** Performance RequirementH1P1 is satisfied for timber framing if it is designed and constructed in accordance with the following, as appropriate:
 
 - (a) Design of timber structures: AS 1720.1.
 - (b) Design of nailplated timber roof trusses: AS 1720.5.
@@ -591,6 +623,8 @@ This Part focuses on safeguarding people from injury caused by structural failur
 - (e) Installation of particleboard flooring: AS 1860.2.
 
 > **QLD variation — replaces subclause (4)**
+>
+> *[XML variation position: middle]*
 >
 > Performance Requirement H1P1 is satisfied for a timber frame if it is designed and constructed in accordance with the following, as appropriate:
 >
@@ -602,7 +636,7 @@ This Part focuses on safeguarding people from injury caused by structural failur
 > - (f) Installation of particleboard flooring: AS 1860.2.
 > - (g) Timber species: In addition to sub-clauses (a) to (f) above, timber used for structural purposes must be a species scheduled for the appropriate use in Schedules A, B or C of Book 2 of the December 2017 version of the "Queensland Government, Department of Agriculture, Fisheries and Forestry - Construction timbers in Queensland, Book 1 and Book 2: Properties and specifications for satisfactory performance of construction timbers in Queensland - Class 1 and 10 buildings (Houses, carports, garages, greenhouses and sheds)".
 
-**(5)** Performance Requirement H1P1 is satisfied for structural steel sections if they are designed and constructed in accordance with one of the following:
+**(5)** Performance RequirementH1P1 is satisfied for structural steel sections if they are designed and constructed in accordance with one of the following:
 
 - (a) Steel structures: AS 4100.
 - (b) Cold-formed steel structures: AS/NZS 4600.
@@ -714,9 +748,11 @@ The length of Span 3 must not be more than 0.5 x Span 2.
 
 ### H1D7 Roof and wall cladding
 
+*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
+
 **(1)** Diagrams depicting relevant roofing and supporting members and associated terminology used to describe them are set out in Figure H1D7a and Figure H1D7b.
 
-**(2)** Performance Requirement H1P1 is satisfied for sheet roofing if it complies with one or a combination of the following:
+**(2)** Performance RequirementH1P1 is satisfied for sheet roofing if it complies with one or a combination of the following:
 
 - (a) Metal roofing:
   - (i) AS 1562.1; and
@@ -724,7 +760,7 @@ The length of Span 3 must not be more than 0.5 x Span 2.
 - (b) Plastic sheet roofing: AS 1562.3.
 - (c) Metal sheet roofing: Part 7.2 of the ABCB Housing Provisions, provided the building is located in an area with a wind class of not more than N3.
 
-**(3)** Performance Requirement H1P1 is satisfied for roof cladding if it complies with one or a combination of the following:
+**(3)** Performance RequirementH1P1 is satisfied for roof cladding if it complies with one or a combination of the following:
 
 - (a) Terracotta, fibre-cement and timber slates and shingles: AS 4597.
 - (b) For roof tiles—
@@ -734,14 +770,14 @@ The length of Span 3 must not be more than 0.5 x Span 2.
     - (B) the roof tiles comply with AS 2049; and
     - (C) the roof has a pitch of not less than 15 degrees and not more than 35 degrees.
 
-**(4)** Performance Requirement H1P1 is satisfied for timber and composite wall cladding if it is designed and constructed in accordance with—
+**(4)** Performance RequirementH1P1 is satisfied for timber and composite wall cladding if it is designed and constructed in accordance with—
 
 - (a) for autoclaved aerated concrete wall cladding, AS 5146.1; or
 - (b) for wall cladding, Part 7.5 of the ABCB Housing Provisions.
 
-**(5)** Performance Requirement H1P1 is satisfied for a metal wall cladding if it is designed and constructed in accordance with AS 1562.1.
+**(5)** Performance RequirementH1P1 is satisfied for a metal wall cladding if it is designed and constructed in accordance with AS 1562.1.
 
-**(6)** Performance Requirement H1P1 is satisfied for external wall insulation and finish cladding systems, other than direct fix systems, if they are designed and constructed in accordance with AS 5346.
+**(6)** Performance RequirementH1P1 is satisfied for external wall insulation and finish cladding systems, other than direct fix systems, if they are designed and constructed in accordance with AS 5346.
 
 **Table: Low-High-Low pressure sequence**
 
@@ -779,7 +815,9 @@ The length of Span 3 must not be more than 0.5 x Span 2.
 
 ### H1D8 Glazing
 
-**(1)** Performance Requirement H1P1 is satisfied for glazing and windows if they are—
+*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
+
+**(1)** Performance RequirementH1P1 is satisfied for glazing and windows if they are—
 
 - (a) designed and constructed in accordance with AS 2047 for glazed assemblies in an external wall including—
   - (i) windows, other than those listed in (2); and
@@ -792,7 +830,7 @@ The length of Span 3 must not be more than 0.5 x Span 2.
     - (A) in buildings that are within the geometric limits set out in clause 1.2 of AS 4055; and
     - (B) located in an area with a wind class of not more than N3.
 
-**(2)** Performance Requirement H1P1 is satisfied for glazing in glazed assemblies if it—
+**(2)** Performance RequirementH1P1 is satisfied for glazing in glazed assemblies if it—
 
 - (a) complies with Part 8.3 of the ABCB Housing Provisions; or
 - (b) is designed and constructed in accordance with AS 1288 for all glazed assemblies not covered by (1) and the following glazed assemblies:
@@ -806,7 +844,7 @@ The length of Span 3 must not be more than 0.5 x Span 2.
   - (viii) Heritage windows.
   - (ix) Glazing used in balustrades and overhead glazing.
 
-**(3)** Performance Requirement H1P1(5) is satisfied for glazed assemblies at risk of human impact if they—
+**(3)** Performance RequirementH1P1(5) is satisfied for glazed assemblies at risk of human impact if they—
 
 - (a) are designed, constructed and installed in accordance with—
   - (i) for glass, AS 1288; and
@@ -815,7 +853,9 @@ The length of Span 3 must not be more than 0.5 x Span 2.
 
 > **NSW variation — replaces subclause (3)**
 >
-> Performance Requirement NSW H1P1(4) is satisfied for glazed assemblies at risk of human impact if they—
+> *[XML variation position: middle]*
+>
+> Performance RequirementNSW H1P1(4) is satisfied for glazed assemblies at risk of human impact if they—
 >
 > - (a) are designed, constructed and installed in accordance with—
 >   - (i) for glass, AS 1288; and
@@ -843,7 +883,9 @@ The length of Span 3 must not be more than 0.5 x Span 2.
 
 ### H1D9 Earthquake areas
 
-**(1)** Performance Requirement H1P1 for Class 1 and 10 buildings constructed in areas subject to seismic activity is satisfied if the building is constructed in accordance with Section 2 of the ABCB Housing Provisions.
+*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
+
+**(1)** Performance RequirementH1P1 for Class 1 and 10 buildings constructed in areas subject to seismic activity is satisfied if the building is constructed in accordance with Section 2 of the ABCB Housing Provisions.
 
 > **Note**
 >
@@ -852,7 +894,9 @@ The length of Span 3 must not be more than 0.5 x Span 2.
 
 ### H1D10 Flood hazard areas
 
-**(1)** Performance Requirement H1P2 for a Class 1 building constructed in a flood hazard area is satisfied if the building is constructed in accordance with the ABCB Standard for Construction of Buildings in Flood Hazard Areas.
+*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
+
+**(1)** Performance RequirementH1P2 for a Class 1 building constructed in a flood hazard area is satisfied if the building is constructed in accordance with the ABCB Standard for Construction of Buildings in Flood Hazard Areas.
 
 > **QLD variation - clause deleted in QLD**
 >
@@ -868,6 +912,8 @@ The length of Span 3 must not be more than 0.5 x Span 2.
 
 > **VIC variation - H1D10 replaces the national provision**
 >
+> *[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
+>
 > **(1)** Performance Requirement H1P2 for Class 1 buildings constructed in a flood hazard area is satisfied if the building is constructed in accordance with the ABCB Standard for Construction of Buildings in Flood Hazard Areas.
 >
 > **(2)** The definitions of flood hazard area and freeboard in the ABCB Standard for Construction of Buildings in Flood Hazard Areas are replaced with those in Vic Schedule 1.
@@ -876,7 +922,9 @@ The length of Span 3 must not be more than 0.5 x Span 2.
 
 ### H1D11 Attachment of framed decks and balconies to external walls of buildings using a waling plate
 
-**(1)** Performance Requirement H1P1 is satisfied for the attachment of a deck or balcony to an external wall if it complies with Part 12.3 of the ABCB Housing Provisions, provided—
+*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10b]*
+
+**(1)** Performance RequirementH1P1 is satisfied for the attachment of a deck or balcony to an external wall if it complies with Part 12.3 of the ABCB Housing Provisions, provided—
 
 - (a) the deck or balcony is not located in an alpine area; and
 - (b) the height of the deck or balcony is not more than 3 m measured from the uppermost finished floor surface of the deck or balcony at any point to the top of any supporting footing; and
@@ -919,7 +967,9 @@ The length of Span 3 must not be more than 0.5 x Span 2.
 
 ### H1D12 Piled footings
 
-**(1)** Performance Requirement H1P1 is satisfied for piled footings if they are designed and installed in accordance with AS 2159.
+*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
+
+**(1)** Performance RequirementH1P1 is satisfied for piled footings if they are designed and installed in accordance with AS 2159.
 
 > **Note**
 >

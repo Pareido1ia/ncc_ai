@@ -8,6 +8,8 @@ This Part explains how multiple buildings can be considered as a united building
 
 ### A7G1 United buildings
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** Buildings are deemed united when two or more buildings adjoining each other are connected and used as one building.
 
 > **Note**
@@ -16,6 +18,8 @@ This Part explains how multiple buildings can be considered as a united building
 > - (b) A7G1 only applies to Class 2 to 9 buildings.
 
 ### A7G2 Alterations in a united building
+
+*[XML building applicability: Class 1a, Class 1b]*
 
 **(1)** If, after alterations or any other building work, two or more of the buildings in A7G1 cease to be connected through openings in the dividing walls, each of those buildings not now connected must comply with all the requirements for a single building.
 

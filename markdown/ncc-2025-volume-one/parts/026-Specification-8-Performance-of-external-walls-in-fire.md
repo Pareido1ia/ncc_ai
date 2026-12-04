@@ -4,9 +4,13 @@
 
 ## S8C1 Scope
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** This Specification contains measures to minimise, in the event of fire, the likelihood of external walls covered by S8C2 collapsing outwards as complete panels and the likelihood of panels separating from supporting members.
 
 ## S8C2 Application
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** This Specification applies to buildings having a rise in storeys of not more than 2 with concrete external walls that could collapse as complete panels (e.g. tilt-up and precast concrete) which—
 
@@ -15,6 +19,8 @@
 - (c) have height to thickness ratio not greater than 50.
 
 ## S8C3 General requirements for external wall panels
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Cast-in inserts and fixings must be anchored into the panel with welded bars or be fixed to the panel reinforcement.
 
@@ -38,6 +44,8 @@
 > The increased forces specified by the multiplier of two or six in (2) and (3) above are to take account of the lower strength of the connections and members at the higher than ambient temperatures expected in a fire.
 
 ## S8C4 Additional requirements for vertically spanning external wall panels adjacent to columns
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Where vertically spanning external wall panels are located adjacent to columns, connections to the panels must be located and/or detailed to minimise forces that may develop between the panels and columns arising from the restraint of differential displacement.
 

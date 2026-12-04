@@ -62,6 +62,8 @@ A building may have parts that have been designed, constructed or adapted for di
 
 ### A6G2 Class 1 buildings
 
+*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7, Class 7a, Class 7b, Class 8, Class 9, Class 9b, Class 9c, Class 10, Class 10a, Class 10b, Class 10c]*
+
 **(1)** A Class 1 building is a dwelling.
 
 **(2)** Class 1 includes the following sub-classifications:
@@ -117,6 +119,8 @@ A building may have parts that have been designed, constructed or adapted for di
 
 ### A6G3 Class 2 buildings
 
+*[XML building applicability: Class 1a, Class 1b, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
+
 **(1)** A Class 2 building is a building containing two or more sole-occupancy units.
 
 **(2)** Each sole-occupancy unit in a Class 2 building must be a separate dwelling.
@@ -144,6 +148,8 @@ A building may have parts that have been designed, constructed or adapted for di
 > **Figure: Elevation showing a single storey of Class 2 with a common area below**
 
 ### A6G4 Class 3 buildings
+
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A Class 3 building is a residential building providing long-term or transient accommodation for a number of unrelated persons.
 
@@ -185,6 +191,8 @@ A building may have parts that have been designed, constructed or adapted for di
 
 ### A6G5 Class 4 buildings
 
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
+
 **(1)** Class 4 is a dwelling in a Class 5, 6, 7, 8 or 9 building if it is the only dwelling in the building.
 
 > **Note**
@@ -197,6 +205,8 @@ A building may have parts that have been designed, constructed or adapted for di
 
 ### A6G6 Class 5 buildings
 
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
+
 **(1)** A Class 5 building is an office building used for professional or commercial purposes.
 
 > **Note**
@@ -204,6 +214,8 @@ A building may have parts that have been designed, constructed or adapted for di
 > Class 5 buildings include professional chambers or suites, lawyers’ offices, government offices, advertising agencies and accountants’ offices.
 
 ### A6G7 Class 6 buildings
+
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A Class 6 building is a shop or other building used for the sale of goods by retail or the supply of services direct to the public.
 
@@ -223,9 +235,11 @@ A building may have parts that have been designed, constructed or adapted for di
 > - a hairdresser’s or barber’s shop, public laundry, veterinarian; or
 > - supermarket or sale room, florist, showroom, or service station.
 >
-> Service stations are Class 6 buildings. These are outlets used for the servicing of cars and the selling of fuel or other goods. The expression ‘service station ’ is not intended to cover buildings where panel beating, auto electrical, muffler replacement, tyre replacement and the like are solely carried out. Such buildings should be classified as Class 6, Class 7 or Class 8 buildings as the appropriate authority sees fit.
+> Service stations are Class 6 buildings. These are outlets used for the servicing of cars and the selling of fuel or other goods. The expression ‘service station’ is not intended to cover buildings where panel beating, auto electrical, muffler replacement, tyre replacement and the like are solely carried out. Such buildings should be classified as Class 6, Class 7 or Class 8 buildings as the appropriate authority sees fit.
 
 > **NSW variation - A6G7 replaces the national provision**
+>
+> *[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** A Class 6 building is a shop or other building for sale of goods by retail or the supply of services direct to the public, including—
 >
@@ -237,6 +251,8 @@ A building may have parts that have been designed, constructed or adapted for di
 
 > **SA variation - A6G7 replaces the national provision**
 >
+> *[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
+>
 > **(1)** A Class 6 building is a shop or other building for the sale of goods by retail or the supply of services direct to the public, including—
 >
 > - (a) an eating room, cafe, restaurant, milk or soft drink bar; or
@@ -246,6 +262,8 @@ A building may have parts that have been designed, constructed or adapted for di
 > - (e) a small arts venue.
 
 ### A6G8 Class 7 buildings
+
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A Class 7 building is a storage-type building.
 
@@ -259,6 +277,8 @@ A building may have parts that have been designed, constructed or adapted for di
 > There are three basic types of Class 7 building. The first is a carpark as defined in the NCC. The second is a building used for storage, often referred to as a ‘warehouse’. The third is a building used for the display of goods or produce for sale by wholesale. ‘Wholesale’ means sale to people in the trades or in the business of ‘on-selling’ goods and services to another party (including the public).
 
 ### A6G9 Class 8 buildings
+
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A Class 8 building is a process-type building.
 
@@ -280,6 +300,8 @@ A building may have parts that have been designed, constructed or adapted for di
 > - buildings used for the packing or processing of produce, such as a farm or horticultural building.
 
 ### A6G10 Class 9 buildings
+
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A Class 9 building is a building of a public nature.
 
@@ -320,6 +342,8 @@ A building may have parts that have been designed, constructed or adapted for di
 > The NCC provisions for Class 9c buildings are based on minimal on duty on-site staff being available at any time. However, it is recognised that the staff numbers vary throughout the course of any one day, due to the care needs of the residents and the functioning of the facility. It is also recognised that the specific care needs of the residents may result in a greater minimum number of staff.
 
 ### A6G11 Class 10 buildings and structures
+
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
 
 **(1)** A Class 10 building or structure is non-habitable.
 

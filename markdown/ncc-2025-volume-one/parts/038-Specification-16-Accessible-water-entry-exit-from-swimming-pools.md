@@ -4,9 +4,13 @@
 
 ## S16C1 Scope
 
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10c]*
+
 **(1)** This Specification sets out the requirements for types of accessible water entry/exit for swimming pools.
 
 ## S16C2 Fixed or moveable ramp
+
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10c]*
 
 **(1)** A fixed or moveable ramp must—
 
@@ -19,6 +23,8 @@
 
 ## S16C3 Zero depth entry
 
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10c]*
+
 **(1)** A zero depth entry must have—
 
 - (a) a slip-resistant surface; and
@@ -30,6 +36,8 @@
 
 ## S16C4 Platform swimming pool lift
 
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10c]*
+
 **(1)** A platform swimming pool lift must be—
 
 - (a) capable of being operated from the swimming pool surround, within the swimming pool, and on the platform; and
@@ -37,6 +45,8 @@
 - (c) designed to withstand a weight capacity of not less than 160 kg and be capable of sustaining a static load of not less than 1.5 times the rated load.
 
 ## S16C5 Sling-style swimming pool lift
+
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10c]*
 
 **(1)** A sling lift must comply with the following:
 
@@ -61,6 +71,8 @@
 **Figure: Clear swimming pool surround space for sling lift in the transfer position — Sectional elevation**
 
 ## S16C6 Aquatic wheelchair
+
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10c]*
 
 **(1)** An aquatic wheelchair must comply with the following:
 

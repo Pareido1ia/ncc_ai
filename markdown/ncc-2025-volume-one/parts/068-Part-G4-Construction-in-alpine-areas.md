@@ -8,6 +8,10 @@ This Part contains additional requirements for buildings constructed in an alpin
 
 ### G4O1 Objective
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
+*[XML climate applicability: Climate zone 7, Climate zone 6, Climate zone 5, Climate zone 4, Climate zone 3, Climate zone 2, Climate zone 1]*
+
 **(1)** The Objective of this Part is to safeguard occupants in alpine areas from illness or injury from an emergency while evacuating a building.
 
 > **Note**
@@ -17,6 +21,10 @@ This Part contains additional requirements for buildings constructed in an alpin
 ## Functional Statements
 
 ### G4F1 Construction in alpine areas
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
+*[XML climate applicability: Climate zone 1, Climate zone 2, Climate zone 3, Climate zone 4, Climate zone 5, Climate zone 6, Climate zone 7]*
 
 **(1)** A building in an alpine area is to be provided with additional measures in view of the increased difficulties in fire-fighting and maintaining access and means of egress in snow conditions.
 
@@ -28,6 +36,10 @@ This Part contains additional requirements for buildings constructed in an alpin
 
 ### G4P1 External doorways
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
+*[XML climate applicability: Climate zone 1, Climate zone 2, Climate zone 3, Climate zone 4, Climate zone 5, Climate zone 6, Climate zone 7]*
+
 **(1)** An external doorway from a building in an alpine area must be installed so that opening the door is not obstructed by snow or ice.
 
 > **Note**
@@ -36,6 +48,10 @@ This Part contains additional requirements for buildings constructed in an alpin
 
 ### G4P2 Structures forming pathways in snow conditions
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
+*[XML climate applicability: Climate zone 1, Climate zone 2, Climate zone 3, Climate zone 4, Climate zone 5, Climate zone 6, Climate zone 7]*
+
 **(1)** A building in an alpine area containing external trafficable structures forming part of the means of egress must be constructed so that those structures remain, as far as practicable, useable under snow conditions.
 
 > **Note**
@@ -43,6 +59,10 @@ This Part contains additional requirements for buildings constructed in an alpin
 > G4P2 applies to a building constructed in an alpine area and overrules other Performance Requirements of NCC Volume One.
 
 ### G4P3 Control of falling ice and snow
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
+*[XML climate applicability: Climate zone 1, Climate zone 2, Climate zone 3, Climate zone 4, Climate zone 5, Climate zone 6, Climate zone 7]*
 
 **(1)** A building in an alpine area must be constructed so that snow or ice is not shed from the building onto the allotment, any adjoining allotment, road or public space in a location or manner that will—
 
@@ -54,6 +74,10 @@ This Part contains additional requirements for buildings constructed in an alpin
 > G4P3 applies to a building constructed in an alpine area and overrules other Performance Requirements of NCC Volume One.
 
 ### G4P4 Fire safety systems in alpine areas
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
+*[XML climate applicability: Climate zone 1, Climate zone 2, Climate zone 3, Climate zone 4, Climate zone 5, Climate zone 6, Climate zone 7]*
 
 **(1)** A building in an alpine area must have a fire safety system installed to—
 
@@ -68,6 +92,10 @@ This Part contains additional requirements for buildings constructed in an alpin
 
 ### G4D1 Deemed-to-Satisfy Provisions
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
+*[XML climate applicability: Climate zone 1, Climate zone 2, Climate zone 3, Climate zone 4, Climate zone 5, Climate zone 6, Climate zone 7]*
+
 **(1)** Where a Deemed-to-Satisfy Solution is proposed, Performance Requirements G4P1 to G4P4 are satisfied by complying with—
 
 - (a) G4D2 to G4D8; and
@@ -77,11 +105,19 @@ This Part contains additional requirements for buildings constructed in an alpin
 
 ### G4D2 Application of Part
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
+*[XML climate applicability: Climate zone 1, Climate zone 2, Climate zone 3, Climate zone 4, Climate zone 5, Climate zone 6, Climate zone 7]*
+
 **(1)** The Deemed-to-Satisfy Provisions of this Part apply to any building constructed in an alpine area in addition to other Deemed-to-Satisfy Provisions of NCC Volume One.
 
 **(2)** Where any Deemed-to-Satisfy Provisions are in conflict, the provisions of this Part take precedence.
 
 ### G4D3 External doors
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
+*[XML climate applicability: Climate zone 1, Climate zone 2, Climate zone 3, Climate zone 4, Climate zone 5, Climate zone 6, Climate zone 7]*
 
 **(1)** External doors which may be subject to the build-up of snow must—
 
@@ -94,7 +130,11 @@ This Part contains additional requirements for buildings constructed in an alpin
 
 ### G4D4 Emergency lighting
 
-**(1)** In a Class 2, 3, 5, 6, 7, 8 or 9 building or Class 4 part of a building, a system of emergency lighting must be installed in accordance with the Deemed-to-Satisfy Provisions of Part E4 —
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
+*[XML climate applicability: Climate zone 1, Climate zone 2, Climate zone 3, Climate zone 4, Climate zone 5, Climate zone 6, Climate zone 7]*
+
+**(1)** In a Class 2, 3, 5, 6, 7, 8 or 9 building or Class 4 part of a building, a system of emergency lighting must be installed in accordance with the Deemed-to-Satisfy Provisions of Part E4—
 
 - (a) in every stairway (other than those within a sole-occupancy unit in a Class 2 or 3 building or Class 4 part of a building); and
 - (b) in every public corridor or the like leading to an exit; and
@@ -102,6 +142,10 @@ This Part contains additional requirements for buildings constructed in an alpin
 - (d) in any storey of the building if illumination sufficient for safe egress will not be available under conditions of emergency.
 
 ### G4D5 External trafficable structures
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
+*[XML climate applicability: Climate zone 1, Climate zone 2, Climate zone 3, Climate zone 4, Climate zone 5, Climate zone 6, Climate zone 7]*
 
 **(1)** External stairways, ramps, access bridges or other trafficable structures serving the building must—
 
@@ -125,6 +169,10 @@ Dimensions are in mm.
 
 ### G4D6 Clear space around buildings
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
+*[XML climate applicability: Climate zone 1, Climate zone 2, Climate zone 3, Climate zone 4, Climate zone 5, Climate zone 6, Climate zone 7]*
+
 **(1)** A building must be so constructed that—
 
 - (a) if any part of an external wall is more than 3.6 m above the natural ground level — the distance of that part from a boundary other than a road alignment is not less than 2.5 m plus an additional 100 mm for each 300 mm or part thereof by which that part of the wall exceeds a height of 3.6 m; and
@@ -132,6 +180,10 @@ Dimensions are in mm.
 - (c) where an exit doorway discharges opposite a feature that could entrap snow or an embankment that is more than 900 mm above the threshold of the doorway, a distance of not less than 4 m must be provided between the doorway and the feature.
 
 ### G4D7 Fire-fighting services and equipment
+
+*[XML building applicability: Class 1a, Class 1b, Class 4, Class 10a, Class 10b, Class 10c]*
+
+*[XML climate applicability: Climate zone 1, Climate zone 2, Climate zone 3, Climate zone 4, Climate zone 5, Climate zone 6, Climate zone 7]*
 
 **(1)** Every Class 2, 3, 5, 6, 7, 8 or 9 building must have—
 
@@ -145,6 +197,10 @@ Dimensions are in mm.
 **(2)** The requirements of (1)(c) do not apply to a Class 8 electricity network substation.
 
 ### G4D8 Fire orders
+
+*[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 10a, Class 10b, Class 10c]*
+
+*[XML climate applicability: Climate zone 1, Climate zone 2, Climate zone 3, Climate zone 4, Climate zone 5, Climate zone 6, Climate zone 7]*
 
 **(1)** Every Class 2, 3 or 9 building must display a notice clearly marked “FIRE ORDERS” in suitable locations near the main entrance and on each storey, explaining—
 

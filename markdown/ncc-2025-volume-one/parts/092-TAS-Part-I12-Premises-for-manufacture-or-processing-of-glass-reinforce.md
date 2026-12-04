@@ -10,9 +10,13 @@ This Part contains additional requirements for premises used for the manufacture
 
 > **TAS variation - I3D18 replaces the national provision**
 >
+> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+>
 > **(1)** The walls and floors of areas to be used for hand laminating and spray depositing must be constructed of non-combustible materials.
 
 > **TAS variation - I3D18 replaces the national provision**
+>
+> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** This Part is applicable to every building in which glass reinforced plastics are manufactured or processed.
 >
@@ -23,6 +27,8 @@ This Part contains additional requirements for premises used for the manufacture
 
 > **TAS variation - I3D18 replaces the national provision**
 >
+> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+>
 > **(1)** A building for the manufacture or processing of glass reinforced plastics must be—
 >
 > - (a) separated from other buildings or parts of an occupancy by means of impervious walls with FRL at least 120/120/120; or
@@ -30,9 +36,13 @@ This Part contains additional requirements for premises used for the manufacture
 
 > **TAS variation - I3D18 replaces the national provision**
 >
+> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10a, Class 10c]*
+>
 > **(1)** The building must be of single storey construction.
 
 > **TAS variation - I3D18 replaces the national provision**
+>
+> *[XML building applicability: Class 1b, Class 1a, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** The floor area of any building or fire-separated section must not exceed the relevant maximum floor area set out in Table TAS I12D4.
 >
@@ -45,11 +55,15 @@ This Part contains additional requirements for premises used for the manufacture
 
 > **TAS variation - I3D18 replaces the national provision**
 >
+> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+>
 > **(1)** Each fire-separated section of a building which is a work place must have at least two exits for escape purposes and the number and location of exits must be such that any point on the floor is not further than 20 m from one of the exits.
 >
 > **(2)** Only exits with vertically hinged swinging doors may be considered as exits for the purposes of this clause.
 
 > **TAS variation - I3D18 replaces the national provision**
+>
+> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Mechanical or natural ventilation must be via low-level, exhaust ducting in a wall and a fixed, open, floor-level, fresh-air inlet ducting in the opposite wall such as to ensure a cross flow of the ventilation over the complete working area.
 >
@@ -61,5 +75,7 @@ This Part contains additional requirements for premises used for the manufacture
 > - (b) vent the exhaust air to the atmosphere so as to prevent recirculation of that exhaust air.
 
 > **TAS variation - I3D18 replaces the national provision**
+>
+> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Each fire-separated section must be provided with automatic smoke and heat roof vents.

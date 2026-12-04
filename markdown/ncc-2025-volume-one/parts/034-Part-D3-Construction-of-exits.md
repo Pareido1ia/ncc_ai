@@ -8,6 +8,8 @@ This Part contains Deemed-to-Satisfy Provisions for Part D1. It covers safety as
 
 ### D3D1 Deemed-to-Satisfy Provisions
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** Where a Deemed-to-Satisfy Solution is proposed, Performance Requirements D1P1 to D1P6, D1P8 to D1P10 are satisfied by complying with—
 
 - (a) D2D2 to D2D23, D3D2 to D3D31 and D4D2 to D4D13; and
@@ -19,6 +21,8 @@ This Part contains Deemed-to-Satisfy Provisions for Part D1. It covers safety as
 - (g) for farm buildings and farm sheds, Part I3.
 
 > **SA variation — replaces subclause (1)**
+>
+> *[XML variation position: middle]*
 >
 > Where a Deemed-to-Satisfy Solution is proposed, Performance Requirements D1P1 to D1P6, D1P8 to D1P10 are satisfied by complying with—
 >
@@ -33,6 +37,8 @@ This Part contains Deemed-to-Satisfy Provisions for Part D1. It covers safety as
 
 > **NSW variation — replaces subclause (1)**
 >
+> *[XML variation position: middle]*
+>
 > Where a Deemed-to-Satisfy Solution is proposed, Performance Requirements D1P1 to D1P6 and D1P8 to D1P10 are satisfied by complying with—
 >
 > - (a) D2D2 to D2D23, D3D2 to NSW D3D32 and D4D2 to D4D13; and
@@ -45,13 +51,15 @@ This Part contains Deemed-to-Satisfy Provisions for Part D1. It covers safety as
 
 **(2)** Where a Performance Solution is proposed the relevant Performance Requirements must be determined in accordance with A2G2(3) and A2G4(3) as applicable.
 
-**(3)** Performance Requirement D1P7 must be complied with if lifts are to be used to assist occupants to evacuate a building.
+**(3)** Performance RequirementD1P7 must be complied with if lifts are to be used to assist occupants to evacuate a building.
 
 > **Note**
 >
 > There are no Deemed-to-Satisfy Provisions for D1P7 in respect of using lifts to assist occupants to evacuate a building.
 
 ### D3D2 Application of Part
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Except for—
 
@@ -60,17 +68,21 @@ This Part contains Deemed-to-Satisfy Provisions for Part D1. It covers safety as
 
 > **NSW variation - D3D2 replaces the national provision**
 >
+> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+>
 > **(1)** Except for—
 >
 > - (a) D3D14, D3D15(a), D3D17, D3D18, D3D19, D3D20, D3D22(5), D3D22(6), D3D26 and D3D29, the Deemed-to-Satisfy Provisions of this Part do not apply to the internal parts of a sole-occupancy unit in a Class 3 building; and
 > - (b) D3D14, D3D15(a), D3D17, D3D18, D3D19, D3D20, D3D22(5), D3D22(6), D3D23 and D3D29, the Deemed-to-Satisfy Provisions of this Part do not apply to the internal parts of a sole-occupancy unit in a Class 2 building or Class 4 part of a building.
 >
-> **(2)** In a Class 9b building used as an entertainment venue —
+> **(2)** In a Class 9b building used as an entertainment venue—
 >
 > - (a) Clauses NSW D3D14(1)(i), (j), and (k), NSW D3D16(b)(i), NSW D3D18(1)(d), and NSW D3D24(2)(e) apply to only those parts of the building used by the public; and
 > - (b) the general requirements of Part D3 apply to all other parts of the building.
 
 ### D3D3 Fire-isolated stairways and ramps
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A stairway or ramp (including any landings) that is required to be within a fire-resisting shaft must be constructed—
 
@@ -78,6 +90,8 @@ This Part contains Deemed-to-Satisfy Provisions for Part D1. It covers safety as
 - (b) so that if there is local failure it will not cause structural damage to, or impair the fire-resistance of, the shaft.
 
 ### D3D4 Non-fire-isolated stairways and ramps
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** In a building having a rise in storeys of more than 2, required stairs and ramps (including landings and any supporting building elements) which are not required to be within a fire-resisting shaft, must be constructed according to D3D3, or only of—
 
@@ -90,6 +104,8 @@ This Part contains Deemed-to-Satisfy Provisions for Part D1. It covers safety as
 
 ### D3D5 Separation of rising and descending stair flights
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** If a stairway serving as an exit is required to be fire-isolated—
 
 - (a) there must be no direct connection between—
@@ -101,6 +117,8 @@ This Part contains Deemed-to-Satisfy Provisions for Part D1. It covers safety as
 
 ### D3D6 Open access ramps and balconies
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** Where an open access ramp or balcony is provided to meet the smoke hazard management requirements of E2D4 to E2D13, it must—
 
 - (a) have ventilation openings to the outside air which—
@@ -109,6 +127,8 @@ This Part contains Deemed-to-Satisfy Provisions for Part D1. It covers safety as
 - (b) not be enclosed on its open sides above a height of 1 m except by an open grille or the like having a free air space of not less than 75% of its area.
 
 ### D3D7 Smoke lobbies
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A smoke lobby required by D2D12 must—
 
@@ -121,6 +141,8 @@ This Part contains Deemed-to-Satisfy Provisions for Part D1. It covers safety as
 - (d) be pressurised as part of the exit if the exit is required to be pressurised under E2D4.
 
 ### D3D8 Installations in exits and paths of travel
+
+*[XML building applicability: Class 1b, Class 10a, Class 10b, Class 10c, Class 1a]*
 
 **(1)** Access to service shafts and services other than to fire-fighting or detection equipment as permitted in the Deemed-to-Satisfy Provisions of Section E, must not be provided from a fire-isolated stairway, fire-isolated passageway or fire-isolated ramp.
 
@@ -148,6 +170,8 @@ This Part contains Deemed-to-Satisfy Provisions for Part D1. It covers safety as
 
 ### D3D9 Enclosure of space under stairs and ramps
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** Fire-isolated stairways and ramps — If the space below a required fire-isolated stairway or fire-isolated ramp is within the fire-isolated shaft, it must not be enclosed to form a cupboard or similar enclosed space.
 
 **(2)** Non fire-isolated stairways and ramps — The space below a required non fire-isolated stairway (including an external stairway) or non fire-isolated ramp must not be enclosed to form a cupboard or other enclosed space unless—
@@ -157,9 +181,13 @@ This Part contains Deemed-to-Satisfy Provisions for Part D1. It covers safety as
 
 ### D3D10 Width of required stairways and ramps
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** A required stairway or ramp that exceeds 2 m in width is counted as having a width of only 2 m unless it is divided by a handrail or barrier continuous between landings and each division has a width of not more than 2 m.
 
 ### D3D11 Pedestrian ramps
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A fire-isolated ramp may be substituted for a fire-isolated stairway if the construction enclosing the ramp and the width and ceiling height comply with the requirements for a fire-isolated stairway.
 
@@ -171,6 +199,8 @@ This Part contains Deemed-to-Satisfy Provisions for Part D1. It covers safety as
 **(3)** The floor surface of a ramp, other than a threshold ramp, must have a slip-resistance classification not less than that listed in Table D3D15 when tested in accordance with AS 4586.
 
 ### D3D12 Fire-isolated passageways
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** The enclosing construction of a fire-isolated passageway must have an FRL when tested for a fire outside the passageway in another part of the building of—
 
@@ -184,12 +214,16 @@ This Part contains Deemed-to-Satisfy Provisions for Part D1. It covers safety as
 
 ### D3D13 Roof as open space
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** If an exit discharges to a roof of a building, the roof must—
 
 - (a) have an FRL of not less than 120/120/120; and
 - (b) not have any roof lights or other openings within 3 m of the path of travel of persons using the exit to reach a road or open space.
 
 ### D3D14 Goings and risers
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A stairway must have—
 
@@ -207,6 +241,8 @@ This Part contains Deemed-to-Satisfy Provisions for Part D1. It covers safety as
 - (h) in the case of a required stairway, no winders in lieu of a landing.
 
 > **NSW variation — replaces subclause (1)**
+>
+> *[XML variation position: middle]*
 >
 > A stairway must have—
 >
@@ -267,6 +303,8 @@ This Part contains Deemed-to-Satisfy Provisions for Part D1. It covers safety as
 
 ### D3D15 Landings
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** In a stairway—
 
 - (a) landings having a maximum gradient of 1:50 may be used in any building to limit the number of risers in each flight and each landing must—
@@ -289,6 +327,8 @@ This Part contains Deemed-to-Satisfy Provisions for Part D1. It covers safety as
 
 ### D3D16 Thresholds
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** The threshold of a doorway must not incorporate a step or ramp at any point closer to the doorway than the width of the door leaf unless the doorway opens to an external space; and—
 
 - (a) where the doorway serves an area required to be accessible by Part D4, it is provided with a threshold ramp or step ramp in accordance with AS 1428.1; or
@@ -307,6 +347,8 @@ This Part contains Deemed-to-Satisfy Provisions for Part D1. It covers safety as
 > D3D16 does not prevent the addition of a bund within the width of the door leaf from the doorway. However, this is to be considered in conjunction with D4D2 that requires certain areas to be accessible which may prevent the incorporation of a bund.
 
 > **NSW variation - D3D16 replaces the national provision**
+>
+> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** The threshold of a doorway must not incorporate a step or ramp at any point closer to the doorway than the width of the door leaf unless the doorway opens to an external space; and—
 >
@@ -329,6 +371,8 @@ This Part contains Deemed-to-Satisfy Provisions for Part D1. It covers safety as
 
 ### D3D17 Barriers to prevent falls
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** A continuous barrier must be provided along the side of—
 
 - (a) a roof to which general access is provided; and
@@ -349,6 +393,8 @@ if the trafficable surface is 1 m or more above the surface beneath.
 
 ### D3D18 Height of barriers
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** The height of a barrier required by D3D17 must be not less than the following:
 
 - (a) For stairways or ramps with a gradient of 1:20 or steeper — 865 mm.
@@ -357,6 +403,8 @@ if the trafficable surface is 1 m or more above the surface beneath.
 - (d) For all other locations — 1 m.
 
 > **NSW variation — replaces subclause (1)**
+>
+> *[XML variation position: middle]*
 >
 > The height of a barrier required by D3D17 must be not less than the following:
 >
@@ -377,6 +425,8 @@ if the trafficable surface is 1 m or more above the surface beneath.
 - (b) a transition zone may be incorporated where the barrier height changes from 865 mm on a stair flight or ramp to 1 m at a landing or floor.
 
 ### D3D19 Openings in barriers
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Except where allowed by (2), openings in a required barrier must not allow a 125 mm sphere to pass through.
 
@@ -404,6 +454,8 @@ if the trafficable surface is 1 m or more above the surface beneath.
 
 ### D3D20 Barrier climbability
 
+*[XML building applicability: Class 1a, Class 1b, Class 7b, Class 8, Class 10a, Class 10b, Class 10c]*
+
 **(1)** A barrier required by D3D17, located on a floor more than 4 m above the surface beneath, must not incorporate horizontal or near horizontal elements that could facilitate climbing between 150 mm and 760 mm above the floor.
 
 **(2)** The requirements of (1) do not apply to—
@@ -414,6 +466,8 @@ if the trafficable surface is 1 m or more above the surface beneath.
 - (b) Class 7 (other than carparks) and Class 8 buildings.
 
 ### D3D21 Wire barriers
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Where a required barrier is constructed of wire, it is deemed to meet the requirements of D3D19(1) if it is constructed in accordance with the following:
 
@@ -502,11 +556,13 @@ if the trafficable surface is 1 m or more above the surface beneath.
 
 ### D3D22 Handrails
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** Subject to (2), handrails must—
 
 - (a) be located along at least one side of the ramp or flight; and
 - (b) be located along each side if the total width of the stairway or ramp is 2 m or more; and
-- (c) in a Class 9b building used as a primary school or a building that contains an early childhood centre —
+- (c) in a Class 9b building used as a primary school or a building that contains an early childhood centre—
   - (i) have one handrail fixed at a height of not less than 865 mm; and
   - (ii) in addition to (i), have a handrail—
     - (A) fixed at a height between 665 mm and 750 mm in a primary school; and
@@ -549,12 +605,16 @@ if the trafficable surface is 1 m or more above the surface beneath.
 
 ### D3D23 Fixed platforms, walkways, stairways and ladders
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** A fixed platform, walkway, stairway, ladder and any going and riser, landing, handrail or barrier attached thereto may comply with AS 1657 in lieu of D3D14, D3D15, D3D17, D3D18, D3D19, D3D20, D3D21 and D3D22 if it only serves—
 
 - (a) machinery rooms, boiler houses, lift-machine rooms, plant-rooms, and the like; or
 - (b) non-habitable rooms, such as attics, storerooms and the like that are not used on a frequent or daily basis in the internal parts of a sole-occupancy unit in a Class 2 building or Class 4 part of a building.
 
 ### D3D24 Doorways and doors
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A doorway in a resident use area of a Class 9c building must not be fitted with—
 
@@ -564,7 +624,7 @@ if the trafficable surface is 1 m or more above the surface beneath.
 - (d) a roller shutter door; or
 - (e) a tilt-up door.
 
-**(2)** A doorway serving as a required exit or forming part of a required exit, or a doorway in a patient care area of a Class 9a health-care building —
+**(2)** A doorway serving as a required exit or forming part of a required exit, or a doorway in a patient care area of a Class 9a health-care building—
 
 - (a) must not be fitted with a revolving door; and
 - (b) must not be fitted with a roller shutter or tilt-up door unless—
@@ -580,7 +640,9 @@ if the trafficable surface is 1 m or more above the surface beneath.
 
 > **NSW variation — replaces subclause (2)**
 >
-> A doorway serving as a required exit or forming part of a required exit, or a doorway in a patient care area of a Class 9a health-care building —
+> *[XML variation position: middle]*
+>
+> A doorway serving as a required exit or forming part of a required exit, or a doorway in a patient care area of a Class 9a health-care building—
 >
 > - (a) must not be fitted with a revolving door; and
 > - (b) must not be fitted with a roller shutter or tilt-up door unless—
@@ -593,7 +655,7 @@ if the trafficable surface is 1 m or more above the surface beneath.
 > - (d) if fitted with a door which is power-operated—
 >   - (i) it must be able to be opened manually under a force of not more than 110 N if there is a malfunction or failure of the power source; and
 >   - (ii) if it leads directly to a road or open space it must open automatically if there is a power failure to the door or on the activation of a fire or smoke alarm anywhere in the fire compartment served by the door; and
-> - (e) in a Class 9b building used as an entertainment venue —
+> - (e) in a Class 9b building used as an entertainment venue—
 >   - (i) must not be fitted with a collapsible gate, accordion door, turnstile or rigid barrier; and
 >   - (ii) if fitted with a door, must be—
 >     - (A) a swing door which opens in the direction of egress; and
@@ -608,7 +670,9 @@ if the trafficable surface is 1 m or more above the surface beneath.
 
 ### D3D25 Swinging doors
 
-**(1)** A swinging door in a required exit or forming part of a required exit —
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
+**(1)** A swinging door in a required exit or forming part of a required exit—
 
 - (a) must not encroach—
   - (i) at any part of its swing by more than 500 mm on the required width (including any landings) of a required stairway, ramp or passageway if it is likely to impede the path of travel of the people already using the exit; and
@@ -622,19 +686,23 @@ if the trafficable surface is 1 m or more above the surface beneath.
 
 ### D3D26 Operation of latch
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** A door in a required exit, forming part of a required exit or in the path of travel to a required exit must be readily openable without a key from the side that faces a person seeking egress, by—
 
-- (a) a single hand downward action on a single device which is located between 900 mm and 1.1 m from the floor and if serving an area required to be accessible by Part D4 —
+- (a) a single hand downward action on a single device which is located between 900 mm and 1.1 m from the floor and if serving an area required to be accessible by Part D4—
   - (i) be such that the hand of a person who cannot grip will not slip from the handle during the operation of the latch; and
   - (ii) have a clearance between the handle and the back plate or door face at the centre grip section of the handle of not less than 35 mm and not more than 45 mm; or
 - (b) a single hand pushing action on a single device which is located between 900 mm and 1.2 m from the floor.
 
 > **VIC variation — replaces subclause (1)**
 >
+> *[XML variation position: middle]*
+>
 > A door in a required exit, forming part of a required exit or in the path of travel to a required exit must be readily openable without a key from the side that faces a person seeking egress, by—
 >
 > - (a) a single hand downward action on a single device which—
->   - (i) for a door in a required exit in an early early childhood centre that does not open to an outdoor space enclosed in accordance with G1D4 —
+>   - (i) for a door in a required exit in an early early childhood centre that does not open to an outdoor space enclosed in accordance with G1D4—
 >     - (A) is located between 1.5 m and 1.65 m above the floor; and
 >     - (B) returns the door to the fully closed position immediately after each opening; and
 >   - (ii) in all other locations, located between 900 mm and 1.1 m above the floor; and
@@ -642,7 +710,7 @@ if the trafficable surface is 1 m or more above the surface beneath.
 >     - (A) be such that the hand of a person who cannot grip will not slip from the handle during the operation of the latch; and
 >     - (B) have a clearance between the handle and the back plate or door face at the centre grip section of the handle of not less than 35 mm and not more than 45 mm; or
 > - (b) a single hand pushing action on a single device which—
->   - (i) for a door in a required exit in an early childhood centre that does not open to an outdoor space enclosed in accordance with G1D4 —
+>   - (i) for a door in a required exit in an early childhood centre that does not open to an outdoor space enclosed in accordance with G1D4—
 >     - (A) is located between 1.5 m and 1.65 m above the floor; and
 >     - (B) returns the door to the full closed position immediately after each opening; and
 >   - (ii) in all other locations, is located between 900 mm and 1.2 m above the floor.
@@ -684,6 +752,8 @@ if the trafficable surface is 1 m or more above the surface beneath.
 
 > **NSW variation — replaces subclause (5)**
 >
+> *[XML variation position: start]*
+>
 > The requirements of (1) and (2) do not apply in a Class 9b building (other than a school, an early childhood centre or a building used for religious purposes) to a door in a required exit, forming part of a required exit or in the path of travel to a required exit serving a storey or room accommodating more than 100 persons, determined in accordance with D2D18, in which case it must be readily openable—
 >
 > - (a) without a key from the side that faces a person seeking egress; and
@@ -693,6 +763,8 @@ if the trafficable surface is 1 m or more above the surface beneath.
 
 > **NSW variation — inserts subclause (6)**
 >
+> *[XML variation position: middle]*
+>
 > The requirements of (1), (2) and (5) do not apply to a door serving a Class 9b building used as an entertainment venue where the following provisions apply to a door or gate used by the public—
 >
 > - (a) on a door, the single device operating the latch or bolts must be a panic bar if those doors are to be secured; or
@@ -700,6 +772,8 @@ if the trafficable surface is 1 m or more above the surface beneath.
 > - (c) a door from a balcony, terrace or the like, being a door in a path of travel providing re-entry to the building, may comply with the locking provision of (b) above.
 
 ### D3D27 Re-entry from fire-isolated exits
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Doors of a fire-isolated exit must not be locked from the inside as follows:
 
@@ -721,9 +795,11 @@ if the trafficable surface is 1 m or more above the surface beneath.
 
 ### D3D28 Signs on doors
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** A sign, to alert persons that the operation of certain doors must not be impaired, must be installed where it can readily be seen on, or adjacent to—
 
-- (a) a required —
+- (a) a required—
   - (i) fire door providing direct access to a fire-isolated exit, except a door providing direct egress from a sole-occupancy unit in a Class 2 or 3 building or Class 4 part of a building; and
   - (ii) smoke door; and
 - (b) any door which is a—
@@ -749,11 +825,13 @@ if the trafficable surface is 1 m or more above the surface beneath.
 
   **DO NOT KEEP OPEN**
 
-- (c) For a door discharging from a fire-isolated exit —
+- (c) For a door discharging from a fire-isolated exit—
 
   **FIRE SAFETY DOOR — DO NOT OBSTRUCT**
 
 ### D3D29 Protection of openable windows
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A window opening must be provided with protection, if the floor below the window is 2 m or more above the surface beneath in—
 
@@ -791,7 +869,9 @@ must not permit a 300 mm sphere to pass through it.
 
 ### D3D30 Timber stairways: Concession
 
-**(1)** Notwithstanding D3D3(a), timber treads, risers, landings and associated supporting framework within a required fire-isolated stairway or fire-isolated passageway may be constructed from fire-protected timber in accordance with C2D13 —
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
+**(1)** Notwithstanding D3D3(a), timber treads, risers, landings and associated supporting framework within a required fire-isolated stairway or fire-isolated passageway may be constructed from fire-protected timber in accordance with C2D13—
 
 - (a) if the timber—
   - (i) has a finished thickness of not less than 44 mm; and
@@ -810,8 +890,8 @@ must not permit a 300 mm sphere to pass through it.
 
 **(2)** Stairway identification signs must—
 
-- (a) be located external to the exit on or adjacent to all doors that provide access into required fire-isolated stairways, including discharge doors; and
-- (b) identify the floor levels served where the required fire-isolated stairway does not serve all floor levels; and
+- (a) be located external to the exiton or adjacent to all doors that provide access into requiredfire-isolated stairways, including discharge doors; and
+- (b) identify the floor levels served where the requiredfire-isolated stairway does not serve all floor levels; and
 - (c) state—
   - (i) “Stair”, or in the case of a scissor stair “Scissor Stair”, and
   - (ii) a unique stair descriptor; and
@@ -866,9 +946,11 @@ must not permit a 300 mm sphere to pass through it.
 
 > **Note**
 >
-> Each required fire-isolated stairway and floor level is to be provided with a unique descriptor to assist co-ordination of egress and fire brigade activities. For example, a building may be provided with 2 required fire-isolated stairways, A and B. Stairway identification signs and floor identification signs for stairway B must contain the text “Stair B”.
+> Each requiredfire-isolated stairway and floor level is to be provided with a unique descriptor to assist co-ordination of egress and fire brigade activities. For example, a building may be provided with 2 requiredfire-isolated stairways, A and B. Stairway identification signs and floor identification signs for stairway B must contain the text “Stair B”.
 
 > **NSW variation - D3D31 varies the national provision**
+>
+> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > > **NSW variation — varies subclause (1)**
 > >

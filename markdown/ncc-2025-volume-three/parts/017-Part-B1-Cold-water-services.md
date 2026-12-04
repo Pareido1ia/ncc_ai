@@ -302,7 +302,7 @@ The probability coefficient $(P_{k})$ for taps is for all locations (e.g. kitche
 
 ### B1D1 Deemed-to-Satisfy Provisions
 
-**(1)** Performance Requirement B1P1 is satisfied if the cold water service is connected to—
+**(1)** Performance RequirementB1P1 is satisfied if the cold water service is connected to—
 
 - (a) the Network Utility Operator’s drinking water supply; or
 - (b) an alternative drinking water supply.
@@ -321,6 +321,8 @@ The probability coefficient $(P_{k})$ for taps is for all locations (e.g. kitche
 - (b) be a minimum 3 Star WELS rating discharging not more than 6 litres or 4.5 litres for a full flush.
 
 > **QLD variation — replaces subclause (2)**
+>
+> *[XML variation position: middle]*
 >
 > For a new Class 1 or Class 2 building, in an area serviced by a Network Utility Operator water supply, toilet cisterns must—
 >
@@ -416,9 +418,13 @@ The probability coefficient $(P_{k})$ for taps is for all locations (e.g. kitche
 
 > **QLD variation — inserts subclause (3)**
 >
+> *[XML variation position: start]*
+>
 > Notwithstanding (1), Appendix I of AS/NZS 3500.1 is adopted as an Informative appendix.
 
 > **QLD variation — inserts subclause (4)**
+>
+> *[XML variation position: middle]*
 >
 > For clause 2.5.3(c) of AS/NZS 3500.1, the minimum pressure rating for plastic pipes used in a cold water service is PN 12.
 

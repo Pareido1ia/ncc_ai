@@ -8,6 +8,8 @@ This Part is intended to reduce the risk of injury or loss of life for occupants
 
 ### E2O1 Objective
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** The Objective of this Part is to—
 
 - (a) safeguard occupants from illness or injury by warning them of a fire so that they may safely evacuate; and
@@ -16,6 +18,8 @@ This Part is intended to reduce the risk of injury or loss of life for occupants
 ## Functional Statements
 
 ### E2F1 Adequate safeguards
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A building is to be provided with safeguards so that—
 
@@ -26,6 +30,8 @@ This Part is intended to reduce the risk of injury or loss of life for occupants
 
 ### E2P1 Automatic warning for sleeping occupants
 
+*[XML building applicability: Class 1a, Class 1b, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** In a building providing sleeping accommodation, occupants must be provided with automatic warning on the detection of smoke so they may evacuate in the event of a fire to a safe place.
 
 > **Note**
@@ -33,6 +39,8 @@ This Part is intended to reduce the risk of injury or loss of life for occupants
 > E2P1 only applies to a Class 2, 3, 9a or 9c building or Class 4 part of a building.
 
 ### E2P2 Safe evacuation routes
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** In the event of a fire in a building the conditions in any evacuation route must be maintained for the period of time occupants take to evacuate the part of the building so that—
 
@@ -59,11 +67,15 @@ This Part is intended to reduce the risk of injury or loss of life for occupants
 
 ### E2V1 Fire Safety Verification Method
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** Compliance with E2P1 and E2P2 is verified when a building is designed in accordance with C1V4.
 
 ## Deemed-to-Satisfy Provisions
 
 ### E2D1 Deemed-to-Satisfy Provisions
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Where a Deemed-to-Satisfy Solution is proposed, Performance Requirements E2P1 and E2P2 are satisfied by complying with—
 
@@ -74,6 +86,8 @@ This Part is intended to reduce the risk of injury or loss of life for occupants
 
 > **NSW variation — replaces subclause (1)**
 >
+> *[XML variation position: middle]*
+>
 > Where a Deemed-to-Satisfy Solution is proposed, Performance Requirements E2P1 and E2P2 are satisfied by complying with—
 >
 > - (a) E2D2 to NSW E2D21; and
@@ -82,6 +96,8 @@ This Part is intended to reduce the risk of injury or loss of life for occupants
 > - (d) for additional requirements for Class 9b buildings, Part I1.
 
 > **SA variation — replaces subclause (1)**
+>
+> *[XML variation position: middle]*
 >
 > Where a Deemed-to-Satisfy Solution is proposed, Performance Requirements E2P1 and E2P2 are satisfied by complying with—
 >
@@ -95,6 +111,8 @@ This Part is intended to reduce the risk of injury or loss of life for occupants
 
 ### E2D2 Application of part
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** The Deemed-to-Satisfy Provisions of this Part do not apply to—
 
 - (a) an open-deck carpark; or
@@ -106,7 +124,7 @@ This Part is intended to reduce the risk of injury or loss of life for occupants
 - (a) For Class 6 buildings, in fire compartments more than 2000 m²—
   - (i) not containing an enclosed common walkway or mall serving more than one Class 6 sole-occupancy unit — must comply with E2D14; or
   - (ii) containing an enclosed common walkway or mall serving more than one Class 6 sole-occupancy unit — must comply with E2D15.
-- (b) For Class 9b assembly buildings —
+- (b) For Class 9b assembly buildings—
   - (i) nightclubs, discotheques and the like — must comply with E2D16; and
   - (ii) exhibition halls — must comply with E2D17; and
   - (iii) theatres and public halls — must comply with E2D18; and
@@ -115,12 +133,14 @@ This Part is intended to reduce the risk of injury or loss of life for occupants
 
 > **NSW variation — replaces subclause (2)**
 >
+> *[XML variation position: middle]*
+>
 > In addition to the Deemed-to-Satisfy Provisions of E2D3 to E2D13, the following specific Deemed-to-Satisfy Provisions apply to the following Class 6 and Class 9b buildings:
 >
 > - (a) For Class 6 buildings, in fire compartments more than 2000 m²—
 >   - (i) not containing an enclosed common walkway or mall serving more than one Class 6 sole-occupancy unit — must comply with E2D14; or
 >   - (ii) containing an enclosed common walkway or mall serving more than one Class 6 sole-occupancy unit — must comply with E2D15.
-> - (b) For Class 9b assembly buildings —
+> - (b) For Class 9b assembly buildings—
 >   - (i) all assembly buildings — must comply with NSW E2D16; and
 >   - (ii) nightclubs, discotheques and the like — must comply with NSW E2D17; and
 >   - (iii) exhibition halls, museums and art galleries — must comply with NSW E2D18; and
@@ -129,6 +149,8 @@ This Part is intended to reduce the risk of injury or loss of life for occupants
 **(3)** The smoke exhaust and smoke-and-heat vent provisions of this Part do not apply to any area not used by occupants for an extended period of time such as a storeroom with a floor area less than 30 m², sanitary compartment, plant room or the like.
 
 ### E2D3 General requirements
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** An air-handling system which does not form part of a smoke hazard management system in accordance with E2D4 to E2D20 and which recycles air from one fire compartment to another fire compartment or operates in a manner that may unduly contribute to the spread of smoke from one fire compartment to another fire compartment must, subject to (2), be designed and installed—
 
@@ -144,6 +166,8 @@ This Part is intended to reduce the risk of injury or loss of life for occupants
 **(4)** A smoke detection system must be installed in accordance with S20C6 to operate AS 1668.1 systems that are provided for zone pressurisation and automatic air pressurisation for fire-isolated exits.
 
 ### E2D4 Fire-isolated exits
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A part of a building listed in (2) must be provided with—
 
@@ -169,6 +193,8 @@ This Part is intended to reduce the risk of injury or loss of life for occupants
 
 ### E2D5 Buildings more than 25 m in effective height: Class 2 and 3 buildings and Class 4 parts of a building
 
+*[XML building applicability: Class 1a, Class 1b, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
+
 **(1)** An automatic smoke detection and alarm system complying with Specification 20 must be provided to the following:
 
 - (a) A Class 2 or 3 building which is more than 25 m in effective height.
@@ -180,17 +206,21 @@ This Part is intended to reduce the risk of injury or loss of life for occupants
 
 ### E2D6 Buildings more than 25 m in effective height: Class 5, 6, 7b, 8 and 9b buildings
 
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 7a, Class 9a, Class 9c, Class 10a, Class 10b, Class 10c]*
+
 **(1)** A Class 5, 6, 7b, 8 or 9b building or part of a building must be provided with a zone pressurisation system between vertically separated fire compartments in accordance with AS 1668.1, if the building is more than 25 m in effective height.
 
 **(2)** The requirements of (1) do not apply to a building that has a fire compartment containing a Class 5, 6, 7b, 8 or 9b part (or a combination of these classes in the same fire compartment) where there is only one fire compartment containing these classifications in an otherwise Class 2, 3, 9a or 9c building.
 
-**(3)** For the purposes of (1), ‘vertically separated fire compartments ’ are fire compartments above and below each other, and not fire compartments within the same storey.
+**(3)** For the purposes of (1), ‘vertically separated fire compartments’ are fire compartments above and below each other, and not fire compartments within the same storey.
 
 > **Note**
 >
 > Refer to E2D14 to E2D20 for specific provisions applicable to a Class 6 (in a fire compartment having a floor area of more than 2000 m²) and Class 9b building or part of a building.
 
 ### E2D7 Buildings more than 25 m in effective height: Class 9a buildings
+
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A Class 9a building must be provided with—
 
@@ -199,7 +229,7 @@ This Part is intended to reduce the risk of injury or loss of life for occupants
 
 if the building is more than 25 m in effective height.
 
-**(2)** For the purposes of (1), ‘vertically separated fire compartments ’ are fire compartments above and below each other, and not fire compartments within the same storey.
+**(2)** For the purposes of (1), ‘vertically separated fire compartments’ are fire compartments above and below each other, and not fire compartments within the same storey.
 
 > **Note**
 >
@@ -207,7 +237,9 @@ if the building is more than 25 m in effective height.
 
 ### E2D8 Buildings not more than 25 m in effective height: Class 2 and 3 buildings and Class 4 part of a building
 
-**(1)** In a Class 2 and 3 building or part of a building, or Class 4 part of a building, if the building is not more than 25 m in effective height —
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
+**(1)** In a Class 2 and 3 building or part of a building, or Class 4 part of a building, if the building is not more than 25 m in effective height—
 
 - (a) it must be provided with an automatic smoke detection and alarm system complying with Specification 20; and
 - (b) where a required fire-isolated stairway serving the Class 2 or 3 parts also serves one or more storeys of Class 5, 6, 7 (other than an open-deck carpark), 8 or 9b parts—
@@ -225,6 +257,8 @@ if the building is more than 25 m in effective height.
 > - (b) Refer to E2D14 to E2D20 for specific provisions applicable to a Class 6 (in a fire compartment having a floor area of more than 2000 m²) and Class 9b building or part of a building.
 
 ### E2D9 Buildings not more than 25 m in effective height: Class 5, 6, 7b, 8 and 9b buildings
+
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 7a, Class 9a, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A building not more than 25 m in effective height that—
 
@@ -247,19 +281,21 @@ must meet the requirements of (2).
 
 ### E2D10 Buildings not more than 25 m in effective height: large isolated buildings subject to C3D4
 
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 10a, Class 10c, Class 10b]*
+
 **(1)** In a Class 7 or 8 building of not more than 25 m in effective height, and which does not exceed 18 000 m² in floor area nor exceed 108 000 m³ in volume, the building must be provided with—
 
 - (a) a sprinkler system complying with Specification 17, and provided with perimeter vehicular access complying with C3D5(2); or
 - (b) an automatic fire detection and alarm system complying with AS 1670.1 and monitored in accordance with S20C8; or
 - (c) an automatic smoke exhaust system in accordance with Specification 21; or
-- (d) automatic smoke-and-heat vents in accordance with Specification 22; or
+- (d) automaticsmoke-and-heat vents in accordance with Specification 22; or
 - (e) natural smoke venting, with ventilation openings distributed as evenly as practicable and comprising permanent openings at roof level with a free area not less than 1.5% of floor area and low level openings which may be permanent or readily openable with a free area not less than 1.5% of floor area.
 
 **(2)** In a Class 5, 6, 7, 8 or 9 building of not more than 25 m in effective height, and which exceeds 18 000 m² in floor area or 108 000 m³ in volume, the building must be provided with—
 
 - (a) if the ceiling height of the fire compartment is not more than 12 m—
   - (i) an automatic smoke exhaust system in accordance with Specification 21; or
-  - (ii) automatic smoke-and-heat vents in accordance with Specification 22; or
+  - (ii) automaticsmoke-and-heat vents in accordance with Specification 22; or
 - (b) if the ceiling height of the fire compartment is more than 12 m, an automatic smoke exhaust system in accordance with Specification 21.
 
 **(3)** For the purposes of (1) and (2), reference to ‘the building’ being provided with specified measures, means to the nominated classes within the building.
@@ -275,7 +311,7 @@ must meet the requirements of (2).
 >
 > - (a) if the ceiling height of the fire compartment is not more than 12 m—
 >   - (i) an automatic smoke exhaust system in accordance with Specification 21; or
->   - (ii) automatic smoke-and-heat vents in accordance with Specification 22; or
+>   - (ii) automaticsmoke-and-heat vents in accordance with Specification 22; or
 > - (b) if the ceiling height of the fire compartment is more than 12 m, an automatic smoke exhaust system in accordance with Specification 21.
 >
 > **(2)** For the purposes of (1), reference to ‘the building’ being provided with specified measures, means to the nominated classes within the building.
@@ -288,6 +324,8 @@ must meet the requirements of (2).
 
 ### E2D11 Buildings not more than 25 m in effective height: Class 9a and 9c buildings
 
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** A Class 9a health-care building or a Class 9c building, or a building containing a part thereof, which is not more than 25 m in effective height, must be provided throughout with—
 
 - (a) an automatic smoke detection and alarm system complying with Specification 20; and
@@ -298,7 +336,7 @@ must meet the requirements of (2).
   - (i) a zone pressurisation system between vertically separated fire compartments in accordance with AS 1668.1; or
   - (ii) a sprinkler system complying with Specification 17 throughout with residential sprinkler heads in patient care areas.
 
-**(2)** For the purposes of (1), ‘vertically separated fire compartments ’ are fire compartments above and below each other, and not fire compartments within the same storey.
+**(2)** For the purposes of (1), ‘vertically separated fire compartments’ are fire compartments above and below each other, and not fire compartments within the same storey.
 
 > **Note**
 >
@@ -306,21 +344,25 @@ must meet the requirements of (2).
 
 ### E2D12 Class 7a buildings
 
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
+
 **(1)** In a Class 7a building, including a basement, provided with a mechanical ventilation system in accordance with AS 1668.2, the carpark ventilation system must be designed and installed as a carpark ventilation system in accordance with AS 1668.1.
 
 ### E2D13 Basements (other than Class 7a buildings)
+
+*[XML building applicability: Class 1a, Class 1b, Class 7a, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A basement, other than a Class 7a basement, not counted in the rise in storeys in accordance with C2D3, must—
 
 - (a) comply with measures in accordance with this Part applicable to the building generally; and
 - (b) where the basement has a total floor area of more than 2000 m², be provided with—
-  - (i) if not more than 2 below ground storeys —
+  - (i) if not more than 2 below ground storeys—
     - (A) a zone pressurisation system between vertically separated fire compartments in accordance with AS 1668.1, if the basement has more than one fire compartment; or
     - (B) an automatic smoke detection and alarm system complying with Specification 20; or
     - (C) a sprinkler system (other than a FPAA101D or FPAA101H system) complying with Specification 17; or
   - (ii) if more than 2 below ground storeys, a sprinkler system (other than a FPAA101D or FPAA101H system) complying with Specification 17.
 
-**(2)** For the purposes of (1), ‘vertically separated fire compartments ’ are fire compartments above and below each other, and not fire compartments within the same storey.
+**(2)** For the purposes of (1), ‘vertically separated fire compartments’ are fire compartments above and below each other, and not fire compartments within the same storey.
 
 > **Note**
 >
@@ -328,6 +370,8 @@ must meet the requirements of (2).
 > - (b) Basements with more than 3 below ground storeys or containing Class 6 or 9b occupancies with a large number of occupants may require special consideration in accordance with E2D21.
 
 ### E2D14 Class 6 buildings – in fire compartments more than 2000 m²: Class 6 building (not containing an enclosed common walkway or mall serving more than one Class 6 sole-occupancy unit)
+
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** This clause applies to a Class 6 building not containing an enclosed common walkway or mall serving more than one Class 6 sole-occupancy unit, except for—
 
@@ -347,11 +391,13 @@ must meet the requirements of (2).
 
 ### E2D15 Class 6 buildings – in fire compartments more than 2000 m²: Class 6 building (containing an enclosed common walkway or mall serving more than one Class 6 sole-occupancy unit)
 
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
+
 **(1)** This clause applies to a Class 6 building containing an enclosed common walkway or mall serving more than one Class 6 sole-occupancy unit, except for—
 
 - (a) a Class 6 sole-occupancy unit that—
   - (i) opens onto the enclosed common walkway or mall if the Class 6 sole-occupancy unit has a floor area of not more than 1000 m²; or
-  - (ii) does not open onto the enclosed common walkway or mall if the Class 6 sole-occupancy unit —
+  - (ii) does not open onto the enclosed common walkway or mall if the Class 6 sole-occupancy unit—
     - (A) has a floor area of not more than 2000 m²; and
     - (B) is single storey with a main entrance opening to a road or open space; and
     - (C) is separated from other parts of the fire compartment by construction, including openings, penetrations and junctions with other building elements, that prevents the free passage of smoke; and
@@ -368,6 +414,8 @@ must meet the requirements of (2).
 > A fire compartment having a floor area of more than 3500 m² in a Class 6 building requires a sprinkler system under E1D4.
 
 ### E2D16 Class 9b – assembly buildings: nightclubs, discotheques and the like
+
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A Class 9b assembly building which is a nightclub, discotheque or the like must be provided with—
 
@@ -404,6 +452,8 @@ must meet the requirements of (2).
 
 ### E2D17 Class 9b – assembly buildings: exhibition halls
 
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9c, Class 10a, Class 10b, Class 10c]*
+
 **(1)** A Class 9b assembly building which is an exhibition hall must be provided with—
 
 - (a) automatic shutdown of any air-handling system (other than miscellaneous exhaust air systems installed in accordance with Sections 5 and 6 of AS 1668.1) which does not form part of the smoke hazard management system, on the activation of—
@@ -415,9 +465,11 @@ must meet the requirements of (2).
   - (iii) a sprinkler system (other than a FPAA101D or FPAA101H system) complying with Specification 17; and
 - (c) where the floor area is more than 3500 m², a sprinkler system (other than a FPAA101D or FPAA101H system) complying with Specification 17 and—
   - (i) an automatic smoke exhaust system complying with Specification 21; or
-  - (ii) automatic smoke-and-heat vents complying with Specification 22, if the building is single storey.
+  - (ii) automaticsmoke-and-heat vents complying with Specification 22, if the building is single storey.
 
 > **NSW variation - E2D17 replaces the national provision**
+>
+> *[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9c, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** A building or part of a building being a night club, discotheque or the like, must be provided with—
 >
@@ -437,6 +489,8 @@ must meet the requirements of (2).
 > > - (b) Smoke hazard management provisions for an assembly building used for multiple purposes must comply with all the relevant provisions of NSW E2D16, NSW E2D17, NSW E2D18 and NSW E2D19 according to usage.
 
 ### E2D18 Class 9b – assembly buildings: theatres and public halls
+
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** This clause applies to a Class 9b assembly building where the building or part of the building is used as a theatre or public hall which—
 
@@ -467,6 +521,8 @@ must meet the requirements of (2).
 
 ### E2D19 Class 9b – assembly buildings: theatres and public halls (not listed in E2D18) including lecture theatres and cinema/auditorium complexes
 
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9c, Class 10a, Class 10b, Class 10c]*
+
 **(1)** This clause applies to a Class 9b assembly building where the building or part of the building is used as a theatre or public hall not listed in E2D18 and includes lecture theatres and cinema/auditorium complexes.
 
 **(2)** A building or part of a building referred to in (1)—
@@ -483,9 +539,13 @@ must meet the requirements of (2).
 
 > **NSW variation - E2D19 replaces the national provision**
 >
+> *[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9c, Class 10a, Class 10b, Class 10c]*
+>
 > This clause has deliberately been left blank.
 
 ### E2D20 Class 9b assembly buildings: other assembly buildings (not listed in E2D16 to E2D19)
+
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** The requirements of (2)—
 
@@ -515,6 +575,8 @@ must meet the requirements of (2).
 
 ### E2D21 Provision for special hazards
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** Additional smoke hazard management measures may be necessary due to the—
 
 - (a) special characteristics of the building; or
@@ -525,6 +587,8 @@ must meet the requirements of (2).
 which are not addressed in E2D4 to E2D20.
 
 > **NSW variation - E2D21 replaces the national provision**
+>
+> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Additional smoke hazard management measures may be necessary due to the—
 >

@@ -8,6 +8,8 @@ This Part contains Deemed-to-Satisfy Provisions for Part C1. It covers compartme
 
 ### C3D1 Deemed-to-Satisfy Provisions
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** Where a Deemed-to-Satisfy Solution is proposed, Performance Requirements C1P1 to C1P9 are satisfied by complying with—
 
 - (a) C2D2 to C2D15, C3D2 to C3D15 and C4D2 to C4D17; and
@@ -17,6 +19,8 @@ This Part contains Deemed-to-Satisfy Provisions for Part C1. It covers compartme
 - (e) for farm sheds, Part I3.
 
 > **SA variation — replaces subclause (1)**
+>
+> *[XML variation position: middle]*
 >
 > Where a Deemed-to-Satisfy Solution is proposed, Performance Requirements C1P1 to C1P9 are satisfied by complying with—
 >
@@ -30,11 +34,15 @@ This Part contains Deemed-to-Satisfy Provisions for Part C1. It covers compartme
 
 ### C3D2 Application of Part
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** C3D3, C3D4 and C3D5 do not apply to a carpark provided with a sprinkler system (other than a FPAA101D or FPAA101H system) complying with Specification 17, an open-deck carpark or an open spectator stand.
 
 **(2)** C3D13(1)(e) does not apply to a Class 8 electricity network substation.
 
 ### C3D3 General floor area and volume limitations
+
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 10a, Class 10b, Class 10c]*
 
 **(1)** The size of any fire compartment or atrium in a Class 5, 6, 7, 8 or 9 building must not exceed the relevant maximum floor area nor the relevant maximum volume set out in Table C3D3 and C3D6 except as permitted in C3D4.
 
@@ -46,16 +54,18 @@ This Part contains Deemed-to-Satisfy Provisions for Part C1. It covers compartme
 
 | Classification | Type A construction | Type B construction | Type C construction |
 | --- | --- | --- | --- |
-| 5, 9b or 9c | Max floor area —8 000 m² | Max floor area —5 500 m² | Max floor area —3 000 m² |
-| 5, 9b or 9c | Max volume —48 000 m³ | Max volume —33 000 m³ | max volume —18 000 m³ |
-| 6, 7, 8 or 9a (except for patient care areas) | Max floor area —5 000 m² | Max floor area —3 500 m² | Max floor area —2 000 m² |
-| 6, 7, 8 or 9a (except for patient care areas) | Max volume —30 000 m³ | Max volume —21 000 m³ | Max volume —12 000 m³ |
+| 5, 9b or 9c | Max floor area—8 000 m² | Max floor area—5 500 m² | Max floor area—3 000 m² |
+| 5, 9b or 9c | Max volume—48 000 m³ | Max volume—33 000 m³ | max volume—18 000 m³ |
+| 6, 7, 8 or 9a (except for patient care areas) | Max floor area—5 000 m² | Max floor area—3 500 m² | Max floor area—2 000 m² |
+| 6, 7, 8 or 9a (except for patient care areas) | Max volume—30 000 m³ | Max volume—21 000 m³ | Max volume—12 000 m³ |
 
 **Table Notes**
 
 See C3D6 for maximum size of compartments in patient care areas in Class 9a health-care buildings.
 
 ### C3D4 Large isolated buildings
+
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 10a, Class 10b, Class 10c]*
 
 **(1)** The size of a fire compartment in a building may exceed that specified in Table C3D3 where—
 
@@ -75,6 +85,8 @@ See C3D6 for maximum size of compartments in patient care areas in Class 9a heal
 
 ### C3D5 Requirements for open spaces and vehicular access
 
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 10a, Class 10b, Class 10c]*
+
 **(1)** An open space required by C3D4 must—
 
 - (a) be wholly within the allotment except that any road, river, or public place adjoining the allotment, but not the farthest 6 m of it may be included; and
@@ -92,18 +104,20 @@ See C3D6 for maximum size of compartments in patient care areas in Class 9a heal
 
 ### C3D6 Class 9 buildings
 
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 10a, Class 10b, Class 10c]*
+
 **(1)** A Class 9a health-care building must comply with the following:
 
 - (a) patient care areas must be divided into fire compartments not exceeding 2000 m².
 - (b) A fire compartment must be separated from the remainder of the building by fire walls and—
   - (i) in Type A construction—floors and roof or ceiling as required in Specification 5; and
   - (ii) in Type B construction—floors with an FRL of not less than 120/120/120 and with the openings in external walls bounding patient care areas being vertically separated in accordance with the requirements of C3D7 as if the building were of Type A construction.
-- (c) Ward areas —
+- (c) Ward areas—
   - (i) where the floor area exceeds 1000 m², must be divided into floor areas not more than 1000 m² by walls with an FRL of not less than 60/60/60; and
   - (ii) where the floor area exceeds 500 m², must be divided into floor areas not more than 500 m² by smoke-proof walls complying with Specification 11; and
   - (iii) where the floor area is not more than 500 m², must be separated from the remainder of the patient care area by smoke-proof walls complying with Specification 11; and
   - (iv) where division of ward areas by fire-resisting walls under (a) or (c)(i) is not required, any smoke-proof wall required under (c)(ii) or (iii) must have an FRL of not less than 60/60/60.
-- (d) Treatment areas —
+- (d) Treatment areas—
   - (i) where the floor area exceeds 1000 m², must be divided into floor areas not more than 1000 m² by smoke-proof walls complying with Specification 11; and
   - (ii) where the floor area is not more than 1000 m², must be separated from the remainder of the patient care area by smoke-proof walls complying with Specification 11.
 - (e) Ancillary use areas located within a patient care area and containing equipment or materials that are a high potential fire hazard, must be separated from the remainder of the patient care area by walls with an FRL of not less than 60/60/60.
@@ -121,7 +135,7 @@ See C3D6 for maximum size of compartments in patient care areas in Class 9a heal
   - (ii) Windows—automatic or permanently fixed closed –/60/– fire windows or –/60/– automatic fire shutters.
   - (iii) Other openings—construction having an FRL not less than –/60/–.
 
-**(2)** In a building containing a Class 9b early childhood centre —
+**(2)** In a building containing a Class 9b early childhood centre—
 
 - (a) unless the Class 9b early childhood centre is the only use in the building, it must be separated from the remainder of the building by walls and/or floors with an FRL not less than that required for a fire wall; and
 - (b) each storey within the Class 9b early childhood centre must contain not less than 2 fire compartments.
@@ -143,6 +157,8 @@ See C3D6 for maximum size of compartments in patient care areas in Class 9a heal
 
 > **NSW variation — replaces subclause (3)**
 >
+> *[XML variation position: middle]*
+>
 > A Class 9c building must comply with the following:
 >
 > - (a) A building must be divided into areas not more than 500 m² by smoke proof walls complying with Specification 11.
@@ -156,7 +172,7 @@ See C3D6 for maximum size of compartments in patient care areas in Class 9a heal
 >     - (C) a non-combustible roof covering; and
 >   - (iv) not incorporate any penetrations above door head height unless the penetrations are adequately stopped to prevent the free passage of smoke; and
 >   - (v) be smoke sealed with intumescent putty or other suitable material at any construction joint, space or the like between the top of the wall and the floor, ceiling or roof.
-> - (d) Load bearing internal walls must comply with the requirements of Specification 5 and (c)(ii), (iii), (iv) and (v) above.
+> - (d) Load bearinginternal walls must comply with the requirements of Specification 5 and (c)(ii), (iii), (iv) and (v) above.
 > - (e) Ancillary use areas containing equipment or materials that are a high potential fire hazard, must be separated from the sole-occupancy units by smoke proof walls complying with Specification 11.
 > - (f) The ancillary use areas referred to in (e) include, but are not limited to, the following:
 >   - (i) A kitchen and related food preparation areas having a combined floor area of more than 30 m².
@@ -169,12 +185,14 @@ See C3D6 for maximum size of compartments in patient care areas in Class 9a heal
 
 > **Note**
 >
-> C3D6(2) does not apply to a Class 9b early childhood centre —
+> C3D6(2) does not apply to a Class 9b early childhood centre—
 >
 > - (a) wholly within a storey that provides direct egress to a road or open space; or
 > - (b) with a rise in storeys of not more than 2, where the Class 9b early childhood centre is the only use in the building.
 
 ### C3D7 Vertical separation of openings in external walls
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** If in a building of Type A construction, any part of a window or other opening in an external wall is above another opening in the storey next below and its vertical projection falls no further than 450 mm outside the lower opening (measured horizontally), the openings must be separated by—
 
@@ -201,6 +219,8 @@ See C3D6 for maximum size of compartments in patient care areas in Class 9a heal
 
 ### C3D8 Separation by fire walls
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** Construction — A fire wall must be constructed in accordance with the following:
 
 - (a) The fire wall has the relevant FRL prescribed by Specification 5 for each of the adjoining parts, and if these are different, the greater FRL, except where S5C19(3)(c)(i), S5C22(3)(c)(i) and S5C25(3)(c)(i) permit a lower FRL on the carpark side.
@@ -223,7 +243,9 @@ See C3D6 for maximum size of compartments in patient care areas in Class 9a heal
 
 ### C3D9 Separation of classifications in the same storey
 
-**(1)** If a building has parts of different classifications located alongside one another in the same storey —
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
+**(1)** If a building has parts of different classifications located alongside one another in the same storey—
 
 - (a) each building element in that storey must have the higher FRL prescribed in Specification 5 for that element for the classifications concerned; or
 - (b) the parts must be separated in that storey by a fire wall.
@@ -239,6 +261,8 @@ See C3D6 for maximum size of compartments in patient care areas in Class 9a heal
 
 ### C3D10 Separation of classifications in different storeys
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** If parts of different classification are situated one above the other in adjoining storeys they must be separated as follows:
 
 - (a) Type A construction — The floor between the adjoining parts must have an FRL of not less than that prescribed in Specification 5 for the classification of the lower storey.
@@ -248,6 +272,8 @@ See C3D6 for maximum size of compartments in patient care areas in Class 9a heal
   - (iii) have a fire-protective covering on the underside of the floor, including beams incorporated in it, if the floor is combustible or of metal.
 
 ### C3D11 Separation of lift shafts
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Any lift connecting more than 2 storeys, or more than 3 storeys if the building is sprinklered, (other than lifts which are wholly within an atrium) must be separated from the remainder of the building by enclosure in a shaft in which—
 
@@ -267,9 +293,13 @@ See C3D6 for maximum size of compartments in patient care areas in Class 9a heal
 
 ### C3D12 Stairways and lifts in one shaft
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** A stairway and lift must not be in the same shaft if either the stairway or the lift is required to be in a fire-resisting shaft.
 
 ### C3D13 Separation of equipment
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Equipment other than that described in (2) and (3) must be separated from the remainder of the building with construction complying with (4), if that equipment comprises—
 
@@ -296,6 +326,8 @@ See C3D6 for maximum size of compartments in patient care areas in Class 9a heal
 - (b) when separating a lift shaft and lift motor room, an FRL not less than 120/–/–.
 
 ### C3D14 Electricity supply system
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** An electricity substation located within a building must—
 
@@ -333,9 +365,13 @@ See C3D6 for maximum size of compartments in patient care areas in Class 9a heal
 
 ### C3D15 Public corridors in Class 2 and 3 buildings
 
+*[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
+
 **(1)** In a Class 2 or 3 building, a public corridor, if more than 40 m in length, must be divided at intervals of not more than 40 m with smoke-proof walls complying with S11C2.
 
 > **SA variation - C3D15 varies the national provision**
+>
+> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > > **SA variation — varies subclause (1)**
 > >
@@ -348,7 +384,7 @@ See C3D6 for maximum size of compartments in patient care areas in Class 9a heal
 > >   - (iv) have any exposed openings protected in accordance with C4D5.
 > > - (b) Where an external wall is required by (a) to be fire-resisting, only that part of the wall, including openings within the specified distance, need to be constructed in that manner.
 > > - (c) The requirements of (a) do not apply to subfloor vents, roof vents, weepholes, control joints, construction joints and penetrations for pipes, conduits and the like.
-> > - (d) The following are permitted to encroach within 3 m of a brush fence —
+> > - (d) The following are permitted to encroach within 3 m of a brush fence—
 > >   - (i) non-combustible fascias, gutters, downpipes; and
 > >   - (ii) eaves with non-combustible roof cladding and non-combustible lining; and
 > >   - (iii) flues, chimneys, pipes, domestic fuel tanks, cooling or heating appliances or other services; and

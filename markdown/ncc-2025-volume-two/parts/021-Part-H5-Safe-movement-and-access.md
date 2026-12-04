@@ -8,9 +8,13 @@ This Part is intended to reduce the likelihood of people being injured when acce
 
 ### H5O1 Objective
 
+*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
+
 **(1)** The Objective is to provide people with safe access to and within a building.
 
 > **SA variation - H5O1 varies the national provision**
+>
+> *[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
 >
 > > **SA variation — varies subclause (1)**
 > >
@@ -20,9 +24,13 @@ This Part is intended to reduce the likelihood of people being injured when acce
 
 ### H5F1 Safety from falling
 
+*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
+
 **(1)** A building is to provide safe access for people to the services and facilities within.
 
 > **SA variation - H5F1 varies the national provision**
+>
+> *[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
 >
 > > **SA variation — varies subclause (1)**
 > >
@@ -42,6 +50,8 @@ This Part is intended to reduce the likelihood of people being injured when acce
   - (iv) have slip-resistant walking surfaces on ramps, and on stairway treads or near the edge of the nosing.
 
 ### H5P2 Fall prevention barriers
+
+*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
 
 **(1)** A barrier must be provided where people could fall—
 
@@ -63,6 +73,8 @@ This Part is intended to reduce the likelihood of people being injured when acce
 
 > **SA variation - H5P2 varies the national provision**
 >
+> *[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
+>
 > > **SA variation — varies subclause (1)**
 > >
 > > **(1)** The space between buildings must be sufficient to allow access for inspection and maintenance to avoid hazardous conditions arising due to accumulation of rubbish that could—
@@ -74,6 +86,8 @@ This Part is intended to reduce the likelihood of people being injured when acce
 ## Verification Methods
 
 ### H5V1 Wire barriers
+
+*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
 
 **(1)** Compliance with H5P2(2)(c) and (d) for wire barriers is verified when the wire barrier passes the test described below:
 
@@ -129,9 +143,13 @@ This Part is intended to reduce the likelihood of people being injured when acce
 
 ### H5D1 Deemed-to-Satisfy Provisions
 
+*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
+
 **(1)** Where a Deemed-to-Satisfy Solution is proposed, Performance Requirements H5P1 and H5P2 are satisfied by complying with H5D2 and H5D3.
 
 > **SA variation — replaces subclause (1)**
+>
+> *[XML variation position: middle]*
 >
 > Where a Deemed-to-Satisfy Solution is proposed, Performance Requirements H5P1, H5P2 and SA H5P3 are satisfied by complying with H5D2, H5D3 and SA H5D4.
 
@@ -139,13 +157,19 @@ This Part is intended to reduce the likelihood of people being injured when acce
 
 ### H5D2 Stairway and ramp construction
 
+*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
+
 **(1)** Compliance with Part 11.2 of the ABCB Housing Provisions satisfies Performance Requirement H5P1 for stairway and ramp construction.
 
 ### H5D3 Barriers and handrails
 
+*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
+
 **(1)** Compliance with Part 11.3 of the ABCB Housing Provisions satisfies Performance Requirement H5P2 for barriers and H5P1(b)(i) for handrails.
 
 > **SA variation - H5D3 varies the national provision**
+>
+> *[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
 >
 > > **SA variation — varies subclause (1)**
 > >

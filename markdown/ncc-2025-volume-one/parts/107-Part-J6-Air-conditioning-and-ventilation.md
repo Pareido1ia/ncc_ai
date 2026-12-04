@@ -15,6 +15,8 @@ This Part contains Deemed-to-Satisfy Provisions for compliance with Part J1. It 
 
 ### J6D1 Deemed-to-Satisfy Provisions
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** Where a Deemed-to-Satisfy Solution is proposed, Performance Requirements J1P1 to J1P4 are satisfied by complying with—
 
 - (a) J2D2; and
@@ -27,6 +29,8 @@ This Part contains Deemed-to-Satisfy Provisions for compliance with Part J1. It 
 - (h) J9D2 to J9D5.
 
 > **NSW variation — replaces subclause (1)**
+>
+> *[XML variation position: middle]*
 >
 > Where a Deemed-to-Satisfy Solution is proposed, Performance Requirements NSW J1P1 and NSW J1P4 are satisfied by complying with—
 >
@@ -43,9 +47,13 @@ This Part contains Deemed-to-Satisfy Provisions for compliance with Part J1. It 
 
 ### J6D2 Application of Part
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** The Deemed-to-Satisfy Provisions of this Part do not apply to a Class 8 electricity network substation.
 
 ### J6D3 Air-conditioning system control
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** An air-conditioning system—
 
@@ -96,6 +104,8 @@ This Part contains Deemed-to-Satisfy Provisions for compliance with Part J1. It 
 
 > **NSW variation — replaces subclause (5)**
 >
+> *[XML variation position: middle]*
+>
 > The requirements of (3) and (4) do not apply to—
 >
 > - (a) an air-conditioning system that serves only one sole-occupancy unit in a Class 3 or 9c building; or
@@ -123,9 +133,13 @@ This Part contains Deemed-to-Satisfy Provisions for compliance with Part J1. It 
 
 ### J6D4 Mechanical ventilation system control
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** A mechanical ventilation system, including one that is part of an air-conditioning system, except where the mechanical system serves only a Class 4 part of a building, must be capable of being deactivated when the building or part of the building served by that system is not occupied.
 
 > **NSW variation — replaces subclause (1)**
+>
+> *[XML variation position: start]*
 >
 > A mechanical ventilation system, including one that is part of an air-conditioning system, must be capable of being deactivated when the building or part of the building served by that system is not occupied.
 
@@ -164,6 +178,8 @@ This Part contains Deemed-to-Satisfy Provisions for compliance with Part J1. It 
 
 > **NSW variation — replaces subclause (6)**
 >
+> *[XML variation position: middle]*
+>
 > The requirements of (2), (4) and (5) do not apply to a mechanical ventilation system that serves only one sole-occupancy unit in a Class 3 or 9c building.
 
 **(7)** The requirements of (4) and (5) do not apply to—
@@ -199,6 +215,8 @@ This Part contains Deemed-to-Satisfy Provisions for compliance with Part J1. It 
 | 8 | >250 | Modulating control | Energy reclaiming system |
 
 ### J6D5 Fans and duct systems
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Fans, ductwork and duct components that form part of an air-conditioning system or mechanical ventilation system must—
 
@@ -349,6 +367,8 @@ This Part contains Deemed-to-Satisfy Provisions for compliance with Part J1. It 
 
 ### J6D6 Ductwork insulation
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** Ductwork and fittings in an air-conditioning system must be provided with insulation—
 
 - (a) complying with AS/NZS 4859.1; and
@@ -393,9 +413,13 @@ This Part contains Deemed-to-Satisfy Provisions for compliance with Part J1. It 
 
 ### J6D7 Ductwork sealing
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** Ductwork in an air-conditioning system with a capacity of 3000 L/s or greater, not located within the only or last room served by the system, must be sealed against air loss in accordance with the duct sealing requirements of AS 4254.1 and AS 4254.2 for the static pressure in the system.
 
 ### J6D8 Pump systems
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** General — Pumps and pipework that form part of an air-conditioning system must either—
 
@@ -501,6 +525,8 @@ This Part contains Deemed-to-Satisfy Provisions for compliance with Part J1. It 
 
 ### J6D9 Pipework insulation
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** Piping, vessels, heat exchangers and tanks containing heating or cooling fluid, where the fluid is held at a heated or cooled temperature, that are part of an air-conditioning system, other than within appliances covered by MEPS, must be provided with insulation—
 
 - (a) complying with AS/NZS 4859.1; and
@@ -551,6 +577,8 @@ The minimum required R-Value may be halved for piping penetrating a structural m
 
 ### J6D10 Space heating
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** A heater used for air-conditioning or as part of an air-conditioning system must be—
 
 - (a) a solar heater; or
@@ -592,6 +620,8 @@ The minimum required R-Value may be halved for piping penetrating a structural m
 
 > **QLD variation — replaces subclause (5)**
 >
+> *[XML variation position: start]*
+>
 > This sub-clause has deliberately been left blank.
 
 **(6)** Where reserved capacity for air-source heat pump water heating equipment is required by (5), the building must be provided with—
@@ -604,11 +634,15 @@ The minimum required R-Value may be halved for piping penetrating a structural m
 
 > **QLD variation — replaces subclause (6)**
 >
+> *[XML variation position: middle]*
+>
 > This sub-clause has deliberately been left blank.
 
 **(7)** Capacity and space required by (5) and (6) must be sufficient to serve all of the conditioned space with the same design load used to specify the gas space heater equipment.
 
 > **QLD variation — replaces subclause (7)**
+>
+> *[XML variation position: middle]*
 >
 > This sub-clause has deliberately been left blank.
 
@@ -641,6 +675,8 @@ where—
   | > 500 m² | 40 | 50 | 45 | 55 | 60 |
 
 ### J6D11 Refrigerant chillers
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Refrigerant chillers must—
 
@@ -717,6 +753,8 @@ where—
 
 ### J6D12 Unitary air-conditioning equipment
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** Water-to-air unitary air-conditioners with a rated capacity greater than or equal to 65 kW, including packaged air-conditioners, split systems, and variable refrigerant flow units, must have a minimum energy efficiency ratio of 4.0 Wr/W<sub>input power</sub> for cooling when tested in accordance with AS/NZS ISO 13256.1 at test condition C3, where input power includes both compressor and fan input power.
 
 **(2)** Assessed individually or collectively, a building’s air-cooled unitary air-conditioning equipment, including packaged air-conditioners, split systems, and variable refrigerant flow units, must have a weighted efficiency index greater than 1—
@@ -750,6 +788,8 @@ where—
 
 > **NSW variation — replaces subclause (5)**
 >
+> *[XML variation position: middle]*
+>
 > The requirements of (2) to (4) do not apply to unitary air-conditioners with a rated cooling capacity of less than 10kW.
 
 **Table: Nominal minimum energy efficiency ratio figures for air-cooled unitary air-conditioning systems**
@@ -772,6 +812,8 @@ where—
 
 ### J6D13 Heat rejection equipment
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** The motor rated power of a fan in a cooling tower, closed circuit cooler or evaporative condenser must not exceed the allowances in Table J6D13.
 
 **(2)** The fan in an air-cooled condenser must have a motor rated power of not more than 42 W for each kW of heat rejected from the refrigerant when determined in accordance with AHRI 460.
@@ -782,7 +824,7 @@ where—
 
 - (a) a fan in a refrigerant chiller of an air-conditioning system that complies with J6D11; and
 - (b) fans in unitary air-conditioning equipment, such as a packaged air-conditioners, a split system or a variable refrigerant flow unit that complies with J6D12; and
-- (c) a fan in a 4-pipe chiller or air source heat pump water heater that complies with J6D10 (8).
+- (c) a fan in a 4-pipe chiller or air source heat pump water heater that complies with J6D10(8).
 
 **Table: Maximum fan motor power – Cooling towers, closed circuit coolers and evaporative condensers**
 

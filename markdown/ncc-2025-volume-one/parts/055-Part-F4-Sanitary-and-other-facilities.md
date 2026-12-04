@@ -8,6 +8,8 @@ This Part focuses on reducing risk of illness and loss of amenity due to inadequ
 
 ### F4O1 Objectives
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** The Objective of this Part is to—
 
 - (a) safeguard occupants from illness caused by infection; and
@@ -26,6 +28,8 @@ This Part focuses on reducing risk of illness and loss of amenity due to inadequ
 - (b) adequate means for the prevention of contaminants to hot water, warm water and cooling water systems.
 
 ### F4F2 Laundry facilities
+
+*[XML building applicability: Class 1a, Class 1b, Class 3, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A building is to be provided with—
 
@@ -59,11 +63,15 @@ This Part focuses on reducing risk of illness and loss of amenity due to inadequ
 
 ### F4F4 Removal of unconscious occupant
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** A sanitary compartment is to have sufficient space or other means to permit an unconscious occupant to be removed from the compartment.
 
 ## Performance Requirements
 
 ### F4P1 Personal hygiene facilities
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b]*
 
 **(1)** Suitable sanitary facilities for personal hygiene must be provided in a convenient location within or associated with a building, to the degree necessary, appropriate to—
 
@@ -72,6 +80,8 @@ This Part focuses on reducing risk of illness and loss of amenity due to inadequ
 - (c) the disability or other particular needs of the occupants.
 
 ### F4P2 Laundry facilities
+
+*[XML building applicability: Class 1a, Class 1b, Class 3, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Laundering facilities or space for laundering facilities and the means for the sanitary disposal of waste water must be provided in a convenient location within or associated with a building appropriate to the function or use of the building.
 
@@ -85,6 +95,8 @@ This Part focuses on reducing risk of illness and loss of amenity due to inadequ
 > - (d) a Class 9c building.
 
 ### F4P3 Kitchen facilities
+
+*[XML building applicability: Class 1a, Class 1b, Class 3, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A facility must be provided which includes—
 
@@ -103,6 +115,8 @@ This Part focuses on reducing risk of illness and loss of amenity due to inadequ
 
 ### F4P4 Disposal of contaminated water from containers
 
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** Suitable means must be provided in a building containing wards or bedrooms to facilitate the emptying of sewage or dirty water from containers.
 
 > **Note**
@@ -111,9 +125,13 @@ This Part focuses on reducing risk of illness and loss of amenity due to inadequ
 
 ### F4P5 Construction of sanitary compartments to allow removal of unconscious people
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** A sanitary compartment must be constructed with sufficient space or other means to permit an unconscious occupant to be removed from the compartment.
 
 ### F4P6 Microbial control for water systems
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Hot water, warm water and cooling water systems installed in a building must control the accumulation of harmful levels of micro-organisms.
 
@@ -147,6 +165,8 @@ This Part focuses on reducing risk of illness and loss of amenity due to inadequ
 
 ### F4D1 Deemed-to-Satisfy Provisions
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** Where a Deemed-to-Satisfy Solution is proposed, Performance Requirements F4P1 to F4P6 are satisfied by complying with—
 
 - (a) F4D2 to F4D12; and
@@ -155,12 +175,16 @@ This Part focuses on reducing risk of illness and loss of amenity due to inadequ
 
 > **SA variation — replaces subclause (1)**
 >
+> *[XML variation position: middle]*
+>
 > Where a Deemed-to-Satisfy Solution is proposed, Performance Requirements F4P1 to F4P6 are satisfied by complying with—
 >
 > - (a) F4D2 to F4D12; and
 > - (b) for public transport buildings, Part I2.
 
 > **VIC variation — replaces subclause (1)**
+>
+> *[XML variation position: middle]*
 >
 > Where a Deemed-to-Satisfy Solution is proposed, Performance Requirements F4P1 to F4P6 are satisfied by complying with—
 >
@@ -172,6 +196,8 @@ This Part focuses on reducing risk of illness and loss of amenity due to inadequ
 
 ### F4D2 Facilities in residential buildings
 
+*[XML building applicability: Class 1a, Class 1b, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** For facilities in Class 2 buildings, the following applies:
 
 - (a) Within each sole-occupancy unit, provide—
@@ -180,7 +206,7 @@ This Part focuses on reducing risk of illness and loss of amenity due to inadequ
   - (iii) a closet pan; and
   - (iv) a washbasin.
 - (b) For laundry facilities, provide either—
-  - (i) in each sole-occupancy unit —
+  - (i) in each sole-occupancy unit—
     - (A) clothes washing facilities, comprising at least one washtub and a space for a washing machine; and
     - (B) clothes drying facilities comprising clothes line or a hoist with not less than 7.5 m of line, or space for one heat operated drying cabinet or appliance in the same room as the clothes washing facilities; or
   - (ii) a separate laundry for each 4 sole-occupancy units, or part thereof, that must comprise—
@@ -230,9 +256,13 @@ This Part focuses on reducing risk of illness and loss of amenity due to inadequ
 
 > **VIC variation — inserts subclause (6)**
 >
+> *[XML variation position: middle]*
+>
 > In addition to (3) and (5), in a Class 3 and 9a residential aged care building and Class 9c building, grabrails must be provided in association with every closet pan, shower or bath utilised by residents in accordance with AS 1428.1.
 
 ### F4D3 Calculation of number of occupants and facilities
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** The number of persons accommodated must be calculated according to D2D18 if it cannot be more accurately determined by other means.
 
@@ -244,9 +274,11 @@ This Part focuses on reducing risk of illness and loss of amenity due to inadequ
 
 ### F4D4 Facilities in Class 3 to 9 buildings
 
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 10a, Class 10b, Class 10c]*
+
 **(1)** Except where permitted by (3), (4), (7), (12), F4D5(a), F4D5(b) and F4D12(1), separate sanitary facilities for males and females must be provided for Class 3, 5, 6, 7, 8 or 9 buildings in accordance with Tables F4D4a, F4D4b, F4D4c, F4D4d, F4D4e, F4D4f, F4D4g, F4D4h, F4D4i, F4D4j, F4D4k and F4D4l, as appropriate.
 
-**(2)** In Tables F4D4a, F4D4b, F4D4c, F4D4d, F4D4e, F4D4f, F4D4g, F4D4h, F4D4i, F4D4j, F4D4k and F4D4l —
+**(2)** In Tables F4D4a, F4D4b, F4D4c, F4D4d, F4D4e, F4D4f, F4D4g, F4D4h, F4D4i, F4D4j, F4D4k and F4D4l—
 
 - (a) ‘Number’ means the number of facilities required; and
 - (b) ‘>’ means greater than; and
@@ -293,6 +325,8 @@ This Part focuses on reducing risk of illness and loss of amenity due to inadequ
 
 > **VIC variation — replaces subclause (9)**
 >
+> *[XML variation position: start]*
+>
 > A Class 9b early childhood centre, other than a restricted children’s service, must be provided with—
 >
 > - (a) a kitchen or food preparation area with a kitchen sink, separate hand washing facilities, space for a refrigerator and space for cooking facilities, with—
@@ -327,6 +361,8 @@ This Part focuses on reducing risk of illness and loss of amenity due to inadequ
 - (b) be identified by signage that states “all gender”.
 
 > **VIC variation — inserts subclause (15)**
+>
+> *[XML variation position: middle]*
 >
 > A restricted children’s service must be provided with—
 >
@@ -685,7 +721,7 @@ Sanitary facilities need not be provided for patrons if the total number of pers
 >
 > **(1)** Except where permitted by (3), (4), (7), F4D5(a), F4D5(b) and F4D12(1), separate sanitary facilities for males and females must be provided for Class 3, 5, 6, 7, 8 or 9 buildings in accordance with Tables F4D4a, F4D4b, F4D4c, F4D4d, F4D4e, F4D4f, F4D4g, F4D4h, F4D4i, F4D4j, F4D4k and F4D4l, as appropriate.
 >
-> **(2)** In Tables F4D4a, F4D4b, F4D4c, F4D4d, F4D4e, F4D4f, F4D4g, F4D4h, F4D4i, F4D4j, F4D4k and F4D4l l—
+> **(2)** In Tables F4D4a, F4D4b, F4D4c, F4D4d, F4D4e, F4D4f, F4D4g, F4D4h, F4D4i, F4D4j, F4D4k and F4D4ll—
 >
 > - (a) ‘Number’ means the number of facilities required; and
 > - (b) ‘>’ means greater than; and
@@ -722,7 +758,9 @@ Sanitary facilities need not be provided for patrons if the total number of pers
 
 ### F4D5 Accessible sanitary facilities
 
-**(1)** In a building required to be accessible —
+*[XML building applicability: Class 1a, Class 10b, Class 10c]*
+
+**(1)** In a building required to be accessible—
 
 - (a) accessible unisex sanitary compartments must be provided in accessible parts of the building in accordance with F4D6; and
 - (b) accessible unisex showers must be provided in accordance with F4D7; and
@@ -735,6 +773,8 @@ Sanitary facilities need not be provided for patrons if the total number of pers
 - (i) an accessible unisex sanitary compartment or an accessible unisex shower need not be provided on a storey or level that is not required by D4D4(f) to be provided with a passenger lift or ramp complying with AS 1428.1.
 
 ### F4D6 Accessible unisex sanitary compartments
+
+*[XML building applicability: Class 1a, Class 10b, Class 10c]*
 
 **(1)** Where required by F4D5(a), the minimum number of accessible unisex sanitary compartments for each class of building is as follows:
 
@@ -751,6 +791,8 @@ Sanitary facilities need not be provided for patrons if the total number of pers
 - (e) For a Class 10a building, at each bank of sanitary compartments containing 2 or more sanitary compartments, not less than 1.
 
 > **SA variation — replaces subclause (1)**
+>
+> *[XML variation position: middle]*
 >
 > Where required by F4D5(a), the minimum number of accessible unisex sanitary compartments for each Class of building is as follows:
 >
@@ -777,6 +819,8 @@ Sanitary facilities need not be provided for patrons if the total number of pers
 
 ### F4D7 Accessible unisex showers
 
+*[XML building applicability: Class 1a, Class 10b, Class 10c]*
+
 **(1)** Where required by F4D5(b), the minimum number of accessible unisex showers for each class of building is as follows:
 
 - (a) For a Class 1b building—
@@ -790,6 +834,8 @@ Sanitary facilities need not be provided for patrons if the total number of pers
 - (e) For a Class 10a building, where showers are provided, 1 for every 10 showers or part thereof.
 
 > **SA variation — replaces subclause (1)**
+>
+> *[XML variation position: middle]*
 >
 > Where required by F4D5(b), the minimum number of accessible unisex showers for each Class of building is as follows:
 >
@@ -814,6 +860,8 @@ Sanitary facilities need not be provided for patrons if the total number of pers
 
 ### F4D8 Construction of sanitary compartments
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** Other than in an early childhood centre, sanitary compartments must have doors and partitions that separate adjacent compartments and extend—
 
 - (a) from floor level to the ceiling in the case of a unisex facility or all gender facility; or
@@ -830,6 +878,8 @@ Sanitary facilities need not be provided for patrons if the total number of pers
 
 > **VIC variation — replaces subclause (3)**
 >
+> *[XML variation position: middle]*
+>
 > In an early childhood centre, other than a restricted children’s service, closet pans situated in a group for use by children must be separated from one another by means of a partition, which, except for the doorway, is opaque for a height of not less than 900 mm but not more than 1200 mm above the floor.
 
 ![Figure: Construction of sanitary compartments](../images/image-F4D8-construction-of-sanitary-compartments.svg)
@@ -837,6 +887,8 @@ Sanitary facilities need not be provided for patrons if the total number of pers
 **Figure: Construction of sanitary compartments**
 
 ### F4D9 Interpretation: urinals and washbasins
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A urinal may be—
 
@@ -851,6 +903,8 @@ Sanitary facilities need not be provided for patrons if the total number of pers
 
 ### F4D10 Microbial (legionella) control
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** Hot water, warm water and cooling water systems in a building other than a system serving only a single sole-occupancy unit in a Class 2 or 3 building or Class 4 part of a building must be installed in accordance with AS/NZS 3666.1.
 
 > **NSW variation - clause deleted in NSW**
@@ -861,6 +915,8 @@ Sanitary facilities need not be provided for patrons if the total number of pers
 > F4D10 does not apply in NSW as the installation of hot water, warm water and cooling water systems (and their operation and maintenance) is regulated in the Public Health Regulation 2022, under the Public Health Act 2010.
 
 ### F4D11 Waste management
+
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** In a Class 9a health-care building, at least one slop-hopper or other device, other than a water closet pan or urinal, must be provided—
 
@@ -873,6 +929,8 @@ Sanitary facilities need not be provided for patrons if the total number of pers
 - (b) An appliance for the disinfection of pans or an adequate means to dispose of receptacles.
 
 ### F4D12 Accessible adult change facilities
+
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 7a, Class 7b, Class 8, Class 9a, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** One unisex accessible adult change facility must be provided in an accessible part of a—
 
@@ -896,11 +954,15 @@ Sanitary facilities need not be provided for patrons if the total number of pers
 
 > **TAS variation - F4D12 varies the national provision**
 >
+> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+>
 > > **TAS variation — varies subclause (1)**
 > >
 > > **(1)** Non-flushed urinals not connected to a sewerage system must comply with TAS F4D14.
 
 > **VIC variation - F4D12 varies the national provision**
+>
+> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > > **VIC variation — varies subclause (1)**
 > >
@@ -926,6 +988,8 @@ Sanitary facilities need not be provided for patrons if the total number of pers
 > > | Each extra 15,000 or part thereof | 1 |
 
 > **TAS variation - F4D12 varies the national provision**
+>
+> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > > **TAS variation — varies subclause (1)**
 > >

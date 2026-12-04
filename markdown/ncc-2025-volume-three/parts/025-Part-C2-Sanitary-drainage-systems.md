@@ -27,6 +27,8 @@ This Part sets out the requirements for any part of a sanitary drainage system o
 
 ### C2F2 Swimming pool wastewater disposal
 
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10c]*
+
 **(1)** Adequate means for the disposal of swimming pool water and drainage is to be provided for each swimming pool.
 
 ## Performance Requirements
@@ -43,6 +45,8 @@ This Part sets out the requirements for any part of a sanitary drainage system o
 > - (b) a connection to a Network Utility Operator's sewerage system.
 
 ### C2P2 Swimming pool drainage
+
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10c]*
 
 **(1)** An adequate means of draining a swimming pool must be designed and installed in a way that will not cause illness to people.
 
@@ -251,6 +255,8 @@ $$QTotal = K\sqrt{∑DU} + QOther$$
 
 ### C2D1 Deemed-to-Satisfy Provisions
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** Where a Deemed-to-Satisfy Solution is proposed, Performance Requirements C2P1 to C2P7 are satisfied by complying with C2D2 to C2D5.
 
 **(2)** Where a Performance Solution is proposed, the relevant Performance Requirements must be determined in accordance with A2G2(3) and A2G4(3) as applicable.
@@ -261,9 +267,13 @@ $$QTotal = K\sqrt{∑DU} + QOther$$
 
 ### C2D3 Swimming pool drainage
 
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10c]*
+
 **(1)** Where pumped discharge from a swimming pool discharges into a sanitary drainage system it must be in accordance with AS/NZS 3500.2.
 
 > **NT variation — replaces subclause (1)**
+>
+> *[XML variation position: middle]*
 >
 > In Northern Territory, discharging water from swimming pools into sanitary drainage is not allowed.
 
@@ -276,6 +286,8 @@ $$QTotal = K\sqrt{∑DU} + QOther$$
 **(1)** A sanitary drainage system must be in accordance with AS/NZS 3500.2.
 
 > **TAS variation — inserts subclause (2)**
+>
+> *[XML variation position: middle]*
 >
 > For Tasmanian venting requirements see TAS C2D6.
 
@@ -316,7 +328,7 @@ $$QTotal = K\sqrt{∑DU} + QOther$$
 >
 > NOTE: Where the Network Utility Operator prescribes a reflux valves to be installed for Soffit Requirements, the Network Utility Operator is responsible for the regulation of the reflux valve.
 >
-> (d) Clause 4.5.3 delete and insert: Where a surcharge is likely to occur a reflux valve shall be installed immediately downstream of the boundary trap or inspection shaft.The invert of the outlet of the reflux valve shall be installed a minimum of 80mm higher than the invert of the Network Utility Operator ’s system it is connected to.
+> (d) Clause 4.5.3 delete and insert: Where a surcharge is likely to occur a reflux valve shall be installed immediately downstream of the boundary trap or inspection shaft.The invert of the outlet of the reflux valve shall be installed a minimum of 80mm higher than the invert of the Network Utility Operator’s system it is connected to.
 >
 > NOTE 1: See NSW Figures C2D4a and C2D4b.
 >
@@ -382,13 +394,13 @@ $$QTotal = K\sqrt{∑DU} + QOther$$
 >
 > (vi) A minimum of 1m downstream of a boundary trap.
 >
-> (vii) Direct to the Network Utility Operator ’s sewer where approved by the Network Utility Operator.
+> (vii) Direct to the Network Utility Operator’s sewer where approved by the Network Utility Operator.
 >
 > (viii) A marker tape must be laid along the top of all pump discharge or rising mains pipes at intervals of not more than 3 m.
 >
 > NOTE 1: Sewage management facilities shall be accredited by NSW Health and comply with local government requirements.
 >
-> NOTE 2: Before a connection is made to pump raw sewage or effluent from a septic tank or holding well to the Network Utility Operator ’s sewer, an application must be made to that Network Utility Operator. Applicants must meet the pump to sewer requirements and conditions for all connections to the sewer.
+> NOTE 2: Before a connection is made to pump raw sewage or effluent from a septic tank or holding well to the Network Utility Operator’s sewer, an application must be made to that Network Utility Operator. Applicants must meet the pump to sewer requirements and conditions for all connections to the sewer.
 >
 > ![NSW Figure: Reflux valves - diagram 1](../images/image-C2D4a-reflux-valves-diagram-1-NSW.svg)
 >
@@ -528,7 +540,7 @@ $$QTotal = K\sqrt{∑DU} + QOther$$
 >
 > - (g) For clause 6.5.1 delete the clause and insert:
 >
->   6.5.1 General
+>   **6.5.1 General**
 >
 >
 >   Each sanitary fixture and appliance must have a self-sealing device or trap.

@@ -10,11 +10,15 @@ This Part contains additional requirements for foundries.
 
 > **TAS variation - I3D18 replaces the national provision**
 >
+> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+>
 > **(1)** This Part is applicable to every building or premises on which foundry operations are undertaken.
 >
 > **(2)** Foundries must provide for the comfort and safety of workers on the premises.
 
 > **TAS variation - I3D18 replaces the national provision**
+>
+> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Every floor in a foundry must be level and, in places other than where molten metal is poured, must be composed or similar material or wooden blocks.
 >
@@ -24,6 +28,8 @@ This Part contains additional requirements for foundries.
 > - (b) where a ceiling is not provided, measured from the floor to the lowest part of the roof.
 
 > **TAS variation - I3D18 replaces the national provision**
+>
+> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** The floors of cupola charging platforms must be—
 >
@@ -42,11 +48,15 @@ This Part contains additional requirements for foundries.
 
 > **TAS variation - I3D18 replaces the national provision**
 >
+> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+>
 > **(1)** Deep moulds or pits, for permanent use—
 >
 > - (a) must be lined with bricks, concrete, or other suitable material in such a manner as to provide adequate reinforcement and to keep the pit or mould in a dry condition; and
 > - (b) must be securely fenced by means of a wall of adequate construction, railings or chains and stanchions raised, in each case, to a height not less than 1 m above the surface of the surrounding floor.
 
 > **TAS variation - I3D18 replaces the national provision**
+>
+> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Where pot furnaces are below ground level, the pit must be covered by a substantial grating at the point at which metal is removed from the furnace, and must at all other times be securely fenced as in TAS I11D4(b)

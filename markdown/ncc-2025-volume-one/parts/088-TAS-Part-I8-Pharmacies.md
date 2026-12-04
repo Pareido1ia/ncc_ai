@@ -10,15 +10,21 @@ This Part contains additional requirements for pharmacies.
 
 > **TAS variation - I3D18 replaces the national provision**
 >
+> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+>
 > **(1)** This Part applies to all pharmacy business premises registered under the Pharmacy Control Act.
 >
 > **(2)** Pharmacies must be able to be secured against entry and the interior must be able to be supervised by a pharmacist.
 
 > **TAS variation - I3D18 replaces the national provision**
 >
+> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+>
 > **(1)** In this Part the term “dispensary” means the room or area within a pharmacy or other premises which a registered pharmaceutical chemist uses for the compounding or dispensing of prescriptions, medicines or drugs.
 
 > **TAS variation - I3D18 replaces the national provision**
+>
+> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Each premises used as a pharmacy must have—
 >
@@ -30,6 +36,8 @@ This Part contains additional requirements for pharmacies.
 > **(2)** A pharmacy may have one area set aside for retailing merchandise that is not compounded or dispensed.
 
 > **TAS variation - I3D18 replaces the national provision**
+>
+> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** A dispensary must be located—
 >
@@ -43,6 +51,8 @@ This Part contains additional requirements for pharmacies.
 > - (c) space for a dispensing bench with a working area not less than 1.4 m².
 
 > **TAS variation - I3D18 replaces the national provision**
+>
+> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Every dispensary and enclosure set aside for the storage of narcotic substances and poisons must be able to be secured against entry.
 >

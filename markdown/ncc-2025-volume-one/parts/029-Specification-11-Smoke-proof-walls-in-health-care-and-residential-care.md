@@ -4,11 +4,15 @@
 
 ## S11C1 Scope
 
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** This Specification sets out requirements for the construction of smoke-proof walls in Class 9a health-care buildings and Class 9c buildings.
 
 **(2)** Smoke proof walls required to have an FRL are to be in accordance with A5G5.
 
 ## S11C2 Class 9a health-care buildings
+
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Smoke-proof walls required by C3D6 in Class 9a health-care buildings must comply with the following:
 
@@ -25,6 +29,8 @@
 
 ## S11C3 Class 9c buildings
 
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** Smoke-proof walls required by C3D6 in Class 9c buildings must comply with the following:
 
 - (a) The wall may be lined on one side only.
@@ -39,6 +45,8 @@
 - (g) Incorporate smoke dampers complying with AS 1668.1 where air-handling ducts penetrate the wall unless the duct forms part of a smoke hazard management system required to continue air movement through the duct during a fire.
 
 ## S11C4 Doorways in smoke-proof walls
+
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A door required by C3D6 or this Specification to be smoke-proof or have an FRL must provide a smoke reservoir by not extending within 400 mm of the underside of—
 

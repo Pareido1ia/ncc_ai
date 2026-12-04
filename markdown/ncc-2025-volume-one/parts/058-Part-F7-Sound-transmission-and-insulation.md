@@ -12,6 +12,8 @@ This Part is intended to reduce the likelihood of illness or loss of amenity as 
 
 > **NT variation - F6D12 varies the national provision**
 >
+> *[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
+>
 > **(1)** Floors separating sole-occupancy units or a sole-occupancy unit from a plant room, lift shaft, stairway, public corridor must provide insulation against the transmission of airborne and impact generated sound sufficient to prevent illness or loss of amenity to the occupants.
 >
 > > **Note**
@@ -19,6 +21,8 @@ This Part is intended to reduce the likelihood of illness or loss of amenity as 
 > > NT F7P1 only applies to a Class 2 or 3 building or a Class 9c building.
 
 > **NT variation - F6D12 varies the national provision**
+>
+> *[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Walls separating—
 >
@@ -33,6 +37,8 @@ This Part is intended to reduce the likelihood of illness or loss of amenity as 
 
 > **NT variation - F6D12 varies the national provision**
 >
+> *[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 10a, Class 10b, Class 10c]*
+>
 > **(1)** The required sound insulation of floors and walls must not be compromised by the incorporation or penetration of a pipe or other service element.
 >
 > > **Note**
@@ -40,6 +46,8 @@ This Part is intended to reduce the likelihood of illness or loss of amenity as 
 > > NT F7P3 only applies to a Class 2 or 3 building or a Class 9c building.
 
 > **NT variation - F6D12 varies the national provision**
+>
+> *[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Walls separating—
 >
@@ -58,15 +66,21 @@ This Part is intended to reduce the likelihood of illness or loss of amenity as 
 
 > **NT variation - F6D12 varies the national provision**
 >
+> *[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 10a, Class 10b, Class 10c]*
+>
 > **(1)** Where a Deemed-to-Satisfy Solution is proposed, Performance Requirements F7P1 to F7P4 are satisfied by complying with NT F7D2 to NT F7D9.
 >
 > **(2)** Where a Performance Solution is proposed, the relevant Performance Requirements must be determined in accordance with A2G2(3) and A2G4(3) as applicable.
 
 > **NT variation - F6D12 varies the national provision**
 >
+> *[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 10a, Class 10b, Class 10c]*
+>
 > **(1)** The Deemed-to-Satisfy Provisions of this Part apply to Class 2 and 3 buildings and Class 9c aged care buildings.
 
 > **NT variation - F6D12 varies the national provision**
+>
+> *[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** A form of construction required to have a certain weighted sound reduction index (R<sub>W</sub>) must—
 >
@@ -75,9 +89,13 @@ This Part is intended to reduce the likelihood of illness or loss of amenity as 
 
 > **NT variation - F6D12 varies the national provision**
 >
+> *[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 10a, Class 10b, Class 10c]*
+>
 > **(1)** A floor separating sole-occupancy units must have an R<sub>W</sub> not less than 45.
 
 > **NT variation - F6D12 varies the national provision**
+>
+> *[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** A wall must have an R<sub>W</sub> not less than 45 if it separates—
 >
@@ -86,6 +104,8 @@ This Part is intended to reduce the likelihood of illness or loss of amenity as 
 > - (c) a sole-occupancy unit in a Class 9c building from a kitchen, bathroom, sanitary compartment (not being an associated ensuite), laundry, plant room or utilities room.
 
 > **NT variation - F6D12 varies the national provision**
+>
+> *[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Except for a Class 9c building, a wall separating a bathroom, sanitary compartment, laundry or kitchen in one sole-occupancy unit from a habitable room (other than a kitchen) in an adjoining unit must—
 >
@@ -117,7 +137,9 @@ This Part is intended to reduce the likelihood of illness or loss of amenity as 
 
 > **NT variation - F6D12 varies the national provision**
 >
-> **(1)** If a soil or waste pipe, including a pipe that is embedded in or passes through a floor, serves or passes through more than one sole-occupancy unit —
+> *[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 10a, Class 10b, Class 10c]*
+>
+> **(1)** If a soil or waste pipe, including a pipe that is embedded in or passes through a floor, serves or passes through more than one sole-occupancy unit—
 >
 > - (a) the pipe must be separated from the rooms of any sole-occupancy unit by construction with an R<sub>W</sub> not less than—
 >   - (i) 45 if the adjacent room is a habitable room (other than a kitchen); or
@@ -130,9 +152,13 @@ This Part is intended to reduce the likelihood of illness or loss of amenity as 
 
 > **NT variation - F6D12 varies the national provision**
 >
+> *[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 10a, Class 10b, Class 10c]*
+>
 > **(1)** A flexible coupling must be used at the point of connection between the service pipes in a building and any circulating or other pump.
 
 > **NT variation - F6D12 varies the national provision**
+>
+> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** In addition to NT F7D5, a wall separating a sole-occupancy unit in a Class 9c building from a kitchen or laundry must—
 >
@@ -144,6 +170,8 @@ This Part is intended to reduce the likelihood of illness or loss of amenity as 
 ## Objectives
 
 ### F7O1 Objective
+
+*[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** The Objective of this Part is to safeguard occupants from illness or loss of amenity as a result of undue sound being transmitted—
 
@@ -158,6 +186,8 @@ This Part is intended to reduce the likelihood of illness or loss of amenity as 
 ## Functional Statements
 
 ### F7F1 Sound transmission and insulation
+
+*[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A part of a building that separates—
 
@@ -175,6 +205,8 @@ is to be constructed to prevent undue sound transmission.
 
 ### F7P1 Sound transmission through floors
 
+*[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
+
 **(1)** A floor separating sole-occupancy units or a sole-occupancy unit from a plant room, lift shaft, stairway, public corridor, public lobby, or the like, or parts of a different classification, must minimise the transmission of airborne and impact generated sound such that the separating floor, including the effect of services and their penetrations, has—
 
 - (a) a weighted standardised level difference with spectrum adaptation term (D<sub>nT,w</sub> + C<sub>tr</sub>) not less than 45 for airborne sound; and
@@ -185,6 +217,8 @@ is to be constructed to prevent undue sound transmission.
 > F7P1 only applies to a Class 2 or 3 building.
 
 ### F7P2 Sound transmission through walls
+
+*[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A wall, including services and their penetrations, must minimise the transmission of sound such that—
 
@@ -202,6 +236,8 @@ is to be constructed to prevent undue sound transmission.
 
 ### F7P3 Sound transmission through floors in a residential care building
 
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** A floor separating sole-occupancy units must minimise the transmission of airborne and impact generated sound such that the separating floor, including the effect of services and their penetrations, has—
 
 - (a) a weighted standardised level difference (D<sub>nT,w</sub>) not less than 40 for airborne sound; and
@@ -212,6 +248,8 @@ is to be constructed to prevent undue sound transmission.
 > F7P3 only applies to a Class 9c building.
 
 ### F7P4 Sound transmission through walls in a residential care building
+
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A wall separating sole-occupancy units, or a sole-occupancy unit from a kitchen, bathroom, sanitary compartment (not being an associated ensuite), laundry, plant room or utilities room, including the effect of services and their penetrations, must minimise the transmission of—
 
@@ -228,12 +266,16 @@ is to be constructed to prevent undue sound transmission.
 
 ### F7V1 Sound transmission through floors [F7P1]
 
+*[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
+
 **(1)** Compliance with F7P1 to avoid the transmission of airborne and impact generated sound through floors is verified when it is measured in-situ that the separating floor has—
 
 - (a) airborne: a weighted standardised level difference with spectrum adaptation term (D<sub>nT,w</sub>+ C<sub>tr</sub>) not less than 45 when determined under AS ISO 717.1; and
 - (b) impact: a weighted standardised impact sound pressure level (L<sub>nT,</sub><sub>w</sub>) not more than 62 when determined under AS ISO 717.2.
 
 ### F7V2 Sound transmission through walls [F7P2(a)]
+
+*[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Compliance with F7P2(a) to avoid the transmission of airborne sound through walls is verified when it is measured in-situ that—
 
@@ -243,12 +285,16 @@ is to be constructed to prevent undue sound transmission.
 
 ### F7V3 Sound transmission through floors [F7P3]
 
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** Compliance with F7P3 to avoid the transmission of airborne and impact generated sound through floors is verified when it is measured in-situ that the separating floor has—
 
 - (a) airborne: a weighted standardised level difference (D<sub>nT,</sub><sub>w</sub>) not less than 40 when determined under AS ISO 717.1; and
 - (b) impact: a weighted standardised impact sound pressure level (L<sub>nT,</sub><sub>w</sub>) not more than 62 when determined under AS ISO 717.2.
 
 ### F7V4 Sound transmission through walls [F7P4(1)(a) and (2)]
+
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Compliance with F7P4(1)(a) and (2) to avoid the transmission of airborne sound through walls is verified when it is measured in-situ that—
 
@@ -259,15 +305,21 @@ is to be constructed to prevent undue sound transmission.
 
 ### F7D1 Deemed-to-Satisfy Provisions
 
+*[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** Where a Deemed-to-Satisfy Solution is proposed, Performance Requirements F7P1 to F7P4 are satisfied by complying with F7D2 to F7D8.
 
 **(2)** Where a Performance Solution is proposed, the relevant Performance Requirements must be determined in accordance with A2G2(3) and A2G4(3) as applicable.
 
 ### F7D2 Application of Part
 
+*[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** The Deemed-to-Satisfy Provisions of this Part apply to Class 2 and 3 buildings and Class 9c buildings.
 
 ### F7D3 Determination of airborne sound insulation ratings
+
+*[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A form of construction required to have an airborne sound insulation rating must—
 
@@ -275,6 +327,8 @@ is to be constructed to prevent undue sound transmission.
 - (b) comply with Specification 28.
 
 ### F7D4 Determination of impact sound insulation ratings
+
+*[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A floor in a building required to have an impact sound insulation rating must—
 
@@ -295,6 +349,8 @@ is to be constructed to prevent undue sound transmission.
 
 ### F7D5 Sound insulation rating of floors
 
+*[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** A floor in a Class 2 or 3 building must have an R<sub>w</sub> + C<sub>tr</sub> (airborne) not less than 50 and an L<sub>n,</sub><sub>w</sub> (impact) not more than 62 if it separates—
 
 - (a) sole-occupancy units; or
@@ -303,6 +359,8 @@ is to be constructed to prevent undue sound transmission.
 **(2)** A floor in a Class 9c building separating sole-occupancy units must have an R<sub>w</sub> not less than 45.
 
 ### F7D6 Sound insulation rating of walls
+
+*[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A wall in a Class 2 or 3 building must—
 
@@ -333,6 +391,8 @@ is to be constructed to prevent undue sound transmission.
 
 ### F7D7 Sound insulation rating of internal services
 
+*[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** If a duct or soil, waste or water supply pipe, including a duct or pipe that is located in a wall or floor cavity, serves or passes through more than one sole-occupancy unit, the duct or pipe must be separated from the rooms of any sole-occupancy unit by construction with an R<sub>w</sub> + C<sub>tr</sub> (airborne) not less than—
 
 - (a) 40 if the adjacent room is a habitable room (other than a kitchen); or
@@ -341,5 +401,7 @@ is to be constructed to prevent undue sound transmission.
 **(2)** If a stormwater pipe passes through a sole-occupancy unit, it must be separated in accordance with (1)(a) and (b).
 
 ### F7D8 Sound isolation of pumps
+
+*[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A flexible coupling must be used at the point of connection between the service pipes in a building and any circulating or other pump.

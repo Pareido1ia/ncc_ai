@@ -10,11 +10,15 @@ This Part contains additional requirements for farm dairy premises.
 
 > **TAS variation - I3D18 replaces the national provision**
 >
+> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+>
 > **(1)** This Part is applicable to every farm dairy as covered by the Dairy Industry Act 1994.
 >
 > **(2)** Dairies must be constructed in such a manner that contamination of milk can be avoided.
 
 > **TAS variation - I3D18 replaces the national provision**
+>
+> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** The walls (including the walls of a pit of a herringbone design milking shed) must be non-absorbent and easy to clean.
 >
@@ -34,6 +38,8 @@ This Part contains additional requirements for farm dairy premises.
 > - (d) artificial lighting is designed to comply with AS 1680.
 
 > **TAS variation - I3D18 replaces the national provision**
+>
+> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** A Milk Receiving Area and Milk Storage Room must—
 >
@@ -55,5 +61,7 @@ This Part contains additional requirements for farm dairy premises.
 > - (f) ventilation is provided in accordance with F6D6.
 
 > **TAS variation - I3D18 replaces the national provision**
+>
+> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** An adequate and suitable supply of water must be available for plant sanitation, teat washing, milk cooling and vat rinsing.

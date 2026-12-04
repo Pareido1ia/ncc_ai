@@ -4,13 +4,19 @@
 
 ## S18C1 Scope
 
+*[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
+
 **(1)** This Specification sets out requirements for the design and installation of fire sprinkler systems, and concessions for Class 2 and 3 buildings not more than 25 m in effective height with a rise in storeys of 4 or more.
 
 ## S18C2 Application
 
+*[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
+
 **(1)** The Deemed-to-Satisfy Provisions of this Specification take precedence where there is a difference to the Deemed-to-Satisfy Provisions of Sections C, D and E.
 
 ## S18C3 System requirements
+
+*[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A required automatic fire sprinkler system installed in a Class 2 or 3 building with an effective height of not more than 25 m and a rise in storeys of 4 or more must comply with—
 
@@ -34,6 +40,8 @@
 - (e) fire orders are provided in a Class 3 building in accordance with G4D8 as for a building in an alpine area.
 
 ## S18C4 Permitted concessions
+
+*[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** The following concessions are permitted for Class 2 and 3 buildings provided with a required automatic fire sprinkler system in accordance with S18C3(1)(a) or (1)(b):
 

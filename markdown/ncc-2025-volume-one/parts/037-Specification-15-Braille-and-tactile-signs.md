@@ -4,9 +4,13 @@
 
 ## S15C1 Scope
 
+*[XML building applicability: Class 1a, Class 10c]*
+
 **(1)** This Specification sets out the requirements for the design and installation of braille and tactile signage as required by D3D26, D4D7 and Specification 27.
 
 ## S15C2 Location of braille and tactile signs
+
+*[XML building applicability: Class 1a, Class 10c]*
 
 **(1)** Signs including symbols, numbering and lettering must be designed and installed as follows:
 
@@ -21,6 +25,8 @@
   - (iii) where (ii) is not possible, the sign may be placed on the door itself.
 
 ## S15C3 Braille and tactile sign specification
+
+*[XML building applicability: Class 1a, Class 10c]*
 
 **(1)** Tactile characters must be raised or embossed to a height of not less than 1 mm and not more than 1.5 mm.
 
@@ -49,6 +55,8 @@
 
 ## S15C4 Luminance contrast
 
+*[XML building applicability: Class 1a, Class 10c]*
+
 **(1)** The following applies to luminance contrast:
 
 - (a) The background, negative space, fill of a sign or border with a minimum width of 5 mm must have a luminance contrast with the surface on which it is mounted of not less than 30%.
@@ -57,9 +65,13 @@
 
 ## S15C5 Lighting
 
+*[XML building applicability: Class 1a, Class 10c]*
+
 **(1)** Braille and tactile signs must be illuminated to ensure luminance contrast requirements are met at all times during which the sign is required to be read.
 
 ## S15C6 Braille
+
+*[XML building applicability: Class 1a, Class 10c]*
 
 **(1)** The following applies to braille:
 

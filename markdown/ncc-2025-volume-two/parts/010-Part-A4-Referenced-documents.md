@@ -27,11 +27,13 @@ There are multiple types of referenced documents. A primary referenced document 
 
 > **TAS variation — inserts subclause (7)**
 >
+> *[XML variation position: middle]*
+>
 > All Tasmanian legislative documents referenced within the PCA are taken to be the latest published versions thereof unless noted otherwise.
 
 > **Note**
 >
-> - (a) The register of alternative referenced documents is maintained by the ABCB and is available on the ABCB website at www.abcb.gov.au.
+> - (a) The register of alternative referenced documents is maintained by the ABCB and is available on the ABCB website at [www.abcb.gov.au](https://www.abcb.gov.au/).
 > - (b) A document listed in Schedule 2 cannot be used simultaneously with a different edition, issue or amendment of that same document included in the register of alternative referenced documents for the purposes of a Deemed-to-Satisfy Provision or Verification Method provided in the NCC.
 > - (c) For the purposes of a State or Territory variation to the NCC, a document listed in the register of alternative referenced documents cannot be used where—
 >   - (i) an edition, issue or amendment of that document appears in a State or Territory variation to Schedule 2, unless permitted by the register of alternative referenced documents.; or

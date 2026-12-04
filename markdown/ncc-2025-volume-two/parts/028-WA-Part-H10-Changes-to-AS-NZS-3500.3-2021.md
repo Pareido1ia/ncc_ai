@@ -12,7 +12,7 @@ This part sets out the changes for the application of AS/NZS 3500.3:2021 in West
 >
 > **(1)** Delete clause 3.5.1 of AS/NZS 3500.3:2021 and replace with the following:
 >
-> 3.5.1 General
+> **3.5.1 General**
 >
 > Eaves gutter systems, including downpipes, shall be designed and installed so that water will not flow back into the building. Overflow measures may be provided in accordance with Part 7.4 of the ABCB Housing Provisions Standard.
 >

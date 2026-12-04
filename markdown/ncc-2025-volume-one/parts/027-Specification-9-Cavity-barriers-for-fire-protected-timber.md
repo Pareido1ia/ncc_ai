@@ -4,9 +4,13 @@
 
 ## S9C1 Scope
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** This Specification sets out requirements for cavity barriers in fire-protected timber construction.
 
 ## S9C2 Requirements
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Cavity barriers must be provided in the following locations where fire-protected timber is used in any of the listed elements:
 

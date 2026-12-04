@@ -8,6 +8,8 @@ This Part contains Deemed-to-Satisfy Provisions for Part C1. It covers the prote
 
 ### C4D1 Deemed-to-Satisfy Provisions
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** Where a Deemed-to-Satisfy Solution is proposed, Performance Requirements C1P1 to C1P9 are satisfied by complying with—
 
 - (a) C2D2 to C2D15, C3D2 to C3D15 and C4D2 to C4D17; and
@@ -17,6 +19,8 @@ This Part contains Deemed-to-Satisfy Provisions for Part C1. It covers the prote
 - (e) for farm sheds, Part I3.
 
 > **SA variation — replaces subclause (1)**
+>
+> *[XML variation position: middle]*
 >
 > Where a Deemed-to-Satisfy Solution is proposed, Performance Requirements C1P1 to C1P9 are satisfied by complying with—
 >
@@ -29,6 +33,8 @@ This Part contains Deemed-to-Satisfy Provisions for Part C1. It covers the prote
 **(2)** Where a Performance Solution is proposed, the relevant Performance Requirements must be determined in accordance with A2G2(3) and A2G4(3) as applicable.
 
 ### C4D2 Application of Part
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** The Deemed-to-Satisfy Provisions of this Part do not apply to the following:
 
@@ -46,6 +52,8 @@ This Part contains Deemed-to-Satisfy Provisions for Part C1. It covers the prote
 
 ### C4D3 Protection of openings in external walls
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** Subject to (2), openings in an external wall, or openings in part of an external wall, where that external wall or external wall part is required to have an FRL must be protected in accordance with C4D5, and if wall-wetting sprinklers are used, they must be located externally.
 
 **(2)** The requirements of (1) only apply if the distance between the opening and the fire-source feature to which it is exposed is less than—
@@ -57,6 +65,8 @@ This Part contains Deemed-to-Satisfy Provisions for Part C1. It covers the prote
 **(3)** Openings required to be protected under (1), must not occupy more than 1/3 of the area of the external wall of the storey in which they are located unless they are in a Class 9b building used as an open spectator stand.
 
 ### C4D4 Separation of external walls and associated openings in different fire compartments
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** The distance between parts of external walls and any openings within them in different fire compartments separated by a fire wall must not be less than that set out in Table C4D4, unless—
 
@@ -76,12 +86,14 @@ This Part contains Deemed-to-Satisfy Provisions for Part C1. It covers the prote
 
 ### C4D5 Acceptable methods of protection
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** Where protection is required, doorways, windows and other openings must be protected as follows:
 
 - (a) Doorways—
   - (i) internal or external wall-wetting sprinklers as appropriate used with doors that are self-closing or automatic closing; or
   - (ii) –/60/30 fire doors that are self-closing or automatic closing.
-- (b) Windows —
+- (b) Windows—
   - (i) internal or external wall-wetting sprinklers as appropriate used with windows that are automatic closing or permanently fixed in the closed position; or
   - (ii) –/60/– fire windows that are automatic closing or permanently fixed in the closed position; or
   - (iii) –/60/– automatic closing fire shutters.
@@ -92,6 +104,8 @@ This Part contains Deemed-to-Satisfy Provisions for Part C1. It covers the prote
 **(2)** Fire doors, fire windows and fire shutters must comply with Specification 12.
 
 ### C4D6 Doorways in fire walls
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** The aggregate width of openings for doorways in a fire wall, which are not part of a horizontal exit, must not exceed ½ of the length of the fire wall, and each doorway must be protected by—
 
@@ -106,6 +120,8 @@ This Part contains Deemed-to-Satisfy Provisions for Part C1. It covers the prote
 **(4)** Where any other required suitable fire alarm system, including a sprinkler system (other than a FPAA101D system) complying with Specification 17, is installed in the building, activation of the system in either fire compartment separated by the fire wall must also initiate the automatic closing operation.
 
 ### C4D7 Sliding fire doors
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** If a doorway in a fire wall is fitted with a sliding fire door which is open when the building is in use—
 
@@ -122,27 +138,33 @@ This Part contains Deemed-to-Satisfy Provisions for Part C1. It covers the prote
 
 ### C4D8 Protection of doorways in horizontal exits
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** A doorway that is part of a horizontal exit must be protected by either—
 
 - (a) a single fire door that has an FRL of not less than that required by Specification 5 for the fire wall except that the door must have an insulation level of at least 30; or
 - (b) in a Class 7 or 8 building — 2 fire doors, one on each side of the doorway, each with an FRL of not less than ½ that required by Specification 5 for the fire wall except that each door must have an insulation level of at least 30.
 
-**(2)** Each door required by (1) must be self-closing, or automatic -closing in accordance with the following:
+**(2)** Each door required by (1) must be self-closing, or automatic-closing in accordance with the following:
 
-- (a) The automatic -closing operation must be initiated by the activation of a smoke detector, or any other detector deemed suitable in accordance with AS 1670.1 if smoke detectors are unsuitable in the atmosphere, installed in accordance with the relevant provisions of AS 1670.1 and located on each side of the fire wall not more than 1.5 m horizontal distance from the opening.
-- (b) Where any other required suitable fire alarm system, including a sprinkler system (other than a FPAA101D system) complying with Specification 17, is installed in the building, activation of the system in either fire compartment separated by the fire wall must also initiate the automatic -closing operation.
+- (a) The automatic-closing operation must be initiated by the activation of a smoke detector, or any other detector deemed suitable in accordance with AS 1670.1 if smoke detectors are unsuitable in the atmosphere, installed in accordance with the relevant provisions of AS 1670.1 and located on each side of the fire wall not more than 1.5 m horizontal distance from the opening.
+- (b) Where any other required suitable fire alarm system, including a sprinkler system (other than a FPAA101D system) complying with Specification 17, is installed in the building, activation of the system in either fire compartment separated by the fire wall must also initiate the automatic-closing operation.
 
 ### C4D9 Openings in fire-isolated exits
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** Doorways that open to fire-isolated stairways, fire-isolated passageways or fire-isolated ramps, and are not doorways opening to a road or open space, must be protected by –/60/30 fire doors that are self-closing, or automatic closing in accordance with (2) and (3).
 
-**(2)** The automatic -closing operation required by (1) must be initiated by the activation of a smoke detector, or any other detector deemed suitable in accordance with AS 1670.1 if smoke detectors are unsuitable in the atmosphere, installed in accordance with the relevant provisions of AS 1670.1 and located not more than 1.5 m horizontal distance from the approach side of the doorway.
+**(2)** The automatic-closing operation required by (1) must be initiated by the activation of a smoke detector, or any other detector deemed suitable in accordance with AS 1670.1 if smoke detectors are unsuitable in the atmosphere, installed in accordance with the relevant provisions of AS 1670.1 and located not more than 1.5 m horizontal distance from the approach side of the doorway.
 
-**(3)** Where any other required suitable fire alarm system, including a sprinkler system (other than a FPAA101D system) complying with Specification 17, is installed in the building, activation of the system must also initiate the automatic -closing operation.
+**(3)** Where any other required suitable fire alarm system, including a sprinkler system (other than a FPAA101D system) complying with Specification 17, is installed in the building, activation of the system must also initiate the automatic-closing operation.
 
 **(4)** A window in an external wall of a fire-isolated stairway, fire-isolated passageway or fire-isolated ramp must be protected in accordance with C4D5 if it is within 6 m of, and exposed to, a window or other opening in a wall of the same building, other than in the same fire-isolated enclosure.
 
 ### C4D10 Service penetrations in fire-isolated exits
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Fire-isolated exits must not be penetrated by any services other than—
 
@@ -155,6 +177,8 @@ This Part contains Deemed-to-Satisfy Provisions for Part C1. It covers the prote
 
 ### C4D11 Openings in fire-isolated lift shafts
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** Doorways — If a lift shaft is required to be fire-isolated, an entrance doorway to that shaft must be protected by –/60/– fire doors that—
 
 - (a) comply with AS 1735.11; and
@@ -163,6 +187,8 @@ This Part contains Deemed-to-Satisfy Provisions for Part C1. It covers the prote
 **(2)** Lift indicator panels — A lift call panel, indicator panel or other panel in the wall of a fire-isolated lift shaft must be backed by construction having an FRL of not less than –/60/60 if it exceeds 35 000 mm² in area.
 
 ### C4D12 Bounding construction: Class 2 and 3 buildings and Class 4 parts
+
+*[XML building applicability: Class 1a, Class 1b, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10c, Class 10b]*
 
 **(1)** A doorway in a Class 2 or 3 building must be protected if it provides access from a sole-occupancy unit to—
 
@@ -185,6 +211,8 @@ This Part contains Deemed-to-Satisfy Provisions for Part C1. It covers the prote
 
 > **NSW variation — replaces subclause (4)**
 >
+> *[XML variation position: start]*
+>
 > Except as provided for in NSW C4D12(5), protection for a doorway required under (1), (2) or (3) must be at least—
 >
 > - (a) in a building of Type A construction — a self-closing –/60/30 fire door; and
@@ -197,6 +225,8 @@ This Part contains Deemed-to-Satisfy Provisions for Part C1. It covers the prote
 
 > **NSW variation — replaces subclause (5)**
 >
+> *[XML variation position: middle]*
+>
 > In a Class 3 building used as a residential care building protected with a sprinkler system complying with Specification 17, protection for a doorway must be at least a tight fitting solid core door not less than 35 mm thick that is—
 >
 > - (a) self-closing; or
@@ -204,12 +234,12 @@ This Part contains Deemed-to-Satisfy Provisions for Part C1. It covers the prote
 
 **(6)** Other openings in internal walls which are required to have an FRL with respect to integrity and insulation must not reduce the fire-resisting performance of the wall.
 
-**(7)** A door required by (4) or (5) may be automatic -closing in accordance with the following:
+**(7)** A door required by (4) or (5) may be automatic-closing in accordance with the following:
 
-- (a) The automatic -closing operation must be initiated by the activation of a smoke detector, or any other detector deemed suitable in accordance with AS 1670.1 if smoke detectors are unsuitable in the atmosphere, installed in accordance with the relevant provisions of AS 1670.1 and located not more than 1.5 m horizontal distance from the approach side of the doorway.
-- (b) Where any other required suitable fire alarm system, including a sprinkler system (other than a FPAA101D system) complying with Specification 17, is installed in the building, activation of the system must also initiate the automatic -closing operation.
+- (a) The automatic-closing operation must be initiated by the activation of a smoke detector, or any other detector deemed suitable in accordance with AS 1670.1 if smoke detectors are unsuitable in the atmosphere, installed in accordance with the relevant provisions of AS 1670.1 and located not more than 1.5 m horizontal distance from the approach side of the doorway.
+- (b) Where any other required suitable fire alarm system, including a sprinkler system (other than a FPAA101D system) complying with Specification 17, is installed in the building, activation of the system must also initiate the automatic-closing operation.
 
-**(8)** The requirements of (9) apply in a Class 2 or 3 building where a path of travel to an exit —
+**(8)** The requirements of (9) apply in a Class 2 or 3 building where a path of travel to an exit—
 
 - (a) does not provide a person seeking egress with a choice of travel in different directions to alternative exits; and
 - (b) is along an open balcony, landing or the like; and
@@ -227,9 +257,13 @@ This Part contains Deemed-to-Satisfy Provisions for Part C1. It covers the prote
 
 > **NSW variation — inserts subclause (10)**
 >
+> *[XML variation position: middle]*
+>
 > In a Class 9b building used as an entertainment venue, openings in construction required to separate one space from another must be protected in accordance with C4D5.
 
 ### C4D13 Openings in floors and ceilings for services
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Where a service passes through—
 
@@ -248,6 +282,8 @@ the service must be installed in accordance with (2).
 
 ### C4D14 Openings in shafts
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** In a building of Type A construction, an opening in a wall providing access to a ventilating, pipe, garbage or other service shaft must be protected by—
 
 - (a) if it is in a sanitary compartment — a door or panel which, together with its frame, is non-combustible or has an FRL of not less than –/30/30; or
@@ -256,6 +292,8 @@ the service must be installed in accordance with (2).
 - (d) if the shaft is a garbage shaft — a door or hopper of non-combustible construction.
 
 ### C4D15 Openings for service installations
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** The requirements of (2) apply where an electrical, electronic, plumbing, mechanical ventilation, air-conditioning or other service penetrates a building element (other than an external wall or roof) that is required to have an FRL with respect to integrity or insulation or a resistance to the incipient spread of fire.
 
@@ -288,6 +326,8 @@ the service must be installed in accordance with (2).
 
 ### C4D16 Construction joints
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** Construction joints, spaces and the like in and between building elements required to be fire-resisting with respect to integrity and insulation must be protected in a manner—
 
 - (a) identical with a prototype tested in accordance with AS 4072.1 and AS 1530.4 to achieve the required FRL; or
@@ -298,5 +338,7 @@ the service must be installed in accordance with (2).
 **(3)** The requirements of (1) do not apply where joints, spaces and the like between fire-protected timber elements are provided with cavity barriers in accordance with Specification 9.
 
 ### C4D17 Columns protected with lightweight construction to achieve an FRL
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A column protected by lightweight construction to achieve an FRL which passes through a building element that is required to have an FRL or a resistance to the incipient spread of fire, must be installed using a method and materials identical with a prototype assembly of the construction which has achieved the required FRL or resistance to the incipient spread of fire.

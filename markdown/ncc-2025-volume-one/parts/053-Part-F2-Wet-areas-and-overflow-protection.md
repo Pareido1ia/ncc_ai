@@ -8,6 +8,8 @@ This Part is intended to minimise the risk of water from internal wet areas accu
 
 ### F2O1 Objective
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** The Objective of this Part is to—
 
 - (a) safeguard occupants from illness or injury and protect buildings from damage caused by—
@@ -19,9 +21,13 @@ This Part is intended to minimise the risk of water from internal wet areas accu
 
 ### F2F1 Wet areas
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** A building including internal wet areas is to be constructed in a way that protects people, the building and other property from the adverse effects of internal water from wet areas.
 
 ### F2F2 Overflow from bathrooms and laundries
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A building is to be constructed to avoid the likelihood of—
 
@@ -34,6 +40,8 @@ caused by dampness or water overflow from bathrooms, laundries and the like.
 
 ### F2P1 Wet area overflows
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** Overflow from a bathroom, laundry facility or the like must be prevented from penetrating to—
 
 - (a) another sole-occupancy unit used for sleeping accommodation; and
@@ -43,9 +51,13 @@ in a storey below in the same building.
 
 > **SA variation - F2P1 replaces the national provision**
 >
+> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+>
 > **(1)** Overflow from a bathroom, laundry facility or the like must be prevented from penetrating to adjoining rooms or spaces.
 
 ### F2P2 Wet areas
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** To protect the structure of the building and to maintain the amenity of the occupants, water must be prevented from penetrating—
 
@@ -56,6 +68,8 @@ of sanitary compartments, bathrooms, laundries and the like.
 
 > **SA variation - F2P2 varies the national provision**
 >
+> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+>
 > > **SA variation — varies subclause (1)**
 > >
 > > **(1)** In laundries, bathrooms or rooms containing shower facilities the floors must be installed in a manner that will prevent accumulation of surface water which could create unhealthy or hazardous conditions.
@@ -63,6 +77,8 @@ of sanitary compartments, bathrooms, laundries and the like.
 ## Verification Methods
 
 ### F2V1 Overflow protection
+
+*[XML building applicability: Class 1a, Class 1b, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Compliance with F2P1 is verified when the flow rate of the in-built overflow for all vessels in the room is greater than the flow rate of the source filling the vessel.
 
@@ -74,15 +90,21 @@ of sanitary compartments, bathrooms, laundries and the like.
 
 ### F2D1 Deemed-to-Satisfy Provisions
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** Where a Deemed-to-Satisfy Solution is proposed, Performance Requirements F2P1 and F2P2 are satisfied by complying with F2D2 to F2D4.
 
 > **SA variation — replaces subclause (1)**
 >
+> *[XML variation position: middle]*
+>
 > Where a Deemed-to-Satisfy Solution is proposed, Performance Requirements F2P1, F2P2 and SA F2P3 are satisfied by complying with F2D2 to F2D3 and SA F2D4.
 
-**(2)** Where a Performance Solution is proposed, the relevant Performance Requirements must be determined in accordance with A2G2(3) and A2G4(3) as applicable.
+**(2)** Where a Performance Solution is proposed, the relevant Performance Requirements must be determined in accordance with A2G2(3)and A2G4(3) as applicable.
 
 ### F2D2 Wet area construction
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** In a Class 2 and 3 building and a Class 4 part of a building, building elements in wet areas must—
 
@@ -90,6 +112,8 @@ of sanitary compartments, bathrooms, laundries and the like.
 - (b) comply with AS 3740.
 
 > **SA variation — replaces subclause (1)**
+>
+> *[XML variation position: middle]*
 >
 > In a Class 2 and 3 building and a Class 4 part of a building, building elements in wet areas must—
 >
@@ -107,6 +131,8 @@ of sanitary compartments, bathrooms, laundries and the like.
 as if they were in a Class 2 or 3 building or a Class 4 part of a building.
 
 ### F2D3 Rooms containing urinals
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Where a slab or stall type urinal is installed—
 
@@ -131,6 +157,8 @@ as if they were in a Class 2 or 3 building or a Class 4 part of a building.
 
 ### F2D4 Floor wastes
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** In a Class 2 or 3 building or Class 4 part of a building, a bathroom or laundry located at any level above a sole-occupancy unit or public space must have a floor waste.
 
 **(2)** Where a floor waste is installed—
@@ -139,6 +167,8 @@ as if they were in a Class 2 or 3 building or a Class 4 part of a building.
 - (b) the maximum continuous fall of a floor plane to the waste must be 1:50.
 
 > **SA variation - F2D4 replaces the national provision**
+>
+> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** A wet area provided with a vessel in accordance with F4D2, F4D4 and F4D5 must have the floor graded to a floor waste to permit drainage of water.
 >

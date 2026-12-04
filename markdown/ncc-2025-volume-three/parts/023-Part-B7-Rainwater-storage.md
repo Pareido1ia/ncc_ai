@@ -123,7 +123,7 @@ State, Territory or Local Government Authorities may in some areas require the m
 
 **(1)** Where a Deemed-to-Satisfy Solution is proposed, Performance Requirements B7P1 and B7P5 are satisfied by complying with B7D3 and B7D4.
 
-**(2)** Where a Performance Solution is proposed, the relevant Performance Requirements must be determined in accordance with A2G2 (3) and A2G4 (3) as applicable.
+**(2)** Where a Performance Solution is proposed, the relevant Performance Requirements must be determined in accordance with A2G2(3) and A2G4(3) as applicable.
 
 ### B7D2 Application of Part
 
