@@ -4,9 +4,13 @@
 
 ## S12C1 Scope
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** This Specification sets out requirements for the construction of fire doors, smoke doors, fire windows and fire shutters.
 
 ## S12C2 Fire doors
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A required fire door must—
 
@@ -15,9 +19,13 @@
 
 ## S12C3 General requirements for smoke doors
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** Smoke doors must be constructed so that smoke will not pass from one side of the doorway to the other and, if they are glazed, there is minimal danger of a person being injured by accidentally walking into them.
 
 ## S12C4 Construction Deemed-to-Satisfy for smoke doors
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A smoke door of one or two leaves satisfies S12C3 if it is constructed as follows:
 
@@ -37,6 +45,8 @@
 
 ## S12C5 Fire shutters
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** A required fire shutter must—
 
 - (a) be a shutter that—
@@ -46,6 +56,8 @@
 - (b) be a steel shutter complying with AS 1905.2 if a metallic fire shutter is not prohibited by C4D6.
 
 ## S12C6 Fire windows
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A required fire window must be—
 

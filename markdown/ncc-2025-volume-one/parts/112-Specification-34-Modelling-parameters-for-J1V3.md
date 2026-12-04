@@ -4,9 +4,13 @@
 
 ## S34C1 Scope
 
+*[XML building applicability: Class 1a, Class 1b, Class 4, Class 10a, Class 10b, Class 10c]*
+
 **(1)** This Specification contains the required modelling parameters for J1V3.
 
 ## S34C2 Reference building
+
+*[XML building applicability: Class 1a, Class 1b, Class 4, Class 10a, Class 10b, Class 10c]*
 
 **(1)** The annual greenhouse gas emissions must be calculated for the reference building in accordance with the following:
 
@@ -31,6 +35,8 @@
 - (h) Minimum Energy Performance Standards must be applied to services not covered by Parts J6 to J8.
 
 ## S34C3 Proposed building and reference building
+
+*[XML building applicability: Class 1a, Class 1b, Class 4, Class 10a, Class 10b, Class 10c]*
 
 **(1)** The annual greenhouse gas emissions must be calculated for the proposed building and the reference building using the same—
 
@@ -130,7 +136,9 @@
 
 ## S34C4 Services — proposed and reference building
 
-**(1)** For the modelling of services for the purposes of calculating annual greenhouse gas emissions —
+*[XML building applicability: Class 1a, Class 1b, Class 4, Class 10a, Class 10b, Class 10c]*
+
+**(1)** For the modelling of services for the purposes of calculating annual greenhouse gas emissions—
 
 - (a) system demand and response for all items of plant must be calculated on a not less frequent than hourly basis; and
 - (b) energy usage of all items of plant must be calculated with allowances for—

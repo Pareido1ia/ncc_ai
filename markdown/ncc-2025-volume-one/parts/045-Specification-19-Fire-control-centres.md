@@ -4,17 +4,23 @@
 
 ## S19C1 Scope
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** This Specification describes the construction and content of required fire control centres and rooms.
 
 **(2)** A fire control room is a fire control centre in a dedicated room with additional specific requirements.
 
 ## S19C2 Application
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** S19C3 to S19C6 apply to fire control centres (including fire control rooms).
 
 **(2)** S19C7 to S19C13 apply additional requirements to fire control rooms.
 
 ## S19C3 Purpose and content of fire control centre
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A fire control centre must—
 
@@ -26,13 +32,19 @@
 
 ## S19C4 Location of fire control centre
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** A fire control centre must be so located in a building that egress from any part of its floor, to a road or open space, does not involve changes in level which in aggregate exceed 300 mm.
 
 ## S19C5 Equipment not permitted within a fire control centre
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** An internal combustion engine, pumps, sprinkler control valves, pipes and pipe fittings must not be located in a fire control centre, but may be located in rooms accessed through the fire control centre.
 
 ## S19C6 Ambient sound level for a fire control centre
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** The ambient sound level within the fire control centre measured when all fire safety equipment is operating in the manner in which it operates in an emergency must not exceed 65 dB(A).
 
@@ -42,6 +54,8 @@
 
 ## S19C7 Construction of a fire control room
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** A fire control centre in a building more than 50 m in effective height must be in a separate room where—
 
 - (a) the enclosing construction is of concrete, masonry or the like, sufficiently impact resistant to withstand the impact of any likely falling debris, and with an FRL of not less than 120/120/120; and
@@ -50,6 +64,8 @@
 - (d) openings in the walls, floors or ceiling which separate the room from the interior of the building are confined to doorways, ventilation and other openings for services necessary for the proper functioning of the facility.
 
 ## S19C8 Protection of openings in a fire control room
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Openings permitted by S19C7 must be protected as follows:
 
@@ -62,6 +78,8 @@
 
 ## S19C9 Doors to a fire control room
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** Required doors to a fire control room must open into the room, be lockable and located so that persons using escape routes from the building will not obstruct or hinder access to the room.
 
 **(2)** The fire control room must be accessible via two paths of travel—
@@ -70,6 +88,8 @@
 - (b) one direct from a public place or fire-isolated passageway which leads to a public place and has a door with an FRL of not less than –/120/30.
 
 ## S19C10 Size and contents of a fire control room
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A fire control room must contain—
 
@@ -94,6 +114,8 @@
 
 ## S19C11 Ventilation and power supply for a fire control room
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** A fire control room must be ventilated by—
 
 - (a) natural ventilation from a window or doorway in an external wall of the building which opens directly into the fire control room from a road or open space; or
@@ -107,6 +129,8 @@
 
 ## S19C12 Sign for a fire control room
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** The external face of the door to the fire control room must have a sign with the words—
 
 **FIRE CONTROL ROOM**
@@ -114,5 +138,7 @@
 in letters not less than 50 mm high and of a colour which contrasts with that of the background.
 
 ## S19C13 Lighting for a fire control room
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Emergency lighting in accordance with the Deemed-to-Satisfy Provisions of Part E4 must be provided in a fire control room, except that an illumination level of not less than 400 lux must be maintained at the surface of the plan table.

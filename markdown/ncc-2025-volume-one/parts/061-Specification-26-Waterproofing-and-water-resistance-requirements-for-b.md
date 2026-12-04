@@ -4,12 +4,16 @@
 
 ## S26C1 Scope
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** This Specification sets out requirements for building elements in wet areas that are required to be—
 
 - (a) water resistant; or
 - (b) waterproof.
 
 ## S26C2 Application
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** The requirements of this Specification apply to—
 
@@ -21,6 +25,8 @@
 **(2)** Where a shower is above a bath or spa, use requirements for a shower.
 
 ## S26C3 Shower area (enclosed and unenclosed)
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** For a shower area with a hob, step-down or level threshold, the following applies:
 
@@ -34,6 +40,8 @@
 
 ## S26C4 Area outside shower area
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** For concrete, compressed fibre-cement and fibre-cement sheet flooring, the floor of the room must be water resistant.
 
 **(2)** For timber floors including particleboard, plywood and other timber based flooring materials, the floor of the room must be waterproof.
@@ -41,6 +49,8 @@
 **(3)** Wall/floor junctions must be waterproof.
 
 ## S26C5 Areas adjacent to baths and spas without showers
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** For areas adjacent to a bath and spa, the following applies:
 
@@ -50,7 +60,7 @@
 
 **(2)** For areas adjacent to a non-freestanding bath and spa, the following applies:
 
-- (a) Walls must be water resistant —
+- (a) Walls must be water resistant—
   - (i) to a height of not less than 150 mm above the vessel, for the extent of the vessel, where the vessel is within 75 mm of a wall; and
   - (ii) at all exposed surfaces below vessel lip.
 - (b) Wall junctions and joints must be water resistant within 150 mm above a vessel for the extent of the vessel.
@@ -70,6 +80,8 @@
 - (d) Tap and spout penetrations must be waterproof where they occur in horizontal surfaces.
 
 ## S26C6 Other areas
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** For walls adjoining other types of vessels (e.g. sink, basin or laundry tub), the following applies:
 

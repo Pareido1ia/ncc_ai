@@ -8,6 +8,8 @@ This Part is intended to reduce the likelihood of illness or injury due to the d
 
 ### G1O1 Objective
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10c]*
+
 **(1)** The Objective of this Part is to—
 
 - (a) safeguard people from illness caused by the discharge of swimming pool waste water; and
@@ -23,6 +25,8 @@ This Part is intended to reduce the likelihood of illness or injury due to the d
 > - (b) G1O1(f) only applies to a Class 9b early childhood centre.
 
 > **NSW variation - G1O1 replaces the national provision**
+>
+> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10c]*
 >
 > **(1)** The Objective of this Part is to—
 >
@@ -44,9 +48,13 @@ This Part is intended to reduce the likelihood of illness or injury due to the d
 
 ### G1F1 Swimming pool drainage
 
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10c]*
+
 **(1)** Adequate means for the disposal of swimming pool water and drainage is to be provided to a swimming pool.
 
 ### G1F2 Swimming pools — access by young children and safety of recirculation systems
+
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10c]*
 
 **(1)** A swimming pool is to be provided with—
 
@@ -59,9 +67,13 @@ This Part is intended to reduce the likelihood of illness or injury due to the d
 
 ### G1F3 Accidental locking in small spaces
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** Any refrigerated or cooling chamber, strong-room and vault or the like that is capable of accommodating a person is to have safety measures to facilitate escape and for alerting people outside such a space in the event of an emergency.
 
 ### G1F4 Early childhood centres
+
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** An outdoor play space is to be provided with a means of restricting the passage of children to outside of the play space.
 
@@ -83,6 +95,8 @@ This Part is intended to reduce the likelihood of illness or injury due to the d
 
 ### G1P1 Swimming pool drainage
 
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10c]*
+
 **(1)** A swimming pool must have adequate means of draining the pool in a manner which will not—
 
 - (a) cause illness to people; or
@@ -94,6 +108,8 @@ This Part is intended to reduce the likelihood of illness or injury due to the d
 > This clause has deliberately been left blank.
 
 ### G1P2 Swimming pool access and water recirculation systems
+
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10c]*
 
 **(1)** A barrier must be provided to a swimming pool and must—
 
@@ -109,6 +125,8 @@ This Part is intended to reduce the likelihood of illness or injury due to the d
 > G1P2(2) only applies to a swimming pool with a depth of water more than 300 mm.
 
 > **NSW variation - G1P2 replaces the national provision**
+>
+> *[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10c]*
 >
 > **(1)** A barrier must be provided to a swimming pool and must—
 >
@@ -126,6 +144,8 @@ This Part is intended to reduce the likelihood of illness or injury due to the d
 
 > **NT variation - G1P2 replaces the national provision**
 >
+> *[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10c]*
+>
 > **(1)** A swimming pool water recirculation system must incorporate safety measures to avoid entrapment of, or injury to, a person.
 >
 > > **Note**
@@ -133,6 +153,8 @@ This Part is intended to reduce the likelihood of illness or injury due to the d
 > > NT G1P2 only applies to a swimming pool with a depth of water more than 300 mm.
 
 > **QLD variation - G1P2 replaces the national provision**
+>
+> *[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10c]*
 >
 > **(1)** Barriers and fences for swimming pools are regulated by the Building Act 1975 (QLD), Building Regulation 2021 (QLD) and the Queensland Development Code MP 3.4 — Swimming pool barriers.
 >
@@ -143,6 +165,8 @@ This Part is intended to reduce the likelihood of illness or injury due to the d
 > > QLD G1P2 only applies to a swimming pool with a depth of water more than 300 mm. Barriers and fences for swimming pools are regulated by the Building Act 1975 (QLD), Building Regulation 2021 (QLD) and the Queensland Development Code MP 3.4 — Swimming pool barriers.
 
 > **SA variation - G1P2 replaces the national provision**
+>
+> *[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10c]*
 >
 > **(1)** A barrier must be provided to a swimming pool and must—
 >
@@ -161,6 +185,8 @@ This Part is intended to reduce the likelihood of illness or injury due to the d
 
 > **TAS variation - G1P2 replaces the national provision**
 >
+> *[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10c]*
+>
 > **(1)** A barrier must be provided to a swimming pool and must—
 >
 > - (a) be continuous for the full extent of the hazard; and
@@ -177,6 +203,8 @@ This Part is intended to reduce the likelihood of illness or injury due to the d
 
 ### G1P3 Cool rooms
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** Any refrigerated or cooling chamber, or the like which is of sufficient size for a person to enter must—
 
 - (a) have adequate means of communicating with or alerting other occupants in the building in the case of an emergency; and
@@ -186,6 +214,8 @@ This Part is intended to reduce the likelihood of illness or injury due to the d
 
 ### G1P4 Vaults
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** Any strong-room, vault or the like which is of sufficient size for a person to enter must—
 
 - (a) have adequate means of communicating with or alerting other occupants in the building in the case of an emergency; and
@@ -193,6 +223,8 @@ This Part is intended to reduce the likelihood of illness or injury due to the d
 - (c) have an external indicator that the room is occupied.
 
 ### G1P5 Outdoor play spaces in early childhood centres
+
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Fencing or other barriers must be provided around any outdoor play space, in which the design and height of the fencing or other barriers, including the—
 
@@ -221,6 +253,8 @@ must ensure that children cannot go through, over or under the fencing or other 
 
 > **TAS variation - G1P5 varies the national provision**
 >
+> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+>
 > > **TAS variation — varies subclause (1)**
 > >
 > > **(1)** Swimming pools must be suitable and safe to use and be provided with appropriate facilities.
@@ -233,17 +267,25 @@ must ensure that children cannot go through, over or under the fencing or other 
 
 ### G1D1 Deemed-to-Satisfy Provisions
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** Where a Deemed-to-Satisfy Solution is proposed, Performance Requirements G1P1 to G1P5 are satisfied by complying with G1D2 to G1D5.
 
 > **SA variation — replaces subclause (1)**
+>
+> *[XML variation position: middle]*
 >
 > Where a Deemed-to-Satisfy Solution is proposed, Performance Requirements G1P1, SA G1P2, G1P3 to G1P5 are satisfied by complying with G1D2 to G1D5.
 
 > **NSW variation — replaces subclause (1)**
 >
+> *[XML variation position: middle]*
+>
 > Where a Deemed-to-Satisfy Solution is proposed, Performance Requirements G1P1 to NSW G1P6 are satisfied by complying with NSW G1D2 to NSW G1D6.
 
 > **TAS variation — replaces subclause (1)**
+>
+> *[XML variation position: middle]*
 >
 > Where a Deemed-to-Satisfy Solution is proposed, Performance Requirements G1P2 to G1P5 and TAS G1P6 are satisfied by complying with TAS G1D2 to G1D4.
 
@@ -251,12 +293,16 @@ must ensure that children cannot go through, over or under the fencing or other 
 
 ### G1D2 Swimming pools
 
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10c]*
+
 **(1)** A swimming pool with a depth of water more than 300 mm and which is associated with a Class 2 or 3 building or Class 4 part of a building, must have suitable barriers to restrict access by young children to the immediate pool surrounds in accordance with—
 
 - (a) AS 1926.1, except ‘This clause shall not apply to boundary barriers.’ in clause 2.3.1 is replaced with ‘This clause shall apply to boundary barriers.’; and
 - (b) AS 1926.2.
 
 > **WA variation — replaces subclause (1)**
+>
+> *[XML variation position: middle]*
 >
 > A swimming pool with a depth of water more than 300 mm and which is associated with a Class 2 or 3 building or Class 4 part of a building, must have suitable barriers to restrict access by young children to the immediate pool surrounds in accordance with—
 >
@@ -267,9 +313,13 @@ must ensure that children cannot go through, over or under the fencing or other 
 
 > **SA variation — inserts subclause (3)**
 >
+> *[XML variation position: start]*
+>
 > For the purposes of clause 6.1.1 of AS 1926.3, a skimmer box is an outlet, and must have a means of releasing the vacuum pressure should the suction become blocked.
 
 > **SA variation — inserts subclause (4)**
+>
+> *[XML variation position: middle]*
 >
 > A first aid and cardiopulmonary resuscitation sign must—
 >
@@ -284,6 +334,8 @@ must ensure that children cannot go through, over or under the fencing or other 
 
 > **NSW variation - G1D2 replaces the national provision**
 >
+> *[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10c]*
+>
 > **(1)** NSW G1D2(2) applies to the technical construction requirements for barriers to restrict access to swimming pools, subject to—
 >
 > - (a) out-of-ground pool walls and the walls of above ground pools, including inflatable pools, not being considered to be effective barriers; and
@@ -292,7 +344,7 @@ must ensure that children cannot go through, over or under the fencing or other 
 > **(2)** A swimming pool with a depth of water more than 300 mm and which is associated with a Class 2 or 3 building or Class 4 part of a building, must have suitable barriers to restrict access by young children to the immediate pool surrounds in accordance with—
 >
 > - (a) AS 1926.1 and AS 1926.2; or
-> - (b) if the swimming pool is a spa pool —
+> - (b) if the swimming pool is a spa pool—
 >   - (i) the requirements of (a); or
 >   - (ii) clause 9 of the Swimming Pools Regulation 2018.
 >
@@ -321,6 +373,8 @@ must ensure that children cannot go through, over or under the fencing or other 
 > Barriers and fences for swimming pools are regulated by the Building Act 1975 (QLD), Building Regulation 2021 (QLD) and the Queensland Development Code MP 3.4 - Swimming pool barriers.
 
 > **TAS variation - G1D2 replaces the national provision**
+>
+> *[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10c]*
 >
 > **(1)** A swimming pool with a depth of water more than 300 mm and which is associated with a Class 2 or 3 building or Class 4 part of a building, must have suitable barriers to restrict access by young children to the immediate pool surrounds in accordance with AS 1926.1 and AS 1926.2.
 >
@@ -372,6 +426,8 @@ must ensure that children cannot go through, over or under the fencing or other 
 
 ### G1D3 Refrigerated chambers, strong-rooms and vaults
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** A refrigerated or cooling chamber, strongroom or vault that is of sufficient size for a person to enter must have—
 
 - (a) a door which is capable of being opened by hand from inside without a key; and
@@ -384,6 +440,8 @@ must ensure that children cannot go through, over or under the fencing or other 
 **(2)** A door required by (1)(a) in a refrigerated or cooling chamber must have a doorway with a clear width of not less than 600 mm and a clear height not less than 1.5 m.
 
 ### G1D4 Outdoor play spaces
+
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Any outdoor play space in a Class 9b early childhood centre must be enclosed on all sides with a barrier which—
 
@@ -414,6 +472,8 @@ must ensure that children cannot go through, over or under the fencing or other 
 > This clause has deliberately been left blank.
 
 > **NSW variation - G1D5 varies the national provision**
+>
+> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > > **NSW variation — varies subclause (1)**
 > >

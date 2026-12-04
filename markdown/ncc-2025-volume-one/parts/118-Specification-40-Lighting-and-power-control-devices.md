@@ -4,9 +4,13 @@
 
 ## S40C1 Scope
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** This Specification contains the requirements for lighting and power control devices including manual switches, time switches, demand-operated controls and daylight control devices.
 
 ## S40C2 Manual switch
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** An artificial lighting manual switch must be located in a visible and easily accessed position—
 
@@ -14,6 +18,8 @@
 - (b) in an adjacent room or space from where at least 90% of the lighting being controlled is visible.
 
 ## S40C3 Time switch
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A time switch must—
 
@@ -31,6 +37,8 @@
 
 ## S40C4 Demand-operated control
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** A demand-operated control must—
 
 - (a) activate artificial lighting upon detecting the presence or movement of an occupant; and
@@ -43,6 +51,8 @@
 > For the purposes of S40C4, demand-operated controls may detect the presence or movement of an occupant via a motion detector, key card, security system or the like.
 
 ## S40C5 Daylight sensor and dynamic lighting control device
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A daylight sensor and dynamic control device for artificial lighting must, in response to the measured level of available daylight in the range 50–1000 lux—
 

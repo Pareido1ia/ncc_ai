@@ -10,6 +10,8 @@ This Part contains additional requirements for meat premises.
 
 > **TAS variation - I3D18 replaces the national provision**
 >
+> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+>
 > **(1)** This Part is applicable to—
 >
 > - (a) meat premises processing animals, including game and poultry, and producing meat and meat products for human consumption; and
@@ -22,6 +24,8 @@ This Part contains additional requirements for meat premises.
 > - (c) ensures the wholesomeness of meat and meat products.
 
 > **TAS variation - I3D18 replaces the national provision**
+>
+> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Premises used for the processing of animals and meat for human consumption must comply with the relevant Parts and Sections of the Australian Standards listed below:
 >

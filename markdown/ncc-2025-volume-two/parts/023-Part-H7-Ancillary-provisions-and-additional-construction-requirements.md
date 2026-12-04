@@ -8,6 +8,8 @@ This Part contains requirements which operate alongside the requirements of othe
 
 ### H7O1 Objective
 
+*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
+
 **(1)** The Objective is to—
 
 - (a) safeguard young children from drowning or injury in a swimming pool; and
@@ -26,6 +28,8 @@ This Part contains requirements which operate alongside the requirements of othe
 
 ### H7F1 Swimming pool access
 
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10c]*
+
 **(1)** A swimming pool is to be provided with—
 
 - (a) means to restrict access to it by young children; and
@@ -37,6 +41,8 @@ This Part contains requirements which operate alongside the requirements of othe
 
 ### H7F2 Heating appliances
 
+*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10b, Class 10c]*
+
 **(1)** A heating appliance using controlled combustion located in a building is to be installed in a way which reduces the likelihood of—
 
 - (a) fire spreading beyond the appliance; and
@@ -44,13 +50,21 @@ This Part contains requirements which operate alongside the requirements of othe
 
 ### H7F3 Alpine areas
 
+*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
+
+*[XML climate applicability: Climate zone 1, Climate zone 2, Climate zone 3, Climate zone 4, Climate zone 5, Climate zone 6, Climate zone 7]*
+
 **(1)** A building in an alpine area is to be provided with additional measures in view of the increased difficulties in fighting fire and maintaining access and means of egress in snow conditions.
 
 ### H7F4 Bushfire areas
 
+*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10b, Class 10c]*
+
 **(1)** A Class 1 building or a Class 10a building or deck associated with a Class 1 building constructed in a designated bushfire prone area is to provide resistance to bushfires in order to reduce the danger to life and reduce the risk of the loss of the building.
 
 ### H7F5 Private bushfire shelters
+
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b]*
 
 **(1)** A structure designed for emergency occupation during a bushfire event must provide shelter to occupants from direct and indirect actions of a bushfire.
 
@@ -62,6 +76,8 @@ This Part contains requirements which operate alongside the requirements of othe
 
 ### H7P1 Swimming pool access
 
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10c]*
+
 **(1)** A barrier must be provided to a swimming pool and must—
 
 - (a) be continuous for the full extent of the hazard; and
@@ -71,6 +87,8 @@ This Part contains requirements which operate alongside the requirements of othe
 
 > **SA variation — inserts subclause (2)**
 >
+> *[XML variation position: middle]*
+>
 > A swimming pool must have prominent and visible signage that assists persons to provide first-aid and to perform cardiopulmonary resuscitation on young children.
 
 > **Note**
@@ -78,6 +96,8 @@ This Part contains requirements which operate alongside the requirements of othe
 > H7P1 only applies to a swimming pool with a depth of water more than 300 mm.
 
 > **NSW variation - H7P1 replaces the national provision**
+>
+> *[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10c]*
 >
 > **(1)** A barrier must be provided to a swimming pool and must—
 >
@@ -106,6 +126,8 @@ This Part contains requirements which operate alongside the requirements of othe
 
 ### H7P2 Swimming pool reticulation systems
 
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10c]*
+
 **(1)** A swimming pool water recirculation system must incorporate safety measures to avoid entrapment of, or injury to, a person.
 
 > **Note**
@@ -113,6 +135,8 @@ This Part contains requirements which operate alongside the requirements of othe
 > H7P2 only applies to a swimming pool with a depth of water more than 300 mm.
 
 > **TAS variation - H7P2 replaces the national provision**
+>
+> *[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10c]*
 >
 > **(1)** A swimming pool water recirculation system must incorporate safety measures to avoid entrapment of, or injury to, a person.
 >
@@ -128,6 +152,8 @@ This Part contains requirements which operate alongside the requirements of othe
 
 ### H7P3 Heating appliances
 
+*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10b, Class 10c]*
+
 **(1)** A heating appliance and its associated components within a building, including an open fire-place, chimney, or the like, must be installed—
 
 - (a) to withstand the temperatures likely to be generated by the appliance; and
@@ -142,6 +168,8 @@ This Part contains requirements which operate alongside the requirements of othe
 
 > **TAS variation - H7P3 replaces the national provision**
 >
+> *[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10b, Class 10c]*
+>
 > **(1)** A heating appliance and its associated components within a building, including an open fire-place, chimney, or the like, must be installed—
 >
 > - (a) to withstand the temperatures likely to be generated by the appliance; and
@@ -153,6 +181,10 @@ This Part contains requirements which operate alongside the requirements of othe
 
 ### H7P4 Buildings in alpine areas
 
+*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
+
+*[XML climate applicability: Climate zone 1, Climate zone 2, Climate zone 3, Climate zone 4, Climate zone 5, Climate zone 6, Climate zone 7]*
+
 **(1)** An external doorway from a building in an alpine area must be installed so that opening the door is not obstructed by snow or ice.
 
 **(2)** A building in an alpine area containing external trafficable structures forming part of the means of egress must be constructed so that they remain, as far as practicable, useable under snow conditions.
@@ -163,6 +195,8 @@ This Part contains requirements which operate alongside the requirements of othe
 - (b) otherwise endanger people.
 
 ### H7P5 Buildings in bushfire prone areas
+
+*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10b, Class 10c]*
 
 **(1)** A Class 1 building, or a Class 10a building or deck associated with a Class 1 building. that is constructed in a designated bushfire prone area must be designed and constructed to—
 
@@ -182,6 +216,8 @@ This Part contains requirements which operate alongside the requirements of othe
 
 > **TAS variation - H7P5 replaces the national provision**
 >
+> *[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10b, Class 10c]*
+>
 > **(1)** A Class 1 building or a Class 10a building or deck associated with a Class 1 building that is constructed in a designated bushfire prone area must, to the degree necessary, be—
 >
 > - (a) designed and constructed to reduce the risk of ignition from a bushfire, appropriate to the—
@@ -192,9 +228,11 @@ This Part contains requirements which operate alongside the requirements of othe
 >
 > > **Note**
 > >
-> > For additional requirements relating to bushfire prone areas, refer to the Director’s Determinations on Bushfire Hazard Areas – current versions available at www.cbos.tas.gov.au
+> > For additional requirements relating to bushfire prone areas, refer to the Director’s Determinations on Bushfire Hazard Areas – current versions available at [www.cbos.tas.gov.au](https://www.cbos.tas.gov.au/)
 
 ### H7P6 Private bushfire shelters
+
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b]*
 
 **(1)** A private bushfire shelter must be designed and constructed to provide a tenable environment for occupants during a design bushfire with an annual probability of exceedance not more than 1:200 years, appropriate to the—
 
@@ -232,6 +270,8 @@ This Part contains requirements which operate alongside the requirements of othe
 
 ### H7V1 Combustion appliances
 
+*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10b, Class 10c]*
+
 **(1)** Compliance with H7P3(a) and (b) is verified when—
 
 - (a) components used within an appliance and its installation are constructed from—
@@ -258,6 +298,8 @@ This Part contains requirements which operate alongside the requirements of othe
 > Benefits to industry derived from the application of this Verification Method includes the potential use of non-standard national or internationally manufactured appliances. For example, test reports from appliances complying with various ISO Standards and various British Standards could be used to demonstrate compliance with the Verification Method. The Verification Method also allows for in situ testing of unique combustion appliances, which would not easily be tested in accordance with the Australian Standard. Such testing would need to be verified by a suitably qualified practitioner and be supported by appropriate documentation.
 
 ### H7V2 Buildings in bushfire prone areas
+
+*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10b, Class 10c]*
 
 **(1)** Compliance with H7P5 is verified if the ignition probability for a building exposed to a design bushfire does not exceed 10%.
 
@@ -323,9 +365,13 @@ Complex analysis must consider the probability of ignition, fire spread to the u
 
 ### H7D1 Deemed-to-Satisfy provisions
 
+*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
+
 **(1)** Where a Deemed-to-Satisfy Solution is proposed, Performance Requirements H7P1 to H7P5 are satisfied by complying with H7D2 to H7D5.
 
 > **NSW variation — replaces subclause (1)**
+>
+> *[XML variation position: middle]*
 >
 > Where a Deemed-to-Satisfy Solution is proposed, Performance Requirements NSW H7P1 to NSW H7P5 are satisfied by complying with NSW H7D2 to H7D5.
 
@@ -339,19 +385,25 @@ Complex analysis must consider the probability of ignition, fire spread to the u
 
 ### H7D2 Swimming pools
 
-**(1)** Performance Requirement H7P1 is satisfied for a swimming pool with a depth of water more than 300 mm and which is associated with a Class 1 building, if it has safety barriers installed in accordance with—
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10c, Class 3]*
+
+**(1)** Performance RequirementH7P1 is satisfied for a swimming pool with a depth of water more than 300 mm and which is associated with a Class 1 building, if it has safety barriers installed in accordance with—
 
 - (a) AS 1926.1, except ‘This clause shall not apply to boundary barriers.’ in clause 2.3.1 is replaced with ‘This clause shall apply to boundary barriers.’; and
 - (b) AS 1926.2.
 
 > **WA variation — replaces subclause (1)**
 >
-> Performance Requirement H7P1 is satisfied for a swimming pool with a depth of water more than 300 mm and which is associated with a Class 1 building, if it has safety barriers installed in accordance with—
+> *[XML variation position: middle]*
+>
+> Performance RequirementH7P1 is satisfied for a swimming pool with a depth of water more than 300 mm and which is associated with a Class 1 building, if it has safety barriers installed in accordance with—
 >
 > - (a) AS 1926.1; and
 > - (b) AS 1926.2.
 
 > **QLD variation — replaces subclause (1)**
+>
+> *[XML variation position: middle]*
 >
 > This sub-clause has deliberately been left blank.
 >
@@ -359,15 +411,19 @@ Complex analysis must consider the probability of ignition, fire spread to the u
 
 > **NT variation — replaces subclause (1)**
 >
+> *[XML variation position: middle]*
+>
 > This sub-clause has deliberately been left blank.
 >
 > Restriction of access to swimming pools in the Northern Territory is regulated under the Swimming Pool Safety Act.
 
-**(2)** Performance Requirement H7P2 is satisfied for a water recirculation system of a swimming pool with a depth of water more than 300 mm, if it complies with AS 1926.3.
+**(2)** Performance RequirementH7P2 is satisfied for a water recirculation system of a swimming pool with a depth of water more than 300 mm, if it complies with AS 1926.3.
 
 > **TAS variation — replaces subclause (2)**
 >
-> Performance Requirement TAS H7P2 is satisfied for a water recirculation, disinfection and filtration system in a swimming pool with a depth of water more than 300 mm and volume of the pool exceeding 15 m³ if the system—
+> *[XML variation position: middle]*
+>
+> Performance RequirementTAS H7P2 is satisfied for a water recirculation, disinfection and filtration system in a swimming pool with a depth of water more than 300 mm and volume of the pool exceeding 15 m³ if the system—
 >
 > - (a) complies with AS 1926.3; and
 > - (b) provides—
@@ -379,13 +435,19 @@ Complex analysis must consider the probability of ignition, fire spread to the u
 
 > **SA variation — inserts subclause (3)**
 >
+> *[XML variation position: start]*
+>
 > For the purpose of clause 6.1.1 of AS 1926.3, a skimmer box is an outlet and must have a means of releasing the vacuum pressure should the suction become blocked.
 
 > **SA variation — inserts subclause (4)**
 >
+> *[XML variation position: middle]*
+>
 > A swimming pool must have prominent and visible signage that assists persons to provide first aid and to perform cardiopulmonary resuscitation on young children.
 
 > **SA variation — inserts subclause (5)**
+>
+> *[XML variation position: middle]*
 >
 > A first aid and cardiopulmonary resuscitation sign must—
 >
@@ -414,14 +476,16 @@ Complex analysis must consider the probability of ignition, fire spread to the u
 
 > **NSW variation - H7D2 replaces the national provision**
 >
-> **(1)** Performance Requirement NSW H7P1 is satisfied for a swimming pool with a depth of water more than 300 mm and which is associated with a Class 1 building, if it has safety barriers installed in accordance with—
+> *[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10c]*
+>
+> **(1)** Performance RequirementNSW H7P1 is satisfied for a swimming pool with a depth of water more than 300 mm and which is associated with a Class 1 building, if it has safety barriers installed in accordance with—
 >
 > - (a) AS 1926.1 and AS 1926.2; or
-> - (b) if the swimming pool is a spa pool —
+> - (b) if the swimming pool is a spa pool—
 >   - (i) the requirements of (1)(a); or
 >   - (ii) clause 9 of the Swimming Pools Regulation 2018.
 >
-> **(2)** Performance Requirement H7P2 is satisfied for a water recirculation system of a swimming pool with a depth of water more than 300 mm, if it complies with AS 1926.3.
+> **(2)** Performance RequirementH7P2 is satisfied for a water recirculation system of a swimming pool with a depth of water more than 300 mm, if it complies with AS 1926.3.
 >
 > > **Note**
 > >
@@ -436,29 +500,33 @@ Complex analysis must consider the probability of ignition, fire spread to the u
 >
 > > **Note**
 > >
-> > Definition of ‘swimming pool’
+> > **Definition of ‘swimming pool’**
 > >
-> > The NCC definition of swimming pool s is specific in including a bathing or wading pool and a spa. The requirements of AS 1926.3 apply to all types of pools defined as swimming pools under the NCC, irrespective of the definition in the Standard.
+> > The NCC definition of swimming pools is specific in including a bathing or wading pool and a spa. The requirements of AS 1926.3 apply to all types of pools defined as swimming pools under the NCC, irrespective of the definition in the Standard.
 >
 > > **Note**
 > >
-> > Water recirculation systems
+> > **Water recirculation systems**
 > >
 > > The swimming pool water recirculation system requirements seek to minimise the risk of entrapment or injury of people using the swimming pool and provide for the safe operation of skimmer boxes and outlet systems.
 >
 > > **Note**
 > >
-> > Additional requirements
+> > **Additional requirements**
 > >
 > > In addition to the requirements of this Part, a swimming pool must comply with the structural requirements of other Parts of NCC Volume Two and the ABCB Housing Provisions. The structural requirements refer to the swimming pool being designed and constructed to withstand any combinations of loads and other actions to which it may reasonably be subjected and the structural resistance of the materials and forms of construction used in the swimming pool.
 >
 > > **Note**
 > >
-> > Swimming pool drainage
+> > **Swimming pool drainage**
 > >
 > > Part C2 of NCC Volume Three and H2D2(2) sets out the requirements for pumped discharge from swimming pools.
 
 ### H7D3 Construction in alpine areas
+
+*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
+
+*[XML climate applicability: Climate zone 1, Climate zone 2, Climate zone 3, Climate zone 4, Climate zone 5, Climate zone 6, Climate zone 7]*
 
 **(1)** Compliance with Part 12.2 of the ABCB Housing Provisions satisfies Performance Requirement H7P4 for buildings that are located in alpine areas
 
@@ -468,14 +536,18 @@ Complex analysis must consider the probability of ignition, fire spread to the u
 
 ### H7D4 Construction in bushfire prone areas
 
+*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10b, Class 10c]*
+
 **(1)** The requirements of (2) only apply in a designated bushfire prone area.
 
-**(2)** Performance Requirement H7P5 is satisfied for a Class 1 building, or a Class 10a building or deck associated with a Class 1 building, if it is constructed in accordance with—
+**(2)** Performance RequirementH7P5 is satisfied for a Class 1 building, or a Class 10a building or deck associated with a Class 1 building, if it is constructed in accordance with—
 
 - (a) AS 3959; or
 - (b) NASH Standard – Steel Framed Construction in Bushfire Areas.
 
 > **SA variation — inserts subclause (3)**
+>
+> *[XML variation position: middle]*
 >
 > Where a site is located in a designated bushfire prone area, the bushfire attack level that applies to the site is—
 >
@@ -487,13 +559,17 @@ Complex analysis must consider the probability of ignition, fire spread to the u
 
 > **QLD variation — inserts subclause (3)**
 >
+> *[XML variation position: middle]*
+>
 > The requirements of (2) do not apply when, in accordance with AS 3959, the classified vegetation is Group F rainforest (excluding wet sclerophyll forest types), mangrove communities or grasslands under 300 mm high.
 
 > **NSW variation - H7D4 replaces the national provision**
 >
+> *[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10b, Class 10c]*
+>
 > **(1)** The requirements of (2) only apply in a designated bushfire prone area.
 >
-> **(2)** Performance Requirement NSW H7P5 is satisfied for a Class 1 building, or a Class 10a building or deck associated with a Class 1 building, if it is constructed in accordance with—
+> **(2)** Performance RequirementNSW H7P5 is satisfied for a Class 1 building, or a Class 10a building or deck associated with a Class 1 building, if it is constructed in accordance with—
 >
 > - (a) AS 3959 except as amended by Planning for Bush Fire Protection; or
 > - (b) NASH Standard – Steel Framed Construction in Bushfire Areas except as amended by Planning for Bush Fire Protection; or
@@ -501,7 +577,9 @@ Complex analysis must consider the probability of ignition, fire spread to the u
 
 ### H7D5 Heating appliances, fireplaces, chimneys and flues
 
-**(1)** Performance Requirement H7P3 is satisfied for a heating appliance if it is installed in accordance with—
+*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10b, Class 10c]*
+
+**(1)** Performance RequirementH7P3 is satisfied for a heating appliance if it is installed in accordance with—
 
 - (a) for a domestic solid fuel burning appliance, AS/NZS 2918; or
 - (b) for a heating appliance, Part 12.4 of the ABCB Housing Provisions.

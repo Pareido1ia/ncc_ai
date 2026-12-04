@@ -12,17 +12,17 @@ While the Australian Building Codes Board has attempted to include all major cha
 
 | Reference | Changes and commentary |
 | --- | --- |
-| Section 2—Structure | Section 2—Structure |
+| **Section 2—Structure** | **Section 2—Structure** |
 | Table 2.2.3b | Amended to reflect revised wind regions. |
 | Figure 2.2.3 | Amended to reflect revised wind regions. |
 | 2.2.4(q) | Amended to include wind region B2. |
-| Section 4—Footings and slabs | Section 4—Footings and slabs |
+| **Section 4—Footings and slabs** | **Section 4—Footings and slabs** |
 | 4.2.22 | Amended to clarify the required specification for recessed areas. |
-| Section 9—Fire safety | Section 9—Fire safety |
+| **Section 9—Fire safety** | **Section 9—Fire safety** |
 | 9.2.8(b) | Amended to clarify location of ‘another building’. Also, introduced use of new defined term ‘allotment’. |
 | 9.2.9 | Amended to utilise new defined term ‘allotment’. |
 | 9.2.9(3) | Open carports introduced as an allowable encroachment. |
-| Section 10—Health and amenity | Section 10—Health and amenity |
+| **Section 10—Health and amenity** | **Section 10—Health and amenity** |
 | 10.2.9 | Amended to clarify provisions regarding fibre cement sheeting. |
 | 10.2.14 | Clarification amendments. |
 | 10.3.1(f) | Amended to clarify that the provision does not apply to threshold ramps. |
@@ -30,16 +30,16 @@ While the Australian Building Codes Board has attempted to include all major cha
 | 10.8.1 | Amended to provide further membrane vapour permeance specifications, dependent on wall construction, and further details for cavity construction. |
 | 10.8.3 | In NCC 2022, 10.8.3 applied to all roof spaces. In NCC 2025, 10.8.3 is amended and applies to roof spaces where the primary insulation layer is not parallel to the roof plane. |
 | 10.8.4 | Added to specify requirements for roof spaces where the primary insulation layer is parallel to the roof plane. |
-| Section 11—Safe movement and access | Section 11—Safe movement and access |
+| **Section 11—Safe movement and access** | **Section 11—Safe movement and access** |
 | 11.2.3(c) | Concessions have been introduced for threshold ramps, step ramps and kerb ramps. |
 | 11.2.4(3) | Amended to provide concession for threshold ramps. |
 | 11.2.7 | A new provision has been included to permit fixed platforms, walkways, stairways and ladders for Class 10b structures to comply with AS 1657 in lieu of Part 11.2. |
 | 11.3.3(2)(c) | A new sub-clause has been included to permit fixed platforms, walkways, stairways and ladders for Class 10b structures to comply with AS 1657 in lieu of 11.3.3. |
 | 11.3.5(2)(d) | A new sub-clause has been included to permit handrails for stairways and ladders to comply with AS 1657 in lieu of 11.3.5. |
-| Section 13—Energy efficiency | Section 13—Energy efficiency |
+| **Section 13—Energy efficiency** | **Section 13—Energy efficiency** |
 | 13.2.5 | Amended to allow for overhangs greater than those specified in NCC 2022. |
 | 13.2.6 | Amended to clarify application for waffle pod slabs. |
-| Schedule 1—Definitions | Schedule 1—Definitions |
+| **Schedule 1—Definitions** | **Schedule 1—Definitions** |
 | Abbreviations | Diameter Nominal (DN) has been added. |
 | Symbols | Carbon dioxide equivalent per square metre hour (CO2-e/m2.hr) has been added. |
 | Symbols | Watt peak per meter squared output of a solar photovoltaic panel (Wp/m2) has been added. |
@@ -86,7 +86,7 @@ While the Australian Building Codes Board has attempted to include all major cha
 | Total Solar Reflectance | A new defined term, ‘Total Solar Reflectance (TSR)’, has been added. |
 | Water | A new defined term, ‘water’, has been added. |
 | Water services overflow | A new defined term, ‘water services overflow’, has been added. |
-| Schedule 2—Referenced Documents | Schedule 2—Referenced Documents |
+| **Schedule 2—Referenced Documents** | **Schedule 2—Referenced Documents** |
 | AS ISO 717 Part 1 | The 2024 edition of AS ISO 717 Part 1 ‘Acoustics — Rating of sound insulation in buildings and of building elements — Airborne sound insulation’ has been referenced. The associated note (Note 1) has been updated accordingly. |
 | AS ISO 717 Part 2 | The 2024 edition of AS ISO 717 Part 2 ‘Acoustics — Rating of sound insulation in buildings and of building elements — Impact sound insulation’ has been referenced. |
 | AS/NZS 1170 Part 2 | Amdts 1 and 2 of the 2021 edition of AS/NZS 1170 Part 2 ‘Structural design actions — Wind actions’ have been referenced. |

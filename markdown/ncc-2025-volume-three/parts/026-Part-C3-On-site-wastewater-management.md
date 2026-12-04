@@ -12,9 +12,9 @@ In New South Wales On-site wastewater management systems are not the responsibil
 
 For sewerage management facilities which treat sewerage of a domestic nature from premises occupied by a maximum of 10 persons or where the average daily flow of sewerage is less than 2000 litres, the facility must be accredited by the NSW Ministry of Health in accordance with Local Government (General) Regulation 2021.
 
-Information on on-site single domestic wastewater management and accreditation guidelines can be found on the following website: https://www.health.nsw.gov.au/environment/domesticwastewater
+Information on on-site single domestic wastewater management and accreditation guidelines can be found on the following website: [https://www.health.nsw.gov.au/environment/domesticwastewater](https://www.health.nsw.gov.au/environment/domesticwastewater)
 
-For land application areas the regulatory authority for land application systems is the local government (Council) and most local governments have a sewerage management strategy or policy. A list of NSW local governments may be found here; https://www.olg.nsw.gov.au/public/local-government-directory
+For land application areas the regulatory authority for land application systems is the local government (Council) and most local governments have a sewerage management strategy or policy. A list of NSW local governments may be found here; [https://www.olg.nsw.gov.au/public/local-government-directory](https://www.olg.nsw.gov.au/public/local-government-directory)
 
 This Part sets out the requirements for any part of an on-site wastewater management system from the point of connection of a sanitary drainage system up to and including the appropriate means of waste disposal.
 
@@ -132,6 +132,8 @@ This Part sets out the requirements for any part of an on-site wastewater manage
 ## Deemed-to-Satisfy Provisions
 
 ### C3D1 Deemed-to-Satisfy Provisions
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Performance Requirements C3P1 to C3P9 are satisfied by complying with C3D2 to C3D7.
 

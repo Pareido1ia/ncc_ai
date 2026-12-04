@@ -8,6 +8,8 @@ This Part provides additional Deemed-to-Satisfy Provisions for Class 9b and Clas
 
 ### I2D1 Application of Part
 
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9c, Class 10b, Class 10c]*
+
 **(1)** The Deemed-to-Satisfy Provisions of this Part apply to the passenger use areas of a Class 9b or Class 10 building used for public transport.
 
 **(2)** The Deemed-to-Satisfy Provisions of this Part take precedence where there is a difference to the Deemed-to-Satisfy Provisions of Parts D4, E3 and F4.
@@ -21,6 +23,8 @@ This Part provides additional Deemed-to-Satisfy Provisions for Class 9b and Clas
 > Part I2 contains Deemed-to-Satisfy Provisions for Class 9b and Class 10 public transport buildings additional to those contained in Parts D4, E3 and F4 that apply to public transport buildings.
 
 ### I2D2 Accessways
+
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9c, Class 10b, Class 10c]*
 
 **(1)** An accessway must comply with AS 1428.2.
 
@@ -48,11 +52,15 @@ This Part provides additional Deemed-to-Satisfy Provisions for Class 9b and Clas
 
 ### I2D3 Ramps
 
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9c, Class 10b, Class 10c]*
+
 **(1)** A ramp forming part of an accessway must comply with clause 8 of AS 1428.2.
 
 **(2)** The requirements of D4D12(a) do not apply to Class 9b or Class 10 public transport buildings.
 
 ### I2D4 Handrails and grabrails
+
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9c, Class 10b, Class 10c]*
 
 **(1)** A handrail must comply with clause 10.1 of AS 1428.2.
 
@@ -64,13 +72,19 @@ This Part provides additional Deemed-to-Satisfy Provisions for Class 9b and Clas
 
 ### I2D5 Doorways and doors
 
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9c, Class 10b, Class 10c]*
+
 **(1)** Doorways and doors must comply with clause 11 (except clause 11.5.2) of AS 1428.2.
 
 ### I2D6 Lifts
 
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9c, Class 10b, Class 10c]*
+
 **(1)** Lift facilities must comply with AS 1735.12.
 
 ### I2D7 Stairways
+
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9c, Class 10b, Class 10c]*
 
 **(1)** Stairs must comply with—
 
@@ -80,13 +94,19 @@ This Part provides additional Deemed-to-Satisfy Provisions for Class 9b and Clas
 
 ### I2D8 Unisex accessible toilet
 
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9c, Class 10b, Class 10c]*
+
 **(1)** If toilets are provided, there must be at least one unisex accessible toilet without an airlock that complies with AS 1428.1 clause 10, sanitary facilities.
 
 ### I2D9 Location of accessible toilets
 
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9c, Class 10b, Class 10c]*
+
 **(1)** Accessible toilets must be in the same location as other toilets.
 
 ### I2D10 Symbols and signs
+
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9c, Class 10b, Class 10c]*
 
 **(1)** The international symbols for accessibility and deafness in accordance with clauses 14.2 and 14.3 of AS 1428.1 must be used to identify an accessway and which facilities and boarding points are accessible.
 
@@ -104,22 +124,32 @@ This Part provides additional Deemed-to-Satisfy Provisions for Class 9b and Clas
 
 ### I2D11 Tactile ground surface indicators
 
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9c, Class 10b, Class 10c]*
+
 **(1)** Tactile ground surface indicators must be installed in accordance with AS 1428.4 on an accessway and must indicate changes of direction in accordance with clause 18.1 of AS 1428.2.
 
 ### I2D12 Lighting
+
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9c, Class 10b, Class 10c]*
 
 **(1)** Any lighting provided must comply with minimum levels of maintenance illumination for various situations shown in the notes to clause 19.1 of AS 1428.2.
 
 ### I2D13 Hearing augmentation
 
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9c, Class 10b, Class 10c]*
+
 **(1)** If a public address system is installed, it must comply with clause 21.1 of AS 1428.2.
 
 ### I2D14 Emergency warning systems
+
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9c, Class 10b, Class 10c]*
 
 **(1)** If an emergency warning system is installed, it must comply with clauses 18.2.1, 18.2.2 and 18.2.3 of AS 1428.2.
 
 **(2)** In the event of an emergency, provision must be made for people with vision impairment to locate the exit path.
 
 ### I2D15 Controls
+
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9c, Class 10b, Class 10c]*
 
 **(1)** Controls must comply with clause 11 of AS 1428.1.

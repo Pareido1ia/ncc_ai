@@ -8,6 +8,8 @@ This Part focuses on reducing the risk of illness or injury as a result of the e
 
 ### H2O1 Objective
 
+*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
+
 **(1)** The Objective is to—
 
 - (a) safeguard occupants from illness or injury and protect the building from damage caused by—
@@ -24,9 +26,13 @@ This Part focuses on reducing the risk of illness or injury as a result of the e
 
 ### H2F1 Surface water
 
+*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
+
 **(1)** A building including any associated sitework is to be constructed in a way that protects people and other property from the adverse effects of redirected surface water.
 
 ### H2F2 Weatherproofing and dampness
+
+*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10b]*
 
 **(1)** A building is to be constructed to provide resistance to moisture from the outside and moisture rising from the ground.
 
@@ -36,11 +42,15 @@ This Part focuses on reducing the risk of illness or injury as a result of the e
 
 ### H2F3 Drainage from swimming pools
 
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10c]*
+
 **(1)** Adequate means for the disposal of swimming pool water and drainage is to be provided to a swimming pool.
 
 ## Performance Requirements
 
 ### H2P1 Rainwater management
+
+*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
 
 **(1)** Surface water, resulting from a storm having an annual exceedance probability of 5% and which is collected or concentrated by a building or sitework, must be disposed of in a way that avoids the likelihood of damage or nuisance to any other property.
 
@@ -59,6 +69,8 @@ This Part focuses on reducing the risk of illness or injury as a result of the e
 
 ### H2P2 Weatherproofing
 
+*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10b]*
+
 **(1)** A roof and external wall (including openings around windows and doors) must prevent the penetration of water that could cause—
 
 - (a) unhealthy or dangerous conditions, or loss of amenity for occupants; and
@@ -70,6 +82,8 @@ This Part focuses on reducing the risk of illness or injury as a result of the e
 
 ### H2P3 Rising damp
 
+*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10b]*
+
 **(1)** Moisture from the ground must be prevented from causing—
 
 - (a) unhealthy or dangerous conditions, or loss of amenity for occupants; and
@@ -80,6 +94,8 @@ This Part focuses on reducing the risk of illness or injury as a result of the e
 > H2P3 does not apply to a Class 10 building where in the particular case there is no necessity for compliance.
 
 > **NSW variation - H2P3 replaces the national provision**
+>
+> *[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10b]*
 >
 > **(1)** Moisture from the ground must be prevented from causing—
 >
@@ -98,6 +114,8 @@ This Part focuses on reducing the risk of illness or injury as a result of the e
 
 > **SA variation - H2P3 replaces the national provision**
 >
+> *[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10b]*
+>
 > **(1)** Moisture from the ground must be prevented from causing—
 >
 > - (a) undue dampness or deterioration of building elements; and
@@ -110,6 +128,8 @@ This Part focuses on reducing the risk of illness or injury as a result of the e
 > - (c) high resistance to degradation by dissolved salts.
 
 ### H2P4 Drainage from swimming pools
+
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10c]*
 
 **(1)** A swimming pool must have adequate means of draining the pool in a manner which will not—
 
@@ -125,10 +145,12 @@ This Part focuses on reducing the risk of illness or injury as a result of the e
 
 ### H2V1 Weatherproofing
 
+*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10b]*
+
 **(1)** Compliance with H2P2 for weatherproofing of an external wall is verified when—
 
 - (a) a prototype passes the procedure described in (2); and
-- (b) the external wall —
+- (b) the external wall—
   - (i) has a risk score of 20 or less, when the sum of all risk factor scores are determined in accordance with Table H2V1a; and
   - (ii) includes only windows that comply with AS 2047.
 
@@ -148,7 +170,7 @@ This Part focuses on reducing the risk of illness or injury as a result of the e
   - (iv) electrical boxes; and
   - (v) balcony drainage and parapet flashings; and
   - (vi) footer and header termination systems; and
-- (b) for a cavity wall —
+- (b) for a cavity wall—
   - (i) a transparent material for a proportion of the internal wall lining (to provide an unobstructed view of the external wall cladding) with sufficient structural capability and similar air tightness to resist the applied wind pressures; and
   - (ii) a 15 mm diameter hole in the internal wall lining below a window.
 
@@ -253,13 +275,17 @@ This Part focuses on reducing the risk of illness or injury as a result of the e
 
 ### H2D1 Deemed-to-Satisfy Provisions
 
+*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
+
 **(1)** Where a Deemed-to-Satisfy Solution is proposed, Performance Requirements H2P1 to H2P4 are satisfied by complying with H2D2 to H2D8.
 
 **(2)** Where a Performance Solution is proposed, the relevant Performance Requirements must be determined in accordance with A2G2(3) and A2G4(3) as applicable.
 
 ### H2D2 Drainage
 
-**(1)** Performance Requirement H2P1 is satisfied for drainage if it is designed and constructed in accordance with —
+*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
+
+**(1)** Performance RequirementH2P1 is satisfied for drainage if it is designed and constructed in accordance with —
 
 - (a) AS/NZS 3500.3; or
 - (b) provided the stormwater drainage system otherwise complies with (a), Part 3.3 of the ABCB Housing Provisions for drainage of—
@@ -267,7 +293,7 @@ This Part focuses on reducing the risk of illness or injury as a result of the e
   - (ii) sub-soil areas where excessive soil moisture problems may occur; and
   - (iii) land adjoining and under buildings.
 
-**(2)** Performance Requirement H2P4 is satisfied for swimming pool drainage if the swimming pool's pumped discharge is discharged to the sanitary drainage system in accordance with AS/NZS 3500.2.
+**(2)** Performance RequirementH2P4 is satisfied for swimming pooldrainage if the swimming pool's pumped discharge is discharged to the sanitary drainage system in accordance with AS/NZS 3500.2.
 
 > **Note**
 >
@@ -278,20 +304,24 @@ This Part focuses on reducing the risk of illness or injury as a result of the e
 
 ### H2D3 Footings and slabs
 
-**(1)** Performance Requirement H2P3 is satisfied for footings and slabs if they are installed in accordance with H1D4(1)(a) or (b).
+*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
+
+**(1)** Performance RequirementH2P3 is satisfied for footings and slabs if they are installed in accordance with H1D4(1)(a) or (b).
 
 > **NSW variation - H2D3 replaces the national provision**
 >
-> **(1)** Performance Requirement NSW H2P3 is satisfied for footings and slabs if they are installed in accordance with NSW H1D4(1)(a) or (b).
+> **(1)** Performance RequirementNSW H2P3 is satisfied for footings and slabs if they are installed in accordance with NSW H1D4(1)(a) or (b).
 
 ### H2D4 Masonry
+
+*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
 
 **(1)** H2D4(2)—
 
 - (a) applies to every external wall (including the junction between the wall and any window or door) of a Class 1 building; and
 - (b) does not apply to any Class 10 building except where its construction contributes to the weatherproofing of the Class 1 building.
 
-**(2)** Performance Requirements H2P2 and H2P3 are satisfied for weatherproofing of masonry if it is carried out in accordance with the appropriate provisions of one of the following:
+**(2)** Performance RequirementsH2P2 and H2P3 are satisfied for weatherproofing of masonry if it is carried out in accordance with the appropriate provisions of one of the following:
 
 - (a) AS 3700.
 - (b) AS 4773.1 and AS 4773.2.
@@ -299,7 +329,9 @@ This Part focuses on reducing the risk of illness or injury as a result of the e
 
 > **NSW variation — replaces subclause (2)**
 >
-> Performance Requirements H2P2 and NSW H2P3 are satisfied for weatherproofing of masonry if it is carried out in accordance with the appropriate provisions of one of the following:
+> *[XML variation position: middle]*
+>
+> Performance RequirementsH2P2 and NSW H2P3 are satisfied for weatherproofing of masonry if it is carried out in accordance with the appropriate provisions of one of the following:
 >
 > - (a) AS 3700.
 > - (b) AS 4773.1 and AS 4773.2.
@@ -307,16 +339,22 @@ This Part focuses on reducing the risk of illness or injury as a result of the e
 
 > **SA variation — replaces subclause (2)**
 >
-> Performance Requirements H2P2 and SA H2P3 are satisfied for weatherproofing of masonry if it is carried out in accordance with the appropriate provisions of—
+> *[XML variation position: start]*
+>
+> Performance RequirementsH2P2 and SA H2P3 are satisfied for weatherproofing of masonry if it is carried out in accordance with the appropriate provisions of—
 >
 > - (a) AS 3700 - Masonry structures; or
 > - (b) AS 4773 - Masonry for small buildings, Parts 1 and 2.
 
 > **SA variation — inserts subclause (3)**
 >
+> *[XML variation position: middle]*
+>
 > For the purposes of SA H2D4(2), metals and bitumen-coated metals referred to in clauses 7.2. and 7.3 of AS/NZS 2904 are not acceptable materials for use as damp-proof courses in South Australia.
 
 > **SA variation — inserts subclause (4)**
+>
+> *[XML variation position: middle]*
 >
 > In low rainfall intensity areas where the site classification is A, S, M, M-D, H, H1, H2, H-D, H1-D or H2-D in accordance with AS 2870, the height of the damp-proof course may be —
 >
@@ -325,7 +363,9 @@ This Part focuses on reducing the risk of illness or injury as a result of the e
 
 ### H2D5 Subfloor ventilation
 
-**(1)** Performance Requirement H2P3 is satisfied for subfloor ventilation if it is in accordance with Part 6.2 of the ABCB Housing Provisions.
+*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10b]*
+
+**(1)** Performance RequirementH2P3 is satisfied for subfloor ventilation if it is in accordance with Part 6.2 of the ABCB Housing Provisions.
 
 > **Note**
 >
@@ -333,7 +373,7 @@ This Part focuses on reducing the risk of illness or injury as a result of the e
 
 > **NSW variation - H2D5 replaces the national provision**
 >
-> **(1)** Performance Requirement NSW H2P3 is satisfied for subfloor ventilation if it is in accordance with Part 6.2 of the ABCB Housing Provisions.
+> **(1)** Performance RequirementNSW H2P3 is satisfied for subfloor ventilation if it is in accordance with Part 6.2 of the ABCB Housing Provisions.
 >
 > > **Note**
 > >
@@ -341,14 +381,18 @@ This Part focuses on reducing the risk of illness or injury as a result of the e
 
 ### H2D6 Roof and wall cladding
 
-**(1)** Performance Requirement H2P1 is satisfied for gutters and downpipes if they are designed and constructed in accordance with one of the following:
+*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
+
+**(1)** Performance RequirementH2P1 is satisfied for gutters and downpipes if they are designed and constructed in accordance with one of the following:
 
 - (a) Subject to (2), AS/NZS 3500.3.
 - (b) Subject to (2) and (3), Part 7.4 of the ABCB Housing Provisions.
 
 > **VIC variation — replaces subclause (1)**
 >
-> Performance Requirement H2P1 is satisfied for gutters and downpipes if they are designed and constructed in accordance with AS/NZS 3500.3.
+> *[XML variation position: start]*
+>
+> Performance RequirementH2P1 is satisfied for gutters and downpipes if they are designed and constructed in accordance with AS/NZS 3500.3.
 
 **(2)** The requirements of (1) do not apply to the removal of surface water from a storm having an annual exceedance probability of 1% for a Class 10 building where in the particular case there is no necessity for compliance.
 
@@ -361,13 +405,17 @@ This Part focuses on reducing the risk of illness or injury as a result of the e
 >
 >
 >
+> *[XML variation position: middle]*
+>
 > This subclause has deliberately been left blank. This subclause is deleted and does not apply in VIC.
 
-**(4)** Performance Requirement H2P2 is satisfied for roof and wall cladding if it is in accordance with H1D7(2), (3), (4), (5) or (6) as appropriate.
+**(4)** Performance RequirementH2P2 is satisfied for roof and wall cladding if it is in accordance with H1D7(2), (3), (4), (5) or (6)as appropriate.
 
 ### H2D7 Glazing
 
-**(1)** Performance Requirement H2P2 is satisfied for weatherproofing for glazing if it is in accordance with H1D8(1).
+*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
+
+**(1)** Performance RequirementH2P2 is satisfied for weatherproofing for glazing if it is in accordance with H1D8(1).
 
 > **Note**
 >
@@ -375,7 +423,9 @@ This Part focuses on reducing the risk of illness or injury as a result of the e
 
 ### H2D8 External waterproofing
 
-**(1)** Performance Requirement H2P2 is satisfied for the design and construction of external waterproofing for roofing systems on flat roofs, roof terraces, balconies and terraces and other similar horizontal surfaces located above internal spaces of a building provided—
+*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10b]*
+
+**(1)** Performance RequirementH2P2 is satisfied for the design and construction of external waterproofing for roofing systems on flat roofs, roof terraces, balconies and terraces and other similar horizontal surfaces located above internal spaces of a building provided—
 
 - (a) membranes used in the external waterproofing system comply with AS 4654.1; and
 - (b) the design and installation of the external waterproofing system is in accordance with AS 4654.2.

@@ -4,11 +4,15 @@
 
 ## S14C1 Scope
 
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
+
 **(1)** This Specification contains the requirements to allow non-required stairways, ramps or escalators to connect any number of storeys in a Class 5 or 6 building.
 
 **(2)** The requirements do not apply in an atrium or outside a building.
 
 ## S14C2 Requirements
+
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** An escalator, moving walkway or non-required non-fire-isolated stairway or pedestrian ramp must comply with the following:
 

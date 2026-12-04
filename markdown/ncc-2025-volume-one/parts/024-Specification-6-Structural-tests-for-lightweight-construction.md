@@ -4,9 +4,13 @@
 
 ## S6C1 Scope
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** This Specification describes tests to be applied to and criteria to be satisfied by a wall system of lightweight construction.
 
 ## S6C2 Application
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A wall system need not be tested in accordance with this Specification for static pressure or impact if it is designed and constructed in accordance with the Deemed-to-Satisfy Provisions of Part B1 to resist the appropriate pressures and impacts defined in this Specification.
 
@@ -14,10 +18,12 @@
 
 ### S6C3 Walls of certain Class 9b buildings
 
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9c, Class 10a, Class 10b, Class 10c]*
+
 **(1)** Lightweight construction forming—
 
-- (a) a wall of a lift shaft and stair s haft; and
-- (b) an external wall and internal wall bounding a public corridor, public lobby or the like, including a fire-isolated and non fire-isolated passageway or ramp,
+- (a) a wall of a lift shaft and stair shaft; and
+- (b) an external wall and internal wall bounding a public corridor, public lobby or the like, including a fire-isolatedand non fire-isolated passageway or ramp,
 
 in spectator stand, sports stadium, cinema or theatre, railway or bus station or airport terminal, must be subjected to the tests and must fulfil the criteria set out in (2).
 
@@ -30,6 +36,8 @@ in spectator stand, sports stadium, cinema or theatre, railway or bus station or
 
 ### S6C4 Walls of shafts and fire-isolated exits generally
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** A wall of lightweight construction that is required to be fire-resisting and which bounds a lift shaft, stair shaft, or service shaft, fire-isolated passageway or fire-isolated ramp must be subjected to the following tests and must fulfil the following criteria:
 
 - (a) The materials tests of S6C10(a) and the criteria of S6C11(a).
@@ -39,6 +47,8 @@ in spectator stand, sports stadium, cinema or theatre, railway or bus station or
 
 ### S6C5 Additional requirements for lift shafts
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** In addition to the requirements of S6C3 and S6C4, a wall system for use in a lift shaft that is required to be fire-resisting must be subjected to dynamic test by the imposition of—
 
 - (a) where the lift car speed is 7 m/s or less — 10⁶ cycles of a uniformly distributed load between 0 and 0.2 kPa (or its equivalent); or
@@ -47,6 +57,8 @@ in spectator stand, sports stadium, cinema or theatre, railway or bus station or
 **(2)** The wall system must be subjected to the static test in accordance with S6C4(b) after the successful conclusion of the dynamic test specified in (1).
 
 ### S6C6 Walls generally
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** An external wall and internal wall of lightweight construction that is required to be fire-resisting, other than one covered by S6C3, S6C4 or S6C5, must be subjected to the following tests and must fulfil the following criteria:
 
@@ -59,6 +71,8 @@ in spectator stand, sports stadium, cinema or theatre, railway or bus station or
 
 ### S6C7 General requirements for testing
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** Testing must be carried out on either—
 
 - (a) construction in-situ; or
@@ -66,9 +80,13 @@ in spectator stand, sports stadium, cinema or theatre, railway or bus station or
 
 ### S6C8 Testing in-situ
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** If testing is carried out in-situ, it must be done on that part of the construction least likely, because of the particular combination of the height of the walls, the support conditions and other aspects of the construction, to resist the loads.
 
 ### S6C9 Testing of specimens
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** If a laboratory specimen is tested, the specimen must span only in the direction corresponding to the height of the wall and testing must be done in accordance with either (a) or (b) below:
 
@@ -82,6 +100,8 @@ in spectator stand, sports stadium, cinema or theatre, railway or bus station or
 ### Test Methods and Compliance Criteria
 
 ### S6C10 Test methods
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Tests must be carried out in accordance with the following:
 
@@ -105,6 +125,8 @@ in spectator stand, sports stadium, cinema or theatre, railway or bus station or
 
 ### S6C11 Criteria for compliance
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** The wall system or the specimen of it must fulfil the following criteria:
 
 - (a) Materials — Materials must comply with the applicable standard adopted by reference in the NCC.
@@ -116,5 +138,5 @@ in spectator stand, sports stadium, cinema or theatre, railway or bus station or
 - (d) Deflection — Impact — Under impact the instantaneous deflection must not be more than—
   - (i) 1/120th of the height of the wall between supports; or
   - (ii) for construction other than a lift shaft — 30 mm; or
-  - (iii) for a lift shaft — 20 mm.
+  - (iii) for a lift shaft— 20 mm.
 - (e) Surface indentation — No impression must be more than 5 mm in diameter.

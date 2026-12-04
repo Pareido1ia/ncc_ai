@@ -2,7 +2,7 @@
 
 *Livable Housing Design (2025) › Front matter*
 
-© Commonwealth of Australia and the States and Territories of Australia 2026, published by the Australian Building Codes Board (www.abcb.gov.au)
+© Commonwealth of Australia and the States and Territories of Australia 2026, published by the Australian Building Codes Board ([www.abcb.gov.au](https://www.abcb.gov.au/))
 
 ![Figure](../images/image-cc-by-NCC-2025.svg)
 
@@ -12,17 +12,17 @@ The material in this publication is licensed under a Creative Commons Attributio
 - any trade marks, and
 - any images or photographs.
 
-More information on this CC BY license is set out at the Creative Commons Website.
+More information on this CC BY license is set out at the [Creative Commons Website](https://creativecommons.org/licenses/by/4.0/).
 
 ### Attribution
 
-Use of all or part of this publication must include the following attribution: The National Construction Code 2025 was provided by the Australian Building Codes Board under the CC BY 4.0 licence.
+Use of all or part of this publication must include the following attribution: The National Construction Code 2025 was provided by the [Australian Building Codes Board](https://www.abcb.gov.au/) under the [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) licence.
 
 ### Disclaimer
 
 By accessing or using this publication, you agree to the following:
 
-While care has been taken in the preparation of this publication, it may not be complete or up-to-date. You can ensure that you are using a complete and up-to-date version by checking the Australian Building Codes Board website (abcb.gov.au).
+While care has been taken in the preparation of this publication, it may not be complete or up-to-date. You can ensure that you are using a complete and up-to-date version by checking the Australian Building Codes Board website ([abcb.gov.au](https://abcb.gov.au)).
 
 The Australian Building Codes Board, the Commonwealth of Australia and States and Territories of Australia do not accept any liability, including liability for negligence, for any loss (howsoever caused), damage, injury, expense or cost incurred by any person as a result of accessing, using or relying upon this publication, to the maximum extent permitted by law. No representation or warranty is made or given as to the currency, accuracy, reliability, merchantability, fitness for any purpose or completeness of this publication or any information which may appear on any linked websites, or in other linked information sources, and all such representations and warranties are excluded to the extent permitted by law.
 

@@ -83,6 +83,8 @@ This Part sets out requirements for any part of a fire-fighting water service fr
 
 ### B4D2 General requirements
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** Fire-fighting water services for Class 2 to Class 9 buildings and structures must comply with the requirements of Part E1 of Volume One of the NCC.
 
 > **Note**
@@ -92,6 +94,8 @@ This Part sets out requirements for any part of a fire-fighting water service fr
 > The installation of fire-fighting water services in Class 1 buildings is not required by NCC Volume Two, however, where these services are installed voluntarily, they must be in accordance with Part B4.
 
 > **VIC variation - B4D2 replaces the national provision**
+>
+> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Fire-fighting water services for Class 2 to Class 9 buildings and structures must comply with the requirements of Part E1 of Volume One of the NCC.
 >

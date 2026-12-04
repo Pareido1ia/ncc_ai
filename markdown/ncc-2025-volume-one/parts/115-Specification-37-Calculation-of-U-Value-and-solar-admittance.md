@@ -4,11 +4,15 @@
 
 ## S37C1 Scope
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** This specification describes the methods of calculating the U-Value and solar admittance of a wall-glazing construction.
 
 ## S37C2 General
 
-**(1)** For determining the aspect of a wall-glazing construction —
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
+**(1)** For determining the aspect of a wall-glazing construction—
 
 - (a) the northern aspect is within 45° of true north; and
 - (b) the southern aspect is within 45° of true south; and
@@ -16,6 +20,8 @@
 - (d) the western aspect is within 45° of true west.
 
 ## S37C3 U-Value — Method 1 (Single Aspect)
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** For the purposes of this method, a wall-glazing construction only includes the walls and glazing facing a single aspect.
 
@@ -28,6 +34,8 @@
 
 ## S37C4 U-Value — Method 2 (Multiple Aspects)
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** For the purposes of this method, a wall-glazing construction only includes the walls and glazing facing multiple aspects.
 
 **(2)** The Total System U-Value of the wall component of a wall-glazing construction must be calculated as the inverse of the Total R-Value, including allowance for thermal bridging, in accordance with—
@@ -38,6 +46,8 @@
 **(3)** The Total System U-Value of a wall-glazing construction must be calculated as the area-weighted average of the Total System U-Value of each of the components of the wall-glazing construction.
 
 ## S37C5 Solar admittance — Method 1 (Single Aspect)
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** The solar admittance of a wall-glazing construction must be calculated in accordance with the following formula:
 
@@ -52,6 +62,8 @@ $$SA = \frac{A_{W1} × S_{W1} × SHGC_{W1}}{A_{WALL}} + \frac{A_{W2} × S_{W2} �
 - (e) $A_{WALL}$ = the total wall-glazing construction area.
 
 ## S37C6 Solar admittance — Method 2 (Multiple Aspects)
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** The solar admittance of wall-glazing construction must achieve a representative air-conditioning energy value less than that achieved by the reference solar admittance, when using the following formula:
 
@@ -88,12 +100,14 @@ $$E_{R} = A_{N}α_{N}SA_{N} + A_{E}α_{E}SA_{E} + A_{S}α_{S}SA_{S} + A_{W}α_{W
 
 ## S37C7 Shading
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** For the purpose of calculating solar admittance, the shading multiplier for each glazing element is the lesser of—
 
-- (a) for shading provided by an external permanent projection that extends horizontally on both sides of the glazing for the same project distance P, as shown in Figure S37C7a —
+- (a) for shading provided by an external permanent projection that extends horizontally on both sides of the glazing for the same project distance P, as shown in Figure S37C7a—
   - (i) the value in Table S37C7a for shading on the northern, eastern or western aspects; or
   - (ii) the value in Table S37C7b for shading on the southern aspect; or
-- (b) for shading provided by an external permanent projection that extends vertically for the height of the glazing for the same projection distance D, as shown in Figure S37C7b —
+- (b) for shading provided by an external permanent projection that extends vertically for the height of the glazing for the same projection distance D, as shown in Figure S37C7b—
   - (i) the value in Table S37C7c for shading on the northern aspect; or
   - (ii) the value in Table S37C7d for shading on the western aspect; or
   - (iii) the value in Table S37C7e for shading on the eastern aspect; or

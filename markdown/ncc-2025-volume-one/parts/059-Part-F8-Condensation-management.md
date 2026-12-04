@@ -17,6 +17,8 @@ This Part is intended to reduce the risk of illness or loss of amenity due to th
 
 ### F8O1 Objective
 
+*[XML building applicability: Class 1a, Class 1b, Class 3, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
+
 **(1)** The Objective of this Part is to safeguard occupants from illness or loss of amenity as a result of excessive internal moisture.
 
 > **Note**
@@ -26,6 +28,8 @@ This Part is intended to reduce the risk of illness or loss of amenity due to th
 ## Functional Statements
 
 ### F8F1 Condensation
+
+*[XML building applicability: Class 1a, Class 1b, Class 3, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A building is to be constructed to avoid the likelihood of excessive internal moisture accumulating within the building structure.
 
@@ -37,6 +41,8 @@ This Part is intended to reduce the risk of illness or loss of amenity due to th
 
 ### F8P1 Condensation and water vapour management
 
+*[XML building applicability: Class 1a, Class 1b, Class 3, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
+
 **(1)** Risks associated with water vapour and condensation must be managed to minimise their impact on the health of occupants.
 
 > **Note**
@@ -44,6 +50,8 @@ This Part is intended to reduce the risk of illness or loss of amenity due to th
 > F8P1 only applies to a sole-occupancy unit of a Class 2 building or Class 4 part of a building.
 
 > **TAS variation - F8P1 replaces the national provision**
+>
+> *[XML building applicability: Class 1a, Class 1b, Class 3, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** In a sole-occupancy unit of a Class 2 building or a Class 4 part of a building, risks associated with water vapour and condensation must be managed to minimise their impact on the health of occupants.
 >
@@ -55,6 +63,8 @@ This Part is intended to reduce the risk of illness or loss of amenity due to th
 ## Verification Methods
 
 ### F8V1 Condensation management
+
+*[XML building applicability: Class 1a, Class 1b, Class 3, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Compliance with Performance Requirement F8P1 is verified for a roof or external wall assembly when it is determined that a mould index of greater than 3, as defined by Section 6 of AIRAH DA07, does not occur on—
 
@@ -70,6 +80,8 @@ This Part is intended to reduce the risk of illness or loss of amenity due to th
 
 ### F8D1 Deemed-to-Satisfy Provisions
 
+*[XML building applicability: Class 1a, Class 1b, Class 3, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
+
 **(1)** Compliance with Performance Requirement F8P1 is satisfied by complying with Deemed-to-Satisfy Provisions F8D2 to F8D6.
 
 **(2)** Where a Performance Solution is proposed, the relevant Performance Requirements must be determined in accordance with A2G2(3) and A2G4(3) as applicable.
@@ -80,9 +92,13 @@ This Part is intended to reduce the risk of illness or loss of amenity due to th
 
 ### F8D2 Application of Part
 
+*[XML building applicability: Class 1a, Class 1b, Class 3, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
+
 **(1)** The Deemed-to-Satisfy Provisions of this Part only apply to a sole-occupancy unit of a Class 2 building and a Class 4 part of a building.
 
 ### F8D3 External wall construction
+
+*[XML building applicability: Class 1a, Class 1b, Class 3, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Where a pliable building membrane or a sarking-type material is installed as a control layer in an external wall, it must—
 
@@ -138,7 +154,7 @@ This Part is intended to reduce the risk of illness or loss of amenity due to th
 >
 > Devices which restrict vermin entry or service penetrations may be used if they facilitate drainage and ventilation as required by this Part.
 >
-> The vapour permeance range listed in Table F8D3 corresponds to the classes (as defined in AS 4200.1) listed in Explanatory Table F8D3, when tested in accordance with ASTM-E96 Procedure B — Water Method at 23°C and 50% relative humidity.
+> The vapour permeance range listed in Table F8D3corresponds to the classes (as defined in AS 4200.1) listed in Explanatory Table F8D3, when tested in accordance with ASTM-E96 Procedure B — Water Method at 23°C and 50% relative humidity.
 >
 > **Table: Vapour permeance classes**
 >
@@ -158,6 +174,8 @@ This Part is intended to reduce the risk of illness or loss of amenity due to th
 > X = not permitted.
 
 ### F8D4 Exhaust systems
+
+*[XML building applicability: Class 1a, Class 1b, Class 3, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** An exhaust system installed in a kitchen, bathroom, sanitary compartment or laundry must have a minimum flow rate of—
 
@@ -185,7 +203,11 @@ This Part is intended to reduce the risk of illness or loss of amenity due to th
 
 ### F8D5 Ventilation of a roof space with the primary insulation layer not parallel to the roof plane
 
-**(1)** In climate zones 6, 7 and 8, a roof with the primary insulation layer not parallel to the roof plane must have a roof space that—
+*[XML building applicability: Class 1a, Class 1b, Class 3, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
+
+*[XML climate applicability: Climate zone 1, Climate zone 2, Climate zone 3, Climate zone 4, Climate zone 5]*
+
+**(1)** In climate zones 6, 7 and 8, a roof with the primary insulation layernot parallel to the roof plane must have a roof space that—
 
 - (a) has a height not less than 18 mm at any point between the primary insulation layer and the underside of the roof or a control layer; and
 - (b) is located immediately above the primary insulation layer; and
@@ -256,7 +278,7 @@ This Part is intended to reduce the risk of illness or loss of amenity due to th
 >
 > **Figure Notes**
 >
-> - (a) High level ventilation opening s are not required where the 40 degree roof pitch intersects with the 3 degree roof pitch (shown in circles).
+> - (a) High level ventilation openings are not required where the 40 degree roof pitch intersects with the 3 degree roof pitch (shown in circles).
 
 ### F8D6 Ventilation of a roof space with the primary insulation layer parallel to the roof plane
 
@@ -274,7 +296,7 @@ This Part is intended to reduce the risk of illness or loss of amenity due to th
   - (i) 20,000 mm²/m provided at the eaves or low level; and
   - (ii) 5,000 mm²/m provided at the high level or ridge.
 
-**(2)** Where a control layer is installed immediately above the primary insulation layer in climate zone s 6, 7 and 8, it must have a vapour permeance of not less than 1.14 μg/N.s.
+**(2)** Where a control layer is installed immediately above the primary insulation layer in climate zones 6, 7 and 8, it must have a vapour permeance of not less than 1.14 μg/N.s.
 
 **(3)** The requirements of (1) do not apply to a—
 

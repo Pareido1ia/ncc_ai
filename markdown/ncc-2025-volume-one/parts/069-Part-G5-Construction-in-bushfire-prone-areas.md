@@ -8,6 +8,8 @@ This Part contains additional requirements for the construction of buildings loc
 
 ### G5O1 Objective
 
+*[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 10b, Class 10c]*
+
 **(1)** The Objective of this Part is to—
 
 - (a) safeguard occupants from injury from the effects of a bushfire; and
@@ -49,7 +51,9 @@ This Part contains additional requirements for the construction of buildings loc
 
 ### G5F1 Construction in bushfire prone areas
 
-**(1)** A building constructed in a designated bushfire prone area —
+*[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 10b, Class 10c]*
+
+**(1)** A building constructed in a designated bushfire prone area—
 
 - (a) is to provide a resistance to bushfires in order to reduce the danger to life and minimise the risk of the loss of the building; and
 - (b) if occupied by people who may be unable to readily evacuate the building prior to a bushfire, is to be constructed so as to provide its occupants shelter from the direct and indirect actions of a bushfire.
@@ -69,7 +73,7 @@ This Part contains additional requirements for the construction of buildings loc
 
 > **NSW variation - G5F1 replaces the national provision**
 >
-> **(1)** A building constructed in a designated bushfire prone area —
+> **(1)** A building constructed in a designated bushfire prone area—
 >
 > - (a) is to provide a resistance to bushfires in order to reduce the danger to life and minimise the risk of the loss of the building; and
 > - (b) if occupied by people who may be unable to readily evacuate the building prior to a bushfire, is to be constructed so as to provide its occupants shelter from the direct and indirect actions of a bushfire.
@@ -86,6 +90,8 @@ This Part contains additional requirements for the construction of buildings loc
 ## Performance Requirements
 
 ### G5P1 Bushfire resistance
+
+*[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 10b, Class 10c]*
 
 **(1)** A building that is constructed in a designated bushfire prone area must be designed and constructed to—
 
@@ -108,6 +114,8 @@ This Part contains additional requirements for the construction of buildings loc
 
 > **NSW variation - G5P1 replaces the national provision**
 >
+> *[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 10b, Class 10c]*
+>
 > **(1)** Except as amended by Planning for Bush Fire Protection, a building that is constructed in a designated bushfire prone area must be designed and constructed to—
 >
 > - (a) reduce the risk of ignition from a design bushfire with an annual exceedance probability not more than 1:100 years, or 1:200 years for a Class 9 building; and
@@ -125,6 +133,8 @@ This Part contains additional requirements for the construction of buildings loc
 > > - (d) a Class 10a building or deck immediately adjacent or connected to a building or part of a type listed in (a), (b) or (c).
 
 > **QLD variation - G5P1 replaces the national provision**
+>
+> *[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 10b, Class 10c]*
 >
 > **(1)** A building that is constructed in a designated bushfire prone area must be designed and constructed to—
 >
@@ -174,6 +184,8 @@ This Part contains additional requirements for the construction of buildings loc
 
 ### G5P2 Additional bushfire requirements for certain Class 9 buildings
 
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 10b, Class 10c]*
+
 **(1)** A building that is constructed in a designated bushfire prone area and occupied by people who may be unable to readily evacuate the building prior to a bushfire must, to the degree necessary—
 
 - (a) reduce the risk of an untenable indoor environment for occupants during a bushfire event, appropriate to the—
@@ -195,7 +207,7 @@ This Part contains additional requirements for the construction of buildings loc
 
 > **Note**
 >
-> G5P2 applies to the following buildings located in a designated bushfire prone area —
+> G5P2 applies to the following buildings located in a designated bushfire prone area—
 >
 > - (a) a Class 9a health-care building; and
 > - (b) a Class 9b—
@@ -259,7 +271,7 @@ This Part contains additional requirements for the construction of buildings loc
 >
 > > **Note**
 > >
-> > TAS G5P2 applies to the following buildings located in a designated bushfire prone area —
+> > TAS G5P2 applies to the following buildings located in a designated bushfire prone area—
 > >
 > > - (a) a Class 9a health-care building; and
 > > - (b) a Class 9b—
@@ -275,6 +287,8 @@ This Part contains additional requirements for the construction of buildings loc
 ## Verification Methods
 
 ### G5V1 Buildings in bushfire prone areas
+
+*[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 10b, Class 10c]*
 
 **(1)** Compliance with Performance Requirement G5P1 is verified if the ignition probability for a building exposed to a design bushfire does not exceed 10%.
 
@@ -339,7 +353,7 @@ This Part contains additional requirements for the construction of buildings loc
 >
 > For a building that is subject to G5P2, and therefore outside the scope of G5V1, the building would need to comply with either—
 >
-> - (a) Performance Requirement G5P2 by means of a Performance Solution; or
+> - (a) Performance RequirementG5P2 by means of a Performance Solution; or
 > - (b) the Deemed-to-Satisfy Provisions of G5D4 if the building is located in an area subject to a Bushfire Attack Level (BAL) not exceeding BAL – 12.5.
 
 **Table: Annual Probability of Exceedance (APE) for design bushfire actions**
@@ -356,6 +370,8 @@ This Part contains additional requirements for the construction of buildings loc
 Complex analysis must consider the probability of ignition, fire spread to the urban interface and penetration of the urban interface coincident with fire weather conditions.
 
 > **NSW variation - G5V1 replaces the national provision**
+>
+> *[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 10b, Class 10c]*
 >
 > **(1)** Compliance with Performance Requirement G5P1 is verified if the ignition probability for a building exposed to a design bushfire does not exceed 10%.
 >
@@ -420,7 +436,7 @@ Complex analysis must consider the probability of ignition, fire spread to the u
 > >
 > > For a building that is subject to NSW G5P2, and therefore outside the scope of NSW G5V1, the building would need to comply with either—
 > >
-> > - (a) Performance Requirement NSW G5P2 by means of a Performance Solution; or
+> > - (a) Performance RequirementNSW G5P2 by means of a Performance Solution; or
 > > - (b) the Deemed-to-Satisfy Provisions of NSW G5D4, where a building satisfies the requirements of NSW G5D2(c).
 >
 > **Table: Annual Probability of Exceedance (APE) for design bushfire actions**
@@ -440,19 +456,27 @@ Complex analysis must consider the probability of ignition, fire spread to the u
 
 ### G5D1 Deemed-to-Satisfy Provisions
 
+*[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 10b, Class 10c]*
+
 **(1)** Where a Deemed-to-Satisfy Solution is proposed, Performance Requirements G5P1 and subject to G5D2, G5P2, are satisfied by complying with G5D3 and G5D4.
 
 > **NSW variation — replaces subclause (1)**
 >
+> *[XML variation position: middle]*
+>
 > Where a Deemed-to-Satisfy Solution is proposed, Performance Requirements NSW G5P1 and subject to NSW G5D2, NSW G5P2, are satisfied by complying with NSW G5D3 and NSW G5D4.
 
 > **SA variation — replaces subclause (1)**
+>
+> *[XML variation position: middle]*
 >
 > Where a Deemed-to-Satisfy Solution is proposed, Performance Requirements G5P1 and subject to G5D2, G5P2, are satisfied by complying with G5D3 to SA G5D5.
 
 **(2)** Where a Performance Solution is proposed, the relevant Performance Requirements must be determined in accordance with A2G2(3) and A2G4(3) as applicable.
 
 ### G5D2 Application of Part
+
+*[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 10b, Class 10c]*
 
 **(1)** The Deemed-to-Satisfy Provisions of this Part apply in a designated bushfire prone area to—
 
@@ -473,11 +497,13 @@ Complex analysis must consider the probability of ignition, fire spread to the u
 
 > **NSW variation - G5D2 replaces the national provision**
 >
+> *[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 10b, Class 10c]*
+>
 > **(1)** The Deemed-to-Satisfy Provisions of this Part apply in a designated bushfire prone area to—
 >
 > - (a) a Class 2 or 3 building; or
 > - (b) a Class 4 part of a building; or
-> - (c) a Class 9 building that is a special fire protection purpose —
+> - (c) a Class 9 building that is a special fire protection purpose—
 >   - (i) located in an area subject to radiant heat levels of not greater than 10kW/m² (calculated at 1200k), determined in accordance with Planning for Bush Fire Protection; or
 >   - (ii) where the development consent or a bushfire safety authority issued under Section 100B of the Rural Fires Act 1997 states that the Deemed-to-Satisfy Provisions apply; or
 > - (d) a Class 10a building or deck immediately adjacent or connected to a building or part of a type in (a), (b) or (c).
@@ -488,6 +514,8 @@ Complex analysis must consider the probability of ignition, fire spread to the u
 > > - (b) Other than the circumstances listed in (1) there are no Deemed-to-Satisfy Provisions for buildings of the types listed in (c) or (d) where associated with a building listed in (c).
 
 > **QLD variation - G5D2 replaces the national provision**
+>
+> *[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 10b, Class 10c]*
 >
 > **(1)** The Deemed-to-Satisfy Provisions of this Part apply in a designated bushfire prone area to—
 >
@@ -503,6 +531,8 @@ Complex analysis must consider the probability of ignition, fire spread to the u
 
 ### G5D3 Protection — residential buildings
 
+*[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10b, Class 10c]*
+
 **(1)** In a designated bushfire prone area the following must comply with AS 3959:
 
 - (a) A Class 2 or 3 building.
@@ -510,12 +540,16 @@ Complex analysis must consider the probability of ignition, fire spread to the u
 
 > **NSW variation - G5D3 replaces the national provision**
 >
+> *[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10b, Class 10c]*
+>
 > **(1)** In a designated bushfire prone area, a Class 2 building, a Class 3 building, a Class 4 part of a building or a Class 10a building or deck immediately adjacent or connected to such a building or part, must comply with the following—
 >
 > - (a) AS 3959 except as amended by Planning for Bush Fire Protection; or—
 > - (b) the requirements of (a) above as modified by the development consent or a bushfire safety authority issued under section 100B of the Rural Fires Act 1997.
 
 ### G5D4 Protection — certain Class 9 buildings
+
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 10b, Class 10c]*
 
 **(1)** In a designated bushfire prone area the following must comply with Specification 43:
 
@@ -532,7 +566,7 @@ Complex analysis must consider the probability of ignition, fire spread to the u
 > **(1)** In a designated bushfire prone area, a Class 9 building that is a special fire protection purpose or a Class 10a building or deck immediately adjacent or connected to a such a building or part, must comply with—
 >
 > - (a) for a Class 9 building that is special fire protection purpose, Specification 43 except as amended by Planning for Bush Fire Protection; or
-> - (b) for a Class 10a building or deck immediately adjacent or connected to a Class 9 building that is a special fire protection purpose —
+> - (b) for a Class 10a building or deck immediately adjacent or connected to a Class 9 building that is a special fire protection purpose—
 >   - (i) AS 3959 except as amended by Planning for Bush Fire Protection; and
 >   - (ii) S43C13; or
 > - (c) the requirements of (a) or (b) above as modified by the development consent or a bushfire safety authority issued under section 100B of the Rural Fires Act 1997.

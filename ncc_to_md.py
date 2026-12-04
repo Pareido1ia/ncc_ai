@@ -8,8 +8,8 @@ Usage:
 
 Each zip is one volume. For every volume the script writes:
 
-    <out>/<volume>/index.md         table of contents linking to the part files
-    <out>/<volume>/parts/NNN-*.md   one file per Part / Specification / page
+    <out>/<volume>/index.md         table of contents linking to document files
+    <out>/<volume>/parts/NNN-*.md   one file per Part / Specification / Schedule / page
     <out>/<volume>/images/*.svg     figures referenced from the markdown
     <out>/AGENTS.md                 how an AI agent should read the output
 
@@ -350,15 +350,21 @@ class Volume:
             if emphasis and c.get("type") in ("abcb-glossentry", "glossterm"):
                 return wrap("*", text)
             return text
+        if tag == "a":
+            text = self.inline(c, emphasis).strip()
+            href = c.get("href") or ""
+            if href.startswith(("http://", "https://")) and text:
+                return f"[{text}]({href})"
+            return text
         if tag in ("sup", "sub"):
             t = self.inline(c, emphasis).strip()
             table = SUP if tag == "sup" else SUB
             if t and all(ord(ch) in table for ch in t):
                 return t.translate(table)
             return f"<{tag}>{t}</{tag}>" if t else ""
-        if tag == "b":
+        if tag in ("b", "strong"):
             return wrap("**", self.inline(c, emphasis)) if emphasis else self.inline(c, emphasis)
-        if tag == "i":
+        if tag in ("i", "em"):
             return wrap("*", self.inline(c, emphasis)) if emphasis else self.inline(c, emphasis)
         if tag in ("equation-inline", "equation-block"):
             eq = equation(c)
@@ -449,6 +455,13 @@ class Volume:
         if title and title.lower() != label.lower():
             label += f": {title}"
         return self.quote([f"**{label}**", ""] + self.blocks(e, level, skip=("callout-type", "title")))
+
+    def b_callout_reference(self, e, level):
+        target = self.by_id.get((e.get("reference") or "").rsplit("#", 1)[-1])
+        if target:
+            return self.blocks(target[1], level)
+        self.warn(f"unresolved callout reference: {e.get('reference', '')}")
+        return []
 
     def b_desc_note(self, e, level):
         name = "Figure Notes" if e.get("_figure") else "Table Notes"
@@ -676,6 +689,9 @@ class Volume:
         if not name:  # broken reference: the file name is all that is left to identify it
             name = re.sub(r"^.*[:/]|\.xml$", "", e.get("conref") or "Unidentified clause")
         lines = self.heading(level, name)
+        metadata = self._clause_metadata(src, e)
+        if metadata:
+            lines += metadata
         notes = []
         if state:
             notes.append(f"{state} variation")
@@ -719,6 +735,8 @@ class Volume:
         action = {"REPLACE": "replaces", "INSERT": "inserts", "DELETE": "deletes"}.get(vtype, "varies")
         label = f" subclause ({num})" if num else " subclause"
         body = self.blocks(e, level, skip=("title",))
+        if e.get("variation-group"):
+            body = [f"*[XML variation position: {e.get('variation-group')}]*", ""] + body
         if vtype == "DELETE":
             body = [esc(e.get("deleted-text") or ""), ""] + body
         return self.quote([f"**{state} variation — {action}{label}**", ""] + body)
@@ -735,26 +753,50 @@ class Volume:
         state = e.get("variation") or e.get("state") or "State"
         vtype = (e.get("variation-type") or e.get("type") or "").upper()
         num = getattr(self, "_clause_num", "")
+        metadata = self._clause_metadata(e)
         if vtype == "DELETE":
             return self.quote([f"**{state} variation - clause deleted in {state}**", "",
-                               esc(e.get("deleted-text") or "")] + self.blocks(e, level, skip=("title",)))
+                               *metadata, esc(e.get("deleted-text") or "")] +
+                              self.blocks(e, level, skip=("title",)))
         # Current ABCB ZIPs embed replacement text in the variation element.
         if list(e):
             action = "replaces" if vtype == "REPLACE" else "varies"
-            return self.quote([f"**{state} variation - {num} {action} the national provision**", ""] +
+            return self.quote([f"**{state} variation - {num} {action} the national provision**", "",
+                              *metadata] +
                               self.blocks(e, level, skip=("title",)))
         hit = self.find_variation("clause", e, num, getattr(self, "_clause_stem", None))
         if hit and hit[1].get("id") in self.in_map:
             return self.quote([f"**{state} variation** - {num} is replaced in {state}; "
-                               f"see **{state} {num}** in this Part."])
+                               f"see **{state} {num}** in this Part.", "", *metadata])
         if hit:
             keep = self._clause_num
             inner = self.blocks(hit[1], 6)
             self._clause_num = keep
-            return self.quote([f"**{state} variation - {state} {num} replaces {num} in {state}**", ""] + inner)
+            return self.quote([f"**{state} variation - {state} {num} replaces {num} in {state}**", "",
+                               *metadata] + inner)
         self.warn(f"{state} replacement for clause {num} not found in zip")
         return self.quote([f"**{state} variation** - {num} is replaced in {state} "
-                           "(replacement text not present in this download)."])
+                           "(replacement text not present in this download).", "", *metadata])
+
+    @staticmethod
+    def _clause_metadata(e, fallback=None):
+        lines = []
+        if fallback is None:
+            fallback = e
+        classes = ", ".join(x.strip() for x in (e.get("building") or fallback.get("building") or "").split(",") if x.strip())
+        zones = ", ".join(x.strip() for x in (e.get("climate") or fallback.get("climate") or "").split(",") if x.strip())
+        if classes:
+            lines += [f"*[XML building applicability: {classes}]*", ""]
+        if zones:
+            lines += [f"*[XML climate applicability: {zones}]*", ""]
+        return lines
+
+    def b_intro_part_reference(self, e, level):
+        target = self.by_id.get((e.get("reference") or "").rsplit("#", 1)[-1])
+        if target:
+            return self.blocks(target[1], level)
+        self.warn(f"unresolved intro part reference: {e.get('reference', '')}")
+        return []
 
     # ---- parts, specifications, pages ------------------------------------
 
@@ -762,7 +804,11 @@ class Volume:
         num = self.plain(e.find("num")) or e.get("num", "")
         title = self.plain(e.find("title")) or e.get("title", "")
         state = e.get("variation") or e.get("state")
-        kind = {"part": "Part", "specification": "Specification"}.get(e.tag, "")
+        kind = {"part": "Part", "specification": "Specification", "schedule": "Schedule"}.get(e.tag, "")
+        if e.tag == "ncc-section" and e.get("type") == "schedule":
+            kind = "Schedule"
+        if state and title.lower().startswith(state.lower() + " "):
+            state = ""
         if e.tag == "page" or num.lower().startswith(kind.lower()) or title.lower().startswith(kind.lower()):
             kind = ""
         return " ".join(x for x in (state, kind, num, title) if x)
@@ -783,6 +829,85 @@ class Volume:
 
     b_specification = b_part
     b_page = b_part
+    # Schedules are peer-level document units in current NCC contents.xml
+    # exports, just like Parts and Specifications. In particular, Schedule 1
+    # carries the defined terms used throughout the Code.
+    b_schedule = b_part
+
+    def b_ncc_section(self, e, level):
+        """Render a contents section, including schedules and their variations."""
+        num = e.get("num", "")
+        title = self.plain(e.find("title"))
+        kind = "Schedule" if e.get("type") == "schedule" else ""
+        state = e.get("state") or ""
+        if state and title.lower().startswith(state.lower() + " "):
+            state = ""
+        name = " ".join(x for x in (state, kind, num, title) if x)
+        return self.heading(level, name) + self.blocks(e, level + 1, skip=("title",))
+
+    def b_ncc_glossary(self, e, level):
+        label = {"Abbreviation": "Abbreviations", "Symbols": "Symbols", "Glossary": "Glossary"}.get(
+            e.get("type"), e.get("type", "Glossary"))
+        return self.heading(level, label) + self.blocks(e, level + 1)
+
+    def _schedule_entry(self, e, level, kind):
+        state = e.get("state") or ""
+        num = e.get("num") or ""
+        title = self.plain(e.find("title"))
+        name = " ".join(x for x in (state, kind, num, title) if x)
+        lines = self.heading(level, name)
+        for v in e:
+            if v.tag != "variation":
+                continue
+            tag = v.get("tag") or "provision"
+            ref = v.get("reference") or v.get("href") or ""
+            target = self.by_id.get(ref.rsplit("#", 1)[-1])
+            clause = v.get("sptc") or v.get("num") or ""
+            action = (v.get("type") or "varies").lower()
+            lines.append(f"- {clause}: {action} {tag}".rstrip())
+            if target:
+                lines += self.blocks(target[1], level + 1)
+            else:
+                lines.append("")
+        return lines
+
+    def b_schedule_part(self, e, level):
+        return self._schedule_entry(e, level, "Part")
+
+    def b_schedule_spec(self, e, level):
+        return self._schedule_entry(e, level, "Specification")
+
+    def _schedule_part_variation(self, e, level, kind):
+        state = e.get("state") or ""
+        num = e.get("num") or ""
+        title = self.plain(e.find("title"))
+        action = (e.get("type") or "varies").lower()
+        lines = self.heading(level, " ".join(x for x in (state, kind, num, title) if x)) + [
+            f"**{state} variation — {action} {kind.lower()} {num}**", ""]
+        ref = e.get("reference") or ""
+        target = self.by_id.get(ref.rsplit("#", 1)[-1])
+        if target:
+            lines += self.blocks(target[1], level + 1)
+        else:
+            lines += self.blocks(e, level + 1, skip=("title",))
+        return lines
+
+    def b_schedule_part_variation(self, e, level):
+        return self._schedule_part_variation(e, level, "Part")
+
+    def b_schedule_spec_variation(self, e, level):
+        return self._schedule_part_variation(e, level, "Specification")
+
+    def b_schedule_referenced_document(self, e, level):
+        state = e.get("state") or ""
+        action = (e.get("type") or "varies").lower()
+        title = self.plain(e.find("title")) or "Referenced documents"
+        lines = self.heading(level, " ".join(x for x in (state, title) if x)) + [
+            f"**{state} variation — {action} referenced documents**", ""]
+        target = self.by_id.get((e.get("reference") or "").rsplit("#", 1)[-1])
+        if target:
+            lines += self.blocks(target[1], level + 1)
+        return lines
 
     def b_subtopic(self, e, level):
         kind = e.get("subtopic-type") or ""
@@ -842,6 +967,11 @@ class Volume:
 
     b_glossentry = b_abcb_glossentry
 
+    def b_glossentry_variation(self, e, level):
+        state = e.get("state") or e.get("variation") or "State"
+        lines = self.b_abcb_glossentry(e, level)
+        return self.quote([f"**{state} variation — definition**", ""] + lines)
+
     def b_glossref(self, e, level):
         lines = []
         hit = self.by_id.get(e.get("id")) or self.by_file.get((e.get("href") or "").split("/")[-1])
@@ -865,11 +995,14 @@ class Volume:
             for group in self.flat.findall("ncc-section"):
                 nav = self.plain(group.find("title"))
                 num = group.get("num", "").strip()
+                if group.get("type") == "schedule":
+                    yield "Schedules", group
+                    continue
                 section = " ".join(x for x in (num, nav) if x)
                 if not num and nav.lower() in ("front matter", "preface"):
                     section = "Front matter"
                 for child in group:
-                    if child.tag in ("part", "specification", "page", "part-variation",
+                    if child.tag in ("part", "specification", "schedule", "page", "part-variation",
                                      "specification-variation", "abcb-map"):
                         yield section, child
             return
@@ -886,7 +1019,7 @@ class Volume:
             for child in group:
                 if child.tag == "page" and (child.get("frontCoverImagePage") or child.get("backCoverImagePage")):
                     continue
-                if child.tag in ("part", "specification", "page", "abcb-map"):
+                if child.tag in ("part", "specification", "schedule", "page", "abcb-map"):
                     yield section, child
 
     def build(self, out_root):
@@ -967,9 +1100,9 @@ for its detailed requirements; follow that reference into the other folder.
 ## Conventions in the text
 
 - **Defined terms are in italics** (*required*, *fire wall*). They have a
-  specific legal meaning. Look them up in that volume's Glossary file before
-  relying on the everyday meaning: {glossaries}. Abbreviations and Symbols have
-  their own files beside it.
+  specific legal meaning. Look them up in that volume's Glossary file or
+  Schedule 1 before relying on the everyday meaning: {glossaries}. Abbreviations
+  and Symbols have their own files beside it.
 - **Clause structure** is written literally: `**(1)**` is a subclause, then list
   items `(a)`, `(i)`, `(A)`. Quote these labels when citing, e.g. D4D6(1)(a)(ii).
 - **State and territory variations** appear in quote blocks headed like
@@ -979,6 +1112,12 @@ for its detailed requirements; follow that reference into the other folder.
   with a state prefix (`NSW D3D32`, `WA Part H9`) exist only in that state. If
   the question does not say where the building is, ask, or give the national
   answer and list the variations that would change it.
+- **XML building applicability** appears under clause headings as `XML building
+  applicability: Class ...`. This source metadata associates the clause or
+  variation with building classes; retain it when deciding whether it applies.
+- **XML climate applicability** gives any climate zones attached to a clause.
+  **XML variation position** preserves the XML's start/middle/end insertion
+  grouping for state subclause variations.
 - **Other quote blocks** are labelled Explanatory Information, Notes,
   Applications, Limitations or Exemptions. Explanatory Information is guidance
   and is not mandatory; the others qualify the clause they follow.
@@ -995,9 +1134,7 @@ for its detailed requirements; follow that reference into the other folder.
 
 ## Not included
 
-Building-class applicability tags from the XML metadata were left out. Work out
-which building classes a clause applies to from the clause text and its
-Applications and Limitations.
+Other non-prose XML metadata may not be represented unless stated above.
 """
 
 

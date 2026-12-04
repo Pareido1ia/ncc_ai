@@ -46,7 +46,7 @@ This Part sets out cross-connection hazards and corresponding Hazard Ratings.
 - (a) assigned a Hazard Rating in accordance with (4); and
 - (b) isolated from the drinking water service by an appropriate backflow prevention device which is selected and installed for the appropriate Hazard Rating in accordance with AS/NZS 3500.1.
 
-**(4)** To determine the Hazard Rating —
+**(4)** To determine the Hazard Rating—
 
 - (a) an assessment of the property or proposed installation must be undertaken using Tables B5V1a, B5V1b, B5V1c, B5V1d and B5V1e; and
 - (b) the scores allocated from each table are calculated; and
@@ -79,7 +79,7 @@ This Part sets out cross-connection hazards and corresponding Hazard Ratings.
 | Site condition | Common examples | Notes | Score |
 | --- | --- | --- | --- |
 | There is only a drinking water supply and no other water sources to the property. | The drinking water source may be a rainwater tank connected to a detached dwelling. | Residential rainwater tanks are considered drinking water. | 0 |
-| There is one drinking water supply and potentially other non-drinking water supplies or a separate fire-fighting water service available to the property (not applicable if the non-drinking water supply is Network Utility Operator provided recycled water with a sewerage source). | Network Utility Operator drinking water supply and a separate fire water service. | Network Utility Operator supplied recycled water with a sewerage source is assessed separately due to greater health risks. | 3 |
+| There is one drinking water supply and potentially other non-drinking water supplies or a separate fire-fighting water service available to the property (not applicable if the non-drinking water supply is Network Utility Operator provided recycled water with a sewerage source). | Network Utility Operatordrinking water supply and a separate fire water service. | Network Utility Operator supplied recycled water with a sewerage source is assessed separately due to greater health risks. | 3 |
 | Commercial agriculture, farming, turf irrigation, industrial, processing or chemical industries. The property is supplied with drinking water and non-drinking water from multiple sources with potential for health related contamination. | Property has a Network Utility Operator drinking water source and an on-site wastewater effluent irrigation system, process water or bore water source. | Increased potential for cross-connection between drinking water and non-drinking water with high consequences such as chemicals, recycled sewerage, medical or biological contaminants. | 5 |
 
 **Table: Drinking water use**
@@ -305,7 +305,7 @@ This Part sets out cross-connection hazards and corresponding Hazard Ratings.
 - (a) (4), (5) and (6) for individual protection at the point of each individual hazard; or
 - (b) (7), (8) and (9) for zone protection at the point where a group of hazards can be isolated.
 
-**(3)** The hazard posed by the site to the Network Utility Operator ’s drinking water supply must be rated for containment protection in accordance with (10), (11) and (12).
+**(3)** The hazard posed by the site to the Network Utility Operator’s drinking water supply must be rated for containment protection in accordance with (10), (11) and (12).
 
 **(4)** The following are Low Hazard for the purpose of individual protection:
 
@@ -472,7 +472,7 @@ This Part sets out cross-connection hazards and corresponding Hazard Ratings.
 
 > **Note: Toilet douche seats**
 >
-> For the purposes of B5D7(6)(f), the high hazard backflow prevention device can be part of the toilet douche seat or installed separately.
+> For the purposes of B5D7(6)(f), the high hazardbackflow prevention device can be part of the toilet douche seat or installed separately.
 
 > **Note: Containment protection**
 >
@@ -489,7 +489,7 @@ This Part sets out cross-connection hazards and corresponding Hazard Ratings.
 > - (a) (4), (5) and (6) for individual protection at the point of each individual hazard; or
 > - (b) (7), (8) and (9) for zone protection at the point where a group of hazards can be isolated.
 >
-> **(3)** The hazard posed by the site to the Network Utility Operator ’s drinking water supply must be rated for containment protection in accordance with (10), (11) and (12).
+> **(3)** The hazard posed by the site to the Network Utility Operator’s drinking water supply must be rated for containment protection in accordance with (10), (11) and (12).
 >
 > **(4)** The following are Low Hazard for the purpose of individual protection:
 >
@@ -658,7 +658,7 @@ This Part sets out cross-connection hazards and corresponding Hazard Ratings.
 >
 > > **Note: Toilet douche seats**
 > >
-> > For the purposes of B5D7(6)(f), the high hazard backflow prevention device can be part of the toilet douche seat or installed separately.
+> > For the purposes of B5D7(6)(f), the high hazardbackflow prevention device can be part of the toilet douche seat or installed separately.
 >
 > > **Note: Containment protection**
 > >

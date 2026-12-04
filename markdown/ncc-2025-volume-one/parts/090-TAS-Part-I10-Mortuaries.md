@@ -10,11 +10,15 @@ This Part contains additional requirements for mortuaries.
 
 > **TAS variation - I3D18 replaces the national provision**
 >
+> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+>
 > **(1)** This Part applies to any premises used for the storage or preparation for burial, cremation or disposal by other means, of bodies of deceased persons.
 >
 > **(2)** Mortuaries must be constructed in a manner that will ensure the health of staff and the general public.
 
 > **TAS variation - I3D18 replaces the national provision**
+>
+> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** A mortuary may be integral with the remainder of a building but must be separated physically from all public areas of that building.
 >
@@ -28,6 +32,8 @@ This Part contains additional requirements for mortuaries.
 > **(4)** Access to toilet and shower facilities from any other part of the mortuary premises must be only by way of an air lock.
 
 > **TAS variation - I3D18 replaces the national provision**
+>
+> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** The floor must be—
 >
@@ -48,6 +54,8 @@ This Part contains additional requirements for mortuaries.
 > - (b) Capable of maintaining an internal temperature between 1°C and 5°C.
 
 > **TAS variation - I3D18 replaces the national provision**
+>
+> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Each mortuary with a body preparation room must be connected to—
 >

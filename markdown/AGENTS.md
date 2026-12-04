@@ -33,9 +33,9 @@ for its detailed requirements; follow that reference into the other folder.
 ## Conventions in the text
 
 - **Defined terms are in italics** (*required*, *fire wall*). They have a
-  specific legal meaning. Look them up in that volume's Glossary file before
-  relying on the everyday meaning: the Glossary part file. Abbreviations and Symbols have
-  their own files beside it.
+  specific legal meaning. Look them up in that volume's Glossary file or
+  Schedule 1 before relying on the everyday meaning: the Glossary part file. Abbreviations
+  and Symbols have their own files beside it.
 - **Clause structure** is written literally: `**(1)**` is a subclause, then list
   items `(a)`, `(i)`, `(A)`. Quote these labels when citing, e.g. D4D6(1)(a)(ii).
 - **State and territory variations** appear in quote blocks headed like
@@ -45,6 +45,12 @@ for its detailed requirements; follow that reference into the other folder.
   with a state prefix (`NSW D3D32`, `WA Part H9`) exist only in that state. If
   the question does not say where the building is, ask, or give the national
   answer and list the variations that would change it.
+- **XML building applicability** appears under clause headings as `XML building
+  applicability: Class ...`. This source metadata associates the clause or
+  variation with building classes; retain it when deciding whether it applies.
+- **XML climate applicability** gives any climate zones attached to a clause.
+  **XML variation position** preserves the XML's start/middle/end insertion
+  grouping for state subclause variations.
 - **Other quote blocks** are labelled Explanatory Information, Notes,
   Applications, Limitations or Exemptions. Explanatory Information is guidance
   and is not mandatory; the others qualify the clause they follow.
@@ -61,6 +67,4 @@ for its detailed requirements; follow that reference into the other folder.
 
 ## Not included
 
-Building-class applicability tags from the XML metadata were left out. Work out
-which building classes a clause applies to from the clause text and its
-Applications and Limitations.
+Other non-prose XML metadata may not be represented unless stated above.

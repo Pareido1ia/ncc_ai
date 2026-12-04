@@ -198,7 +198,7 @@ This Part explains the possible methods of demonstrating compliance with the NCC
 > - Expert Judgement.
 > - Comparison with the Deemed-to-Satisfy Provisions.
 >
-> For example, building proponents who wish to know what has to be done to satisfy the fire safety Performance Requirements for a particular building can either follow the Deemed-to-Satisfy Provisions or develop a Performance Solution. Guidance on how to develop Performance Solutions can be found on the ABCB website at: www.abcb.gov.au. The ABCB Resource Library contains information on the development of Performance Solutions for both building and plumbing.
+> For example, building proponents who wish to know what has to be done to satisfy the fire safety Performance Requirements for a particular building can either follow the Deemed-to-Satisfy Provisions or develop a Performance Solution. Guidance on how to develop Performance Solutions can be found on the ABCB website at: [www.abcb.gov.au](https://www.abcb.gov.au/). The ABCB Resource Library contains information on the development of Performance Solutions for both building and plumbing.
 >
 > A Deemed-to-Satisfy Solution is achieved by following all appropriate Deemed-to-Satisfy Provisions in the NCC. The Deemed-to-Satisfy Provisions are prescriptive (i.e. like a recipe book, they tell you how, what and in which location things must be done). They include materials, components, design factors, and construction methods that, if used, are deemed to meet the Performance Requirements, hence the term “Deemed-to-Satisfy”.
 >
@@ -217,4 +217,4 @@ This Part explains the possible methods of demonstrating compliance with the NCC
 >
 > A2G4(2)(a) references A2G2. Therefore, when using a combination of Performance Solutions and Deemed-to-Satisfy Solutions it is necessary to comply with A2G2(4) where a Performance Requirement is proposed to be satisfied by a Performance Solution.
 >
-> More information on NCC compliance methods is located at www.abcb.gov.au.
+> More information on NCC compliance methods is located at [www.abcb.gov.au](https://www.abcb.gov.au/).

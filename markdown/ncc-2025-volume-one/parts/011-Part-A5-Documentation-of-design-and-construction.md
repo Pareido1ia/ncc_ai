@@ -119,7 +119,7 @@ Examples of evidence to be prepared and retained include certificates, reports, 
 >
 > Reports are to be unabridged. This is in order to—
 >
-> - fulfil the description in A5G3(d) (i.e. ‘A report issued by an Accredited Testing Laboratory ’); and
+> - fulfil the description in A5G3(d) (i.e. ‘A report issued by an Accredited Testing Laboratory’); and
 > - comply with A5G2(2).
 >
 > If a proposal uses a Deemed-to-Satisfy Provision that requires a building element to have fire hazard properties, then A5G3 may be used to provide evidence to support the proposal and show that the fire hazard properties have been determined in accordance with A5G6.
@@ -206,7 +206,7 @@ Examples of evidence to be prepared and retained include certificates, reports, 
 > >
 > > Reports are to be unabridged. This is in order to—
 > >
-> > - fulfil the description in NSW A5G3(d) (i.e. ‘A report issued by an Accredited Testing Laboratory ’); and
+> > - fulfil the description in NSW A5G3(d) (i.e. ‘A report issued by an Accredited Testing Laboratory’); and
 > > - comply with A5G2(2).
 > >
 > > If a proposal uses a Deemed-to-Satisfy Provision that requires a building element to have fire hazard properties, then NSW A5G3 may be used to provide evidence to support the proposal and show that the fire hazard properties have been determined in accordance with NSW A5G6.
@@ -256,6 +256,8 @@ Examples of evidence to be prepared and retained include certificates, reports, 
 
 > **TAS variation — inserts subclause (7)**
 >
+> *[XML variation position: start]*
+>
 > A product used in roof plumbing, heating ventilation and air-conditioning or on-site liquid trade waste are deemed fit to be for their intended purpose if it has evidence of suitability in the form of—
 >
 > - (a) WaterMark Licence issued in accordance with the WaterMark Certification Scheme; or
@@ -263,6 +265,8 @@ Examples of evidence to be prepared and retained include certificates, reports, 
 > - (c) authorisation from the Director of Building Control.
 
 > **TAS variation — inserts subclause (8)**
+>
+> *[XML variation position: middle]*
 >
 > A product used in On-site wastewater management systems are deemed to be fit for their intended purpose if it has evidence of suitability in the form of—
 >
@@ -272,13 +276,17 @@ Examples of evidence to be prepared and retained include certificates, reports, 
 
 > **TAS variation — inserts subclause (9)**
 >
+> *[XML variation position: middle]*
+>
 > A holding tank or collection well for use in a plumbing or drainage installation may be verified as meeting the Performance Requirements of the Director of Building Control if complies with AS/NZS 1546.1.
 
 > **TAS variation — inserts subclause (10)**
 >
+> *[XML variation position: middle]*
+>
 > Under the Tasmanian Building Act, the Director of Building Control may accredit an On-site wastewater management system. On-site wastewater management systems larger than that covered by the Australian Standards AS/NZS 1546 Series are exempt from accreditation and a Performance Solution is required.
 >
-> Products accredited by the Director of Building Control are published in a list available at www.cbos.tas.gov.au.
+> Products accredited by the Director of Building Control are published in a list available at [www.cbos.tas.gov.au](https://www.cbos.tas.gov.au/).
 
 > **Note**
 >
@@ -343,7 +351,7 @@ Examples of evidence to be prepared and retained include certificates, reports, 
 >
 > The PCA, through Part A5, requires certain plumbing and drainage products to be certified and authorised for use in a plumbing or drainage system. These products are certified through the WaterMark Certification Scheme and listed on the WaterMark Product Database.
 >
-> The WaterMark Certification Scheme is governed by the WaterMark Scheme Rules, which are available for download from the ABCB website at: www.abcb.gov.au. These rules set out the requirements for risk assessments, evaluation, certification, and the drafting of WaterMark Technical Specifications.
+> The WaterMark Certification Scheme is governed by the WaterMark Scheme Rules, which are available for download from the ABCB website at: [www.abcb.gov.au](https://www.abcb.gov.au/). These rules set out the requirements for risk assessments, evaluation, certification, and the drafting of WaterMark Technical Specifications.
 >
 > When a product is listed on the WaterMark Schedule of Products then, for it to be certified and authorised, the product must—
 >
@@ -445,7 +453,7 @@ Examples of evidence to be prepared and retained include certificates, reports, 
 > >
 > > The PCA, through Part A5, requires certain plumbing and drainage products to be certified and authorised for use in a plumbing or drainage system. These products are certified through the WaterMark Certification Scheme and listed on the WaterMark Product Database.
 > >
-> > The WaterMark Certification Scheme is governed by the WaterMark Scheme Rules, which are available for download from the ABCB website at: www.abcb.gov.au. These rules set out the requirements for risk assessments, evaluation, certification, and the drafting of WaterMark Technical Specifications.
+> > The WaterMark Certification Scheme is governed by the WaterMark Scheme Rules, which are available for download from the ABCB website at: [www.abcb.gov.au](https://www.abcb.gov.au/). These rules set out the requirements for risk assessments, evaluation, certification, and the drafting of WaterMark Technical Specifications.
 > >
 > > When a product is listed on the WaterMark Schedule of Products then, for it to be certified and authorised, the product must—
 > >
@@ -480,7 +488,7 @@ Examples of evidence to be prepared and retained include certificates, reports, 
 - (a) it is identical with a prototype that has been tested in accordance with (1) and the fire hazard property achieved by the prototype is confirmed in a report issued from an Accredited Testing Laboratory that—
   - (i) describes the method and conditions of the test and form of construction of the tested prototype in full; and
   - (ii) confirms that the application of restraint to the prototype complies with the test standard; or
-- (b) it differs in only a minor degree from a prototype tested under (a) and a report from an Accredited Testing Laboratory —
+- (b) it differs in only a minor degree from a prototype tested under (a) and a report from an Accredited Testing Laboratory—
   - (i) confirms that the building product, component, or assembly can achieve the fire hazard property despite the minor departures from the tested prototype; and
   - (ii) describes the materials, construction, conditions of restraint and other limitations which are necessary to achieve the fire hazard property.
 
@@ -488,7 +496,7 @@ Examples of evidence to be prepared and retained include certificates, reports, 
 
 - (a) it is identical with a material that has been tested in accordance with AS 1530.1 and has not been deemed combustible, as confirmed in a report issued from an Accredited Testing Laboratory; or
 - (b) it is deemed non-combustible in accordance with C2D10(5); or
-- (c) it differs in only a minor degree to a material tested under (a) and a report from an Accredited Testing Laboratory —
+- (c) it differs in only a minor degree to a material tested under (a) and a report from an Accredited Testing Laboratory—
   - (i) confirms that the material can achieve the attribute of being non-combustible despite the minor departures from the tested material; and
   - (ii) describes any limitations which are necessary to achieve the attribute of being non-combustible.
 

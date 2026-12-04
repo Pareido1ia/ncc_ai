@@ -97,10 +97,16 @@
 - [Part 13.6 Whole-of-home energy usage](parts/057-Part-13.6-Whole-of-home-energy-usage.md)
 - [Part 13.7 Services](parts/058-Part-13.7-Services.md)
 
-## 2 Referenced documents
+## Schedules
 
-- [Referenced documents](parts/059-Referenced-documents.md)
-
-## 11 Western Australia
-
-- [WA WA Introduction](parts/060-WA-WA-Introduction.md)
+- [Schedule 1 Definitions](parts/059-Schedule-1-Definitions.md)
+- [Schedule 2 Referenced documents](parts/060-Schedule-2-Referenced-documents.md)
+- [Schedule 3 Commonwealth of Australia](parts/061-Schedule-3-Commonwealth-of-Australia.md)
+- [ACT Schedule 4 Australian Capital Territory](parts/062-ACT-Schedule-4-Australian-Capital-Territory.md)
+- [NSW Schedule 5 New South Wales](parts/063-NSW-Schedule-5-New-South-Wales.md)
+- [NT Schedule 6 Northern Territory](parts/064-NT-Schedule-6-Northern-Territory.md)
+- [QLD Schedule 7 Queensland](parts/065-QLD-Schedule-7-Queensland.md)
+- [SA Schedule 8 South Australia](parts/066-SA-Schedule-8-South-Australia.md)
+- [TAS Schedule 9 Tasmania](parts/067-TAS-Schedule-9-Tasmania.md)
+- [VIC Schedule 10 Victoria](parts/068-VIC-Schedule-10-Victoria.md)
+- [WA Schedule 11 Western Australia](parts/069-WA-Schedule-11-Western-Australia.md)

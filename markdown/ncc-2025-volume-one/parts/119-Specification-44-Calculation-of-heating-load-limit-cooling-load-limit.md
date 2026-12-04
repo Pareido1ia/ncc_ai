@@ -6,9 +6,13 @@
 
 ## S44C1 Scope
 
+*[XML building applicability: Class 3, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10c, Class 1a, Class 1b, Class 10b, Class 10c]*
+
 **(1)** This Specification contains the method of calculating the heating load limit, cooling load limit and thermal energy load limit for compliance with J1P2 and H6P1.
 
 ## S44C2 Heating load limit
+
+*[XML building applicability: Class 3, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10b, Class 10c]*
 
 **(1)** The heating load limit of a space, measured in MJ/m².annum, is equal to the greater of—
 
@@ -30,6 +34,8 @@
 > Annual total heating degree hours for various locations may be found in Table S45C3a.
 
 ## S44C3 Cooling load limit
+
+*[XML building applicability: Class 3, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10b, Class 10c]*
 
 **(1)** The cooling load limit of a space, measured in MJ/m².annum, is calculated in accordance with the following formula:
 
@@ -57,6 +63,8 @@ $$CLL = (5.4 + 0.00617 × (CDH + 1.85DGH)) × F_{C}$$
 
 ## S44C4 Thermal energy load limit
 
+*[XML building applicability: Class 3, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10b, Class 10c]*
+
 **(1)** The thermal energy load limit of a space, measured in MJ/m².annum, is calculated in accordance with the following formula:
 
 $TLL = \frac{19.3HLL + 22.6CLL − 8.4}{T_{r} + 10.74} − 15$
@@ -66,4 +74,4 @@ $TLL = \frac{19.3HLL + 22.6CLL − 8.4}{T_{r} + 10.74} − 15$
 - (a) $TLL$ = the thermal energy load limit; and
 - (b) $HLL$ = the heating load limit; and
 - (c) $CLL$ = the cooling load limit; and
-- (d) $T_{r}$ = the annual average daily outdoor temperature range.
+- (d) $T_{r}$ = the annual average dailyoutdoor temperature range.

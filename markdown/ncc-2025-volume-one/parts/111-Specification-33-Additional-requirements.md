@@ -4,9 +4,13 @@
 
 ## S33C1 Scope
 
+*[XML building applicability: Class 1a, Class 1b, Class 4, Class 10a, Class 10b, Class 10c]*
+
 **(1)** This Specification contains requirements that must be complied with in addition to the modelling requirements of J1V1, J1V2 and J1V3.
 
 ## S33C2 Additional requirements — general
+
+*[XML building applicability: Class 1a, Class 1b, Class 4, Class 10a, Class 10b, Class 10c]*
 
 **(1)** In addition to the modelling requirements for J1V1, J1V2, and J1V3, a building must comply with—
 
@@ -41,14 +45,16 @@
 - (m) for facilities for energy monitoring, Part J9; and
 - (n) for deactivation of fixed outdoor space heating appliances, clause J6D10(3).
 - (o) for facilitating the future replacement of gas-powered appliances with electrically-powered appliances—
-  - (i) J6D10 (5), (6) and (7); and
+  - (i) J6D10(5), (6) and (7); and
   - (ii) J8D3(3) and (4); and
-  - (iii) J8D4 (6) and (7); and
+  - (iii) J8D4(6) and (7); and
   - (iv) J8D5(6) and (7).
 
 **(2)** In addition to the requirements of (1), a building using J1V1 must comply with J9D5(2) to (4) for facilities for solar photovoltaic panels.
 
 ## S33C3 Additional requirements — Green Star
+
+*[XML building applicability: Class 1a, Class 1b, Class 4, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Where not included in the building energy simulation to satisfy J1V2(1), compliance must be achieved with—
 

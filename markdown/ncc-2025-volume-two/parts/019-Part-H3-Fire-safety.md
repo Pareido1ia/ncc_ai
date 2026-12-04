@@ -8,6 +8,8 @@ This Part is intended to minimise the risk of illness, injury or loss of life oc
 
 ### H3O1 Objective
 
+*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
+
 **(1)** The Objective is to—
 
 - (a) safeguard the occupants from illness or injury by alerting them of a fire in the building so that they may safely evacuate; and
@@ -17,9 +19,13 @@ This Part is intended to minimise the risk of illness, injury or loss of life oc
 
 ### H3F1 Protection from the spread of fire
 
+*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
+
 **(1)** A Class 1 building is to be protected from the spread of fire.
 
 ### H3F2 Fire detection and early warning
+
+*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10b, Class 10c]*
 
 **(1)** A Class 1 building is to be provided with safeguards so that occupants are warned of a fire in the building so that they may safely evacuate.
 
@@ -27,12 +33,16 @@ This Part is intended to minimise the risk of illness, injury or loss of life oc
 
 ### H3P1 Spread of fire
 
+*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
+
 **(1)** A Class 1 building must be protected from the spread of fire such that the probability of a building not being able to withstand the design heat flux of 92.6 kW/m² for a period of 60 minutes shall not exceed 0.01, when located within 900 mm from the allotment boundary or within 1.8 m from another building on the same allotment from—
 
 - (a) another building other than an associated Class 10 building; and
 - (b) the allotment boundary, other than a boundary adjoining a road or public space (see Figure H3P1).
 
 > **SA variation — replaces subclause (1)**
+>
+> *[XML variation position: middle]*
 >
 > A Class 1 building must be protected from the spread of fire such that the probability of a building not being able to withstand the design heat flux of 92.6 kW/m² for a period of 60 minutes shall not exceed 0.01, when located within 900 mm from the allotment boundary or within 1.8 m from another building on the same allotment from—
 >
@@ -52,6 +62,8 @@ This diagram indicates areas of potential fire spread. This situation will diffe
 
 ### H3P2 Automatic warning for occupants
 
+*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10b, Class 10c]*
+
 **(1)** In a Class 1 building, occupants must be provided with automatic warning on the detection of smoke with an efficacy greater than 0.95 and a reliability greater than 0.95, so that they may evacuate in the event of a fire to a place of safety appropriate to the—
 
 - (a) function and use of the building; and
@@ -64,6 +76,8 @@ This diagram indicates areas of potential fire spread. This situation will diffe
 
 ### H3V1 Avoidance of spread of fire between buildings on one allotment
 
+*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
+
 **(1)** Compliance with H3P1(1)(a) to avoid the spread of fire between buildings on the same allotment is verified when—
 
 - (a) the external walls and any openings in the external walls of a building, less than 1.8 m from another building, are capable of withstanding 92.6 kW/m² of heat flux for 60 minutes; and
@@ -71,12 +85,16 @@ This diagram indicates areas of potential fire spread. This situation will diffe
 
 ### H3V2 Avoidance of spread of fire from allotment boundary
 
+*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
+
 **(1)** Compliance with H3P1(1)(b) to avoid the spread of fire from an allotment boundary is verified when—
 
 - (a) the external walls and any openings in the external walls of a building, less than 0.9 m from an allotment boundary, are capable of withstanding 92.6 kW/m² of heat flux for 60 minutes; and
 - (b) the external walls extend to the underside of a non-combustible roof covering or non-combustible eaves lining in accordance with clause 9.2.3 of the ABCB Housing Provisions.
 
 ### H3V3 Avoidance of spread of fire between buildings on adjoining allotments
+
+*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
 
 **(1)** Compliance with H3P1(2) to avoid the spread of fire between buildings on adjoining allotments is verified when it is calculated that—
 
@@ -97,6 +115,8 @@ This diagram indicates areas of potential fire spread. This situation will diffe
 | 6 m from boundary | 10 |
 
 ### H3V4 Avoidance of spread of fire between Class 2-9 buildings
+
+*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
 
 **(1)** Compliance with H3P1(2) to avoid a Class 10a building increasing the risk of fire spread between Class 2-9 buildings is verified when it is calculated that a building—
 
@@ -120,11 +140,15 @@ This diagram indicates areas of potential fire spread. This situation will diffe
 
 ### H3D1 Deemed-to-Satisfy Provisions
 
+*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
+
 **(1)** Where a Deemed-to-Satisfy Solution is proposed, Performance Requirements H3P1 and H3P2 are satisfied by complying with H3D2 to H3D6.
 
 **(2)** Where a Performance Solution is proposed, the relevant Performance Requirements must be determined in accordance with A2G2(3) and A2G4(3) as applicable.
 
 ### H3D2 Fire hazard properties and non-combustible building elements
+
+*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
 
 **(1)** The following materials, though combustible or containing combustible fibres, may be used wherever a non-combustible material is required:
 
@@ -171,13 +195,19 @@ This diagram indicates areas of potential fire spread. This situation will diffe
 
 ### H3D3 Fire separation of external walls
 
+*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
+
 **(1)** Compliance with Part 9.2 of the ABCB Housing Provisions satisfies Performance Requirement H3P1 for fire separation of external walls.
 
 ### H3D4 Fire protection of separating walls and floors
 
+*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10b]*
+
 **(1)** Compliance with Part 9.3 of the ABCB Housing Provisions satisfies Performance Requirement H3P1 for fire protection of separating walls and floors.
 
 ### H3D5 Fire separation of garage-top-dwellings
+
+*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10b, Class 10c]*
 
 **(1)** Compliance with Part 9.4 of the ABCB Housing Provisions satisfies Performance Requirement H3P1 for fire separation of garage-top dwellings.
 
@@ -187,13 +217,15 @@ This diagram indicates areas of potential fire spread. This situation will diffe
 
 ### H3D6 Smoke alarms and evacuation lighting
 
+*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10b, Class 10c]*
+
 **(1)** Compliance with Part 9.5 of the ABCB Housing Provisions satisfies Performance Requirement H3P2 for smoke alarms and evacuation lighting.
 
 **(2)** For the purposes of (1), a Class 1 building includes a Class 10a private garage located above or below the Class 1 building.
 
 > **Note: Smoke alarms general requirements**
 >
-> Performance Requirement H3P2 and the Deemed-to-Satisfy Provisions of Part 9.5 of the ABCB Housing Provisions require automatic warning on the detection of smoke in buildings, so that occupants may be alerted to a fire in order to evacuate to a place of safety.
+> Performance RequirementH3P2 and the Deemed-to-Satisfy Provisions of Part 9.5 of the ABCB Housing Provisions require automatic warning on the detection of smoke in buildings, so that occupants may be alerted to a fire in order to evacuate to a place of safety.
 
 > **Note: Different smoke alarm requirements for Class 1a and Class 1b buildings**
 >

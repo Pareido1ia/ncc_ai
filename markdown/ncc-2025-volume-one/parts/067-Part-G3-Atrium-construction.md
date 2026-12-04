@@ -8,6 +8,8 @@ This Part provides additional Deemed-to-Satisfy Provisions for buildings that co
 
 ### G3D1 Application of Part
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** This Part does not apply to an atrium which—
 
 - (a) connects only 2 storeys; or
@@ -17,9 +19,13 @@ This Part provides additional Deemed-to-Satisfy Provisions for buildings that co
 
 ### G3D2 Dimensions of atrium well
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** An atrium well must have a width throughout the well that is able to contain a cylinder having a horizontal diameter of not less than 6 m.
 
 ### G3D3 Separation of atrium by bounding walls
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** An atrium must be separated from the remainder of the building at each storey by bounding walls set back not more than 3.5 m from the perimeter of the atrium well except in the case of the walls at not more than 3 consecutive storeys if—
 
@@ -27,6 +33,8 @@ This Part provides additional Deemed-to-Satisfy Provisions for buildings that co
 - (b) the sum of the floor areas of those storeys that are contained within the atrium is not more than the maximum area that is permitted in Table C3D3.
 
 ### G3D4 Construction of bounding walls
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Bounding walls must—
 
@@ -40,19 +48,27 @@ This Part provides additional Deemed-to-Satisfy Provisions for buildings that co
 
 ### G3D5 Construction at balconies
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** If a bounding wall separating an atrium from the remainder of the building is set back from the perimeter of the atrium well, a barrier that is imperforate, non-combustible, and not less than 1 m high, must be provided.
 
 ### G3D6 Separation at roof
 
-**(1)** In an atrium —
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
+**(1)** In an atrium—
 
 - (a) the roof must have the FRL prescribed in Table S5C11g; or
 - (b) the roof structure and membrane must be protected by a sprinkler system (other than a FPAA101D or FPAA101H system) complying with Specification 17.
 
 ### G3D7 Means of egress
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** All areas within an atrium must have access to at least 2 exits.
 
 ### G3D8 Fire and smoke control systems
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Sprinkler systems, smoke control systems, fire detection and alarm systems, and emergency warning and intercom systems must be installed in compliance with Specification 31.

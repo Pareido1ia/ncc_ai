@@ -8,6 +8,8 @@ This Part is intended to ensure that building occupants have access to natural a
 
 ### F6O1 Objective
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** The Objective of this Part is to—
 
 - (a) safeguard occupants from injury, illness or loss of amenity due to—
@@ -19,19 +21,27 @@ This Part is intended to ensure that building occupants have access to natural a
 
 ### F6F1 Natural light
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** A space within a building used by occupants is to be provided with openings to admit natural light consistent with its function or use.
 
 ### F6F2 Artificial light
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** A space within a building used by occupants is to be provided with artificial lighting consistent with its function or use which, when activated in the absence of suitable natural light, will enable safe movement.
 
 ### F6F3 Ventilation
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A space used by occupants within a building is to be provided with adequate ventilation consistent with its function or use.
 
 ## Performance Requirements
 
 ### F6P1 Natural lighting
+
+*[XML building applicability: Class 1a, Class 1b, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Sufficient openings must be provided and distributed in a building, appropriate to the function or use of that part of the building so that natural light, when available, provides an average daylight factor of not less than 2%.
 
@@ -41,13 +51,19 @@ This Part is intended to ensure that building occupants have access to natural a
 
 ### F6P2 Artificial lighting
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** Artificial lighting must be installed to provide an illuminance of not less than 20 lux appropriate to the function or use of the building to enable safe movement by occupants.
 
 ### F6P3 Outdoor air supply
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** A space in a building used by occupants must be provided with means of ventilation with outdoor air which will maintain adequate air quality.
 
 ### F6P4 Mechanical ventilation to control odours and contaminants
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A mechanical air-handling system installed in a building must control—
 
@@ -56,11 +72,15 @@ This Part is intended to ensure that building occupants have access to natural a
 
 ### F6P5 Disposal of contaminated air
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** Contaminated air must be disposed of in a manner which does not unduly create a nuisance or hazard to people in the building or other property.
 
 ## Verification Methods
 
 ### F6V1 Verification of suitable indoor air quality
+
+*[XML building applicability: Class 1a, Class 1b, Class 7a, Class 7b, Class 8, Class 9a, Class 10a, Class 10b, Class 10c]*
 
 **(1)** For a Class 2, 3, 5, 6, 9b or 9c building or Class 4 part of a building, compliance with F6P3 and F6P4(a) is verified when it is determined that the building under typical conditions in use is provided with sufficient ventilation with outdoor air such that contaminant levels do not exceed the limits specified in Table F6V1.
 
@@ -90,6 +110,8 @@ This Part is intended to ensure that building occupants have access to natural a
 
 ### F6V2 Verification of suitable indoor air quality for carparks
 
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
+
 **(1)** For a Class 7a building, compliance with F6P3 and F6P4(a) is verified when it is determined that the building is provided with sufficient ventilation with outdoor air such that carbon monoxide exposure levels do not exceed the limits specified in Table F6V2.
 
 **Table: Maximum carbon monoxide exposure for carparks**
@@ -106,6 +128,8 @@ This Part is intended to ensure that building occupants have access to natural a
 Various government work health and safety regulations specify workplace exposure limits for airborne contaminants in the workplace.
 
 ### F6V3 Verification of suitable provision of natural light
+
+*[XML building applicability: Class 1a, Class 1b, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Compliance with F6P1 is verified for the provision of natural light when the average daylight factor for each window is determined in accordance with the formula: $Average Daylight Factor = \frac{W}{A}\frac{Tθ}{(1 − R^{2})}$, where—
 
@@ -128,6 +152,8 @@ Various government work health and safety regulations specify workplace exposure
 
 ### F6D1 Deemed-to-Satisfy Provisions
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** Where a Deemed-to-Satisfy Solution is proposed, Performance Requirements F6P1 to F6P5 are satisfied by complying with—
 
 - (a) F6D2 to F6D12; and
@@ -135,6 +161,8 @@ Various government work health and safety regulations specify workplace exposure
 - (c) for farm buildings and farm sheds, Part I3.
 
 > **SA variation — replaces subclause (1)**
+>
+> *[XML variation position: middle]*
 >
 > Where a Deemed-to-Satisfy Solution is proposed, Performance Requirements F6P1 to F6P5 are satisfied by complying with—
 >
@@ -147,6 +175,8 @@ Various government work health and safety regulations specify workplace exposure
 
 ### F6D2 Provision of natural light
 
+*[XML building applicability: Class 1a, Class 1b, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 10a, Class 10b, Class 10c]*
+
 **(1)** Natural light must be provided in:
 
 - (a) A Class 2 building and a Class 4 part of a building — to all habitable rooms.
@@ -155,6 +185,8 @@ Various government work health and safety regulations specify workplace exposure
 - (d) A Class 9b building — to all general purpose classrooms in primary or secondary schools and all playrooms or the like for the use of children in an early childhood centre.
 
 ### F6D3 Methods and extent of natural light
+
+*[XML building applicability: Class 1a, Class 1b, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Required natural light must be provided by—
 
@@ -181,6 +213,8 @@ Various government work health and safety regulations specify workplace exposure
 
 ### F6D4 Natural light borrowed from adjoining room
 
+*[XML building applicability: Class 1a, Class 1b, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
+
 **(1)** Natural light to a room in a Class 2 building or Class 4 part of a building or in a sole-occupancy unit of a Class 3 building, may come through one or more glazed panels or openings from an adjoining room (including an enclosed verandah) if—
 
 - (a) both rooms are within the same sole-occupancy unit or the enclosed verandah is on common property; and
@@ -197,6 +231,8 @@ Various government work health and safety regulations specify workplace exposure
 **(2)** The areas specified in (1)(b) and (c) may be reduced as appropriate if direct natural light is provided from another source.
 
 ### F6D5 Artificial lighting
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Artificial lighting must be provided—
 
@@ -216,6 +252,8 @@ Various government work health and safety regulations specify workplace exposure
 
 ### F6D6 Ventilation
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** A habitable room, office, shop, factory, workroom, sanitary compartment, bathroom, shower room, laundry and any other room or space occupied by a person for any purpose must have—
 
 - (a) natural ventilation complying with—
@@ -224,6 +262,8 @@ Various government work health and safety regulations specify workplace exposure
 - (b) a mechanical ventilation or air-conditioning system complying with AS 1668.2 and AS/NZS 3666.1.
 
 > **NSW variation - F6D6 replaces the national provision**
+>
+> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** A habitable room, office, shop, factory, workroom, sanitary compartment, bathroom, shower room, laundry and any other room or space occupied by a person for any purpose must have—
 >
@@ -238,6 +278,8 @@ Various government work health and safety regulations specify workplace exposure
 
 ### F6D7 Natural ventilation
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** Natural ventilation provided in accordance with F6D6(a) must consist of openings, windows, doors or other devices which can be opened—
 
 - (a) with a ventilating area not less than 5% of the floor area of the room required to be ventilated; and
@@ -249,6 +291,8 @@ Various government work health and safety regulations specify workplace exposure
 **(2)** The requirements of (1)(a) do not apply to a Class 8 electricity network substation.
 
 ### F6D8 Ventilation borrowed from adjoining room
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Natural ventilation to a room may come through a window, opening, door or other device from an adjoining room (including an enclosed verandah) if both rooms are within the same sole-occupancy unit or the enclosed verandah is common property, and—
 
@@ -263,6 +307,8 @@ Various government work health and safety regulations specify workplace exposure
 
 ### F6D9 Restriction on location of sanitary compartments
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** A sanitary compartment must not open directly into—
 
 - (a) a kitchen or pantry; or
@@ -272,6 +318,8 @@ Various government work health and safety regulations specify workplace exposure
 - (e) a workplace normally occupied by more than one person.
 
 ### F6D10 Airlocks
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** If a sanitary compartment is prohibited under F6D9 from opening directly to another room—
 
@@ -284,12 +332,16 @@ Various government work health and safety regulations specify workplace exposure
 
 ### F6D11 Carparks
 
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
+
 **(1)** Every storey of a carpark, except an open-deck carpark, must have—
 
 - (a) a system of mechanical ventilation complying with AS 1668.2; or
 - (b) a system of natural ventilation complying with Section 4 of AS 1668.4.
 
 ### F6D12 Kitchen local exhaust ventilation
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A kitchen must be provided with a kitchen exhaust hood system complying with AS 1668.1 and AS 1668.2 where—
 

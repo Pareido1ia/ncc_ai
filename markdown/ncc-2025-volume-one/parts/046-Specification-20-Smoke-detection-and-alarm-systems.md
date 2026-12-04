@@ -4,9 +4,13 @@
 
 ## S20C1 Scope
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** This Specification describes the installation and operation of automatic smoke detection and alarm systems.
 
 ## S20C2 Type of system
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A required automatic smoke detection and alarm system must be provided in accordance with the following:
 
@@ -22,13 +26,15 @@
     - (B) a smoke detection system complying with S20C4; or
     - (C) a combination of a smoke alarm system and a smoke detection system complying with S20C5.
 - (c) Class 5, 6, 7, 8, 9b and 9c buildings — a smoke detection system complying with S20C4
-- (d) Class 9a health-care buildings —
+- (d) Class 9a health-care buildings—
   - (i) where more than 6 bed patients are accommodated — a smoke detection system complying with S20C4; or
   - (ii) where 6 or less bed patients are accommodated—
     - (A) a smoke alarm system complying with S20C3; or
     - (B) a smoke detection system complying with S20C4.
 
 ## S20C3 Smoke alarm system
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** In all Class 2 to 9 buildings provided with a smoke alarm system, the following applies:
 
@@ -42,7 +48,7 @@
 
 **(2)** In a Class 2 or 3 building or Class 4 part of a building provided with a smoke alarm system, the following applies:
 
-- (a) Alarms must be installed within each sole-occupancy unit, and located on or near the ceiling in any storey —
+- (a) Alarms must be installed within each sole-occupancy unit, and located on or near the ceiling in any storey—
   - (i) containing bedrooms—
     - (A) between each part of the sole-occupancy unit containing bedrooms and the remainder of the sole-occupancy unit; and
     - (B) where bedrooms are served by a hallway, in that hallway; and
@@ -61,6 +67,8 @@
 - (d) have manual call points installed in evacuation routes so that no point on a floor is more than 30 m from a manual call point.
 
 ## S20C4 Smoke detection system
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** In all Class 2 to 9 buildings provided with a smoke detection system, the following applies:
 
@@ -96,6 +104,8 @@
 
 ## S20C5 Combined smoke alarm and smoke detection system
 
+*[XML building applicability: Class 1a, Class 1b, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
+
 **(1)** A Class 2 or 3 building or Class 4 part of a building provided with a combination of a smoke alarm system and smoke detection system in accordance with S20C2 must—
 
 - (a) be provided with a smoke alarm system complying with S20C3 within sole-occupancy units; and
@@ -104,6 +114,8 @@
 **(2)** In a Class 2 or 3 building or Class 4 part of a building protected with a sprinkler system complying with Specification 17 (other than a FPAA101D or FPAA101H system), smoke detectors are not required in public corridors and other internal public spaces.
 
 ## S20C6 Smoke detection for smoke control systems
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Smoke detectors required to activate air pressurisation systems for fire-isolated exits and zone pressurisation systems must—
 
@@ -135,9 +147,11 @@ must comply with the requirements of (3).
 
 ## S20C7 Building occupant warning system
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** Subject to E4D9, a building occupant warning system provided as part of a smoke hazard management system must comply with clause 3.17 of AS 1670.1 to sound through all occupied areas except—
 
-- (a) in a Class 2 and 3 building or Class 4 part of a building provided with a smoke alarm system in accordance with S20C3(2)(c) —
+- (a) in a Class 2 and 3 building or Class 4 part of a building provided with a smoke alarm system in accordance with S20C3(2)(c)—
   - (i) the sound pressure level need not be measured within a sole-occupancy unit if a level of not less than 85 dB(A) is provided at the door providing access to the sole-occupancy unit; and
   - (ii) the inbuilt sounders of the smoke alarms may be used to wholly or partially meet the requirements; and
 - (b) in a Class 2 and 3 building or Class 4 part of a building provided with a smoke detection system in accordance with S20C4(2), the sound pressure level from a building occupant warning system need not be measured within a sole-occupancy unit if a level of not less than 100 dB(A) is provided at the door providing access to the sole-occupancy unit; and
@@ -154,6 +168,8 @@ must comply with the requirements of (3).
 
 ## S20C8 System monitoring
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** The following installations must be connected to a fire alarm monitoring system connected to a fire station or fire station dispatch centre in accordance with AS 1670.3:
 
 - (a) A smoke detection system in a Class 3 building provided in accordance with S20C2(b)(i) or S20C2(b)(ii).
@@ -165,6 +181,8 @@ must comply with the requirements of (3).
 - (e) An automatic fire detection and alarm system required by E2D10 for large isolated buildings subject to C3D4.
 
 > **NSW variation - S20C8 replaces the national provision**
+>
+> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** The following installations must be connected to a fire alarm monitoring system connected to a fire station or fire station dispatch centre in accordance with AS 1670.3:
 >

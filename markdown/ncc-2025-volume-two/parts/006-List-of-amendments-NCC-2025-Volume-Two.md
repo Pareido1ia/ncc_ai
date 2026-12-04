@@ -12,36 +12,36 @@ While the Australian Building Codes Board has attempted to include all major cha
 
 | Reference | Changes and commentary |
 | --- | --- |
-| Section A—Governing requirements | Section A—Governing requirements |
+| **Section A—Governing requirements** | **Section A—Governing requirements** |
 | A2G2 | A new sub-clause added to specify that Performance Solutions for the structural reliability of components must be at least equivalent to solutions developed using the Deemed-to-Satisfy Provisions. A Note has been included to outline transitional arrangements. |
 | A2G2 | A limitations statement has been added that prohibits the use of A2G2(2)(c)—Expert Judgement—in Performance Solutions for certain Performance Requirements, to the extent these Performance Requirements relate to structural or fire safety. |
 | A4G1 | Multiple amendments, including new Notes and Exemptions, to permit the use of an edition of a document edition found on the register of alternative referenced documents as an alternative to the edition listed in Schedule 2. |
 | A5G6(1) & (3) | Multiple amendments to allow a building material, component or assembly to be deemed to have a fire hazard property where it differs in a minor degree to a tested prototype, as confirmed by an Accredited Testing Laboratory. |
 | A5G6(2) | A new sub-clause has been added to specify methods for determining combustibility. |
-| Part H1—Structure | Part H1—Structure |
+| **Part H1—Structure** | **Part H1—Structure** |
 | H1P1 | Various amendments are included that improve the robustness of Performance Solutions regarding structural reliability by necessitating use of H1V1 and appropriate allowances to demonstrate achievement of specific reliability levels. A Note has been included to outline transitional arrangements. |
 | H1V1 | Revised to incorporate component variability factors, specify further design actions and align with amendments to B1P1. |
 | H1D7(2) | Wind region B2 for metal roofing has been added. |
 | H1D7(6) | A new subclause has been added for external wall insulation and finish cladding systems to AS 5346. |
-| Part H2—Damp and weatherproofing | Part H2—Damp and weatherproofing |
+| **Part H2—Damp and weatherproofing** | **Part H2—Damp and weatherproofing** |
 | H2P4 | NCC 2022 contained a note indicating there were no Deemed-to-Satisfy Provisions for H2P4. This note has been deleted as a consequence of amendments to H2D2. |
 | H2V1 | Clarification amendments. |
 | H2D1 | Amended as a consequence of H2D2(2). |
 | H2D2(2) | A new sub-clause has been included for swimming pool drainage. |
-| Part H3—Fire safety | Part H3—Fire safety |
+| **Part H3—Fire safety** | **Part H3—Fire safety** |
 | H3D2(2) | Amended to require that determination of fire hazard properties via test is to be made by an Accredited Testing Laboratory. A transition period has been included for this amendment. |
-| Part H4—Health and amenity | Part H4—Health and amenity |
+| **Part H4—Health and amenity** | **Part H4—Health and amenity** |
 | H4D7(2) | Amended to include AS 1668.4 for the verification of natural ventilation. |
-| Part H5—Safe movement and access | Part H5—Safe movement and access |
+| **Part H5—Safe movement and access** | **Part H5—Safe movement and access** |
 | H5P1 | Amended to clarify that threshold ramps are not subject to H5P1. |
-| Part H6—Energy efficiency | Part H6—Energy efficiency |
+| **Part H6—Energy efficiency** | **Part H6—Energy efficiency** |
 | S42C2(3)(b) | Reference to the definition for ‘floor area’ has been removed. |
 | S42C4(1) | Amended to clarify (d) applies for slab edge insulation. |
-| Part H7—Ancillary provisions and additional construction requirementsPart H7—Ancillary provisions and additional construction requirements | Part H7—Ancillary provisions and additional construction requirementsPart H7—Ancillary provisions and additional construction requirements |
+| **Part H7—Ancillary provisions and additional construction requirementsPart H7—Ancillary provisions and additional construction requirements** | **Part H7—Ancillary provisions and additional construction requirementsPart H7—Ancillary provisions and additional construction requirements** |
 | H7D2(1) | Amended such that clause 2.3.1 of AS 1926.1 applies to boundary barriers. |
-| Part H8—Livable housing design | Part H8—Livable housing design |
+| **Part H8—Livable housing design** | **Part H8—Livable housing design** |
 | H8D2(2)(b)(iii) | ‘Site’ corrected to ‘allotment’. |
-| Schedule 1—Definitions | Schedule 1—Definitions |
+| **Schedule 1—Definitions** | **Schedule 1—Definitions** |
 | Abbreviations | Diameter Nominal (DN) has been added to Abbreviations. |
 | Symbols | Carbon dioxide equivalent per square metre hour (CO2-e/m2.hr) has been added to Symbols. |
 | Symbols | Watt peak per meter squared output of a solar photovoltaic panel (Wp/m2) has been added to Symbols. |
@@ -92,7 +92,7 @@ While the Australian Building Codes Board has attempted to include all major cha
 | Upfront embodied carbon | A new defined term, ‘upfront embodied carbon’, has been added. |
 | Water | A new defined term, ‘water’, has been added. |
 | Water services overflow | A new defined term, ‘water services overflow’, has been added. |
-| Schedule 2—Referenced documents | Schedule 2—Referenced documents |
+| **Schedule 2—Referenced documents** | **Schedule 2—Referenced documents** |
 | AS ISO 717 Part 1 | The 2024 edition of AS ISO 717 Part 1 ‘Acoustics — Rating of sound insulation in buildings and of building elements — Airborne sound insulation’ has been referenced. The associated note (Note 1) has been updated accordingly. |
 | AS ISO 717 Part 2 | The 2024 edition of AS ISO 717 Part 2 ‘Acoustics — Rating of sound insulation in buildings and of building elements — Impact sound insulation’ has been referenced. |
 | AS/NZS 1170 Part 2 | Amdts 1 and 2 of the 2021 edition of AS/NZS 1170 Part 2 ‘Structural design actions — Wind actions’ have been referenced. |

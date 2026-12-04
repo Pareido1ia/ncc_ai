@@ -51,7 +51,7 @@ This Part sets out the requirements for the on-site treatment and disposal of li
 > - (a) cleaning, maintenance, measurement and performance sampling provisions to the requirements of the Authority having jurisdiction; and
 > - (b) the identification of the manufacturer, model, serial number and capacity after installation.
 >
-> **(4)** A trade waste treatment device must continue to satisfy the requirements of C4P1 - C4P3 throughout its expected lifetime.
+> **(4)** A trade waste treatment device must continue to satisfy the requirements of C4P1- C4P3 throughout its expected lifetime.
 >
 > **(5)** A trade waste treatment device must be approved by—
 >

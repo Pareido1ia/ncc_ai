@@ -39,46 +39,16 @@
 - [Specification 42 House energy rating software](parts/029-Specification-42-House-energy-rating-software.md)
 - [Specification 44 Calculation of heating load limit, cooling load limit and thermal energy load limit](parts/030-Specification-44-Calculation-of-heating-load-limit-cooling-load-limit.md)
 
-## 2 Referenced documents
+## Schedules
 
-- [Referenced documents](parts/031-Referenced-documents.md)
-
-## 3 Commonwealth of Australia
-
-- [Footnote: Other legislation and policies affecting buildings](parts/032-Footnote-Other-legislation-and-policies-affecting-buildings.md)
-
-## 4 Australian Capital Territory
-
-- [ACT ACT Introduction](parts/033-ACT-ACT-Introduction.md)
-- [ACT ACT Footnote: Other legislation affecting buildings](parts/034-ACT-ACT-Footnote-Other-legislation-affecting-buildings.md)
-
-## 5 New South Wales
-
-- [NSW NSW Introduction](parts/035-NSW-NSW-Introduction.md)
-- [NSW NSW Footnote: Other legislation affecting buildings](parts/036-NSW-NSW-Footnote-Other-legislation-affecting-buildings.md)
-
-## 6 Northern Territory
-
-- [NT NT Footnote: Other legislation affecting buildings](parts/037-NT-NT-Footnote-Other-legislation-affecting-buildings.md)
-
-## 7 Queensland
-
-- [QLD QLD Introduction](parts/038-QLD-QLD-Introduction.md)
-- [QLD QLD Footnote: Other legislation affecting buildings](parts/039-QLD-QLD-Footnote-Other-legislation-affecting-buildings.md)
-
-## 8 South Australia
-
-- [SA SA Footnote: Other legislation affecting buildings](parts/040-SA-SA-Footnote-Other-legislation-affecting-buildings.md)
-
-## 9 Tasmania
-
-- [TAS TAS Footnote: Other legislation affecting buildings](parts/041-TAS-TAS-Footnote-Other-legislation-affecting-buildings.md)
-
-## 10 Victoria
-
-- [VIC VIC Footnote: Other legislation affecting buildings](parts/042-VIC-VIC-Footnote-Other-legislation-affecting-buildings.md)
-
-## 11 Western Australia
-
-- [WA WA Introduction](parts/043-WA-WA-Introduction.md)
-- [WA WA Footnote: Other legislation affecting buildings](parts/044-WA-WA-Footnote-Other-legislation-affecting-buildings.md)
+- [Schedule 1 Definitions](parts/031-Schedule-1-Definitions.md)
+- [Schedule 2 Referenced documents](parts/032-Schedule-2-Referenced-documents.md)
+- [Schedule 3 Commonwealth of Australia](parts/033-Schedule-3-Commonwealth-of-Australia.md)
+- [ACT Schedule 4 Australian Capital Territory](parts/034-ACT-Schedule-4-Australian-Capital-Territory.md)
+- [NSW Schedule 5 New South Wales](parts/035-NSW-Schedule-5-New-South-Wales.md)
+- [NT Schedule 6 Northern Territory](parts/036-NT-Schedule-6-Northern-Territory.md)
+- [QLD Schedule 7 Queensland](parts/037-QLD-Schedule-7-Queensland.md)
+- [SA Schedule 8 South Australia](parts/038-SA-Schedule-8-South-Australia.md)
+- [TAS Schedule 9 Tasmania](parts/039-TAS-Schedule-9-Tasmania.md)
+- [VIC Schedule 10 Victoria](parts/040-VIC-Schedule-10-Victoria.md)
+- [WA Schedule 11 Western Australia](parts/041-WA-Schedule-11-Western-Australia.md)

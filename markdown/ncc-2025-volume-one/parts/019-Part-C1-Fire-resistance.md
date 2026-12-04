@@ -8,6 +8,8 @@ This Part focuses on minimising risk of illness, injury or loss of life due to f
 
 ### C1O1 Objective
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** The Objective of Parts C1, C2, C3 and C4 is to—
 
 - (a) safeguard people from illness or injury due to a fire in a building; and
@@ -20,6 +22,8 @@ This Part focuses on minimising risk of illness, injury or loss of life due to f
 
 ### C1F1 Structural stability during a fire
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** A building is to be constructed to maintain structural stability during fire to—
 
 - (a) allow occupants time to evacuate safely; and
@@ -27,6 +31,8 @@ This Part focuses on minimising risk of illness, injury or loss of life due to f
 - (c) avoid damage to other property.
 
 ### C1F2 Prevention of fire spread
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A building is to be provided with safeguards to prevent fire spread—
 
@@ -44,6 +50,8 @@ This Part focuses on minimising risk of illness, injury or loss of life due to f
 
 ### C1P1 Structural stability during a fire
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** A building must have elements which will, to the degree necessary, maintain structural stability during a fire appropriate to—
 
 - (a) the function or use of the building; and
@@ -59,6 +67,8 @@ This Part focuses on minimising risk of illness, injury or loss of life due to f
 - (k) the evacuation time.
 
 ### C1P2 Spread of fire
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A building must have elements which will, to the degree necessary, avoid the spread of fire—
 
@@ -87,6 +97,8 @@ This Part focuses on minimising risk of illness, injury or loss of life due to f
 
 ### C1P3 Spread of fire and smoke in health and residential care buildings
 
+*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** A building must be protected from the spread of fire and smoke to allow sufficient time for the orderly evacuation of the building in an emergency.
 
 > **Note**
@@ -97,6 +109,8 @@ This Part focuses on minimising risk of illness, injury or loss of life due to f
 > - (b) a Class 9c building.
 
 ### C1P4 Safe conditions for evacuation
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** To maintain tenable conditions during occupant evacuation, a material and an assembly must, to the degree necessary, resist the spread of fire and limit the generation of smoke and heat, and any toxic gases likely to be produced, appropriate to—
 
@@ -111,6 +125,8 @@ This Part focuses on minimising risk of illness, injury or loss of life due to f
 
 ### C1P5 Behaviour of concrete external walls in a fire
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** A concrete external wall that could collapse as a complete panel (e.g. tilt-up and pre-cast concrete) must be designed so that in the event of fire within the building the likelihood of outward collapse is avoided.
 
 > **Note**
@@ -119,6 +135,8 @@ This Part focuses on minimising risk of illness, injury or loss of life due to f
 
 ### C1P6 Fire protection of service equipment
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** A building must have elements, which will, to the degree necessary, avoid the spread of fire from service equipment having—
 
 - (a) a high fire hazard; or
@@ -126,9 +144,13 @@ This Part focuses on minimising risk of illness, injury or loss of life due to f
 
 ### C1P7 Fire protection of emergency equipment
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** A building must have elements, which will, to the degree necessary, avoid the spread of fire so that emergency equipment provided in a building will continue to operate for a period of time necessary to ensure that the intended function of the equipment is maintained during a fire.
 
 ### C1P8 Fire protection of openings and penetrations
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Any building element provided to resist the spread of fire must be protected, to the degree necessary, so that an adequate level of performance is maintained—
 
@@ -136,6 +158,8 @@ This Part focuses on minimising risk of illness, injury or loss of life due to f
 - (b) where penetrations occur for building services.
 
 ### C1P9 Fire brigade access
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Access must be provided to and around a building, to the degree necessary, for fire brigade vehicles and personnel to facilitate fire brigade intervention appropriate to—
 
@@ -149,6 +173,8 @@ This Part focuses on minimising risk of illness, injury or loss of life due to f
 ## Verification Methods
 
 ### C1V1 Fire spread between buildings on adjoining allotments
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Compliance with C1P2(1)(c) to avoid the spread of fire between buildings on adjoining allotments is verified when it is calculated that—
 
@@ -166,6 +192,8 @@ This Part focuses on minimising risk of illness, injury or loss of life due to f
 
 ### C1V2 Fire spread between buildings on the same allotment
 
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+
 **(1)** Compliance with C1P2(1)(c) to avoid the spread of fire between buildings on the same allotment is verified when, for the distances between buildings set out in Column 1 of Table C1V2, it is calculated that a building—
 
 - (a) is capable of withstanding the heat flux set out in Column 2 of Table C1V2 without ignition; and
@@ -181,6 +209,8 @@ This Part focuses on minimising risk of illness, injury or loss of life due to f
 | 12 | 10 |
 
 ### C1V3 Fire spread via external walls
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Compliance with C1P2 to avoid the spread of fire via the external wall of a building is verified when—
 
@@ -206,6 +236,8 @@ This Part focuses on minimising risk of illness, injury or loss of life due to f
 
 > **NSW variation - C1V3 replaces the national provision**
 >
+> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
+>
 > **(1)** Compliance with C1P2 to avoid the spread of fire via the external wall of a building is verified when—
 >
 > - (a) compliance with C1P2(1)(c) to avoid the spread of fire between buildings, where applicable, is verified in accordance with C1V1 or C1V2, as appropriate; and
@@ -225,6 +257,8 @@ This Part focuses on minimising risk of illness, injury or loss of life due to f
 >     - (B) has any openings in external walls separated by a slab or other horizontal construction complying with C3D7(1)(d) as if the building were of Type A construction.
 
 ### C1V4 Fire Safety Verification Method
+
+*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Compliance with C1P1, C1P2, C1P3, C1P4, C1P5, C1P6, C1P7, C1P8 and C1P9 is verified when a building is designed in accordance with—
 

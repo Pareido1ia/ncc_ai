@@ -30,7 +30,7 @@
 
 ## S2C6 Plaster of cement and sand or cement, lime and sand
 
-**(1)** Plaster prescribed in Tables S1C2c, S1C2e, S1C2f, S1C2g, S1C2h, S1C2i, S1C2j, S1C2l and S1C2m —
+**(1)** Plaster prescribed in Tables S1C2c, S1C2e, S1C2f, S1C2g, S1C2h, S1C2i, S1C2j, S1C2l and S1C2m—
 
 - (a) must consist of cement and sand or cement, lime and sand; and
 - (b) may be finished with gypsum, gypsum-sand, gypsum-perlite or gypsum-vermiculite plaster or with lime putty.
@@ -162,7 +162,7 @@
 
 **(2)** The reinforcement must be placed at a distance from the face of the plaster of at least 1/3 of the thickness of the plaster and must be securely fixed to the column or beam at intervals of not more than the relevant listing in Tables S2C26a and S2C26b.
 
-**(3)** For the purposes of Tables S2C26a and S2C26b —
+**(3)** For the purposes of Tables S2C26a and S2C26b—
 
 - (a) “vertical” includes a surface at not more than 10º to the vertical; and
 - (b) “horizontal” includes a surface at not more than 10º to the horizontal; and
