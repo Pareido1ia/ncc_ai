@@ -10,6 +10,7 @@ import shutil
 import subprocess
 import zipfile
 import os
+from collections import Counter
 from pathlib import Path
 
 import markdown
@@ -177,11 +178,31 @@ def main() -> None:
     bundle_readme = (ROOT / "distribution" / "BUNDLE-README.md").read_text(encoding="utf-8")
     bundle_readme = bundle_readme.replace("{{SOURCE_PACKAGE_VERSION}}", version_label)
     volumes = []
+    mcp_entries = []
+    mcp_postings = {}
     for folder in sorted(p for p in MARKDOWN.iterdir() if p.is_dir()):
         slug = folder.name
         title = VOLUME_NAMES.get(slug, slug.replace("-", " ").title())
         part_files = sorted((folder / "parts").glob("*.md"))
         records = [row for part in part_files for row in sections(part, title)]
+        for record in records:
+            entry_id = len(mcp_entries)
+            path = record['href'].split('#')[0].removeprefix('source/').removesuffix('.html') + '.md'
+            mcp_entries.append({
+                'volume': slug, 'heading': record['heading'], 'path': path,
+                'line': int(record['href'].split('#L')[1]), 'href': record['href'],
+                'excerpt': record['text'][:2200],
+                'shortened': len(record['text']) > 2200,
+            })
+            counts = Counter(re.findall(r'\w+', record['text'].casefold()))
+            headings = Counter(re.findall(r'\w+', record['heading'].casefold()))
+            for term in counts.keys() | headings.keys():
+                score = min(counts[term], 12) + 8 * min(headings[term], 10)
+                mcp_postings.setdefault(term, []).append([entry_id, score])
+        for source_file in folder.rglob('*.md'):
+            target = site / 'raw' / source_file.relative_to(MARKDOWN)
+            target.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(source_file, target)
         (data / f"{slug}.json").write_text(
             json.dumps(records, ensure_ascii=False, separators=(",", ":")), encoding="utf-8"
         )
@@ -199,6 +220,9 @@ def main() -> None:
     (data / "volumes.json").write_text(
         json.dumps(volumes, ensure_ascii=False, indent=2), encoding="utf-8"
     )
+    (data / 'mcp-index.json').write_text(json.dumps({
+        'version': content_version, 'entries': mcp_entries, 'postings': mcp_postings,
+    }, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     write_reader_pages(site, repo_url)
     print(f"Built {len(volumes)} volume indexes and bundles in {out}")
 

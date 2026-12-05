@@ -7,6 +7,8 @@ const downloadList = document.querySelector("#download-list");
 const siteBase = new URL("./", document.baseURI);
 const volumesUrl = new URL("data/volumes.json", siteBase);
 const cache = new Map();
+const mcpUrl = document.querySelector('#mcp-url');
+if (mcpUrl) mcpUrl.textContent = new URL('/mcp', window.location.origin).href;
 
 function text(tag, className, value) {
   const node = document.createElement(tag);
