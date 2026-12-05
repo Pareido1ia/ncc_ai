@@ -1,3 +1,5 @@
+import { prepareSearch, rankBrowserResults } from "./search.js";
+
 const form = document.querySelector("#search-form");
 const queryInput = document.querySelector("#query");
 const volumeSelect = document.querySelector("#volume");
@@ -57,10 +59,6 @@ function text(tag, className, value) {
   return node;
 }
 
-function tokens(value) {
-  return value.toLocaleLowerCase().match(/[\p{L}\p{N}]+/gu) || [];
-}
-
 async function loadIndex(volume) {
   if (!cache.has(volume.id)) {
     cache.set(volume.id, fetch(new URL(volume.index, siteBase)).then((response) => {
@@ -69,18 +67,6 @@ async function loadIndex(volume) {
     }));
   }
   return cache.get(volume.id);
-}
-
-function scoreRecord(record, terms, fullQuery) {
-  const heading = record.heading.toLocaleLowerCase();
-  const haystack = `${record.heading}\n${record.file}\n${record.text}`.toLocaleLowerCase();
-  let score = heading.includes(fullQuery) ? 16 : 0;
-  for (const term of terms) {
-    const headingHits = heading.split(term).length - 1;
-    const allHits = haystack.split(term).length - 1;
-    score += headingHits * 8 + Math.min(allHits, 12);
-  }
-  return score;
 }
 
 function makeSnippet(value, terms) {
@@ -108,11 +94,9 @@ function renderResults(rows, terms) {
 
 async function search(event) {
   event?.preventDefault();
-  const raw = queryInput.value.trim();
-  const terms = [...new Set(tokens(raw))];
-  const fullQuery = raw.toLocaleLowerCase();
+  const query = prepareSearch(queryInput.value);
   resultsEl.replaceChildren();
-  if (!terms.length) {
+  if (!query.terms.length) {
     statusEl.textContent = "Enter a topic, phrase, or clause number to search.";
     return;
   }
@@ -120,10 +104,9 @@ async function search(event) {
   try {
     const chosen = volumeSelect.value ? volumes.filter((v) => v.id === volumeSelect.value) : volumes;
     const indexes = await Promise.all(chosen.map(loadIndex));
-    const rows = indexes.flat().map((record) => ({ record, score: scoreRecord(record, terms, fullQuery) }))
-      .filter((row) => row.score > 0).sort((a, b) => b.score - a.score).slice(0, 30);
-    statusEl.textContent = rows.length ? `${rows.length} results shown, ranked by matching words.` : "No matches found. Try a clause number, a shorter phrase, or another volume.";
-    renderResults(rows, terms);
+    const rows = rankBrowserResults(indexes.flat(), query);
+    statusEl.textContent = rows.length ? `${rows.length} results shown, with exact clause matches first.` : "No matches found. Try a clause number, a shorter phrase, or another volume.";
+    renderResults(rows, query.terms);
   } catch (error) {
     statusEl.textContent = error.message || "Search could not load the index.";
   }

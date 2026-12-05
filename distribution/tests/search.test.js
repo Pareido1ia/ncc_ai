@@ -1,0 +1,90 @@
+import assert from "node:assert/strict";
+import { readFile } from "node:fs/promises";
+import { test } from "node:test";
+import { Client } from "@modelcontextprotocol/sdk/client/index.js";
+import { StreamableHTTPClientTransport } from "@modelcontextprotocol/sdk/client/streamableHttp.js";
+import worker from "../worker.js";
+import { clauseRank, prepareSearch, rankBrowserResults } from "../site/search.js";
+
+const site = new URL("../../dist/site/", import.meta.url);
+const housing = "ncc-2025-abcb-housing-provisions";
+const volumeOne = "ncc-2025-volume-one";
+const volumeThree = "ncc-2025-volume-three";
+
+async function volumeIndex(id) {
+  return JSON.parse(await readFile(new URL(`data/${id}.json`, site), "utf8"));
+}
+
+test("clause rank compares complete IDs and accounts for jurisdiction", () => {
+  const { clause } = prepareSearch("Clause 10.4.1(1)(a)");
+  assert.equal(clause.id, "10.4.1");
+  assert.ok(clauseRank("10.4.1 Required facilities", clause) > 0);
+  assert.equal(clauseRank("10.4.10 A different clause", clause), 0);
+  assert.equal(clauseRank("Table 10.4.1 A table", clause), 0);
+  const state = prepareSearch("NSW C2D4").clause;
+  assert.ok(clauseRank("NSW C2D4 State variation", state) > clauseRank("C2D4 National", state));
+  assert.equal(clauseRank("QLD C2D4 Different state", state), 0);
+});
+
+test("website search ranks the requested clause first and preserves topic search", async () => {
+  const records = await volumeIndex(housing);
+  const [result] = rankBrowserResults(records, prepareSearch("10.4.1"));
+  assert.equal(result.record.heading, "10.4.1 Required facilities");
+  const [topic] = rankBrowserResults(records, prepareSearch("stair risers"));
+  assert.ok(topic.record.heading.startsWith("11.2.2 "));
+
+  const duplicates = (await Promise.all([volumeIndex(volumeOne), volumeIndex(volumeThree)])).flat();
+  const results = rankBrowserResults(duplicates, prepareSearch("C2D4"), 2);
+  assert.deepEqual(
+    results.map(({ record }) => record.heading).sort(),
+    ["C2D4 Buildings of multiple classification", "C2D4 General requirements"],
+  );
+});
+
+test("MCP lists volume versions without loading the search index and retrieves exact clauses", async () => {
+  const assetsRead = [];
+  const env = { ASSETS: {
+    async fetch(request) {
+      const path = new URL(request.url).pathname.slice(1);
+      assetsRead.push(path);
+      return new Response(await readFile(new URL(path, site)));
+    },
+  } };
+  const client = new Client({ name: "ncc-regression-test", version: "1" });
+  const transport = new StreamableHTTPClientTransport(new URL("https://test.example/mcp"), {
+    fetch: (input, init) => worker.fetch(new Request(input, init), env),
+  });
+  async function call(name, args = {}) {
+    const response = await client.callTool({ name, arguments: args });
+    assert.ok(!response.isError, JSON.stringify(response.content));
+    return JSON.parse(response.content[0].text);
+  }
+
+  try {
+    await client.connect(transport);
+    const { version, volumes } = await call("list_ncc_volumes");
+    assert.deepEqual(assetsRead.sort(), ["data/content-version.json", "data/volumes.json"]);
+    assert.equal(volumes.length, 5);
+    for (const volume of volumes) {
+      assert.equal(volume.sourceVersion, version.source_package_versions[volume.id]);
+    }
+
+    const { results: [clause] } = await call("search_ncc", { query: "10.4.1", volume: housing });
+    assert.equal(clause.heading, "10.4.1 Required facilities");
+    assert.equal(clause.sourceVersion, version.source_package_versions[housing]);
+    const passage = await call("read_ncc_file", { path: clause.path, start_line: clause.line });
+    assert.ok(passage.text.startsWith(`${clause.line}: ## 10.4.1 Required facilities`));
+
+    const { results: duplicates } = await call("search_ncc", { query: "C2D4", max_results: 2 });
+    assert.deepEqual(duplicates.map(({ volume }) => volume).sort(), [volumeOne, volumeThree]);
+    const { results: scoped } = await call("search_ncc", {
+      query: "C2D4(1)", volume: volumeThree, max_results: 1,
+    });
+    assert.equal(scoped[0].heading, "C2D4 General requirements");
+
+    // Object prototype keys must behave like ordinary search terms.
+    assert.ok(Array.isArray((await call("search_ncc", { query: "constructor" })).results));
+  } finally {
+    await client.close();
+  }
+});

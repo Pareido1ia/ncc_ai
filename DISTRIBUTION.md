@@ -1,8 +1,8 @@
 # Sharing the NCC Markdown
 
-This repository can generate a static, keyboard-accessible search page and one
-AI upload bundle per NCC volume. The generated files are written to `dist/` and
-are not committed to the repository.
+The search site, Markdown downloads, and MCP endpoint are deployed together as
+a Cloudflare Worker. They all use the Markdown in `markdown/`. The build
+writes generated files to `dist/`.
 
 ## Build locally
 
@@ -21,37 +21,41 @@ python distribution/serve.py
 
 Then open <http://127.0.0.1:8000/>. Keep that terminal window open while you
 use the preview; press Ctrl+C there to stop it. The `dist/site/downloads/`
-folder contains separate ZIP archives for each volume. To set the source links
-explicitly when building, use:
+folder contains a ZIP archive for each volume. To preview the site and MCP
+together, build the files, run `npm ci`, then run `npm run dev`. Wrangler
+prints the local address, with the MCP endpoint at `/mcp`.
+
+To set the GitHub source links explicitly when building, use:
 
 ```powershell
 python distribution/build.py --repo-url https://github.com/OWNER/REPOSITORY
 ```
 
-## Publish the site
+## Deploy the site and MCP
 
-The output under `dist/site/` is a static website and can be hosted on GitHub
-Pages, Cloudflare Pages, or another static host. No API key or AI provider is
-required to search or download the files. Deploy `dist/site/` as the site root.
-For Cloudflare Pages Git builds, use `pip install -r requirements-build.txt &&
-python distribution/build.py` as the build command and `dist/site` as the output
-directory.
+In Cloudflare, open **Workers & Pages → ncc-ai → Settings → Build**. Connect
+the GitHub repository and use these settings:
 
-### Cloudflare Pages setup
+| Setting | Value |
+| --- | --- |
+| Production branch | `main` |
+| Root directory | `/` |
+| Build command | `npm ci && python -m pip install -r requirements-build.txt && python distribution/build.py` |
+| Deploy command | `npx wrangler deploy` |
 
-1. Push this project to GitHub, including `distribution/`, `markdown/`,
-   `ncc_to_md.py`, and `requirements-build.txt`. Do not add the local `dist/`
-   build output or the original source ZIP files just for deployment.
-2. In Cloudflare, open **Workers & Pages** and create a Pages project by
-   importing the existing GitHub repository.
-3. Choose `main` as the production branch. Leave the root directory as `/`.
-4. Set the build command to
-   `python -m pip install -r requirements-build.txt && python distribution/build.py`.
-5. Set the build output directory to `dist/site`, then deploy.
+With automatic deployments enabled, pushing to the production branch rebuilds
+and deploys the site and MCP. Preview builds can be enabled for other
+branches. [`wrangler.jsonc`](wrangler.jsonc) points to the generated
+`dist/site/` assets and routes `/mcp` to the Worker. Commit the site source,
+configuration, and converted Markdown. Keep `dist/` and downloaded ABCB ZIPs
+out of the deployment commit.
 
-Cloudflare deploys pushes to `main` as the live site and gives other branches
-preview URLs. Use a branch preview to review an NCC update before merging it to
-`main`.
+After a build, open the site and try `10.4.1` in ABCB Housing Provisions.
+The first result should be **10.4.1 Required facilities**. With an MCP client,
+connect to `https://ncc-ai.rl-site.workers.dev/mcp`, check that it advertises
+**NCC AI**, then try `list_ncc_volumes` and the same clause lookup.
+The local search and MCP checks are available through `npm test` after building
+the site and installing Node dependencies.
 
 ## Updating the NCC files
 
@@ -64,36 +68,29 @@ python ncc_to_md.py .\ncc-2025-volume-one-v1.3.zip
 
 Pass multiple updated ZIPs to the same command if needed. The converter
 regenerates only the supplied volume folders. Review the Markdown changes and
-any conversion warnings, then update `source_package_version` in
-`distribution/content-version.json` to match the source ZIP release. Run
-`python distribution/serve.py` to rebuild the site and preview the updated
-content locally. The source version appears on the site, rendered pages,
-download bundles, and MCP server instructions.
+any conversion warnings. In
+[`distribution/content-version.json`](distribution/content-version.json),
+update the matching entries under `source_package_versions`. For example, a
+Volume One update changes only `ncc-2025-volume-one` unless other volumes were
+also regenerated.
 
-For a safe publish, put the update on a branch, push it to GitHub, and review
-the Cloudflare preview URL. If it looks right, merge the branch to `main`;
-Cloudflare then rebuilds and publishes the live site. Keep the downloaded ZIP
-outside Git unless you specifically want to archive those source files in the
-repository.
+Run `python distribution/serve.py` to rebuild and preview the update. Check
+the affected volume’s reader page and download listing. Each volume carries its
+own source version in the ZIP name and guide, reader page, and MCP volume list.
+The homepage indicates when versions vary by volume.
+
+If preview builds are enabled, review the Cloudflare preview before merging
+the update to `main`.
 
 ## MCP server
 
-The repository also includes a read-only MCP server. From a local checkout,
-install `requirements.txt` and run `python ncc_mcp.py`. The Streamable HTTP MCP
-endpoint is served at `http://localhost:8000/mcp`. It exposes `search_ncc`,
-`read_ncc_file`, and `list_ncc_volumes`.
+NCC AI offers three read-only tools over Streamable HTTP without
+authentication. `list_ncc_volumes` returns the available volumes and source
+versions. `search_ncc` finds passages and reader links. `read_ncc_file` reads
+the source Markdown with line numbers. The connected AI writes the answer.
 
-To create a public endpoint without managing a server, connect this repository
-to Render and deploy the included `render.yaml` using its Free web service.
-Render's free service sleeps after 15 minutes without traffic, so the first
-request after an idle period may take about a minute to wake it. Once deployed,
-use the service's HTTPS address with `/mcp` as the MCP endpoint in a compatible
-AI client's custom connector settings. Claude remote connectors can use it;
-ChatGPT access depends on the account plan and workspace controls. Check each
-provider's current MCP support before sharing setup instructions.
-
-The server is read-only and returns source paths with passages. It does not
-generate answers itself; the connected AI searches and explains those passages.
+The repository also retains a standalone Python prototype in
+[`ncc_mcp.py`](ncc_mcp.py), separate from the hosted Worker.
 
 ## Source and use notes
 

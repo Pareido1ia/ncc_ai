@@ -121,11 +121,12 @@ def render_footer(template: str, repo_url: str, home_href: str) -> str:
     )
 
 
-def write_reader_pages(site: Path, repo_url: str, footer_template: str) -> None:
+def write_reader_pages(
+    site: Path, repo_url: str, footer_template: str, volume_folders: list[Path], content_version: dict
+) -> None:
     source_root = site / "source"
-    content_version = json.loads(VERSION_FILE.read_text(encoding="utf-8"))
-    version_label = content_version["source_package_version"]
-    for folder in sorted(p for p in MARKDOWN.iterdir() if p.is_dir()):
+    for folder in volume_folders:
+        version_label = content_version["source_package_versions"][folder.name]
         target_volume = source_root / folder.name
         images = folder / "images"
         if images.is_dir():
@@ -169,6 +170,28 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--repo-url", help="GitHub repository URL used for source citations")
     args = parser.parse_args()
+    volume_folders = sorted(p for p in MARKDOWN.iterdir() if p.is_dir())
+    content_version = json.loads(VERSION_FILE.read_text(encoding="utf-8"))
+    volume_versions = content_version["source_package_versions"]
+    volume_ids = {folder.name for folder in volume_folders}
+    if not volume_ids or volume_ids != volume_versions.keys():
+        raise SystemExit(
+            "Source versions must match the Markdown volume folders. "
+            f"Missing versions: {', '.join(sorted(volume_ids - volume_versions.keys())) or 'none'}. "
+            f"Unknown volumes: {', '.join(sorted(volume_versions.keys() - volume_ids)) or 'none'}."
+        )
+    for slug, version in volume_versions.items():
+        if not isinstance(version, str) or not re.fullmatch(r"v\d+(?:\.\d+)*", version):
+            raise SystemExit(f"Invalid source version for {slug}: {version!r}. Use a label such as v1.2.")
+    distinct_versions = set(volume_versions.values())
+    if len(distinct_versions) == 1:
+        version_summary = next(iter(distinct_versions))
+        # Keep the common version for clients that display only one value.
+        content_version["source_package_version"] = version_summary
+    else:
+        content_version.pop("source_package_version", None)
+        version_summary = "· versions vary by volume"
+
     out = OUTPUT
     site = out / "site"
     downloads = site / "downloads"
@@ -181,23 +204,21 @@ def main() -> None:
 
     repo_url = (args.repo_url or github_repo_url()).rstrip("/")
     footer_template = (ROOT / "distribution" / "footer.html").read_text(encoding="utf-8").strip()
-    content_version = json.loads(VERSION_FILE.read_text(encoding="utf-8"))
-    version_label = content_version["source_package_version"]
     homepage = site / "index.html"
     home_markup = homepage.read_text(encoding="utf-8")
-    home_markup = home_markup.replace("{{SOURCE_PACKAGE_VERSION}}", version_label)
+    home_markup = home_markup.replace("{{SOURCE_VERSION_SUMMARY}}", version_summary)
     home_markup = home_markup.replace("{{REPO_URL}}", html.escape(repo_url or DEFAULT_REPO_URL, quote=True))
     homepage.write_text(
         home_markup.replace("{{SITE_FOOTER}}", render_footer(footer_template, repo_url or DEFAULT_REPO_URL, "")),
         encoding="utf-8"
     )
     bundle_readme = (ROOT / "distribution" / "BUNDLE-README.md").read_text(encoding="utf-8")
-    bundle_readme = bundle_readme.replace("{{SOURCE_PACKAGE_VERSION}}", version_label)
     volumes = []
     mcp_entries = []
     mcp_postings = {}
-    for folder in sorted(p for p in MARKDOWN.iterdir() if p.is_dir()):
+    for folder in volume_folders:
         slug = folder.name
+        version_label = volume_versions[slug]
         title = VOLUME_NAMES.get(slug, slug.replace("-", " ").title())
         part_files = sorted((folder / "parts").glob("*.md"))
         records = [row for part in part_files for row in sections(part, title)]
@@ -227,7 +248,7 @@ def main() -> None:
         bundle_path = downloads / bundle_name
         with zipfile.ZipFile(bundle_path, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=7) as archive:
             archive.write(ROOT / "markdown" / "AGENTS.md", "AGENTS.md")
-            archive.writestr("README-AI.md", bundle_readme)
+            archive.writestr("README-AI.md", bundle_readme.replace("{{SOURCE_PACKAGE_VERSION}}", version_label))
             for item in sorted(folder.rglob("*")):
                 if item.is_file():
                     archive.write(item, (Path(slug) / item.relative_to(folder)).as_posix())
@@ -236,10 +257,13 @@ def main() -> None:
     (data / "volumes.json").write_text(
         json.dumps(volumes, ensure_ascii=False, indent=2), encoding="utf-8"
     )
+    (data / "content-version.json").write_text(
+        json.dumps(content_version, ensure_ascii=False, indent=2), encoding="utf-8"
+    )
     (data / 'mcp-index.json').write_text(json.dumps({
         'version': content_version, 'entries': mcp_entries, 'postings': mcp_postings,
     }, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
-    write_reader_pages(site, repo_url, footer_template)
+    write_reader_pages(site, repo_url, footer_template, volume_folders, content_version)
     print(f"Built {len(volumes)} volume indexes and bundles in {out}")
 
 

@@ -7,7 +7,7 @@
   <title>Search the NCC 2025 Markdown</title>
   <script src="theme.js"></script>
   <link rel="stylesheet" href="styles.css">
-  <script src="app.js" defer></script>
+  <script src="app.js" type="module"></script>
 </head>
 <body class="home-page">
   <a class="skip-link" href="#main">Skip to search</a>
@@ -17,7 +17,7 @@
       <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark mode" title="Switch to dark mode"><svg class="theme-icon" aria-hidden="true" viewBox="0 0 24 24" focusable="false"><path d="M20.2 15.5A8.5 8.5 0 0 1 8.5 3.8 8.5 8.5 0 1 0 20.2 15.5Z"/></svg></button>
     </div>
     <h1>Search the NCC 2025</h1>
-    <p class="source-version">Content basis: NCC 2025 · ABCB XML source ZIPs {{SOURCE_PACKAGE_VERSION}}</p>
+    <p class="source-version">Content basis: NCC 2025 · ABCB XML source ZIPs {{SOURCE_VERSION_SUMMARY}}</p>
     <p class="intro">Search the converted Markdown, open the source passage, or download a volume to use with your own AI assistant.</p>
   </header>
   <main id="main">
@@ -132,7 +132,7 @@
           <h3>Check that it works</h3>
           <p>With the connector selected, ask:</p>
           <blockquote>Use NCC AI to list the available volumes and tell me the XML source version.</blockquote>
-          <p>It should list five volumes and report <strong>{{SOURCE_PACKAGE_VERSION}}</strong>. For a building question, include the state or territory, building class if known, and relevant project date. Ask for the volume, clause and a link to the source passage.</p>
+          <p>It should list five volumes and give the XML source version for each. For a building question, include the state or territory, building class if known, and relevant project date. Ask for the volume, clause and a link to the source passage.</p>
         </div>
       </div>
     </details>

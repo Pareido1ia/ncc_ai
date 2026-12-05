@@ -1,11 +1,12 @@
 import { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
 import { WebStandardStreamableHTTPServerTransport } from '@modelcontextprotocol/sdk/server/webStandardStreamableHttp.js';
 import { z } from 'zod';
+import { clauseRank, prepareSearch } from './site/search.js';
 
 const instructions = `Search and read the NCC 2025 Markdown conversion. Cite the volume and exact clause, subclause, table or figure for every requirement. Check the relevant volume's Glossary for defined terms. Ask which jurisdiction applies; account for state and territory variations and follow cross-references, including Housing Provisions. Distinguish mandatory requirements from Explanatory Information, notes, applications, limitations and exemptions. Read surrounding clauses and subsequent pages when needed. Figures are linked in Markdown: do not infer dimensions from captions alone. Flag conversion gaps and verify consequential answers against https://ncc.abcb.gov.au/. Use list_ncc_volumes to identify the source version. Search is keyword based: try concise terms, synonyms and clause IDs rather than a whole question.`;
 const annotations = { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false };
 const result = (value) => ({ content: [{ type: 'text', text: JSON.stringify(value) }] });
-let indexPromise;
+let searchIndex;
 
 async function asset(env, origin, path) {
   const response = await env.ASSETS.fetch(new Request(new URL(path, origin)));
@@ -15,22 +16,17 @@ async function asset(env, origin, path) {
 
 function createServer(env, origin) {
   const server = new McpServer({ name: 'NCC AI', version: '1.0.0' }, { instructions });
-  const loadIndex = () => {
-    if (!indexPromise) {
-      indexPromise = asset(env, origin, '/data/mcp-index.json').then(r => r.json()).catch(error => {
-        indexPromise = undefined;
-        throw error;
-      });
-    }
-    return indexPromise;
-  };
+  const readJson = async (path) => (await asset(env, origin, path)).json();
   server.registerTool('list_ncc_volumes', {
-    description: 'List available NCC volumes, their IDs and the source content version.',
+    description: 'List available NCC volumes, their IDs and the XML source version for each.',
     inputSchema: {}, annotations,
-  }, async () => result({
-    version: (await loadIndex()).version,
-    volumes: await (await asset(env, origin, '/data/volumes.json')).json(),
-  }));
+  }, async () => {
+    const [version, volumes] = await Promise.all([
+      readJson('/data/content-version.json'),
+      readJson('/data/volumes.json'),
+    ]);
+    return result({ version, volumes });
+  });
   server.registerTool('search_ncc', {
     description: 'Search NCC topics, phrases, clause IDs, tables and figures. Use short keywords and optional volume ID. Returns excerpts, source lines and reader URLs. Follow with read_ncc_file for context, Glossary definitions and variations.',
     inputSchema: {
@@ -39,18 +35,29 @@ function createServer(env, origin) {
       max_results: z.number().int().min(1).max(15).default(8),
     }, annotations,
   }, async ({ query, volume, max_results }) => {
-    const index = await loadIndex();
-    const terms = [...new Set(query.toLowerCase().match(/[\p{L}\p{N}_]+/gu) || [])];
+    const { clause, terms } = prepareSearch(query);
+    if (!searchIndex) searchIndex = await readJson('/data/mcp-index.json');
+    const index = searchIndex;
     const scores = new Map();
     for (const term of terms) {
-      for (const [id, weight] of index.postings[term] || []) {
+      if (!Object.hasOwn(index.postings, term)) continue;
+      for (const [id, weight] of index.postings[term]) {
         if (volume && index.entries[id].volume !== volume) continue;
         const previous = scores.get(id) || { score: 0, matched: 0 };
         scores.set(id, { score: previous.score + weight, matched: previous.matched + 1 });
       }
     }
-    const hits = [...scores].sort((a, b) => b[1].matched - a[1].matched || b[1].score - a[1].score)
-      .slice(0, max_results).map(([id]) => ({ ...index.entries[id], url: new URL('/' + index.entries[id].href, origin).href }));
+    const hits = [...scores].map(([id, score]) => {
+      const entry = index.entries[id];
+      return { entry, exact: clauseRank(entry.heading, clause), ...score };
+    })
+      .sort((a, b) => b.exact - a.exact || b.matched - a.matched || b.score - a.score)
+      .slice(0, max_results)
+      .map(({ entry }) => ({
+        ...entry,
+        sourceVersion: index.version.source_package_versions[entry.volume],
+        url: new URL('/' + entry.href, origin).href,
+      }));
     return result({ version: index.version, results: hits, guidance: 'Read full context with read_ncc_file. If no matches, try shorter terms or list_ncc_volumes for valid volume IDs.' });
   });
   server.registerTool('read_ncc_file', {

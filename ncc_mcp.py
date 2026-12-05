@@ -15,6 +15,11 @@ MARKDOWN = ROOT / "markdown"
 CONTENT_VERSION = json.loads(
     (ROOT / "distribution" / "content-version.json").read_text(encoding="utf-8")
 )
+SOURCE_VERSIONS = CONTENT_VERSION["source_package_versions"]
+CLAUSE_ID = r"(?:\d+(?:\.\d+)+[a-z]?|[a-z]+\d+[a-z]+\d+[a-z]?)"
+CLAUSE_REFERENCE = rf"(?:(act|nsw|nt|qld|sa|tas|vic|wa)\s+)?({CLAUSE_ID})"
+CLAUSE_QUERY = re.compile(rf"(?:clause\s+)?{CLAUSE_REFERENCE}(?:\s*\([^()]+\))*\.?")
+CLAUSE_HEADING = re.compile(rf"{CLAUSE_REFERENCE}(?=\s|$)")
 VOLUME_NAMES = {
     "ncc-2025-abcb-housing-provisions": "NCC 2025 ABCB Housing Provisions",
     "ncc-2025-livable-housing-design": "NCC 2025 Livable Housing Design",
@@ -27,8 +32,8 @@ mcp = FastMCP("NCC AI", instructions=(
     "clause, subclause, table or figure. Check Glossary definitions, state and "
     "territory variations, and cross-references. This conversion can have gaps; "
     "direct users to verify consequential answers against https://ncc.abcb.gov.au/. "
-    f"Content basis: {CONTENT_VERSION['edition']}, {CONTENT_VERSION['source']} "
-    f"{CONTENT_VERSION['source_package_version']}."
+    f"Content basis: {CONTENT_VERSION['edition']}, {CONTENT_VERSION['source']}. "
+    "Use list_ncc_volumes to check the source version for each volume."
 ))
 
 
@@ -81,11 +86,22 @@ def _tokens(value: str) -> list[str]:
     return re.findall(r"[\w]+", value.casefold(), flags=re.UNICODE)
 
 
+def _clause_rank(heading: str, query: re.Match[str] | None) -> int:
+    if query is None:
+        return 0
+    match = CLAUSE_HEADING.match(heading)
+    if match is None or match[2] != query[2]:
+        return 0
+    if match[1] == query[1]:
+        return 2
+    return 0 if match[1] and query[1] else 1
+
+
 @mcp.tool()
 def list_ncc_volumes() -> str:
-    """List available volumes and identify the source content version."""
-    volumes = "\n".join(f"{volume}: {name}" for volume, name in VOLUME_NAMES.items())
-    basis = f"Content basis: {CONTENT_VERSION['edition']}, {CONTENT_VERSION['source']} {CONTENT_VERSION['source_package_version']}"
+    """List available volumes and the source version for each."""
+    volumes = "\n".join(f"{volume}: {name} (source {SOURCE_VERSIONS[volume]})" for volume, name in VOLUME_NAMES.items())
+    basis = f"Content basis: {CONTENT_VERSION['edition']}, {CONTENT_VERSION['source']}"
     return f"{basis}\n\n{volumes}"
 
 
@@ -96,28 +112,32 @@ def search_ncc(query: str, volume: str = "", max_results: int = 8) -> str:
     `volume` is optional; use a volume id such as `ncc-2025-volume-one` to
     narrow the search. Returns ranked text passages with source paths.
     """
-    terms = list(dict.fromkeys(_tokens(query)))
+    query_text = query.casefold().strip()
+    clause = CLAUSE_QUERY.fullmatch(query_text)
+    keyword_query = clause[2] if clause else query_text
+    terms = list(dict.fromkeys(_tokens(keyword_query)))
     if not terms:
         return "Enter a topic, phrase, or clause number to search."
     max_results = max(1, min(int(max_results), 15))
     normalized_volume = volume.strip().casefold()
-    hits: list[tuple[int, dict[str, str]]] = []
+    hits: list[tuple[int, int, dict[str, str]]] = []
     for record in _corpus():
         if normalized_volume and normalized_volume not in record["path"].casefold() and normalized_volume not in record["volume"].casefold():
             continue
         heading = record["heading"].casefold()
         haystack = f"{heading}\n{record['path']}\n{record['text']}".casefold()
-        score = 20 if query.casefold().strip() in heading else 0
+        exact = _clause_rank(heading, clause)
+        score = 20 if keyword_query in heading else 0
         for term in terms:
             score += min(10, heading.count(term)) * 8
             score += min(12, haystack.count(term))
-        if score:
-            hits.append((score, record))
-    hits.sort(key=lambda item: item[0], reverse=True)
+        if exact or score:
+            hits.append((exact, score, record))
+    hits.sort(key=lambda item: (item[0], item[1]), reverse=True)
     if not hits:
         return "No matches found. Try a shorter phrase, clause number, or volume id."
     output = []
-    for score, record in hits[:max_results]:
+    for _, score, record in hits[:max_results]:
         excerpt = re.sub(r"\s+", " ", record["text"]).strip()
         if len(excerpt) > 2200:
             excerpt = excerpt[:2200].rsplit(" ", 1)[0] + " … [passage shortened]"

@@ -1,6 +1,6 @@
 # NCC AI
 
-NCC AI makes the Australian National Construction Code (NCC) easier to search, read, and use with an AI assistant. The project converts the Australian Building Codes Board’s [NCC 2025 XML release v1.2](https://data.gov.au/data/dataset/national-construction-code-2025-version-1-2) to Markdown. It includes Volumes One, Two and Three, the ABCB Housing Provisions, and the Livable Housing Design Standard.
+NCC AI makes the Australian National Construction Code (NCC) easier to search, read, and use with an AI assistant. The project converts the Australian Building Codes Board’s NCC 2025 XML releases to Markdown. It includes Volumes One, Two and Three, the ABCB Housing Provisions, and the Livable Housing Design Standard. [Source versions by volume](distribution/content-version.json)
 
 ## Use NCC AI
 
@@ -19,7 +19,7 @@ For an NCC question, include the jurisdiction, building class if known, and rele
 | [`distribution/build.py`](distribution/build.py) | Builds the search site, reader pages, indexes, and download ZIPs from the Markdown |
 | [`distribution/site/`](distribution/site/) | Website source files and setup screenshots |
 | [`distribution/worker.js`](distribution/worker.js) | Hosted MCP endpoint on Cloudflare Workers |
-| [`distribution/content-version.json`](distribution/content-version.json) | Source release shown on the site, in downloads, and through MCP |
+| [`distribution/content-version.json`](distribution/content-version.json) | XML source release for each volume |
 
 ## Run it locally
 
@@ -34,7 +34,7 @@ Open [localhost:8000](http://127.0.0.1:8000/). To preview the built website and 
 
 The Cloudflare Worker builds and serves both from the same repo. The build command is `npm ci && python -m pip install -r requirements-build.txt && python distribution/build.py`. The deploy command is `npx wrangler deploy`.
 
-When the ABCB publishes an update, run `python ncc_to_md.py <source-zip>` with the updated archive, review the generated diff and any conversion warnings, and update the source version to match the files being distributed. See the [source update walkthrough](DISTRIBUTION.md#updating-the-ncc-files).
+When the ABCB publishes an update, run `python ncc_to_md.py <source-zip>` with the updated archive, review the generated diff and any conversion warnings, and update the source version for the volume you regenerated. See the [source update walkthrough](DISTRIBUTION.md#updating-the-ncc-files).
 
 ## Attribution and feedback
 
