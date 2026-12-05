@@ -22,7 +22,7 @@ VOLUME_NAMES = {
     "ncc-2025-volume-two": "NCC 2025 Volume Two",
     "ncc-2025-volume-three": "NCC 2025 Volume Three",
 }
-mcp = FastMCP("NCC 2025 Markdown", instructions=(
+mcp = FastMCP("NCC AI", instructions=(
     "Search and read the NCC 2025 Markdown conversion. Cite volume and exact "
     "clause, subclause, table or figure. Check Glossary definitions, state and "
     "territory variations, and cross-references. This conversion can have gaps; "

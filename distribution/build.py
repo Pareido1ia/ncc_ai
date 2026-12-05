@@ -19,6 +19,7 @@ ROOT = Path(__file__).resolve().parents[1]
 MARKDOWN = ROOT / "markdown"
 OUTPUT = ROOT / "dist"
 VERSION_FILE = ROOT / "distribution" / "content-version.json"
+DEFAULT_REPO_URL = "https://github.com/Pareido1ia/ncc_ai"
 VOLUME_NAMES = {
     "ncc-2025-abcb-housing-provisions": "ABCB Housing Provisions",
     "ncc-2025-livable-housing-design": "Livable Housing Design",
@@ -114,7 +115,13 @@ def render_toc(text: str) -> str:
     )
 
 
-def write_reader_pages(site: Path, repo_url: str) -> None:
+def render_footer(template: str, repo_url: str, home_href: str) -> str:
+    return template.replace("{{REPO_URL}}", html.escape(repo_url, quote=True)).replace(
+        "{{HOME_HREF}}", html.escape(home_href, quote=True)
+    )
+
+
+def write_reader_pages(site: Path, repo_url: str, footer_template: str) -> None:
     source_root = site / "source"
     content_version = json.loads(VERSION_FILE.read_text(encoding="utf-8"))
     version_label = content_version["source_package_version"]
@@ -135,15 +142,20 @@ def write_reader_pages(site: Path, repo_url: str) -> None:
             style_href = Path(os.path.relpath(site / "styles.css", target.parent)).as_posix()
             theme_href = style_href.replace("styles.css", "theme.js")
             search_href = Path(os.path.relpath(site / "index.html", target.parent)).as_posix()
+            footer = render_footer(footer_template, repo_url or DEFAULT_REPO_URL, search_href)
+            source_label = "View Markdown on GitHub" if repo_url else "View published NCC"
             html = f'''<!doctype html>
 <html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{source_file.stem}</title><script src="{theme_href}"></script><link rel="stylesheet" href="{style_href}"><script src="{style_href.replace('styles.css', 'reader.js')}" defer></script></head>
 <body><a class="skip-link" href="#content">Skip to NCC text</a>
-<header class="reader-header"><a href="{search_href}">← Back to NCC search</a><span> · </span><a href="{source_link}">View original Markdown in GitHub</a></header>
+<header class="reader-header">
+  <nav class="reader-nav" aria-label="Reader navigation">
+    <a href="{search_href}">← Back to NCC search</a>
+    <a href="{source_link}">{source_label}</a>
+  </nav>
+</header>
 <div class="reader-layout">{toc}<main id="content" class="markdown-body">{rendered}</main></div>
-<footer><p>Source files and conversion details are available in the <a href="{repo_url}">project repository</a>.</p>
-<p>Support this project: <a href="https://paypal.me/ryanlewis1823">Donate via PayPal</a>.</p>
-<p><a href="https://github.com/Pareido1ia/ncc_ai/issues">Report a problem or suggest an improvement</a>.</p></footer></body></html>'''
+{footer}</body></html>'''
             html = html.replace(
                 "</header>",
                 f"<button class=\"theme-toggle\" type=\"button\" data-theme-toggle aria-label=\"Switch to dark mode\" title=\"Switch to dark mode\"><svg class=\"theme-icon\" aria-hidden=\"true\" viewBox=\"0 0 24 24\" focusable=\"false\"><path d=\"M20.2 15.5A8.5 8.5 0 0 1 8.5 3.8 8.5 8.5 0 1 0 20.2 15.5Z\"/></svg></button></header><p class=\"source-version reader-version\">Content basis: {content_version['edition']} · {content_version['source']} {version_label}</p>",
@@ -168,12 +180,16 @@ def main() -> None:
     shutil.copytree(ROOT / "distribution" / "site", site, dirs_exist_ok=True)
 
     repo_url = (args.repo_url or github_repo_url()).rstrip("/")
+    footer_template = (ROOT / "distribution" / "footer.html").read_text(encoding="utf-8").strip()
     content_version = json.loads(VERSION_FILE.read_text(encoding="utf-8"))
     version_label = content_version["source_package_version"]
     homepage = site / "index.html"
+    home_markup = homepage.read_text(encoding="utf-8")
+    home_markup = home_markup.replace("{{SOURCE_PACKAGE_VERSION}}", version_label)
+    home_markup = home_markup.replace("{{REPO_URL}}", html.escape(repo_url or DEFAULT_REPO_URL, quote=True))
     homepage.write_text(
-        homepage.read_text(encoding="utf-8").replace("{{SOURCE_PACKAGE_VERSION}}", version_label),
-        encoding="utf-8",
+        home_markup.replace("{{SITE_FOOTER}}", render_footer(footer_template, repo_url or DEFAULT_REPO_URL, "")),
+        encoding="utf-8"
     )
     bundle_readme = (ROOT / "distribution" / "BUNDLE-README.md").read_text(encoding="utf-8")
     bundle_readme = bundle_readme.replace("{{SOURCE_PACKAGE_VERSION}}", version_label)
@@ -223,7 +239,7 @@ def main() -> None:
     (data / 'mcp-index.json').write_text(json.dumps({
         'version': content_version, 'entries': mcp_entries, 'postings': mcp_postings,
     }, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
-    write_reader_pages(site, repo_url)
+    write_reader_pages(site, repo_url, footer_template)
     print(f"Built {len(volumes)} volume indexes and bundles in {out}")
 
 

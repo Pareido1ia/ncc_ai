@@ -9,7 +9,7 @@
   <link rel="stylesheet" href="styles.css">
   <script src="app.js" defer></script>
 </head>
-<body>
+<body class="home-page">
   <a class="skip-link" href="#main">Skip to search</a>
   <header class="site-header">
     <div class="site-header-top">
@@ -36,31 +36,108 @@
       <ol id="results" class="results" aria-label="Search results"></ol>
     </section>
 
-    <section class="downloads" aria-labelledby="downloads-heading">
-      <h2 id="downloads-heading">Download for your AI assistant</h2>
-      <p>Each ZIP contains one volume, the Markdown reading instructions, and a short guide for asking an assistant questions.</p>
-      <ul id="download-list" class="download-list"></ul>
-    </section>
+    <details class="info-panel">
+      <summary><h2 id="mcp-heading">Connect your AI with MCP</h2></summary>
+      <div class="info-panel-content">
+        <p>Connect <strong>NCC AI</strong> to let your assistant search and read this site’s NCC conversion as you chat. Ask by topic or clause number.</p>
+        <div class="mcp-address">
+          <code id="mcp-url">https://ncc-ai.rl-site.workers.dev/mcp</code>
+          <button type="button" id="copy-mcp-url" hidden>Copy MCP URL</button>
+        </div>
+        <p id="mcp-copy-status" class="mcp-copy-status" role="status"></p>
+        <p>If your app asks for a transport, choose <strong>Streamable HTTP</strong>. The NCC server uses <strong>no authentication</strong>.</p>
 
-    <section aria-labelledby="mcp-heading">
-      <h2 id="mcp-heading">Connect your AI with MCP</h2>
-      <p>Add this server URL in an AI app that supports remote MCP connections (Streamable HTTP):</p>
-      <p><code id="mcp-url">/mcp</code></p>
-      <p>No login or API key is needed. Your assistant can search the NCC by topic, read the source passages, and follow references across volumes. You can ask normal questions; you do not need clause numbers.</p>
-      <p>Connection options depend on your AI app and account. This is a connection address for your AI app, rather than a web page.</p>
-    </section>
+        <details class="setup-option">
+          <summary><h3>Claude on the web or desktop</h3></summary>
+          <div class="setup-option-content">
+            <ol>
+              <li>
+                Open <a href="https://claude.ai/plugins">Plugins</a> and choose <strong>Add → Add custom connector</strong>.
+                <figure class="setup-screenshot">
+                  <img src="setup-images/claude-add-connector.png" width="1021" height="350" loading="lazy" decoding="async" alt="Claude Plugins page with Add custom connector highlighted in the Add dropdown at the top right.">
+                  <figcaption><a href="setup-images/claude-add-connector.png" target="_blank" rel="noopener">Open the full-size Claude Plugins screenshot</a></figcaption>
+                </figure>
+                <details class="setup-variant">
+                  <summary>If your sidebar says Customize</summary>
+                  <p>Open <strong>Customize → Connectors</strong> and select <strong>+ Custom</strong>.</p>
+                  <figure class="setup-screenshot">
+                    <img src="setup-images/claude-custom-connector.png" width="737" height="230" loading="lazy" decoding="async" alt="Claude Connectors tab with the plus Custom button to the right of the search box.">
+                    <figcaption><a href="setup-images/claude-custom-connector.png" target="_blank" rel="noopener">Open the full-size Claude Connectors screenshot</a></figcaption>
+                  </figure>
+                </details>
+              </li>
+              <li>Paste the MCP URL, name the connector <strong>NCC AI</strong> if asked, and choose <strong>No sign-in</strong>.</li>
+              <li>In a chat, open the <strong>+</strong> menu and enable the connector under <strong>Connectors</strong>.</li>
+            </ol>
+            <p>Claude Free supports one custom connector. A Team or Enterprise owner may need to add it first. <a href="https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp">Claude connector guide</a></p>
+          </div>
+        </details>
 
-    <aside class="notice" aria-labelledby="notice-heading">
-      <h2 id="notice-heading">About this text</h2>
-      <p>This is a Markdown conversion of the NCC, not the authoritative legal text. It may contain conversion gaps. Check consequential answers against the <a href="https://ncc.abcb.gov.au/">published NCC</a>.</p>
-      <p>Clause numbers are only unique within a volume. State and territory variations, defined terms, and cross-references can affect an answer. Search results are references to the source text, not compliance advice.</p>
-      <p><strong>Source licence and attribution:</strong> NCC 2025 source material was provided by the Australian Building Codes Board under the <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0 licence</a>. The publication excludes third-party material, trade marks, images, and photographs from that licence. Required attribution: “The National Construction Code 2025 was provided by the Australian Building Codes Board under the CC BY 4.0 licence.” <a href="source/ncc-2025-volume-one/parts/001-Copyright-Licence-Notice-and-Acknowledgment-of-Country.html">Read the source notice</a>. This describes the NCC source material; it does not set a licence for this site's code.</p>
-    </aside>
+        <details class="setup-option">
+          <summary><h3>ChatGPT on the web</h3></summary>
+          <div class="setup-option-content">
+            <ol>
+              <li>
+                Open <a href="https://chatgpt.com/plugins">Plugins</a>, then choose <strong>Add → Add custom MCP server</strong>.
+                <figure class="setup-screenshot">
+                  <img src="setup-images/chatgpt-add-mcp.png" width="782" height="220" loading="lazy" decoding="async" alt="ChatGPT Plugins page with Add custom MCP server highlighted at the bottom of the Add dropdown.">
+                  <figcaption><a href="setup-images/chatgpt-add-mcp.png" target="_blank" rel="noopener">Open the full-size ChatGPT Plugins screenshot</a></figcaption>
+                </figure>
+              </li>
+              <li>Name it <strong>NCC AI</strong> and paste the MCP URL.</li>
+              <li>In the <strong>Authentication</strong> dropdown, change <strong>OAuth</strong> to <strong>No authentication</strong>. Review the setup prompt, create the plugin, and install it.</li>
+              <li>In a new chat, type <strong>@</strong> and select <strong>NCC AI</strong>.</li>
+            </ol>
+            <p>OpenAI lists custom connections for Business and Enterprise/Edu, subject to workspace permissions, and read-only connections for Pro. If the option is missing, <a href="#downloads-heading">use the Markdown downloads</a>. <a href="https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt">ChatGPT setup and permissions</a></p>
+          </div>
+        </details>
+
+        <details class="setup-option">
+          <summary><h3>Gemini on the web</h3></summary>
+          <div class="setup-option-content">
+            <p>Google currently lists custom web apps for adults in the US with a personal Google account, History on, and English. In Australia, try <a href="#downloads-heading">the Markdown downloads</a> or GitHub import. <a href="https://support.google.com/gemini/answer/17209137?hl=en">Gemini custom app requirements</a></p>
+            <ol>
+              <li>Open Gemini in a browser and go to <strong>Settings → Connected Apps</strong>. Some accounts show it under <strong>Personal Intelligence</strong>.</li>
+              <li>Under <strong>Custom apps</strong>, paste the MCP URL and follow the prompts. In a chat, type <strong>@</strong> to select the connected app.</li>
+            </ol>
+            <p>If available, you can also choose <strong>Add files → Import code</strong> in Gemini and import the <a href="{{REPO_URL}}">GitHub repository</a>. This is a snapshot, so reimport it for later updates. <a href="https://support.google.com/gemini/answer/16176929?hl=en">Gemini GitHub import guide</a></p>
+          </div>
+        </details>
+
+        <details class="setup-option">
+          <summary><h3>Other AI apps</h3></summary>
+          <div class="setup-option-content">
+            <p>Look for a setting called <strong>MCP servers</strong> or <strong>Custom connectors</strong>. Add a remote server named <strong>NCC AI</strong> with the URL above.</p>
+            <h4 id="downloads-heading">Download Markdown if your app can’t connect</h4>
+            <p>Each ZIP contains one volume, figures, and instructions for AI assistants.</p>
+            <ul id="download-list" class="download-list"></ul>
+            <ol>
+              <li>Download the volume you need and unzip it.</li>
+              <li>Open the volume’s <code>index.md</code> to find the relevant Part files. Upload those Markdown files and <code>AGENTS.md</code> to a chat that accepts file uploads. Attach relevant figures separately if your app supports them.</li>
+              <li>Ask the assistant to use the attached files, cite the volume and clause, and check state or territory variations. Add the relevant files from other volumes when the text refers to them.</li>
+            </ol>
+            <p>If your AI can work with local folders, open the extracted folder and tell it to start with <code>AGENTS.md</code>.</p>
+          </div>
+        </details>
+
+        <div class="mcp-check">
+          <h3>Check that it works</h3>
+          <p>With the connector selected, ask:</p>
+          <blockquote>Use NCC AI to list the available volumes and tell me the XML source version.</blockquote>
+          <p>It should list five volumes and report <strong>{{SOURCE_PACKAGE_VERSION}}</strong>. For a building question, include the state or territory, building class if known, and relevant project date. Ask for the volume, clause and a link to the source passage.</p>
+        </div>
+      </div>
+    </details>
+
+    <details class="info-panel notice">
+      <summary><h2 id="notice-heading">About this text</h2></summary>
+      <div class="info-panel-content">
+        <p>This is a Markdown conversion of the NCC, not the authoritative legal text. It may contain conversion gaps. Check consequential answers against the <a href="https://ncc.abcb.gov.au/">published NCC</a>.</p>
+        <p>Clause numbers are only unique within a volume. State and territory variations, defined terms, and cross-references can affect an answer. Search results are references to the source text, not compliance advice.</p>
+        <p><strong>Source licence:</strong> The publication excludes third-party material, trade marks, images, and photographs from the NCC’s <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0 licence</a>. <a href="source/ncc-2025-volume-one/parts/001-Copyright-Licence-Notice-and-Acknowledgment-of-Country.html">Read the source notice</a> or <a href="{{REPO_URL}}/blob/main/LICENSE.md">see the separate project code licence</a>.</p>
+      </div>
+    </details>
   </main>
-  <footer>
-    <p>Source files and conversion details are available in the <a id="repo-link" href="https://github.com/Pareido1ia/ncc_ai">project repository</a>.</p>
-    <p>Support this project: <a href="https://paypal.me/ryanlewis1823">Donate via PayPal</a>.</p>
-    <p><a href="https://github.com/Pareido1ia/ncc_ai/issues">Report a problem or suggest an improvement</a>.</p>
-  </footer>
+  {{SITE_FOOTER}}
 </body>
 </html>

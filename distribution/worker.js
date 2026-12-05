@@ -14,7 +14,7 @@ async function asset(env, origin, path) {
 }
 
 function createServer(env, origin) {
-  const server = new McpServer({ name: 'NCC 2025 Markdown', version: '1.0.0' }, { instructions });
+  const server = new McpServer({ name: 'NCC AI', version: '1.0.0' }, { instructions });
   const loadIndex = () => {
     if (!indexPromise) {
       indexPromise = asset(env, origin, '/data/mcp-index.json').then(r => r.json()).catch(error => {

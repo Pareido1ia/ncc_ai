@@ -7,8 +7,48 @@ const downloadList = document.querySelector("#download-list");
 const siteBase = new URL("./", document.baseURI);
 const volumesUrl = new URL("data/volumes.json", siteBase);
 const cache = new Map();
-const mcpUrl = document.querySelector('#mcp-url');
-if (mcpUrl) mcpUrl.textContent = new URL('/mcp', window.location.origin).href;
+const mcpUrl = document.querySelector("#mcp-url");
+const copyMcpUrl = document.querySelector("#copy-mcp-url");
+const copyStatus = document.querySelector("#mcp-copy-status");
+
+// Local previews still show an address hosted online for remote AI clients.
+if (window.location.protocol === "https:") {
+  mcpUrl.textContent = new URL("/mcp", window.location.origin).href;
+}
+
+if (navigator.clipboard?.writeText) {
+  copyMcpUrl.hidden = false;
+  copyMcpUrl.addEventListener("click", async () => {
+    try {
+      await navigator.clipboard.writeText(mcpUrl.textContent);
+      copyStatus.textContent = "MCP URL copied.";
+    } catch {
+      copyStatus.textContent = "Select and copy the URL manually.";
+    }
+  });
+}
+
+function openLinkedPanel() {
+  const heading = document.getElementById(window.location.hash.slice(1));
+  const panels = "details.info-panel, details.setup-option";
+  let panel = heading?.closest(panels);
+  let opened = false;
+  while (panel) {
+    if (!panel.open) {
+      panel.open = true;
+      opened = true;
+    }
+    panel = panel.parentElement.closest(panels);
+  }
+  if (opened) requestAnimationFrame(() => heading.scrollIntoView({ block: "start" }));
+}
+
+openLinkedPanel();
+window.addEventListener("hashchange", openLinkedPanel);
+document.addEventListener("click", (event) => {
+  const anchor = event.target.closest('a[href^="#"]');
+  if (anchor && anchor.hash === window.location.hash) openLinkedPanel();
+});
 
 function text(tag, className, value) {
   const node = document.createElement(tag);
