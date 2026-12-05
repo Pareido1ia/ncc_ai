@@ -132,10 +132,11 @@ def write_reader_pages(site: Path, repo_url: str) -> None:
             repo_path = source_file.relative_to(ROOT).as_posix()
             source_link = f"{repo_url}/blob/main/{repo_path}" if repo_url else "https://ncc.abcb.gov.au/"
             style_href = Path(os.path.relpath(site / "styles.css", target.parent)).as_posix()
+            theme_href = style_href.replace("styles.css", "theme.js")
             search_href = Path(os.path.relpath(site / "index.html", target.parent)).as_posix()
             html = f'''<!doctype html>
 <html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{source_file.stem}</title><link rel="stylesheet" href="{style_href}"><script src="{style_href.replace('styles.css', 'reader.js')}" defer></script></head>
+<title>{source_file.stem}</title><script src="{theme_href}"></script><link rel="stylesheet" href="{style_href}"><script src="{style_href.replace('styles.css', 'reader.js')}" defer></script></head>
 <body><a class="skip-link" href="#content">Skip to NCC text</a>
 <header class="reader-header"><a href="{search_href}">← Back to NCC search</a><span> · </span><a href="{source_link}">View original Markdown in GitHub</a></header>
 <div class="reader-layout">{toc}<main id="content" class="markdown-body">{rendered}</main></div>
@@ -144,7 +145,7 @@ def write_reader_pages(site: Path, repo_url: str) -> None:
 <p><a href="https://github.com/Pareido1ia/ncc_ai/issues">Report a problem or suggest an improvement</a>.</p></footer></body></html>'''
             html = html.replace(
                 "</header>",
-                f"</header><p class=\"source-version reader-version\">Content basis: {content_version['edition']} · {content_version['source']} {version_label}</p>",
+                f"<button class=\"theme-toggle\" type=\"button\" data-theme-toggle aria-label=\"Switch to dark mode\" title=\"Switch to dark mode\"><svg class=\"theme-icon\" aria-hidden=\"true\" viewBox=\"0 0 24 24\" focusable=\"false\"><path d=\"M20.2 15.5A8.5 8.5 0 0 1 8.5 3.8 8.5 8.5 0 1 0 20.2 15.5Z\"/></svg></button></header><p class=\"source-version reader-version\">Content basis: {content_version['edition']} · {content_version['source']} {version_label}</p>",
                 1,
             )
             target.write_text(html, encoding="utf-8")
@@ -185,7 +186,7 @@ def main() -> None:
             json.dumps(records, ensure_ascii=False, separators=(",", ":")), encoding="utf-8"
         )
 
-        bundle_name = f"{slug}-markdown.zip"
+        bundle_name = f"{slug}-markdown-{version_label}.zip"
         bundle_path = downloads / bundle_name
         with zipfile.ZipFile(bundle_path, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=7) as archive:
             archive.write(ROOT / "markdown" / "AGENTS.md", "AGENTS.md")
@@ -193,7 +194,7 @@ def main() -> None:
             for item in sorted(folder.rglob("*")):
                 if item.is_file():
                     archive.write(item, (Path(slug) / item.relative_to(folder)).as_posix())
-        volumes.append({"id": slug, "name": title, "index": f"data/{slug}.json", "download": f"downloads/{bundle_name}", "parts": len(part_files)})
+        volumes.append({"id": slug, "name": title, "index": f"data/{slug}.json", "download": f"downloads/{bundle_name}", "parts": len(part_files), "sourceVersion": version_label})
 
     (data / "volumes.json").write_text(
         json.dumps(volumes, ensure_ascii=False, indent=2), encoding="utf-8"

@@ -101,7 +101,7 @@ fetch(volumesUrl).then((response) => {
     const li = document.createElement("li");
     const link = document.createElement("a");
     link.href = new URL(volume.download, siteBase).href;
-    link.textContent = `${volume.name} (${volume.parts} Markdown files)`;
+    link.textContent = `${volume.name} — source ${volume.sourceVersion} (${volume.parts} Markdown files)`;
     link.setAttribute("download", "");
     li.append(link);
     downloadList.append(li);
