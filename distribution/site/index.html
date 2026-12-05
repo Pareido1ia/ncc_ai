@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Search the NCC 2025 Markdown conversion and download files for use with your AI assistant.">
+  <title>Search the NCC 2025 Markdown</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to search</a>
+  <header class="site-header">
+    <p class="eyebrow">Australian National Construction Code</p>
+    <h1>Search the NCC 2025</h1>
+    <p class="source-version">Content basis: NCC 2025 · ABCB XML source ZIPs {{SOURCE_PACKAGE_VERSION}}</p>
+    <p class="intro">Search the converted Markdown, open the source passage, or download a volume to use with your own AI assistant.</p>
+  </header>
+  <main id="main">
+    <section class="search-panel" aria-labelledby="search-heading">
+      <h2 id="search-heading">Find NCC content</h2>
+      <form id="search-form" role="search">
+        <label for="query">Search by topic, phrase, or clause number</label>
+        <div class="search-row">
+          <input id="query" name="q" type="search" autocomplete="off" placeholder="e.g. fire separation or C2D4" required>
+          <button type="submit">Search</button>
+        </div>
+        <label for="volume">Limit to a volume (optional)</label>
+        <select id="volume" name="volume"><option value="">All volumes</option></select>
+      </form>
+      <p id="status" class="status" role="status" aria-live="polite">Loading volume list…</p>
+      <ol id="results" class="results" aria-label="Search results"></ol>
+    </section>
+
+    <section class="downloads" aria-labelledby="downloads-heading">
+      <h2 id="downloads-heading">Download for your AI assistant</h2>
+      <p>Each ZIP contains one volume, the Markdown reading instructions, and a short guide for asking an assistant questions.</p>
+      <ul id="download-list" class="download-list"></ul>
+    </section>
+
+    <aside class="notice" aria-labelledby="notice-heading">
+      <h2 id="notice-heading">About this text</h2>
+      <p>This is a Markdown conversion of the NCC, not the authoritative legal text. It may contain conversion gaps. Check consequential answers against the <a href="https://ncc.abcb.gov.au/">published NCC</a>.</p>
+      <p>Clause numbers are only unique within a volume. State and territory variations, defined terms, and cross-references can affect an answer. Search results are references to the source text, not compliance advice.</p>
+      <p><strong>Source licence and attribution:</strong> NCC 2025 source material was provided by the Australian Building Codes Board under the <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0 licence</a>. The publication excludes third-party material, trade marks, images, and photographs from that licence. Required attribution: “The National Construction Code 2025 was provided by the Australian Building Codes Board under the CC BY 4.0 licence.” <a href="source/ncc-2025-volume-one/parts/001-Copyright-Licence-Notice-and-Acknowledgment-of-Country.html">Read the source notice</a>. This describes the NCC source material; it does not set a licence for this site's code.</p>
+    </aside>
+  </main>
+  <footer>
+    <p>Source files and conversion details are available in the <a id="repo-link" href="https://github.com/Pareido1ia/ncc_ai">project repository</a>.</p>
+    <p>Support this project: <a href="https://paypal.me/ryanlewis1823">Donate via PayPal</a>.</p>
+    <p><a href="https://github.com/Pareido1ia/ncc_ai/issues">Report a problem or suggest an improvement</a>.</p>
+  </footer>
+</body>
+</html>

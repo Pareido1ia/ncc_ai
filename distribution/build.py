@@ -1,0 +1,206 @@
+#!/usr/bin/env python3
+"""Build the static NCC search site and per-volume AI download bundles."""
+
+from __future__ import annotations
+
+import html
+import json
+import re
+import shutil
+import subprocess
+import zipfile
+import os
+from pathlib import Path
+
+import markdown
+
+ROOT = Path(__file__).resolve().parents[1]
+MARKDOWN = ROOT / "markdown"
+OUTPUT = ROOT / "dist"
+VERSION_FILE = ROOT / "distribution" / "content-version.json"
+VOLUME_NAMES = {
+    "ncc-2025-abcb-housing-provisions": "ABCB Housing Provisions",
+    "ncc-2025-livable-housing-design": "Livable Housing Design",
+    "ncc-2025-volume-one": "NCC 2025 Volume One",
+    "ncc-2025-volume-two": "NCC 2025 Volume Two",
+    "ncc-2025-volume-three": "NCC 2025 Volume Three",
+}
+
+
+def github_repo_url() -> str:
+    try:
+        remote = subprocess.check_output(
+            ["git", "remote", "get-url", "origin"], cwd=ROOT, text=True
+        ).strip()
+    except (subprocess.CalledProcessError, FileNotFoundError):
+        return ""
+    remote = re.sub(r"\.git$", "", remote)
+    if remote.startswith("git@github.com:"):
+        remote = "https://github.com/" + remote.removeprefix("git@github.com:")
+    return remote.rstrip("/") if remote.startswith("https://github.com/") else ""
+
+
+def sections(path: Path, volume: str) -> list[dict[str, str]]:
+    text = path.read_text(encoding="utf-8-sig")
+    lines = text.splitlines()
+    title = path.stem
+    current_heading = title
+    current_line = 1
+    collected: list[str] = []
+    result: list[dict[str, str]] = []
+
+    def add_section() -> None:
+        body = "\n".join(collected).strip()
+        if not body:
+            return
+        rel = path.relative_to(MARKDOWN).with_suffix(".html").as_posix()
+        href = f"source/{rel}#L{current_line}"
+        result.append({
+            "volume": volume,
+            "file": path.name,
+            "heading": current_heading,
+            "href": href,
+            "text": body,
+        })
+
+    for number, line in enumerate(lines, start=1):
+        if line.startswith("#"):
+            add_section()
+            current_heading = line.lstrip("# ").strip() or title
+            current_line = number
+            collected = [line]
+        else:
+            collected.append(line)
+    add_section()
+    return result
+
+
+def render_markdown(text: str) -> str:
+    """Render a source file and put line anchors on its Markdown headings."""
+    anchored = []
+    for number, line in enumerate(text.splitlines(), start=1):
+        if re.match(r"^#{1,6}\s", line):
+            line = f"{line} {{#L{number}}}"
+        anchored.append(line)
+    body = markdown.markdown(
+        "\n".join(anchored),
+        extensions=["tables", "attr_list", "fenced_code", "footnotes", "sane_lists", "toc"],
+        output_format="html5",
+    )
+    # Internal Markdown links should stay within the rendered reader pages.
+    body = re.sub(r'(href="[^"#]+)\.md((?:#[^"]*)?")', r"\1.html\2", body)
+    return re.sub(r"(<table\b[^>]*>.*?</table>)", r'<div class="table-wrap">\1</div>', body, flags=re.DOTALL)
+
+
+def render_toc(text: str) -> str:
+    links = []
+    for number, line in enumerate(text.splitlines(), start=1):
+        match = re.match(r"^(#{2,6})\s+(.+?)\s*#*\s*$", line)
+        if not match:
+            continue
+        level = len(match.group(1))
+        label = re.sub(r"\s+\{#L\d+\}$", "", match.group(2)).strip()
+        label = re.sub(r"!?\[([^\]]*)\]\([^)]*\)", r"\1", label)
+        label = re.sub(r"[*_`~]", "", label).strip()
+        links.append(
+            f'<li style="--toc-depth: {level - 2}"><a href="#L{number}">{html.escape(label)}</a></li>'
+        )
+    if not links:
+        return ""
+    return (
+        '<nav class="reader-toc" aria-label="On this page"><details>'
+        '<summary>On this page</summary><ul>' + "".join(links) + '</ul></details></nav>'
+    )
+
+
+def write_reader_pages(site: Path, repo_url: str) -> None:
+    source_root = site / "source"
+    content_version = json.loads(VERSION_FILE.read_text(encoding="utf-8"))
+    version_label = content_version["source_package_version"]
+    for folder in sorted(p for p in MARKDOWN.iterdir() if p.is_dir()):
+        target_volume = source_root / folder.name
+        images = folder / "images"
+        if images.is_dir():
+            shutil.copytree(images, target_volume / "images", dirs_exist_ok=True)
+        for source_file in sorted(folder.rglob("*.md")):
+            relative = source_file.relative_to(folder).with_suffix(".html")
+            target = target_volume / relative
+            target.parent.mkdir(parents=True, exist_ok=True)
+            original = source_file.read_text(encoding="utf-8-sig")
+            rendered = render_markdown(original)
+            toc = render_toc(original)
+            repo_path = source_file.relative_to(ROOT).as_posix()
+            source_link = f"{repo_url}/blob/main/{repo_path}" if repo_url else "https://ncc.abcb.gov.au/"
+            style_href = Path(os.path.relpath(site / "styles.css", target.parent)).as_posix()
+            search_href = Path(os.path.relpath(site / "index.html", target.parent)).as_posix()
+            html = f'''<!doctype html>
+<html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{source_file.stem}</title><link rel="stylesheet" href="{style_href}"><script src="{style_href.replace('styles.css', 'reader.js')}" defer></script></head>
+<body><a class="skip-link" href="#content">Skip to NCC text</a>
+<header class="reader-header"><a href="{search_href}">← Back to NCC search</a><span> · </span><a href="{source_link}">View original Markdown in GitHub</a></header>
+<div class="reader-layout">{toc}<main id="content" class="markdown-body">{rendered}</main></div>
+<footer><p>Source files and conversion details are available in the <a href="{repo_url}">project repository</a>.</p>
+<p>Support this project: <a href="https://paypal.me/ryanlewis1823">Donate via PayPal</a>.</p>
+<p><a href="https://github.com/Pareido1ia/ncc_ai/issues">Report a problem or suggest an improvement</a>.</p></footer></body></html>'''
+            html = html.replace(
+                "</header>",
+                f"</header><p class=\"source-version reader-version\">Content basis: {content_version['edition']} · {content_version['source']} {version_label}</p>",
+                1,
+            )
+            target.write_text(html, encoding="utf-8")
+
+
+def main() -> None:
+    import argparse
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--repo-url", help="GitHub repository URL used for source citations")
+    args = parser.parse_args()
+    out = OUTPUT
+    site = out / "site"
+    downloads = site / "downloads"
+    data = site / "data"
+    if out.exists():
+        shutil.rmtree(out)
+    data.mkdir(parents=True)
+    downloads.mkdir(parents=True)
+    shutil.copytree(ROOT / "distribution" / "site", site, dirs_exist_ok=True)
+
+    repo_url = (args.repo_url or github_repo_url()).rstrip("/")
+    content_version = json.loads(VERSION_FILE.read_text(encoding="utf-8"))
+    version_label = content_version["source_package_version"]
+    homepage = site / "index.html"
+    homepage.write_text(
+        homepage.read_text(encoding="utf-8").replace("{{SOURCE_PACKAGE_VERSION}}", version_label),
+        encoding="utf-8",
+    )
+    bundle_readme = (ROOT / "distribution" / "BUNDLE-README.md").read_text(encoding="utf-8")
+    bundle_readme = bundle_readme.replace("{{SOURCE_PACKAGE_VERSION}}", version_label)
+    volumes = []
+    for folder in sorted(p for p in MARKDOWN.iterdir() if p.is_dir()):
+        slug = folder.name
+        title = VOLUME_NAMES.get(slug, slug.replace("-", " ").title())
+        part_files = sorted((folder / "parts").glob("*.md"))
+        records = [row for part in part_files for row in sections(part, title)]
+        (data / f"{slug}.json").write_text(
+            json.dumps(records, ensure_ascii=False, separators=(",", ":")), encoding="utf-8"
+        )
+
+        bundle_name = f"{slug}-markdown.zip"
+        bundle_path = downloads / bundle_name
+        with zipfile.ZipFile(bundle_path, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=7) as archive:
+            archive.write(ROOT / "markdown" / "AGENTS.md", "AGENTS.md")
+            archive.writestr("README-AI.md", bundle_readme)
+            for item in sorted(folder.rglob("*")):
+                if item.is_file():
+                    archive.write(item, (Path(slug) / item.relative_to(folder)).as_posix())
+        volumes.append({"id": slug, "name": title, "index": f"data/{slug}.json", "download": f"downloads/{bundle_name}", "parts": len(part_files)})
+
+    (data / "volumes.json").write_text(
+        json.dumps(volumes, ensure_ascii=False, indent=2), encoding="utf-8"
+    )
+    write_reader_pages(site, repo_url)
+    print(f"Built {len(volumes)} volume indexes and bundles in {out}")
+
+
+if __name__ == "__main__":
+    main()
