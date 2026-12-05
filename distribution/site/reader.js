@@ -1,3 +1,13 @@
+const readerHeader = document.querySelector(".reader-header");
+if (readerHeader) {
+  const updateHeaderHeight = () => {
+    const height = readerHeader.getBoundingClientRect().height;
+    document.documentElement.style.setProperty("--reader-header-height", `${height}px`);
+  };
+  updateHeaderHeight();
+  new ResizeObserver(updateHeaderHeight).observe(readerHeader, { box: "border-box" });
+}
+
 document.querySelectorAll(".markdown-body table").forEach((table) => {
   const header = table.querySelector("thead tr");
   if (!header) return;
@@ -20,4 +30,7 @@ if (tocDetails) {
   const setTocState = () => { tocDetails.open = desktop.matches; };
   setTocState();
   desktop.addEventListener("change", setTocState);
+  tocDetails.addEventListener("click", (event) => {
+    if (!desktop.matches && event.target.closest('a[href^="#"]')) tocDetails.open = false;
+  });
 }

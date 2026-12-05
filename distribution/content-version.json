@@ -1,6 +1,9 @@
 {
   "edition": "NCC 2025",
   "source": "ABCB XML source ZIPs",
+  "source_package_urls": {
+    "v1.2": "https://data.gov.au/data/dataset/national-construction-code-2025-version-1-2"
+  },
   "source_package_versions": {
     "ncc-2025-abcb-housing-provisions": "v1.2",
     "ncc-2025-livable-housing-design": "v1.2",

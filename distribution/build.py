@@ -121,12 +121,24 @@ def render_footer(template: str, repo_url: str, home_href: str) -> str:
     )
 
 
+def render_source_basis(content_version: dict, version: str | None) -> str:
+    edition = html.escape(content_version["edition"])
+    source = html.escape(content_version["source"])
+    if version is None:
+        return f"{edition} · {source} · versions vary by volume"
+    label = f"{source} {html.escape(version)}"
+    url = content_version.get("source_package_urls", {}).get(version)
+    if url:
+        label = f'<a href="{html.escape(url, quote=True)}">{label}</a>'
+    return f"{edition} · {label}"
+
+
 def write_reader_pages(
     site: Path, repo_url: str, footer_template: str, volume_folders: list[Path], content_version: dict
 ) -> None:
     source_root = site / "source"
     for folder in volume_folders:
-        version_label = content_version["source_package_versions"][folder.name]
+        source_basis = render_source_basis(content_version, content_version["source_package_versions"][folder.name])
         target_volume = source_root / folder.name
         images = folder / "images"
         if images.is_dir():
@@ -138,28 +150,24 @@ def write_reader_pages(
             original = source_file.read_text(encoding="utf-8-sig")
             rendered = render_markdown(original)
             toc = render_toc(original)
-            repo_path = source_file.relative_to(ROOT).as_posix()
-            source_link = f"{repo_url}/blob/main/{repo_path}" if repo_url else "https://ncc.abcb.gov.au/"
             style_href = Path(os.path.relpath(site / "styles.css", target.parent)).as_posix()
             theme_href = style_href.replace("styles.css", "theme.js")
             search_href = Path(os.path.relpath(site / "index.html", target.parent)).as_posix()
             footer = render_footer(footer_template, repo_url or DEFAULT_REPO_URL, search_href)
-            source_label = "View Markdown on GitHub" if repo_url else "View published NCC"
             html = f'''<!doctype html>
-<html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<html lang="en-AU" class="reader-page"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{source_file.stem}</title><script src="{theme_href}"></script><link rel="stylesheet" href="{style_href}"><script src="{style_href.replace('styles.css', 'reader.js')}" defer></script></head>
 <body><a class="skip-link" href="#content">Skip to NCC text</a>
 <header class="reader-header">
-  <nav class="reader-nav" aria-label="Reader navigation">
+  <nav aria-label="Reader navigation">
     <a href="{search_href}">← Back to NCC search</a>
-    <a href="{source_link}">{source_label}</a>
   </nav>
 </header>
 <div class="reader-layout">{toc}<main id="content" class="markdown-body">{rendered}</main></div>
 {footer}</body></html>'''
             html = html.replace(
                 "</header>",
-                f"<button class=\"theme-toggle\" type=\"button\" data-theme-toggle aria-label=\"Switch to dark mode\" title=\"Switch to dark mode\"><svg class=\"theme-icon\" aria-hidden=\"true\" viewBox=\"0 0 24 24\" focusable=\"false\"><path d=\"M20.2 15.5A8.5 8.5 0 0 1 8.5 3.8 8.5 8.5 0 1 0 20.2 15.5Z\"/></svg></button></header><p class=\"source-version reader-version\">Content basis: {content_version['edition']} · {content_version['source']} {version_label}</p>",
+                f"<button class=\"theme-toggle\" type=\"button\" data-theme-toggle aria-label=\"Switch to dark mode\" title=\"Switch to dark mode\"><svg class=\"theme-icon\" aria-hidden=\"true\" viewBox=\"0 0 24 24\" focusable=\"false\"><path d=\"M20.2 15.5A8.5 8.5 0 0 1 8.5 3.8 8.5 8.5 0 1 0 20.2 15.5Z\"/></svg></button></header><p class=\"source-version reader-version\">Content basis: {source_basis}</p>",
                 1,
             )
             target.write_text(html, encoding="utf-8")
@@ -168,7 +176,7 @@ def write_reader_pages(
 def main() -> None:
     import argparse
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--repo-url", help="GitHub repository URL used for source citations")
+    parser.add_argument("--repo-url", help="GitHub repository URL for project and licence links")
     args = parser.parse_args()
     volume_folders = sorted(p for p in MARKDOWN.iterdir() if p.is_dir())
     content_version = json.loads(VERSION_FILE.read_text(encoding="utf-8"))
@@ -185,12 +193,10 @@ def main() -> None:
             raise SystemExit(f"Invalid source version for {slug}: {version!r}. Use a label such as v1.2.")
     distinct_versions = set(volume_versions.values())
     if len(distinct_versions) == 1:
-        version_summary = next(iter(distinct_versions))
         # Keep the common version for clients that display only one value.
-        content_version["source_package_version"] = version_summary
+        content_version["source_package_version"] = next(iter(distinct_versions))
     else:
         content_version.pop("source_package_version", None)
-        version_summary = "· versions vary by volume"
 
     out = OUTPUT
     site = out / "site"
@@ -206,7 +212,8 @@ def main() -> None:
     footer_template = (ROOT / "distribution" / "footer.html").read_text(encoding="utf-8").strip()
     homepage = site / "index.html"
     home_markup = homepage.read_text(encoding="utf-8")
-    home_markup = home_markup.replace("{{SOURCE_VERSION_SUMMARY}}", version_summary)
+    source_basis = render_source_basis(content_version, content_version.get("source_package_version"))
+    home_markup = home_markup.replace("{{SOURCE_BASIS}}", source_basis)
     home_markup = home_markup.replace("{{REPO_URL}}", html.escape(repo_url or DEFAULT_REPO_URL, quote=True))
     homepage.write_text(
         home_markup.replace("{{SITE_FOOTER}}", render_footer(footer_template, repo_url or DEFAULT_REPO_URL, "")),

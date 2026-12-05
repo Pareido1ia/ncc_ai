@@ -25,7 +25,7 @@ folder contains a ZIP archive for each volume. To preview the site and MCP
 together, build the files, run `npm ci`, then run `npm run dev`. Wrangler
 prints the local address, with the MCP endpoint at `/mcp`.
 
-To set the GitHub source links explicitly when building, use:
+To set the GitHub project links explicitly when building, use:
 
 ```powershell
 python distribution/build.py --repo-url https://github.com/OWNER/REPOSITORY
@@ -72,7 +72,8 @@ any conversion warnings. In
 [`distribution/content-version.json`](distribution/content-version.json),
 update the matching entries under `source_package_versions`. For example, a
 Volume One update changes only `ncc-2025-volume-one` unless other volumes were
-also regenerated.
+also regenerated. Add the official dataset URL under `source_package_urls`
+for the new version so readers can open the source release.
 
 Run `python distribution/serve.py` to rebuild and preview the update. Check
 the affected volume’s reader page and download listing. Each volume carries its
