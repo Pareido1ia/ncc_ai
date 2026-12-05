@@ -57,14 +57,7 @@
                   <img src="setup-images/claude-add-connector.png" width="1021" height="350" loading="lazy" decoding="async" alt="Claude Plugins page with Add custom connector highlighted in the Add dropdown at the top right.">
                   <figcaption><a href="setup-images/claude-add-connector.png" target="_blank" rel="noopener">Open the full-size Claude Plugins screenshot</a></figcaption>
                 </figure>
-                <details class="setup-variant">
-                  <summary>If your sidebar says Customize</summary>
-                  <p>Open <strong>Customize → Connectors</strong> and select <strong>+ Custom</strong>.</p>
-                  <figure class="setup-screenshot">
-                    <img src="setup-images/claude-custom-connector.png" width="737" height="230" loading="lazy" decoding="async" alt="Claude Connectors tab with the plus Custom button to the right of the search box.">
-                    <figcaption><a href="setup-images/claude-custom-connector.png" target="_blank" rel="noopener">Open the full-size Claude Connectors screenshot</a></figcaption>
-                  </figure>
-                </details>
+                <p>If your sidebar says <strong>Customize</strong>, open <strong>Customize → Connectors</strong> and look for <strong>Add custom connector</strong>.</p>
               </li>
               <li>Paste the MCP URL, name the connector <strong>NCC AI</strong> if asked, and choose <strong>No sign-in</strong>.</li>
               <li>In a chat, open the <strong>+</strong> menu and enable the connector under <strong>Connectors</strong>.</li>
@@ -98,8 +91,23 @@
             <p>Google currently lists custom web apps for adults in the US with a personal Google account, History on, and English. In Australia, try <a href="#downloads-heading">the Markdown downloads</a> or GitHub import. <a href="https://support.google.com/gemini/answer/17209137?hl=en">Gemini custom app requirements</a></p>
             <ol>
               <li>Open Gemini in a browser and go to <strong>Settings → Connected Apps</strong>. Some accounts show it under <strong>Personal Intelligence</strong>.</li>
-              <li>Under <strong>Custom apps</strong>, paste the MCP URL and follow the prompts. In a chat, type <strong>@</strong> to select the connected app.</li>
+              <li>
+                Select <strong>+ Custom</strong> on the <strong>Connectors</strong> page, or <strong>Add a custom app</strong> if you see a <strong>Custom apps</strong> section.
+                <figure class="setup-screenshot">
+                  <img src="setup-images/gemini-custom-connector.png" width="737" height="230" loading="lazy" decoding="async" alt="Gemini Connectors page with the plus Custom button to the right of the search box.">
+                  <figcaption><a href="setup-images/gemini-custom-connector.png" target="_blank" rel="noopener">Open the full-size Gemini Connectors screenshot</a></figcaption>
+                </figure>
+              </li>
+              <li>Paste the MCP URL and follow the prompts. In a chat, type <strong>@</strong> to select the connected app.</li>
             </ol>
+            <details class="setup-variant">
+              <summary>If Gemini says the server is already connected</summary>
+              <p>Return to <strong>Connectors</strong> and look for the existing connection under <strong>Installed</strong>.</p>
+              <figure class="setup-screenshot">
+                <img src="setup-images/gemini-already-connected.png" width="871" height="632" loading="lazy" decoding="async" alt="Gemini’s Connect to an MCP server dialog with the NCC AI URL entered and a message that the server is already connected.">
+                <figcaption><a href="setup-images/gemini-already-connected.png" target="_blank" rel="noopener">Open the full-size Gemini connection screenshot</a></figcaption>
+              </figure>
+            </details>
             <p>If available, you can also choose <strong>Add files → Import code</strong> in Gemini and import the <a href="{{REPO_URL}}">GitHub repository</a>. This is a snapshot, so reimport it for later updates. <a href="https://support.google.com/gemini/answer/16176929?hl=en">Gemini GitHub import guide</a></p>
           </div>
         </details>
