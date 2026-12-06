@@ -38,13 +38,6 @@
       <ol id="results" class="results" aria-label="Search results"></ol>
     </section>
 
-    <section class="info-panel info-panel-accent mcp-updates" aria-labelledby="mcp-updates-heading">
-      <div class="info-panel-content">
-        <h2 id="mcp-updates-heading">What's new in NCC AI</h2>
-        {{MCP_RELEASE}}
-      </div>
-    </section>
-
     <details class="info-panel info-panel-accent">
       <summary><h2 id="mcp-heading">Connect your AI with MCP</h2></summary>
       <div class="info-panel-content">
@@ -143,6 +136,13 @@
           <blockquote>Use NCC AI to list the available volumes and tell me the XML source version.</blockquote>
           <p>It should list five volumes and give the XML source version for each. For a building question, include the state or territory, building class if known, and relevant project date. Ask for the volume, clause and a link to the source passage.</p>
         </div>
+      </div>
+    </details>
+
+    <details class="info-panel info-panel-accent mcp-updates">
+      <summary><h2 id="mcp-updates-heading">What's new in NCC AI</h2></summary>
+      <div class="info-panel-content">
+        {{MCP_RELEASE}}
       </div>
     </details>
 
