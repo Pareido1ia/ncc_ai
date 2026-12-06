@@ -10,7 +10,9 @@ import shutil
 import subprocess
 import zipfile
 import os
+import xml.etree.ElementTree as ET
 from collections import Counter
+from functools import lru_cache
 from pathlib import Path
 
 import markdown
@@ -89,7 +91,21 @@ def sections(path: Path, volume: str) -> list[dict]:
     return result
 
 
-def render_markdown(text: str) -> str:
+@lru_cache(maxsize=None)
+def svg_dimensions(path: Path) -> tuple[int, int] | None:
+    """Reserve the SVG's intrinsic size before a lazy-loaded image arrives."""
+    try:
+        view_box = ET.parse(path).getroot().get("viewBox", "").replace(",", " ").split()
+        if len(view_box) == 4:
+            width, height = float(view_box[2]), float(view_box[3])
+            if width > 0 and height > 0:
+                return max(1, round(width)), max(1, round(height))
+    except (OSError, ET.ParseError, ValueError, OverflowError):
+        pass
+    return None
+
+
+def render_markdown(text: str, images: Path | None = None) -> str:
     """Render source with line anchors on headings and clickable figures."""
     anchored = []
     for number, line in enumerate(text.splitlines(), start=1):
@@ -104,8 +120,10 @@ def render_markdown(text: str) -> str:
             anchor_added = True
             source = html.escape(f"../images/{match[2]}", quote=True)
             caption = html.escape(match[1], quote=True)
+            size = svg_dimensions(images / match[2]) if images else None
+            dimensions = f' width="{size[0]}" height="{size[1]}"' if size else ""
             return (f'<a{anchor} class="figure-link" href="{source}" target="_blank" rel="noopener">'
-                    f'<img src="{source}" alt="{caption}" loading="lazy"></a>')
+                    f'<img src="{source}" alt="{caption}"{dimensions} loading="lazy"></a>')
 
         line = FIGURE_IMAGE.sub(link_figure, line)
         anchored.append(line)
@@ -209,7 +227,7 @@ def write_reader_pages(
             target = target_volume / relative
             target.parent.mkdir(parents=True, exist_ok=True)
             original = source_file.read_text(encoding="utf-8-sig")
-            rendered = render_markdown(original)
+            rendered = render_markdown(original, images)
             toc = render_toc(original)
             style_href = Path(os.path.relpath(site / "styles.css", target.parent)).as_posix()
             theme_href = style_href.replace("styles.css", "theme.js")

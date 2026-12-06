@@ -288,6 +288,14 @@ test("figure links survive shortened excerpts and resolve to the image and its s
     const anchor = reader.match(new RegExp(`<a id="L${figure.line}"[^>]+href="([^"]+)"`));
     assert.ok(anchor);
     assert.equal(new URL(anchor[1], figure.reader_url).href, figure.url);
+    // Lazy SVGs need space reserved before loading, including on narrow screens.
+    const image = reader.match(new RegExp(`<a id="L${figure.line}"[^>]*>\\s*<img([^>]+)>`));
+    assert.ok(image);
+    const width = Number(image[1].match(/\bwidth="(\d+)"/)[1]);
+    const height = Number(image[1].match(/\bheight="(\d+)"/)[1]);
+    const [, , svgWidth, svgHeight] = svg.match(/\bviewBox="([^"]+)"/)[1].trim().split(/[\s,]+/).map(Number);
+    assert.ok(width > 100 && height > 20);
+    assert.ok(Math.abs(width / height - svgWidth / svgHeight) < 0.02);
     assert.match(page.guidance, /do not infer its contents from the caption or claim to have viewed it/);
   } finally {
     await client.close();
