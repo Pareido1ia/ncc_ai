@@ -1,0 +1,20 @@
+{
+  "version": "1.1.0",
+  "date": "2026-12-06",
+  "changes": [
+    "Draft a GitHub issue link for you to review and submit.",
+    "See available MCP tools and guidance for refreshing your connection."
+  ],
+  "tools": [
+    "list_ncc_volumes",
+    "search_ncc",
+    "read_ncc_file",
+    "draft_github_issue"
+  ],
+  "refresh": {
+    "when": "If one of these tools is missing in your chat, refresh your NCC AI connection's tool list.",
+    "chatgpt": "Open Plugins, select your NCC AI connection, choose Refresh, then start a new conversation.",
+    "other_clients": "Use your app's refresh tools or reconnect option. Connection settings vary by app."
+  },
+  "assistant_guidance": "If a listed tool is unavailable in this chat, suggest refreshing the connection and share updates_url once per conversation. If all tools are available, no refresh reminder is needed. The server cannot inspect the client's cached tool list; do not claim it has detected an outdated connection. This MCP release version is separate from the NCC source versions."
+}

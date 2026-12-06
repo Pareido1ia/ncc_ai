@@ -93,6 +93,7 @@ button:hover { background: var(--button-hover); }
 #copy-mcp-url { min-height: 2.35rem; padding: .35rem .7rem; font-size: .9rem; }
 .mcp-copy-status { margin: .35rem 0 0; color: var(--muted); font-size: .9rem; }
 .mcp-copy-status:empty { margin: 0; }
+.mcp-updates code { overflow-wrap: anywhere; }
 .setup-option { border-top: 1px solid var(--line); }
 .setup-option > summary { padding: .65rem .5rem; cursor: pointer; }
 .setup-option > summary:hover { background: var(--surface-callout); }

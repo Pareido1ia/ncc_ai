@@ -19,6 +19,7 @@ For an NCC question, include the jurisdiction, building class if known, and rele
 | [`distribution/build.py`](distribution/build.py) | Builds the search site, reader pages, indexes, and download ZIPs from the Markdown |
 | [`distribution/site/`](distribution/site/) | Website source files and setup screenshots |
 | [`distribution/worker.js`](distribution/worker.js) | Hosted MCP endpoint on Cloudflare Workers |
+| [`distribution/mcp-release.json`](distribution/mcp-release.json) | MCP release details and connection refresh guidance |
 | [`distribution/content-version.json`](distribution/content-version.json) | XML source release for each volume |
 
 ## Run it locally

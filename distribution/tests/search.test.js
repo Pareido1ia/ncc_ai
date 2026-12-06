@@ -57,7 +57,9 @@ test("MCP lists volume versions without loading the search index and retrieves e
   async function call(name, args = {}) {
     const response = await client.callTool({ name, arguments: args });
     assert.ok(!response.isError, JSON.stringify(response.content));
-    return JSON.parse(response.content[0].text);
+    const payload = JSON.parse(response.content[0].text);
+    assert.equal(payload.service.version, client.getServerVersion().version);
+    return payload;
   }
 
   try {
@@ -84,6 +86,57 @@ test("MCP lists volume versions without loading the search index and retrieves e
 
     // Object prototype keys must behave like ordinary search terms.
     assert.ok(Array.isArray((await call("search_ncc", { query: "constructor" })).results));
+  } finally {
+    await client.close();
+  }
+});
+
+test("MCP release notices reach existing tools and match the published site and tool list", async () => {
+  const release = JSON.parse(await readFile(new URL("../mcp-release.json", import.meta.url), "utf8"));
+  const published = JSON.parse(await readFile(new URL("data/mcp-release.json", site), "utf8"));
+  assert.deepEqual(published, release);
+  const homepage = await readFile(new URL("index.html", site), "utf8");
+  assert.ok(homepage.includes('id="mcp-updates-heading"'));
+  assert.ok(homepage.includes('id="mcp-refresh-heading"'));
+  assert.ok(homepage.includes(`MCP release <strong>${release.version}</strong>`));
+  assert.ok(!homepage.includes("{{MCP_RELEASE}}"));
+
+  const env = { ASSETS: {
+    async fetch(request) {
+      const path = new URL(request.url).pathname.slice(1);
+      return new Response(await readFile(new URL(path, site)));
+    },
+  } };
+  const client = new Client({ name: "cached-ncc-connection", version: "1.0.0" });
+  const transport = new StreamableHTTPClientTransport(new URL("https://preview.example/mcp"), {
+    fetch: (input, init) => worker.fetch(new Request(input, init), env),
+  });
+  try {
+    await client.connect(transport);
+    // The old tool name and inputs still work; no update-check tool is needed.
+    const response = await client.callTool({ name: "list_ncc_volumes", arguments: {} });
+    assert.ok(!response.isError);
+    const { service, version, volumes } = JSON.parse(response.content[0].text);
+    assert.equal(volumes.length, 5);
+    assert.equal(version.edition, "NCC 2025");
+    assert.equal(client.getServerVersion().version, release.version);
+    assert.deepEqual(service, { ...release, updates_url: "https://preview.example/#mcp-updates-heading" });
+    const { tools } = await client.listTools();
+    assert.deepEqual([...service.tools].sort(), tools.map(({ name }) => name).sort());
+
+    const invalid = await client.callTool({ name: "read_ncc_file", arguments: { path: "../AGENTS.md" } });
+    assert.equal(invalid.isError, true);
+    assert.deepEqual(JSON.parse(invalid.content[0].text).service, service);
+
+    const title = "Conversion issue & source context";
+    const body = "Observed behaviour\nExpected behaviour\nSource: clause #1";
+    const draft = await client.callTool({ name: "draft_github_issue", arguments: { title, body } });
+    assert.ok(!draft.isError);
+    const payload = JSON.parse(draft.content[0].text);
+    assert.deepEqual(payload.service, service);
+    assert.equal(payload.submitted, false);
+    assert.equal(new URL(payload.url).searchParams.get("title"), title);
+    assert.equal(new URL(payload.url).searchParams.get("body"), body);
   } finally {
     await client.close();
   }

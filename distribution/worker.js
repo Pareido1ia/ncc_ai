@@ -2,10 +2,10 @@ import { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
 import { WebStandardStreamableHTTPServerTransport } from '@modelcontextprotocol/sdk/server/webStandardStreamableHttp.js';
 import { z } from 'zod';
 import { clauseRank, prepareSearch } from './site/search.js';
+import mcpRelease from './mcp-release.json' with { type: 'json' };
 
 const instructions = `Search and read the NCC 2025 Markdown conversion. Cite the volume and exact clause, subclause, table or figure for every requirement. Check the relevant volume's Glossary for defined terms. Ask which jurisdiction applies; account for state and territory variations and follow cross-references, including Housing Provisions. Distinguish mandatory requirements from Explanatory Information, notes, applications, limitations and exemptions. Read surrounding clauses and subsequent pages when needed. Figures are linked in Markdown: do not infer dimensions from captions alone. Flag conversion gaps and verify consequential answers against https://ncc.abcb.gov.au/. Use list_ncc_volumes to identify the source version. Search is keyword based: try concise terms, synonyms and clause IDs rather than a whole question. When the user asks to report a repository issue, use draft_github_issue to make a prefilled link for them to review and submit; it does not submit the issue.`;
 const annotations = { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false };
-const result = (value) => ({ content: [{ type: 'text', text: JSON.stringify(value) }] });
 let searchIndex;
 
 async function asset(env, origin, path) {
@@ -15,7 +15,12 @@ async function asset(env, origin, path) {
 }
 
 function createServer(env, origin) {
-  const server = new McpServer({ name: 'NCC AI', version: '1.0.0' }, { instructions });
+  const server = new McpServer({ name: 'NCC AI', version: mcpRelease.version }, {
+    instructions: `${instructions} Tool results include service release details. ${mcpRelease.assistant_guidance}`,
+  });
+  // Existing tools carry the notice even when a client has an older tool list.
+  const service = { ...mcpRelease, updates_url: new URL('/#mcp-updates-heading', origin).href };
+  const result = (value) => ({ content: [{ type: 'text', text: JSON.stringify({ ...value, service }) }] });
   const readJson = async (path) => (await asset(env, origin, path)).json();
   server.registerTool('list_ncc_volumes', {
     description: 'List available NCC volumes, their IDs and the XML source version for each.',

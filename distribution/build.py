@@ -19,6 +19,7 @@ ROOT = Path(__file__).resolve().parents[1]
 MARKDOWN = ROOT / "markdown"
 OUTPUT = ROOT / "dist"
 VERSION_FILE = ROOT / "distribution" / "content-version.json"
+MCP_RELEASE_FILE = ROOT / "distribution" / "mcp-release.json"
 DEFAULT_REPO_URL = "https://github.com/Pareido1ia/ncc_ai"
 VOLUME_NAMES = {
     "ncc-2025-abcb-housing-provisions": "ABCB Housing Provisions",
@@ -133,6 +134,26 @@ def render_source_basis(content_version: dict, version: str | None) -> str:
     return f"{edition} · {label}"
 
 
+def render_mcp_release(release: dict) -> str:
+    version = html.escape(release["version"])
+    date = html.escape(release["date"], quote=True)
+    changes = "".join(f"<li>{html.escape(change)}</li>" for change in release["changes"])
+    tools = ", ".join(f"<code>{html.escape(name)}</code>" for name in release["tools"])
+    refresh = release["refresh"]
+    return f'''<p class="source-version">MCP release <strong>{version}</strong> · <time datetime="{date}">{date}</time></p>
+<ul>{changes}</ul>
+<p>{html.escape(refresh["when"])}</p>
+<details class="setup-option">
+  <summary><h3 id="mcp-refresh-heading">Available tools and how to refresh</h3></summary>
+  <div class="setup-option-content">
+    <p><strong>Available tools:</strong> {tools}.</p>
+    <p><strong>ChatGPT:</strong> {html.escape(refresh["chatgpt"])}</p>
+    <p><strong>Other AI apps:</strong> {html.escape(refresh["other_clients"])}</p>
+    <p>The MCP release version describes the tools. NCC source versions are listed separately; updating the source text alone does not normally require a tool refresh.</p>
+  </div>
+</details>'''
+
+
 def write_reader_pages(
     site: Path, repo_url: str, footer_template: str, volume_folders: list[Path], content_version: dict
 ) -> None:
@@ -180,6 +201,8 @@ def main() -> None:
     args = parser.parse_args()
     volume_folders = sorted(p for p in MARKDOWN.iterdir() if p.is_dir())
     content_version = json.loads(VERSION_FILE.read_text(encoding="utf-8"))
+    mcp_release = json.loads(MCP_RELEASE_FILE.read_text(encoding="utf-8"))
+    mcp_release_markup = render_mcp_release(mcp_release)
     volume_versions = content_version["source_package_versions"]
     volume_ids = {folder.name for folder in volume_folders}
     if not volume_ids or volume_ids != volume_versions.keys():
@@ -205,6 +228,7 @@ def main() -> None:
     if out.exists():
         shutil.rmtree(out)
     data.mkdir(parents=True)
+    shutil.copyfile(MCP_RELEASE_FILE, data / "mcp-release.json")
     downloads.mkdir(parents=True)
     shutil.copytree(ROOT / "distribution" / "site", site, dirs_exist_ok=True)
 
@@ -214,6 +238,7 @@ def main() -> None:
     home_markup = homepage.read_text(encoding="utf-8")
     source_basis = render_source_basis(content_version, content_version.get("source_package_version"))
     home_markup = home_markup.replace("{{SOURCE_BASIS}}", source_basis)
+    home_markup = home_markup.replace("{{MCP_RELEASE}}", mcp_release_markup)
     home_markup = home_markup.replace("{{REPO_URL}}", html.escape(repo_url or DEFAULT_REPO_URL, quote=True))
     homepage.write_text(
         home_markup.replace("{{SITE_FOOTER}}", render_footer(footer_template, repo_url or DEFAULT_REPO_URL, "")),

@@ -92,6 +92,30 @@ Markdown with line numbers. `draft_github_issue` creates a prefilled GitHub
 issue link for the user to review and submit; it does not submit an issue. The
 connected AI writes the answer.
 
+### MCP releases and connection refresh
+
+[`distribution/mcp-release.json`](distribution/mcp-release.json) is the shared
+record for the MCP release version, date, changes, tool names, and refresh
+guidance. Update it when tools or their definitions change. Its version is
+separate from the NCC XML source versions in `content-version.json`.
+
+The Worker advertises this release version and includes the record in the
+`service` field of tool results, including results from existing tools. This
+lets an assistant using a cached tool list receive refresh guidance. The site
+build displays the same record under **What's new in NCC AI**, and publishes
+it at `/data/mcp-release.json`. Rebuild and deploy the site and Worker together
+after changing the release record.
+
+The server cannot inspect a client's cached tool list. Assistants should
+suggest refreshing once per conversation if a listed tool is unavailable,
+rather than claim that the connection has been detected as outdated. Keep
+existing tool names and inputs working where possible so older connections
+can still receive the notice.
+
+For ChatGPT, open **Plugins**, select the NCC AI connection, choose **Refresh**,
+and start a new conversation. Other clients have their own refresh or
+reconnect controls. See the [ChatGPT refresh guidance](https://developers.openai.com/plugins/deploy/connect-chatgpt#refresh-metadata).
+
 ## Source and use notes
 
 The ZIPs contain the relevant converted volume, figures, the conversion
