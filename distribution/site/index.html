@@ -52,7 +52,7 @@
         <details class="setup-option">
           <summary><h3 id="project-instructions-heading">Optional project instructions</h3></summary>
           <div class="setup-option-content">
-            <p id="project-instructions-help">Paste these into your assistant's project or chat instructions if you want it to use only NCC AI for NCC requirements. Your AI app controls whether it follows them.</p>
+            <p id="project-instructions-help">Paste these into your assistant's project or chat instructions if you want it to use only NCC AI for NCC requirements. In an ordinary chat, send them as setup, then ask your NCC question separately. Your AI app controls whether it follows them.</p>
             <label for="project-instructions">NCC AI-only instructions</label>
             <textarea id="project-instructions" class="project-instructions" rows="14" readonly spellcheck="false" aria-describedby="project-instructions-help">{{PROJECT_INSTRUCTIONS}}</textarea>
             <div class="project-instructions-actions">
@@ -149,6 +149,7 @@
           <p>With the connector selected, ask:</p>
           <blockquote>Use NCC AI to list the available volumes and tell me the XML source version.</blockquote>
           <p>It should list five volumes and give the XML source version for each. For a building question, include the state or territory, building class if known, and relevant project date. Ask for the volume, clause and a link to the source passage.</p>
+          <p>If figures do not display in your chat, ask for clickable image and source-page links. On this site, click a figure to open it at full size.</p>
         </div>
       </div>
     </details>

@@ -154,6 +154,8 @@ button:hover { background: var(--button-hover); }
 .markdown-body th { background: var(--surface-alt); text-align: left; }
 .markdown-body .date-cell { white-space: nowrap; }
 .markdown-body img, .markdown-body svg { max-width: 100%; height: auto; background-color: #fff; }
+.figure-link { display: inline-block; max-width: 100%; scroll-margin-top: calc(var(--reader-header-height) + var(--reader-contents-offset) + .75rem); }
+.figure-link img { cursor: zoom-in; }
 .markdown-body pre { max-width: 100%; overflow-x: auto; padding: .8rem; color: var(--ink); background: var(--surface-alt); }
 .markdown-body blockquote { margin-left: 0; padding: .3rem 1rem; border-left: 4px solid #bd765e; background: var(--surface-callout); }
 @media (max-width: 560px) {

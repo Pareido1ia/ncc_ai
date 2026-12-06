@@ -5,10 +5,22 @@ import { clauseRank, prepareSearch } from './site/search.js';
 import mcpRelease from './mcp-release.json' with { type: 'json' };
 import assistantGuidance from './assistant-guidance.json' with { type: 'json' };
 
-const instructions = [assistantGuidance.introduction, ...assistantGuidance.research_workflow,
+const instructions = [assistantGuidance.introduction, assistantGuidance.scope, ...assistantGuidance.research_workflow,
   ...assistantGuidance.answer_requirements].join('\n\n');
 const annotations = { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false };
 let searchIndex;
+
+function figureLink(caption, imageHref, line, readerHref, origin) {
+  return { caption, line, url: new URL('/' + imageHref, origin).href,
+    reader_url: new URL('/' + readerHref.split('#')[0] + `#L${line}`, origin).href };
+}
+
+function pageFigures(lines, path, startLine, origin) {
+  const volume = path.split('/')[0];
+  const readerHref = 'source/' + path.replace(/\.md$/, '.html');
+  return lines.flatMap((line, offset) => [...line.matchAll(/!\[([^\]\r\n]*)\]\(\.\.\/images\/([a-zA-Z0-9_.-]+\.svg)\)/g)]
+    .map((match) => figureLink(match[1], `source/${volume}/images/${match[2]}`, startLine + offset, readerHref, origin)));
+}
 
 async function asset(env, origin, path) {
   const response = await env.ASSETS.fetch(new Request(new URL(path, origin)));
@@ -70,6 +82,7 @@ function createServer(env, origin) {
       .slice(0, max_results)
       .map(({ entry }) => ({
         ...entry,
+        figures: (entry.figures || []).map(({ caption, href, line }) => figureLink(caption, href, line, entry.href, origin)),
         sourceVersion: index.version.source_package_versions[entry.volume],
         url: new URL('/' + entry.href, origin).href,
       }));
@@ -106,6 +119,7 @@ function createServer(env, origin) {
     }
     return result({ path, url: new URL('/source/' + path.replace(/\.md$/, '.html'), origin).href,
       start_line, end_line: end, total_lines: lines.length, next_line: end < lines.length ? end + 1 : null,
+      figures: pageFigures(lines.slice(start_line - 1, end), path, start_line, origin),
       text: output.join('\n'), guidance: assistantGuidance.result_guidance.read });
   }));
   server.registerTool('draft_github_issue', {

@@ -152,7 +152,9 @@ test("project instructions share the MCP workflow and make source exclusivity an
   try {
     await client.connect(transport);
     const instructions = client.getInstructions();
-    for (const requirement of [guidance.introduction, ...guidance.research_workflow, ...guidance.answer_requirements]) {
+    assert.ok(project.startsWith(guidance.setup));
+    assert.ok(!instructions.includes(guidance.setup));
+    for (const requirement of [guidance.introduction, guidance.scope, ...guidance.research_workflow, ...guidance.answer_requirements]) {
       assert.ok(instructions.includes(requirement));
       assert.ok(project.includes(requirement));
     }
@@ -243,6 +245,50 @@ test("pagination returns the full source and empty searches do not claim no requ
     const payload = JSON.parse(empty.content[0].text);
     assert.deepEqual(payload.results, []);
     assert.match(payload.guidance, /No matches do not prove that no requirement exists/);
+  } finally {
+    await client.close();
+  }
+});
+
+test("figure links survive shortened excerpts and resolve to the image and its source page", async () => {
+  const env = { ASSETS: {
+    async fetch(request) {
+      return new Response(await readFile(new URL(new URL(request.url).pathname.slice(1), site)));
+    },
+  } };
+  const client = new Client({ name: "figure-links-check", version: "1" });
+  const transport = new StreamableHTTPClientTransport(new URL("https://preview.example/mcp"), {
+    fetch: (input, init) => worker.fetch(new Request(input, init), env),
+  });
+  async function call(name, args) {
+    const response = await client.callTool({ name, arguments: args });
+    assert.ok(!response.isError);
+    return JSON.parse(response.content[0].text);
+  }
+  try {
+    await client.connect(transport);
+    const { results: [hit], guidance } = await call("search_ncc", { query: "11.2.2", volume: housing, max_results: 1 });
+    assert.ok(hit.shortened);
+    const figure = hit.figures.find(({ url }) => url.endsWith("image-11-2-2f-riser-and-going-dimensions-measurement.svg"));
+    assert.ok(figure);
+    assert.ok(!hit.excerpt.includes("image-11-2-2f-riser-and-going-dimensions-measurement.svg"));
+    assert.equal(new URL(figure.url).origin, "https://preview.example");
+    assert.equal(new URL(figure.reader_url).hash, `#L${figure.line}`);
+    assert.match(guidance, /clickable links even if images cannot be displayed/);
+
+    const page = await call("read_ncc_file", { path: hit.path, start_line: figure.line, max_lines: 1 });
+    assert.deepEqual(page.figures, [figure]);
+    assert.ok(page.text.includes("../images/image-11-2-2f-riser-and-going-dimensions-measurement.svg"));
+    const preceding = await call("read_ncc_file", { path: hit.path, start_line: figure.line - 1, max_lines: 1 });
+    assert.deepEqual(preceding.figures, []);
+
+    const svg = await (await worker.fetch(new Request(figure.url), env)).text();
+    assert.match(svg, /<svg\b/);
+    const reader = await (await worker.fetch(new Request(figure.reader_url), env)).text();
+    const anchor = reader.match(new RegExp(`<a id="L${figure.line}"[^>]+href="([^"]+)"`));
+    assert.ok(anchor);
+    assert.equal(new URL(anchor[1], figure.reader_url).href, figure.url);
+    assert.match(page.guidance, /do not infer its contents from the caption or claim to have viewed it/);
   } finally {
     await client.close();
   }

@@ -92,6 +92,18 @@ Markdown with line numbers. `draft_github_issue` creates a prefilled GitHub
 issue link for the user to review and submit; it does not submit an issue. The
 connected AI writes the answer.
 
+Search results include a `figures` list for the matching section, including
+figures beyond a shortened excerpt. Source reads include figures only from
+the lines returned on that page. Each figure has a caption, source line,
+absolute image `url` and a `reader_url` pointing to the figure in context.
+The Markdown source text and its line numbers are preserved.
+
+The reader pages anchor figures at their source lines and let users click
+them to open the SVG at full size. AI clients that cannot display figures
+inline should still return labelled clickable links. Sharing a link does not
+mean the assistant has inspected the image; if visual interpretation is
+needed and unavailable, it should explain the limit and ask for the figure.
+
 ### MCP releases and connection refresh
 
 [`distribution/mcp-release.json`](distribution/mcp-release.json) is the shared

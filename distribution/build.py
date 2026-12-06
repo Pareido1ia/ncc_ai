@@ -22,6 +22,7 @@ VERSION_FILE = ROOT / "distribution" / "content-version.json"
 MCP_RELEASE_FILE = ROOT / "distribution" / "mcp-release.json"
 ASSISTANT_GUIDANCE_FILE = ROOT / "distribution" / "assistant-guidance.json"
 DEFAULT_REPO_URL = "https://github.com/Pareido1ia/ncc_ai"
+FIGURE_IMAGE = re.compile(r"!\[([^\]\r\n]*)\]\(\.\./images/([a-zA-Z0-9_.-]+\.svg)\)")
 VOLUME_NAMES = {
     "ncc-2025-abcb-housing-provisions": "ABCB Housing Provisions",
     "ncc-2025-livable-housing-design": "Livable Housing Design",
@@ -44,14 +45,22 @@ def github_repo_url() -> str:
     return remote.rstrip("/") if remote.startswith("https://github.com/") else ""
 
 
-def sections(path: Path, volume: str) -> list[dict[str, str]]:
+def figure_links(text: str, volume_id: str, first_line: int = 1) -> list[dict]:
+    return [
+        {"caption": match[1], "href": f"source/{volume_id}/images/{match[2]}", "line": number}
+        for number, line in enumerate(text.splitlines(), first_line)
+        for match in FIGURE_IMAGE.finditer(line)
+    ]
+
+
+def sections(path: Path, volume: str) -> list[dict]:
     text = path.read_text(encoding="utf-8-sig")
     lines = text.splitlines()
     title = path.stem
     current_heading = title
     current_line = 1
     collected: list[str] = []
-    result: list[dict[str, str]] = []
+    result: list[dict] = []
 
     def add_section() -> None:
         body = "\n".join(collected).strip()
@@ -65,6 +74,7 @@ def sections(path: Path, volume: str) -> list[dict[str, str]]:
             "heading": current_heading,
             "href": href,
             "text": body,
+            "figures": figure_links(body, path.relative_to(MARKDOWN).parts[0], current_line),
         })
 
     for number, line in enumerate(lines, start=1):
@@ -80,11 +90,24 @@ def sections(path: Path, volume: str) -> list[dict[str, str]]:
 
 
 def render_markdown(text: str) -> str:
-    """Render a source file and put line anchors on its Markdown headings."""
+    """Render source with line anchors on headings and clickable figures."""
     anchored = []
     for number, line in enumerate(text.splitlines(), start=1):
+        anchor_added = False
         if re.match(r"^#{1,6}\s", line):
             line = f"{line} {{#L{number}}}"
+            anchor_added = True
+
+        def link_figure(match: re.Match) -> str:
+            nonlocal anchor_added
+            anchor = "" if anchor_added else f' id="L{number}"'
+            anchor_added = True
+            source = html.escape(f"../images/{match[2]}", quote=True)
+            caption = html.escape(match[1], quote=True)
+            return (f'<a{anchor} class="figure-link" href="{source}" target="_blank" rel="noopener">'
+                    f'<img src="{source}" alt="{caption}" loading="lazy"></a>')
+
+        line = FIGURE_IMAGE.sub(link_figure, line)
         anchored.append(line)
     body = markdown.markdown(
         "\n".join(anchored),
@@ -141,7 +164,9 @@ def format_project_instructions(guidance: dict) -> str:
     workflow = "\n".join(f"{number}. {step}" for number, step in enumerate(guidance["research_workflow"], 1))
     answers = "\n".join(f"- {requirement}" for requirement in guidance["answer_requirements"])
     return "\n\n".join([
+        guidance["setup"],
         guidance["introduction"],
+        guidance["scope"],
         "# Source restriction\n\n" + restriction,
         "# Tools\n\n" + tools,
         "# Research workflow\n\n" + workflow,
@@ -285,6 +310,7 @@ def main() -> None:
                 'line': int(record['href'].split('#L')[1]), 'href': record['href'],
                 'excerpt': record['text'][:2200],
                 'shortened': len(record['text']) > 2200,
+                'figures': record['figures'],
             })
             counts = Counter(re.findall(r'\w+', record['text'].casefold()))
             headings = Counter(re.findall(r'\w+', record['heading'].casefold()))
