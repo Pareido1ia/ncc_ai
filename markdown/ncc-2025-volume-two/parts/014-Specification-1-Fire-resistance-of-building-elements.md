@@ -27,7 +27,7 @@
 
 **Table: FRLs deemed to be achieved by walls — masonry**
 
-| Masonry type | Minimum thickness (mm) of principal material for FRLs â€” 60/60/60 | Minimum thickness (mm) of principal material for FRLs â€” 90/90/90 | Minimum thickness (mm) of principal material for FRLs â€” 120/120/120 | Minimum thickness (mm) of principal material for FRLs â€” 180/180/180 | Minimum thickness (mm) of principal material for FRLs â€” 240/240/240 |
+| Masonry type | Minimum thickness (mm) of principal material for FRLs — 60/60/60 | Minimum thickness (mm) of principal material for FRLs — 90/90/90 | Minimum thickness (mm) of principal material for FRLs — 120/120/120 | Minimum thickness (mm) of principal material for FRLs — 180/180/180 | Minimum thickness (mm) of principal material for FRLs — 240/240/240 |
 | --- | --- | --- | --- | --- | --- |
 | Ashlar | - | - | - | - | 300 |
 | Calcium silicate | See clause S1C2(d)(iv) | See clause S1C2(d)(iv) | See clause S1C2(d)(iv) | See clause S1C2(d)(iv) | See clause S1C2(d)(iv) |
@@ -40,7 +40,7 @@ For the purposes of this table, each element must meet the requirements of Speci
 
 **Table: FRLs deemed to be achieved by walls — concrete**
 
-| Concrete type | Minimum thickness (mm) of principal material for FRLs â€” 60/60/60 | Minimum thickness (mm) of principal material for FRLs â€” 90/90/90 | Minimum thickness (mm) of principal material for FRLs â€” 120/120/120 | Minimum thickness (mm) of principal material for FRLs â€” 180/180/180 | Minimum thickness (mm) of principal material for FRLs â€” 240/240/240 |
+| Concrete type | Minimum thickness (mm) of principal material for FRLs — 60/60/60 | Minimum thickness (mm) of principal material for FRLs — 90/90/90 | Minimum thickness (mm) of principal material for FRLs — 120/120/120 | Minimum thickness (mm) of principal material for FRLs — 180/180/180 | Minimum thickness (mm) of principal material for FRLs — 240/240/240 |
 | --- | --- | --- | --- | --- | --- |
 | No fines | - | - | - | 150 | 300 |
 | Prestressed | See clause S1C2(d)(iv) | See clause S1C2(d)(iv) | See clause S1C2(d)(iv) | See clause S1C2(d)(iv) | See clause S1C2(d)(iv) |
@@ -53,7 +53,7 @@ For the purposes of this table, each element must meet the requirements of Speci
 
 **Table: FRLs deemed to be achieved by walls — gypsum**
 
-| Gypsum type | Minimum thickness (mm) of principal material for FRLs â€” 60/60/60 | Minimum thickness (mm) of principal material for FRLs â€” 90/90/90 | Minimum thickness (mm) of principal material for FRLs â€” 120/120/120 | Minimum thickness (mm) of principal material for FRLs â€” 180/180/180 | Minimum thickness (mm) of principal material for FRLs â€” 240/240/240 |
+| Gypsum type | Minimum thickness (mm) of principal material for FRLs — 60/60/60 | Minimum thickness (mm) of principal material for FRLs — 90/90/90 | Minimum thickness (mm) of principal material for FRLs — 120/120/120 | Minimum thickness (mm) of principal material for FRLs — 180/180/180 | Minimum thickness (mm) of principal material for FRLs — 240/240/240 |
 | --- | --- | --- | --- | --- | --- |
 | Solid gypsum blocks | 75 | 90 | 100 | 110 | 125 |
 | Gypsum — perlite or gypsum vermiculite-plaster on metal lath and channel (non-load bearing walls only) | 50 | 50 | 65 | - | - |
@@ -64,14 +64,14 @@ For the purposes of this table, each element must meet the requirements of Speci
 
 **Table: FRLs deemed to be achieved by concrete columns**
 
-| Column type | Minimum thickness (mm) of principal material for FRLs â€” 60/60/60 | Minimum thickness (mm) of principal material for FRLs â€” 90/90/90 | Minimum thickness (mm) of principal material for FRLs â€” 120/120/120 | Minimum thickness (mm) of principal material for FRLs â€” 180/180/180 | Minimum thickness (mm) of principal material for FRLs â€” 240/240/240 |
+| Column type | Minimum thickness (mm) of principal material for FRLs — 60/60/60 | Minimum thickness (mm) of principal material for FRLs — 90/90/90 | Minimum thickness (mm) of principal material for FRLs — 120/120/120 | Minimum thickness (mm) of principal material for FRLs — 180/180/180 | Minimum thickness (mm) of principal material for FRLs — 240/240/240 |
 | --- | --- | --- | --- | --- | --- |
 | Prestressed | See clause S1C2(d)(ii) | See clause S1C2(d)(ii) | See clause S1C2(d)(ii) | See clause S1C2(d)(ii) | See clause S1C2(d)(ii) |
 | Reinforced | See clause S1C2(d)(ii) | See clause S1C2(d)(ii) | See clause S1C2(d)(ii) | See clause S1C2(d)(ii) | See clause S1C2(d)(ii) |
 
 **Table: FRLs deemed to be achieved by hot-rolled steel columns (including a fabricated column) exposed on not more than 3 sides**
 
-| Fire protection | Minimum thickness (mm) of principal material for FRLs â€” 60/60/60 | Minimum thickness (mm) of principal material for FRLs â€” 90/90/90 | Minimum thickness (mm) of principal material for FRLs â€” 120/120/120 | Minimum thickness (mm) of principal material for FRLs â€” 180/180/180 | Minimum thickness (mm) of principal material for FRLs â€” 240/240/240 |
+| Fire protection | Minimum thickness (mm) of principal material for FRLs — 60/60/60 | Minimum thickness (mm) of principal material for FRLs — 90/90/90 | Minimum thickness (mm) of principal material for FRLs — 120/120/120 | Minimum thickness (mm) of principal material for FRLs — 180/180/180 | Minimum thickness (mm) of principal material for FRLs — 240/240/240 |
 | --- | --- | --- | --- | --- | --- |
 | Concrete cast in-situ — load bearing | 25 | 30 | 40 | 55 | 75 |
 | Concrete cast in-situ — non-load bearing unplastered | 25 | 30 | 40 | 50 | 75 |
@@ -86,7 +86,7 @@ For the purposes of this table, each element must meet the requirements of Speci
 
 **Table: FRLs deemed to be achieved by hot-rolled steel columns (including a fabricated column) exposed on no more than 3 sides and with column spaces filled**
 
-| Fire protection | Minimum thickness (mm) of principal material for FRLs â€” 60/60/60 | Minimum thickness (mm) of principal material for FRLs â€” 90/90/90 | Minimum thickness (mm) of principal material for FRLs â€” 120/120/120 | Minimum thickness (mm) of principal material for FRLs â€” 180/180/180 | Minimum thickness (mm) of principal material for FRLs â€” 240/240/240 |
+| Fire protection | Minimum thickness (mm) of principal material for FRLs — 60/60/60 | Minimum thickness (mm) of principal material for FRLs — 90/90/90 | Minimum thickness (mm) of principal material for FRLs — 120/120/120 | Minimum thickness (mm) of principal material for FRLs — 180/180/180 | Minimum thickness (mm) of principal material for FRLs — 240/240/240 |
 | --- | --- | --- | --- | --- | --- |
 | Solid calcium-silicate masonry | 50 | 50 | 50 | 50 | 65 |
 | Solid clay masonry | 50 | 50 | 50 | 65 | 90 |
@@ -100,7 +100,7 @@ For the purposes of this table, each element must meet the requirements of Speci
 
 **Table: FRLs deemed to be achieved by hot-rolled steel columns (including a fabricated column) exposed on no more than 3 sides and with column spaces unfilled**
 
-| Fire protection | Minimum thickness (mm) of principal material for FRLs â€” 60/60/60 | Minimum thickness (mm) of principal material for FRLs â€” 90/90/90 | Minimum thickness (mm) of principal material for FRLs â€” 120/120/120 | Minimum thickness (mm) of principal material for FRLs â€” 180/180/180 | Minimum thickness (mm) of principal material for FRLs â€” 240/240/240 |
+| Fire protection | Minimum thickness (mm) of principal material for FRLs — 60/60/60 | Minimum thickness (mm) of principal material for FRLs — 90/90/90 | Minimum thickness (mm) of principal material for FRLs — 120/120/120 | Minimum thickness (mm) of principal material for FRLs — 180/180/180 | Minimum thickness (mm) of principal material for FRLs — 240/240/240 |
 | --- | --- | --- | --- | --- | --- |
 | Solid calcium-silicate masonry | 50 | 50 | 50 | - | - |
 | Solid clay masonry | 50 | 50 | 65 | - | - |
@@ -114,7 +114,7 @@ For the purposes of this table, each element must meet the requirements of Speci
 
 **Table: FRLs deemed to be achieved by hot-rolled steel columns (including a fabricated column) exposed on no more than 4 sides**
 
-| Fire protection | Minimum thickness (mm) of principal material for FRLs â€” 60/–/– | Minimum thickness (mm) of principal material for FRLs â€” 90/–/– | Minimum thickness (mm) of principal material for FRLs â€” 120/–/– | Minimum thickness (mm) of principal material for FRLs â€” 180/–/– | Minimum thickness (mm) of principal material for FRLs â€” 240/–/– |
+| Fire protection | Minimum thickness (mm) of principal material for FRLs — 60/–/– | Minimum thickness (mm) of principal material for FRLs — 90/–/– | Minimum thickness (mm) of principal material for FRLs — 120/–/– | Minimum thickness (mm) of principal material for FRLs — 180/–/– | Minimum thickness (mm) of principal material for FRLs — 240/–/– |
 | --- | --- | --- | --- | --- | --- |
 | Concrete cast in-situ — load bearing | 25 | 40 | 45 | 65 | 90 |
 | Concrete cast in-situ — non-load bearing unplastered | 25 | 30 | 40 | 50 | 65 |
@@ -129,7 +129,7 @@ For the purposes of this table, each element must meet the requirements of Speci
 
 **Table: FRLs deemed to be achieved by hot-rolled steel columns (including a fabricated column) exposed on no more than 4 sides and with column spaces filled**
 
-| Fire protection | Minimum thickness (mm) of principal material for FRLs â€” 60/–/– | Minimum thickness (mm) of principal material for FRLs â€” 90/–/– | Minimum thickness (mm) of principal material for FRLs â€” 120/–/– | Minimum thickness (mm) of principal material for FRLs â€” 180/–/– | Minimum thickness (mm) of principal material for FRLs â€” 240/–/– |
+| Fire protection | Minimum thickness (mm) of principal material for FRLs — 60/–/– | Minimum thickness (mm) of principal material for FRLs — 90/–/– | Minimum thickness (mm) of principal material for FRLs — 120/–/– | Minimum thickness (mm) of principal material for FRLs — 180/–/– | Minimum thickness (mm) of principal material for FRLs — 240/–/– |
 | --- | --- | --- | --- | --- | --- |
 | Solid calcium-silicate masonry | 50 | 50 | 50 | 65 | 75 |
 | Solid clay masonry | 50 | 50 | 50 | 75 | 100 |
@@ -143,7 +143,7 @@ For the purposes of this table, each element must meet the requirements of Speci
 
 **Table: FRLs deemed to be achieved by hot-rolled steel columns (including a fabricated column) exposed on no more than 4 sides and with column spaces unfilled**
 
-| Fire protection | Minimum thickness (mm) of principal material for FRLs â€” 60/–/– | Minimum thickness (mm) of principal material for FRLs â€” 90/–/– | Minimum thickness (mm) of principal material for FRLs â€” 120/–/– | Minimum thickness (mm) of principal material for FRLs â€” 180/–/– | Minimum thickness (mm) of principal material for FRLs â€” 240/–/– |
+| Fire protection | Minimum thickness (mm) of principal material for FRLs — 60/–/– | Minimum thickness (mm) of principal material for FRLs — 90/–/– | Minimum thickness (mm) of principal material for FRLs — 120/–/– | Minimum thickness (mm) of principal material for FRLs — 180/–/– | Minimum thickness (mm) of principal material for FRLs — 240/–/– |
 | --- | --- | --- | --- | --- | --- |
 | Solid calcium-silicate masonry | 50 | 50 | 50 | - | - |
 | Solid clay masonry | 50 | 50 | 65 | - | - |
@@ -157,14 +157,14 @@ For the purposes of this table, each element must meet the requirements of Speci
 
 **Table: FRLs deemed to be achieved by concrete beams**
 
-| Concrete type | Minimum thickness (mm) of principal material for FRLs â€” 60/–/– | Minimum thickness (mm) of principal material for FRLs â€” 90/–/– | Minimum thickness (mm) of principal material for FRLs â€” 120/–/– | Minimum thickness (mm) of principal material for FRLs â€” 180/–/– | Minimum thickness (mm) of principal material for FRLs â€” 240/–/– |
+| Concrete type | Minimum thickness (mm) of principal material for FRLs — 60/–/– | Minimum thickness (mm) of principal material for FRLs — 90/–/– | Minimum thickness (mm) of principal material for FRLs — 120/–/– | Minimum thickness (mm) of principal material for FRLs — 180/–/– | Minimum thickness (mm) of principal material for FRLs — 240/–/– |
 | --- | --- | --- | --- | --- | --- |
 | Prestressed | See clause S1C2(d)(ii) | See clause S1C2(d)(ii) | See clause S1C2(d)(ii) | See clause S1C2(d)(ii) | See clause S1C2(d)(ii) |
 | Reinforced | See clause S1C2(d)(ii) | See clause S1C2(d)(ii) | See clause S1C2(d)(ii) | See clause S1C2(d)(ii) | See clause S1C2(d)(ii) |
 
 **Table: FRLs deemed to be achieved by hot-rolled steel beams (including an open-web joist, girder, truss, etc.) exposed on no more than 3 sides**
 
-| Fire protection | Minimum thickness (mm) of principal material for FRLs â€” 60/–/– | Minimum thickness (mm) of principal material for FRLs â€” 90/–/– | Minimum thickness (mm) of principal material for FRLs â€” 120/–/– | Minimum thickness (mm) of principal material for FRLs â€” 180/–/– | Minimum thickness (mm) of principal material for FRLs â€” 240/–/– |
+| Fire protection | Minimum thickness (mm) of principal material for FRLs — 60/–/– | Minimum thickness (mm) of principal material for FRLs — 90/–/– | Minimum thickness (mm) of principal material for FRLs — 120/–/– | Minimum thickness (mm) of principal material for FRLs — 180/–/– | Minimum thickness (mm) of principal material for FRLs — 240/–/– |
 | --- | --- | --- | --- | --- | --- |
 | Concrete — cast in-situ | 25 | 30 | 40 | 50 | 65 |
 | Gypsum — perlite or gypsum-vermiculite plaster — sprayed to contour | 20 | 25 | 35 | 50 | 55 |
@@ -176,7 +176,7 @@ For the purposes of this table, each element must meet the requirements of Speci
 
 **Table: FRLs deemed to be achieved by hot-rolled steel beams (including an open-web joist, girder, truss, etc.) exposed on 4 sides**
 
-| Fire protection | Minimum thickness (mm) of principal material for FRLs â€” 60/–/– | Minimum thickness (mm) of principal material for FRLs â€” 90/–/– | Minimum thickness (mm) of principal material for FRLs â€” 120/–/– | Minimum thickness (mm) of principal material for FRLs â€” 180/–/– | Minimum thickness (mm) of principal material for FRLs â€” 240/–/– |
+| Fire protection | Minimum thickness (mm) of principal material for FRLs — 60/–/– | Minimum thickness (mm) of principal material for FRLs — 90/–/– | Minimum thickness (mm) of principal material for FRLs — 120/–/– | Minimum thickness (mm) of principal material for FRLs — 180/–/– | Minimum thickness (mm) of principal material for FRLs — 240/–/– |
 | --- | --- | --- | --- | --- | --- |
 | Concrete — cast in-situ | 25 | 40 | 45 | 60 | 90 |
 | Gypsum — perlite or gypsum-vermiculite plaster — sprayed to contour | 20 | 30 | 40 | 55 | 65 |
@@ -188,7 +188,7 @@ For the purposes of this table, each element must meet the requirements of Speci
 
 **Table: FRLs deemed to be achieved by floor, roof or ceiling**
 
-| Floor, roof or ceiling type | Minimum thickness (mm) of principal material for FRLs â€” 60/60/60 | Minimum thickness (mm) of principal material for FRLs â€” 90/90/90 | Minimum thickness (mm) of principal material for FRLs â€” 120/120/120 | Minimum thickness (mm) of principal material for FRLs â€” 180/180/180 | Minimum thickness (mm) of principal material for FRLs â€” 240/240/240 |
+| Floor, roof or ceiling type | Minimum thickness (mm) of principal material for FRLs — 60/60/60 | Minimum thickness (mm) of principal material for FRLs — 90/90/90 | Minimum thickness (mm) of principal material for FRLs — 120/120/120 | Minimum thickness (mm) of principal material for FRLs — 180/180/180 | Minimum thickness (mm) of principal material for FRLs — 240/240/240 |
 | --- | --- | --- | --- | --- | --- |
 | Prestressed | See clause S1C2(d)(ii) | See clause S1C2(d)(ii) | See clause S1C2(d)(ii) | See clause S1C2(d)(ii) | See clause S1C2(d)(ii) |
 | Reinforced | See clause S1C2(d)(ii) | See clause S1C2(d)(ii) | See clause S1C2(d)(ii) | See clause S1C2(d)(ii) | See clause S1C2(d)(ii) |

@@ -351,7 +351,7 @@ except for areas exempted by D4D5.
 
 **Table: Wheelchair seating spaces in Class 9b assembly buildings**
 
-| Fixed seats in a room or space | Wheelchair spaces <sup>Note 1</sup> â€” Minimum spaces required | Wheelchair spaces <sup>Note 1</sup> â€” 1 additional space required per <sup>Note 2</sup> | Grouping and location â€” Min. single spaces | Grouping and location â€” Min. groups of 2 spaces | Grouping and location â€” Max. spaces in any other group | Spaces must represent range of seating provided <sup>Note 3</sup> |
+| Fixed seats in a room or space | Wheelchair spaces <sup>Note 1</sup> — Minimum spaces required | Wheelchair spaces <sup>Note 1</sup> — 1 additional space required per <sup>Note 2</sup> | Grouping and location — Min. single spaces | Grouping and location — Min. groups of 2 spaces | Grouping and location — Max. spaces in any other group | Spaces must represent range of seating provided <sup>Note 3</sup> |
 | --- | --- | --- | --- | --- | --- | --- |
 | Up to 150 | 3 | N/A | 1 | 1 | N/A | No |
 | 151 to 800 | 3 | 50 seats in excess of 150 seats | 1 | 1 | 5 | No |

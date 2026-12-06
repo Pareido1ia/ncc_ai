@@ -252,7 +252,7 @@ This Part contains Deemed-to-Satisfy Provisions for Part D1. It covers safety as
 
 **Table: Riser and going dimensions**
 
-| Stairway location | Riser (R) â€” Max | Riser (R) â€” Min | Going (G)<sup>Note 3</sup> â€” Max | Going (G)<sup>Note 3</sup> â€” Min | Quantity (2R + G) â€” Max | Quantity (2R + G) â€” Min |
+| Stairway location | Riser (R) — Max | Riser (R) — Min | Going (G)<sup>Note 3</sup> — Max | Going (G)<sup>Note 3</sup> — Min | Quantity (2R + G) — Max | Quantity (2R + G) — Min |
 | --- | --- | --- | --- | --- | --- | --- |
 | Public | 190 | 115 | 355 | 250 | 700 | 550 |
 | Private <sup>Note 1</sup> | 190 | 115 | 355 | 240 | 700 | 550 |
@@ -437,7 +437,7 @@ if the trafficable surface is 1 m or more above the surface beneath.
 
 **Table: Wire barrier construction – minimum required tension (N) for stainless steel horizontal wires**
 
-| Wire dia. (mm) | Lay | Wire spacing (mm) | Clear distance between posts (mm) â€” 600 | Clear distance between posts (mm) â€” 800 | Clear distance between posts (mm) â€” 900 | Clear distance between posts (mm) â€” 1000 | Clear distance between posts (mm) â€” 1200 | Clear distance between posts (mm) â€” 1500 | Clear distance between posts (mm) â€” 1800 | Clear distance between posts (mm) â€” 2000 | Clear distance between posts (mm) â€” 2500 |
+| Wire dia. (mm) | Lay | Wire spacing (mm) | Clear distance between posts (mm) — 600 | Clear distance between posts (mm) — 800 | Clear distance between posts (mm) — 900 | Clear distance between posts (mm) — 1000 | Clear distance between posts (mm) — 1200 | Clear distance between posts (mm) — 1500 | Clear distance between posts (mm) — 1800 | Clear distance between posts (mm) — 2000 | Clear distance between posts (mm) — 2500 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2.5 | 7x7 | 60 | 55 | 190 | 263 | 415 | 478 | 823 | 1080 | 1139 | X |
 | 2.5 | 7x7 | 80 | 382 | 630 | 730 | 824 | 1025 | 1288 | X | X | X |
@@ -491,7 +491,7 @@ if the trafficable surface is 1 m or more above the surface beneath.
 
 **Table: Wire barrier construction – maximum permissible deflection of each wire in mm when a 2 kg mass is suspended at mid-span for stainless steel wires**
 
-| Wire dia. (mm) | Wire spacing (mm) | Clear distance between posts (mm) â€” 600 | Clear distance between posts (mm) â€” 900 | Clear distance between posts (mm) â€” 1200 | Clear distance between posts (mm) â€” 1500 | Clear distance between posts (mm) â€” 1800 | Clear distance between posts (mm) â€” 2000 |
+| Wire dia. (mm) | Wire spacing (mm) | Clear distance between posts (mm) — 600 | Clear distance between posts (mm) — 900 | Clear distance between posts (mm) — 1200 | Clear distance between posts (mm) — 1500 | Clear distance between posts (mm) — 1800 | Clear distance between posts (mm) — 2000 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2.5 | 60 | 17 | 11 | 9 | 8 | 8 | 8 |
 | 2.5 | 80 | 7 | 5 | 5 | 5 | X | X |

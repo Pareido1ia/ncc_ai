@@ -562,7 +562,7 @@ class Volume:
                     for value in col:
                         if value and value not in seen:
                             seen.append(value)
-                    header.append(" â€” ".join(seen))
+                    header.append(" — ".join(seen))
                 lines.append("| " + " | ".join(header) + " |")
                 lines.append("|" + " --- |" * len(header))
                 lines += ["| " + " | ".join(row) + " |" for row in body]

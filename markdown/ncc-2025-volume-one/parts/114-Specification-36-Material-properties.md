@@ -154,7 +154,7 @@
 
 **Table: Typical R-Values for roof spaces with a reflective surface: Roof space > 300 mm thick or pitched roof with a horizontal ceiling**
 
-| Direction of heat flow | R-Value of reflective airspace â€” Ventilated roof space | R-Value of reflective airspace â€” Non-ventilated roof space |
+| Direction of heat flow | R-Value of reflective airspace — Ventilated roof space | R-Value of reflective airspace — Non-ventilated roof space |
 | --- | --- | --- |
 | Up | 0.34 | 0.56 |
 | Down | 1.36 | 1.09 |
@@ -184,7 +184,7 @@
 
 **Table: Typical R-Values for non-ventilated roof spaces with a reflective surface: Pitched roof with cathedral ceiling, roof space not more than 300 mm thick**
 
-| Emittance of airspace bounding surfaces | Thickness of roof space | Direction of heat flow | R-Value of reflective airspace â€” 15° to not more than 25° pitch | R-Value of reflective airspace â€” more than 25° to not more than 35° pitch | R-Value of reflective airspace â€” more than 35° to not more than 45° pitch |
+| Emittance of airspace bounding surfaces | Thickness of roof space | Direction of heat flow | R-Value of reflective airspace — 15° to not more than 25° pitch | R-Value of reflective airspace — more than 25° to not more than 35° pitch | R-Value of reflective airspace — more than 35° to not more than 45° pitch |
 | --- | --- | --- | --- | --- | --- |
 | Surface 1 emittance 0.9, Surface 2 emittance 0.05 | ≤ 300 mm | Up | 0.43 | 0.43 | 0.43 |
 | Surface 1 emittance 0.9, Surface 2 emittance 0.05 | 20 mm | Down | 0.59 | 0.59 | 0.59 |

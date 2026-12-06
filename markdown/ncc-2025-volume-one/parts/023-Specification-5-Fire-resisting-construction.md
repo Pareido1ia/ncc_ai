@@ -222,7 +222,7 @@ The increase in level applies to each FRL criterion (structural adequacy, integr
 
 **Table: Type A construction: FRL of loadbearing parts of external walls**
 
-| Distance from a fire-source feature | FRL (in minutes): Structural adequacy/ Integrity / Insulation â€” Class 2, 3 or 4 part | FRL (in minutes): Structural adequacy/ Integrity / Insulation â€” Class 5, 7a or 9 | FRL (in minutes): Structural adequacy/ Integrity / Insulation â€” Class 6 | FRL (in minutes): Structural adequacy/ Integrity / Insulation â€” Class 7b or 8 |
+| Distance from a fire-source feature | FRL (in minutes): Structural adequacy/ Integrity / Insulation — Class 2, 3 or 4 part | FRL (in minutes): Structural adequacy/ Integrity / Insulation — Class 5, 7a or 9 | FRL (in minutes): Structural adequacy/ Integrity / Insulation — Class 6 | FRL (in minutes): Structural adequacy/ Integrity / Insulation — Class 7b or 8 |
 | --- | --- | --- | --- | --- |
 | Less than 1.5 m | 90/90/90 | 120/120/120 | 180/180/180 | 240/240/240 |
 | 1.5 to less than 3 m | 90/60/60 | 120/90/90 | 180/180/120 | 240/240/180 |
@@ -230,7 +230,7 @@ The increase in level applies to each FRL criterion (structural adequacy, integr
 
 **Table: Type A construction: FRL of non-loadbearing parts of external walls**
 
-| Distance from a fire-source feature | FRL (in minutes): Structural adequacy / Integrity / Insulation â€” Class 2, 3 or 4 part | FRL (in minutes): Structural adequacy / Integrity / Insulation â€” Class 5, 7a or 9 | FRL (in minutes): Structural adequacy / Integrity / Insulation â€” Class 6 | FRL (in minutes): Structural adequacy / Integrity / Insulation â€” Class 7b or 8 |
+| Distance from a fire-source feature | FRL (in minutes): Structural adequacy / Integrity / Insulation — Class 2, 3 or 4 part | FRL (in minutes): Structural adequacy / Integrity / Insulation — Class 5, 7a or 9 | FRL (in minutes): Structural adequacy / Integrity / Insulation — Class 6 | FRL (in minutes): Structural adequacy / Integrity / Insulation — Class 7b or 8 |
 | --- | --- | --- | --- | --- |
 | Less than 1.5 m | –/90/90 | –/120/120 | –/180/180 | –/240/240 |
 | 1.5 to less than 3 m | –/60/60 | –/90/90 | –/180/120 | –/240/180 |
@@ -238,20 +238,20 @@ The increase in level applies to each FRL criterion (structural adequacy, integr
 
 **Table: Type A construction: FRL of external columns not incorporated in an external wall**
 
-| Column type | FRL (in minutes): Structural adequacy / Integrity / Insulation â€” Class 2, 3 or 4 part | FRL (in minutes): Structural adequacy / Integrity / Insulation â€” Class 5, 7a or 9 | FRL (in minutes): Structural adequacy / Integrity / Insulation â€” Class 6 | FRL (in minutes): Structural adequacy / Integrity / Insulation â€” Class 7b or 8 |
+| Column type | FRL (in minutes): Structural adequacy / Integrity / Insulation — Class 2, 3 or 4 part | FRL (in minutes): Structural adequacy / Integrity / Insulation — Class 5, 7a or 9 | FRL (in minutes): Structural adequacy / Integrity / Insulation — Class 6 | FRL (in minutes): Structural adequacy / Integrity / Insulation — Class 7b or 8 |
 | --- | --- | --- | --- | --- |
 | Load bearing | 90/–/– | 120/–/– | 180/–/– | 240/–/– |
 | Non-load bearing | –/–/– | –/–/– | –/–/– | –/–/– |
 
 **Table: Type A construction: FRL of common walls and fire walls**
 
-| Wall type | FRL (in minutes): Structural adequacy / Integrity / Insulation â€” Class 2, 3 or 4 part | FRL (in minutes): Structural adequacy / Integrity / Insulation â€” Class 5, 7a or 9 | FRL (in minutes): Structural adequacy / Integrity / Insulation â€” Class 6 | FRL (in minutes): Structural adequacy / Integrity / Insulation â€” Class 7b or 8 |
+| Wall type | FRL (in minutes): Structural adequacy / Integrity / Insulation — Class 2, 3 or 4 part | FRL (in minutes): Structural adequacy / Integrity / Insulation — Class 5, 7a or 9 | FRL (in minutes): Structural adequacy / Integrity / Insulation — Class 6 | FRL (in minutes): Structural adequacy / Integrity / Insulation — Class 7b or 8 |
 | --- | --- | --- | --- | --- |
 | Load bearing or non-load bearing | 90/90/90 | 120/120/120 | 180/180/180 | 240/240/240 |
 
 **Table: Type A construction: FRL of loadbearing internal walls**
 
-| Location | FRL (in minutes): Structural adequacy / Integrity / Insulation â€” Class 2, 3 or 4 part | FRL (in minutes): Structural adequacy / Integrity / Insulation â€” Class 5, 7a or 9 | FRL (in minutes): Structural adequacy / Integrity / Insulation â€” Class 6 | FRL (in minutes): Structural adequacy / Integrity / Insulation â€” Class 7b or 8 |
+| Location | FRL (in minutes): Structural adequacy / Integrity / Insulation — Class 2, 3 or 4 part | FRL (in minutes): Structural adequacy / Integrity / Insulation — Class 5, 7a or 9 | FRL (in minutes): Structural adequacy / Integrity / Insulation — Class 6 | FRL (in minutes): Structural adequacy / Integrity / Insulation — Class 7b or 8 |
 | --- | --- | --- | --- | --- |
 | Fire-resisting lift and stair shafts | 90/90/90 | 120/120/120 | 180/120/120 | 240/120/120 |
 | Bounding public corridors, public lobbies and the like | 90/90/90 | 120/–/– | 180/–/– | 240/–/– |
@@ -260,7 +260,7 @@ The increase in level applies to each FRL criterion (structural adequacy, integr
 
 **Table: Type A construction: FRL of non-loadbearing internal walls**
 
-| Location | FRL (in minutes): Structural adequacy / Integrity / Insulation â€” Class 2, 3 or 4 part | FRL (in minutes): Structural adequacy / Integrity / Insulation â€” Class 5, 7a or 9 | FRL (in minutes): Structural adequacy / Integrity / Insulation â€” Class 6 | FRL (in minutes): Structural adequacy / Integrity / Insulation â€” Class 7b or 8 |
+| Location | FRL (in minutes): Structural adequacy / Integrity / Insulation — Class 2, 3 or 4 part | FRL (in minutes): Structural adequacy / Integrity / Insulation — Class 5, 7a or 9 | FRL (in minutes): Structural adequacy / Integrity / Insulation — Class 6 | FRL (in minutes): Structural adequacy / Integrity / Insulation — Class 7b or 8 |
 | --- | --- | --- | --- | --- |
 | Fire-resisting lift and stair shafts | –/90/90 | –/120/120 | –120/120 | –/120/120 |
 | Bounding public corridors, public lobbies and the like | –/60/60 | –/–/– | –/–/– | –/–/– |
@@ -269,7 +269,7 @@ The increase in level applies to each FRL criterion (structural adequacy, integr
 
 **Table: Type A construction: FRL of other building elements not covered by Tables S5C11a to S5C11f**
 
-| Building element | FRL (in minutes): Structural adequacy / Integrity / Insulation â€” Class 2, 3 or 4 part | FRL (in minutes): Structural adequacy / Integrity / Insulation â€” Class 5, 7a or 9 | FRL (in minutes): Structural adequacy / Integrity / Insulation â€” Class 6 | FRL (in minutes): Structural adequacy / Integrity / Insulation â€” Class 7b or 8 |
+| Building element | FRL (in minutes): Structural adequacy / Integrity / Insulation — Class 2, 3 or 4 part | FRL (in minutes): Structural adequacy / Integrity / Insulation — Class 5, 7a or 9 | FRL (in minutes): Structural adequacy / Integrity / Insulation — Class 6 | FRL (in minutes): Structural adequacy / Integrity / Insulation — Class 7b or 8 |
 | --- | --- | --- | --- | --- |
 | Other load bearing internal walls, internal beams, trusses and columns | 90/–/– | 120/–/– | 180/–/– | 240/–/– |
 | Floors | 90/90/90 | 120/120/120 | 180/180/180 | 240/240/240 |
@@ -477,7 +477,7 @@ The increase in level applies to each FRL criterion (structural adequacy, integr
 
 **Table: Type B construction: FRL of loadbearing parts of external walls**
 
-| Distance from a fire-source feature | FRL (in minutes) Structural adequacy / Integrity / Insulation â€” Class 2, 3 or 4 part | FRL (in minutes) Structural adequacy / Integrity / Insulation â€” Class 5, 7a or 9 | FRL (in minutes) Structural adequacy / Integrity / Insulation â€” Class 6 | FRL (in minutes) Structural adequacy / Integrity / Insulation â€” Class 7b or 8 |
+| Distance from a fire-source feature | FRL (in minutes) Structural adequacy / Integrity / Insulation — Class 2, 3 or 4 part | FRL (in minutes) Structural adequacy / Integrity / Insulation — Class 5, 7a or 9 | FRL (in minutes) Structural adequacy / Integrity / Insulation — Class 6 | FRL (in minutes) Structural adequacy / Integrity / Insulation — Class 7b or 8 |
 | --- | --- | --- | --- | --- |
 | Less than 1.5 m | 90/90/90 | 120/120/120 | 180/180/180 | 240/240/240 |
 | 1.5 to less than 3 m | 90/60/30 | 120/90/60 | 180/120/90 | 240/180/120 |
@@ -487,7 +487,7 @@ The increase in level applies to each FRL criterion (structural adequacy, integr
 
 **Table: Type B construction: FRL of non-loadbearing parts of external walls**
 
-| Distance from a fire-source feature | FRL (in minutes): Structural adequacy / Integrity / Insulation â€” Class 2, 3 or 4 part | FRL (in minutes): Structural adequacy / Integrity / Insulation â€” Class 5, 7a or 9 | FRL (in minutes): Structural adequacy / Integrity / Insulation â€” Class 6 | FRL (in minutes): Structural adequacy / Integrity / Insulation â€” Class 7b or 8 |
+| Distance from a fire-source feature | FRL (in minutes): Structural adequacy / Integrity / Insulation — Class 2, 3 or 4 part | FRL (in minutes): Structural adequacy / Integrity / Insulation — Class 5, 7a or 9 | FRL (in minutes): Structural adequacy / Integrity / Insulation — Class 6 | FRL (in minutes): Structural adequacy / Integrity / Insulation — Class 7b or 8 |
 | --- | --- | --- | --- | --- |
 | Less than 1.5 m | –/90/90 | –/120/120 | –/180/180 | –/240/240 |
 | 1.5 m to less than 3 m | –/60/30 | –/90/60 | –/120/90 | –/180/120 |
@@ -495,7 +495,7 @@ The increase in level applies to each FRL criterion (structural adequacy, integr
 
 **Table: Type B construction: FRL of external columns not incorporated in an external wall**
 
-| Distance from a fire-source feature | FRL (in minutes): Structural adequacy / Integrity / Insulation â€” Class 2, 3 or 4 part | FRL (in minutes): Structural adequacy / Integrity / Insulation â€” Class 5, 7a or 9 | FRL (in minutes): Structural adequacy / Integrity / Insulation â€” Class 6 | FRL (in minutes): Structural adequacy / Integrity / Insulation â€” Class 7b or 8 |
+| Distance from a fire-source feature | FRL (in minutes): Structural adequacy / Integrity / Insulation — Class 2, 3 or 4 part | FRL (in minutes): Structural adequacy / Integrity / Insulation — Class 5, 7a or 9 | FRL (in minutes): Structural adequacy / Integrity / Insulation — Class 6 | FRL (in minutes): Structural adequacy / Integrity / Insulation — Class 7b or 8 |
 | --- | --- | --- | --- | --- |
 | Load bearing column — less than 18 m | 90/–/– | 120/–/– | 180/–/– | 240/–/– |
 | Load bearing column — 18 m or more | –/–/– | –/–/– | –/–/– | –/–/– |
@@ -503,13 +503,13 @@ The increase in level applies to each FRL criterion (structural adequacy, integr
 
 **Table: Type B construction: FRL of common walls and fire walls**
 
-| Wall type | FRL (in minutes): Structural adequacy / Integrity / Insulation â€” Class 2, 3 or 4 part | FRL (in minutes): Structural adequacy / Integrity / Insulation â€” Class 5, 7a or 9 | FRL (in minutes): Structural adequacy / Integrity / Insulation â€” Class 6 | FRL (in minutes): Structural adequacy / Integrity / Insulation â€” Class 7b or 8 |
+| Wall type | FRL (in minutes): Structural adequacy / Integrity / Insulation — Class 2, 3 or 4 part | FRL (in minutes): Structural adequacy / Integrity / Insulation — Class 5, 7a or 9 | FRL (in minutes): Structural adequacy / Integrity / Insulation — Class 6 | FRL (in minutes): Structural adequacy / Integrity / Insulation — Class 7b or 8 |
 | --- | --- | --- | --- | --- |
 | Load bearing or non-load bearing | 90/90/90 | 120/120/120 | 180/180/180 | 240/240/240 |
 
 **Table: Type B construction: FRL of loadbearing internal walls**
 
-| Location | FRL (in minutes): Structural adequacy / Integrity / Insulation â€” Class 2, 3 or 4 part | FRL (in minutes): Structural adequacy / Integrity / Insulation â€” Class 5, 7a or 9 | FRL (in minutes): Structural adequacy / Integrity / Insulation â€” Class 6 | FRL (in minutes): Structural adequacy / Integrity / Insulation â€” Class 7b or 8 |
+| Location | FRL (in minutes): Structural adequacy / Integrity / Insulation — Class 2, 3 or 4 part | FRL (in minutes): Structural adequacy / Integrity / Insulation — Class 5, 7a or 9 | FRL (in minutes): Structural adequacy / Integrity / Insulation — Class 6 | FRL (in minutes): Structural adequacy / Integrity / Insulation — Class 7b or 8 |
 | --- | --- | --- | --- | --- |
 | Fire-resisting lift and stair shafts | 90/90/90 | 120/120/120 | 180/120/120 | 240/120/120 |
 | Bounding public corridors, public lobbies and the like | 60/60/60 | 120/–/– | 180/–/– | 240/–/– |
@@ -517,7 +517,7 @@ The increase in level applies to each FRL criterion (structural adequacy, integr
 
 **Table: Type B construction: FRL of non-loadbearing internal walls**
 
-| Location | FRL (in minutes): Structural adequacy / Integrity / Insulation â€” Class 2, 3 or 4 part | FRL (in minutes): Structural adequacy / Integrity / Insulation â€” Class 5, 7a or 9 | FRL (in minutes): Structural adequacy / Integrity / Insulation â€” Class 6 | FRL (in minutes): Structural adequacy / Integrity / Insulation â€” Class 7b or 8 |
+| Location | FRL (in minutes): Structural adequacy / Integrity / Insulation — Class 2, 3 or 4 part | FRL (in minutes): Structural adequacy / Integrity / Insulation — Class 5, 7a or 9 | FRL (in minutes): Structural adequacy / Integrity / Insulation — Class 6 | FRL (in minutes): Structural adequacy / Integrity / Insulation — Class 7b or 8 |
 | --- | --- | --- | --- | --- |
 | Fire-resisting stair shafts | –/90/90 | –/120/120 | –/120/120 | –/120/120 |
 | Bounding public corridor, public lobbies and the like | –/60/60 | –/–/– | –/–/– | –/–/– |
@@ -525,7 +525,7 @@ The increase in level applies to each FRL criterion (structural adequacy, integr
 
 **Table: Type B construction: FRL of other building elements not covered by Tables S5C21a to S5C21f**
 
-| Building element | FRL (in minutes): Structural adequacy / Integrity / Insulation â€” Class 2, 3 or 4 part | FRL (in minutes): Structural adequacy / Integrity / Insulation â€” Class 5, 7a or 9 | FRL (in minutes): Structural adequacy / Integrity / Insulation â€” Class 6 | FRL (in minutes): Structural adequacy / Integrity / Insulation â€” Class 7b or 8 |
+| Building element | FRL (in minutes): Structural adequacy / Integrity / Insulation — Class 2, 3 or 4 part | FRL (in minutes): Structural adequacy / Integrity / Insulation — Class 5, 7a or 9 | FRL (in minutes): Structural adequacy / Integrity / Insulation — Class 6 | FRL (in minutes): Structural adequacy / Integrity / Insulation — Class 7b or 8 |
 | --- | --- | --- | --- | --- |
 | Other load bearing internal walls and columns | 60/–/– | 120/–/– | 180/–/– | 240/–/– |
 | Roofs | –/–/– | –/–/– | –/–/– | –/–/– |
@@ -639,7 +639,7 @@ The increase in level applies to each FRL criterion (structural adequacy, integr
 
 **Table: Type C construction: FRL of parts of external walls**
 
-| Distance from a fire-source feature | FRL (in minutes): Structural adequacy / Integrity / Insulation â€” Class 2, 3 or 4 part | FRL (in minutes): Structural adequacy / Integrity / Insulation â€” Class 5, 7a or 9 | FRL (in minutes): Structural adequacy / Integrity / Insulation â€” Class 6 | FRL (in minutes): Structural adequacy / Integrity / Insulation â€” Class 7b or 8 |
+| Distance from a fire-source feature | FRL (in minutes): Structural adequacy / Integrity / Insulation — Class 2, 3 or 4 part | FRL (in minutes): Structural adequacy / Integrity / Insulation — Class 5, 7a or 9 | FRL (in minutes): Structural adequacy / Integrity / Insulation — Class 6 | FRL (in minutes): Structural adequacy / Integrity / Insulation — Class 7b or 8 |
 | --- | --- | --- | --- | --- |
 | Less than 1.5 m | 90/90/90 | 90/90/90 | 90/90/90 | 90/90/90 |
 | 1.5 to less than 3 m | –/–/– | 60/60/60 | 60/60/60 | 60/60/60 |
@@ -647,7 +647,7 @@ The increase in level applies to each FRL criterion (structural adequacy, integr
 
 **Table: Type C construction: FRL of external columns not incorporated into an external wall**
 
-| Distance from a fire-source feature | FRL (in minutes): structural adequacy / Integrity / Insulation â€” Class 2, 3 or 4 part | FRL (in minutes): structural adequacy / Integrity / Insulation â€” Class 5, 7a or 9 | FRL (in minutes): structural adequacy / Integrity / Insulation â€” Class 6 | FRL (in minutes): structural adequacy / Integrity / Insulation â€” Class 7b or 8 |
+| Distance from a fire-source feature | FRL (in minutes): structural adequacy / Integrity / Insulation — Class 2, 3 or 4 part | FRL (in minutes): structural adequacy / Integrity / Insulation — Class 5, 7a or 9 | FRL (in minutes): structural adequacy / Integrity / Insulation — Class 6 | FRL (in minutes): structural adequacy / Integrity / Insulation — Class 7b or 8 |
 | --- | --- | --- | --- | --- |
 | Less than 1.5 m | 90/–/– | 90/–/– | 90/–/– | 90/–/– |
 | 1.5 to less than 3 m | –/–/– | 60/–/– | 60/–/– | 60/–/– |
@@ -655,13 +655,13 @@ The increase in level applies to each FRL criterion (structural adequacy, integr
 
 **Table: Type C construction: FRL of common walls and fire walls**
 
-| Wall type | FRL (in minutes): Structural adequacy / Integrity / Insulation â€” Class 2, 3 or 4 part | FRL (in minutes): Structural adequacy / Integrity / Insulation â€” Class 5, 7a or 9 | FRL (in minutes): Structural adequacy / Integrity / Insulation â€” Class 6 | FRL (in minutes): Structural adequacy / Integrity / Insulation â€” Class 7b or 8 |
+| Wall type | FRL (in minutes): Structural adequacy / Integrity / Insulation — Class 2, 3 or 4 part | FRL (in minutes): Structural adequacy / Integrity / Insulation — Class 5, 7a or 9 | FRL (in minutes): Structural adequacy / Integrity / Insulation — Class 6 | FRL (in minutes): Structural adequacy / Integrity / Insulation — Class 7b or 8 |
 | --- | --- | --- | --- | --- |
 | Load bearing or non-load bearing | 90/90/90 | 90/90/90 | 90/90/90 | 90/90/90 |
 
 **Table: Type C construction: FRL of internal walls**
 
-| Location | FRL (in minutes): Structural adequacy / Integrity / Insulation â€” Class 2, 3 or 4 part | FRL (in minutes): Structural adequacy / Integrity / Insulation â€” Class 5, 7a or 9 | FRL (in minutes): Structural adequacy / Integrity / Insulation â€” Class 6 | FRL (in minutes): Structural adequacy / Integrity / Insulation â€” Class 7b or 8 |
+| Location | FRL (in minutes): Structural adequacy / Integrity / Insulation — Class 2, 3 or 4 part | FRL (in minutes): Structural adequacy / Integrity / Insulation — Class 5, 7a or 9 | FRL (in minutes): Structural adequacy / Integrity / Insulation — Class 6 | FRL (in minutes): Structural adequacy / Integrity / Insulation — Class 7b or 8 |
 | --- | --- | --- | --- | --- |
 | Bounding public corridors, public lobbies and the like | 60/60/60 | –/–/– | –/–/– | –/–/– |
 | Between or bounding sole-occupancy units | 60/60/60 | –/–/– | –/–/– | –/–/– |
@@ -669,7 +669,7 @@ The increase in level applies to each FRL criterion (structural adequacy, integr
 
 **Table: Type C construction: FRL of roof**
 
-| Location | FRL (in minutes): Structural adequacy / Integrity / Insulation â€” Class 2, 3 or 4 part | FRL (in minutes): Structural adequacy / Integrity / Insulation â€” Class 5, 7a or 9 | FRL (in minutes): Structural adequacy / Integrity / Insulation â€” Class 6 | FRL (in minutes): Structural adequacy / Integrity / Insulation â€” Class 7b or 8 |
+| Location | FRL (in minutes): Structural adequacy / Integrity / Insulation — Class 2, 3 or 4 part | FRL (in minutes): Structural adequacy / Integrity / Insulation — Class 5, 7a or 9 | FRL (in minutes): Structural adequacy / Integrity / Insulation — Class 6 | FRL (in minutes): Structural adequacy / Integrity / Insulation — Class 7b or 8 |
 | --- | --- | --- | --- | --- |
 | Roofs | –/–/– | –/–/– | –/–/– | –/–/– |
 

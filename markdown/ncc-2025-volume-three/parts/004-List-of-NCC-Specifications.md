@@ -6,7 +6,7 @@ Table 1 sets out the number and title of each NCC Specification, along with the 
 
 **Table: List of NCC Specifications**
 
-| Spec no. | Title | References â€” Vols. One, Two and Housing Provisions | References â€” Vol. Three |
+| Spec no. | Title | References — Vols. One, Two and Housing Provisions | References — Vol. Three |
 | --- | --- | --- | --- |
 | 1 | Fire resistance of building elements | A5G5; A5G6; C4D15; S2C1; S9C2 | A5G5; A5G6 |
 | 2 | Description of materials referred to in Specification 1 | A5G5; A5G6; C4D15; S1C2; S9C2 | A5G5; A5G6 |

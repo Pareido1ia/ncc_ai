@@ -430,7 +430,7 @@ For the purposes of (1), a primary building element consisting entirely of, or a
 >
 > > **NT variation - replaces the table above**
 > >
-> > | Percentage of ceiling area uninsulated | Minimum R-Value of ceiling insulation required to satisfy 13.2.3(1) â€” 1.0 | Minimum R-Value of ceiling insulation required to satisfy 13.2.3(1) â€” 1.5 | Minimum R-Value of ceiling insulation required to satisfy 13.2.3(1) â€” 2.0 | Minimum R-Value of ceiling insulation required to satisfy 13.2.3(1) â€” 2.5 | Minimum R-Value of ceiling insulation required to satisfy 13.2.3(1) â€” 3.0 | Minimum R-Value of ceiling insulation required to satisfy 13.2.3(1) â€” 3.5 | Minimum R-Value of ceiling insulation required to satisfy 13.2.3(1) â€” 4.0 | Minimum R-Value of ceiling insulation required to satisfy 13.2.3(1) â€” 4.5 | Minimum R-Value of ceiling insulation required to satisfy 13.2.3(1) â€” 5.0 | Minimum R-Value of ceiling insulation required to satisfy 13.2.3(1) â€” 5.5 |
+> > | Percentage of ceiling area uninsulated | Minimum R-Value of ceiling insulation required to satisfy 13.2.3(1) — 1.0 | Minimum R-Value of ceiling insulation required to satisfy 13.2.3(1) — 1.5 | Minimum R-Value of ceiling insulation required to satisfy 13.2.3(1) — 2.0 | Minimum R-Value of ceiling insulation required to satisfy 13.2.3(1) — 2.5 | Minimum R-Value of ceiling insulation required to satisfy 13.2.3(1) — 3.0 | Minimum R-Value of ceiling insulation required to satisfy 13.2.3(1) — 3.5 | Minimum R-Value of ceiling insulation required to satisfy 13.2.3(1) — 4.0 | Minimum R-Value of ceiling insulation required to satisfy 13.2.3(1) — 4.5 | Minimum R-Value of ceiling insulation required to satisfy 13.2.3(1) — 5.0 | Minimum R-Value of ceiling insulation required to satisfy 13.2.3(1) — 5.5 |
 > > | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 > > | 0.5% to less than 1.0% | 1.0 | 1.6 | 2.2 | 2.8 | 3.4 | 4.0 | 4.7 | 5.4 | 6.2 | 6.9 |
 > > | 1.0% to less than 1.5% | 1.1 | 1.7 | 2.3 | 2.9 | 3.6 | 4.4 | 5.2 | 6.1 | 7.0 | X |
@@ -475,7 +475,7 @@ For the purposes of (1), a primary building element consisting entirely of, or a
 >
 > > **NT variation - replaces the table above**
 > >
-> > | Roof light shaft index | Total area of roof lights serving the room or space as a percentage of the floor area of the room or space â€” Up to 5% of the floor area of the room or space | Total area of roof lights serving the room or space as a percentage of the floor area of the room or space â€” More than 5% and up to 10% |
+> > | Roof light shaft index | Total area of roof lights serving the room or space as a percentage of the floor area of the room or space — Up to 5% of the floor area of the room or space | Total area of roof lights serving the room or space as a percentage of the floor area of the room or space — More than 5% and up to 10% |
 > > | --- | --- | --- |
 > > | Less than 0.5 | SHGC of not more than 0.5 and a Total U-Value of not more than 5.0 | SHGC of not more than 0.25 and a Total U-Value of not more than 2.5 |
 > > | 1.0 to 2.5 | Total U-Value of not more than 5.0 | SHGC of not more than 0.25 and a Total U-Value of not more than 2.5 |
@@ -712,7 +712,7 @@ For the purposes of (1), a primary building element consisting entirely of, or a
 >
 > > **NT variation - replaces the table above**
 > >
-> > | Climate zone | Minimum total ventilation opening area per habitable room (percentage of the area of the floor of the habitable room) â€” Without a ceiling fan or evaporative cooler | Minimum total ventilation opening area per habitable room (percentage of the area of the floor of the habitable room) â€” With a ceiling fan | Minimum total ventilation opening area per habitable room (percentage of the area of the floor of the habitable room) â€” With an evaporative cooler |
+> > | Climate zone | Minimum total ventilation opening area per habitable room (percentage of the area of the floor of the habitable room) — Without a ceiling fan or evaporative cooler | Minimum total ventilation opening area per habitable room (percentage of the area of the floor of the habitable room) — With a ceiling fan | Minimum total ventilation opening area per habitable room (percentage of the area of the floor of the habitable room) — With an evaporative cooler |
 > > | --- | --- | --- | --- |
 > > | 1 | 15% | 12.5% | 15% |
 > > | 3 | 12.5% | 7.5% | 7.5% |
@@ -803,7 +803,7 @@ This Part is deleted from the BCA in Northern Territory.
 >
 > > **NT variation - replaces the table above**
 > >
-> > | Element | Minimum R-Value for ductwork and fittings â€” Evaporative cooling system | Minimum R-Value for ductwork and fittings â€” Heating-only system or refrigerated cooling-only system | Minimum R-Value for ductwork and fittings â€” Combined heat and refrigerated cooling system |
+> > | Element | Minimum R-Value for ductwork and fittings — Evaporative cooling system | Minimum R-Value for ductwork and fittings — Heating-only system or refrigerated cooling-only system | Minimum R-Value for ductwork and fittings — Combined heat and refrigerated cooling system |
 > > | --- | --- | --- | --- |
 > > | Ductwork | 0.6 | 1.0 | 1.5 |
 > > | Fittings | 0.4 | 0.4 | 0.4 |

@@ -137,24 +137,102 @@ def render_markdown(text: str, images: Path | None = None) -> str:
     return re.sub(r"(<table\b[^>]*>.*?</table>)", r'<div class="table-wrap">\1</div>', body, flags=re.DOTALL)
 
 
-def render_toc(text: str) -> str:
-    links = []
-    for number, line in enumerate(text.splitlines(), start=1):
-        match = re.match(r"^(#{2,6})\s+(.+?)\s*#*\s*$", line)
-        if not match:
+@lru_cache(maxsize=None)
+def clause_headings(path: Path) -> tuple[tuple[int, str], ...]:
+    text = path.read_text(encoding="utf-8-sig")
+    result = []
+    for number, line in enumerate(text.splitlines(), 1):
+        match = re.match(r"^#{2,6}\s+(.+?)\s*#*\s*$", line)
+        if match:
+            label = re.sub(r"[*_`~]", "", match.group(1)).strip()
+            if re.match(r"^(?:[A-Z]+\d+[A-Z]+\d+|\d+(?:\.\d+)+[a-z]?)", label, re.I):
+                result.append((number, label))
+    return tuple(result)
+
+
+@lru_cache(maxsize=None)
+def contents_entries(index: Path) -> tuple[tuple[str, tuple[tuple[str, str], ...]], ...]:
+    sections = []
+    section_name = "Other sections"
+    section_links = []
+    for line in index.read_text(encoding="utf-8-sig").splitlines():
+        heading = re.match(r"^##\s+(.+)$", line)
+        if heading:
+            if section_links:
+                sections.append((section_name, tuple(section_links)))
+            section_name = re.sub(r"[*_`~]", "", heading.group(1)).strip()
+            section_links = []
             continue
-        level = len(match.group(1))
-        label = re.sub(r"\s+\{#L\d+\}$", "", match.group(2)).strip()
-        label = re.sub(r"!?\[([^\]]*)\]\([^)]*\)", r"\1", label)
-        label = re.sub(r"[*_`~]", "", label).strip()
-        links.append(
-            f'<li style="--toc-depth: {level - 2}"><a href="#L{number}">{html.escape(label)}</a></li>'
+        link = re.match(r"^- \[([^]]+)\]\(([^)]+\.md)\)", line)
+        if link:
+            section_links.append((link.group(1), link.group(2)))
+    if section_links:
+        sections.append((section_name, tuple(section_links)))
+    return tuple(sections)
+
+
+def render_browse_nav(volume_folders: list[Path], current_folder: Path, current_file: Path) -> str:
+    """Render a volume picker and the section/part/clause trees."""
+    volumes = []
+    options = []
+    for folder in volume_folders:
+        current_volume = folder == current_folder
+        title = VOLUME_NAMES.get(folder.name, folder.name.replace("-", " ").title())
+        index = folder / "index.md"
+        options.append(
+            f'<option value="{html.escape(folder.name, quote=True)}"'
+            f'{" selected" if current_volume else ""}>{html.escape(title)}</option>'
         )
-    if not links:
-        return ""
+        sections_html = []
+        for section_name, entries in contents_entries(index):
+            section_active = any((folder / path).resolve() == current_file.resolve() for _, path in entries)
+            items = []
+            for label, relative_file in entries:
+                file = folder / relative_file
+                active_file = file.resolve() == current_file.resolve()
+                href = Path(os.path.relpath(
+                    file, current_file.parent
+                )).as_posix().replace(".md", ".html")
+                clauses = clause_headings(file)
+                clause_list = ""
+                if clauses:
+                    clause_items = "".join(
+                        f'<li><a href="{html.escape(href, quote=True)}#L{line}">{html.escape(label)}</a></li>'
+                        for line, label in clauses
+                    )
+                    clause_list = f"<ul>{clause_items}</ul>"
+                    items.append(
+                        f'<li><details class="reader-part"{" open" if active_file else ""}>'
+                        f'<summary><a href="{html.escape(href, quote=True)}"'
+                        f'{" aria-current=page" if active_file else ""}>{html.escape(label)}</a></summary>{clause_list}</details></li>'
+                    )
+                else:
+                    items.append(
+                        f'<li class="reader-leaf"><a href="{html.escape(href, quote=True)}"'
+                        f'{" aria-current=page" if active_file else ""}>{html.escape(label)}</a></li>'
+                    )
+            sections_html.append(
+                f'<li><details class="reader-section"{" open" if section_active else ""}>'
+                f'<summary>{html.escape(section_name)}</summary><ul>{"".join(items)}</ul></details></li>'
+            )
+
+        index_href = Path(os.path.relpath(index, current_file.parent)).as_posix().replace(".md", ".html")
+        contents_link = (
+            f'<li class="reader-leaf reader-volume-contents"><a href="{html.escape(index_href, quote=True)}"'
+            f'{" aria-current=page" if index.resolve() == current_file.resolve() else ""}>Volume contents</a></li>'
+        )
+        volumes.append(
+            f'<div class="reader-volume-tree" data-volume-tree="{html.escape(folder.name, quote=True)}"'
+            f'{"" if current_volume else " hidden"}><ul>{contents_link}{"".join(sections_html)}</ul></div>'
+        )
     return (
-        '<nav class="reader-toc" aria-label="On this page"><details>'
-        '<summary>On this page</summary><ul>' + "".join(links) + '</ul></details></nav>'
+        '<nav class="reader-browse" aria-label="Browse NCC">'
+        '<div class="reader-volume-picker"><label for="reader-volume-select">Browse a volume</label>'
+        '<select id="reader-volume-select" aria-controls="reader-volume-trees">'
+        + "".join(options)
+        + '</select></div><div id="reader-volume-trees">'
+        + "".join(volumes)
+        + '</div></nav>'
     )
 
 
@@ -193,13 +271,20 @@ def format_project_instructions(guidance: dict) -> str:
 
 
 def render_mcp_release(release: dict) -> str:
-    version = html.escape(release["version"])
-    date = html.escape(release["date"], quote=True)
-    changes = "".join(f"<li>{html.escape(change)}</li>" for change in release["changes"])
+    releases = [release, *release.get("history", [])]
+    release_markup = []
+    for index, item in enumerate(releases):
+        version = html.escape(item["version"])
+        date = html.escape(item["date"], quote=True)
+        changes = "".join(f"<li>{html.escape(change)}</li>" for change in item["changes"])
+        release_markup.append(
+            f'<details class="release-entry"{" open" if index == 0 else ""}>'
+            f'<summary><strong>Version {version}</strong> · <time datetime="{date}">{date}</time></summary>'
+            f'<ul>{changes}</ul></details>'
+        )
     tools = ", ".join(f"<code>{html.escape(name)}</code>" for name in release["tools"])
     refresh = release["refresh"]
-    return f'''<p class="source-version">MCP release <strong>{version}</strong> · <time datetime="{date}">{date}</time></p>
-<ul>{changes}</ul>
+    return f'''<div class="release-history">{"".join(release_markup)}</div>
 <p>{html.escape(refresh["when"])}</p>
 <details class="setup-option">
   <summary><h3 id="mcp-refresh-heading">Available tools and how to refresh</h3></summary>
@@ -228,7 +313,7 @@ def write_reader_pages(
             target.parent.mkdir(parents=True, exist_ok=True)
             original = source_file.read_text(encoding="utf-8-sig")
             rendered = render_markdown(original, images)
-            toc = render_toc(original)
+            browse = render_browse_nav(volume_folders, folder, source_file)
             style_href = Path(os.path.relpath(site / "styles.css", target.parent)).as_posix()
             theme_href = style_href.replace("styles.css", "theme.js")
             favicon_href = Path(os.path.relpath(site / "favicon.svg", target.parent)).as_posix()
@@ -246,7 +331,7 @@ def write_reader_pages(
     <a href="{search_href}">← Back to NCC search</a>
   </nav>
 </header>
-<div class="reader-layout">{toc}<main id="content" class="markdown-body">{rendered}</main></div>
+<div class="reader-layout"><aside class="reader-sidebar">{browse}</aside><main id="content" class="markdown-body">{rendered}</main></div>
 {footer}</body></html>'''
             html = html.replace(
                 "</header>",
@@ -261,7 +346,14 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--repo-url", help="GitHub repository URL for project and licence links")
     args = parser.parse_args()
-    volume_folders = sorted(p for p in MARKDOWN.iterdir() if p.is_dir())
+    volume_order = {name: index for index, name in enumerate((
+        "ncc-2025-volume-one", "ncc-2025-volume-two", "ncc-2025-volume-three",
+        "ncc-2025-abcb-housing-provisions", "ncc-2025-livable-housing-design",
+    ))}
+    volume_folders = sorted(
+        (p for p in MARKDOWN.iterdir() if p.is_dir()),
+        key=lambda path: volume_order.get(path.name, len(volume_order)),
+    )
     content_version = json.loads(VERSION_FILE.read_text(encoding="utf-8"))
     mcp_release = json.loads(MCP_RELEASE_FILE.read_text(encoding="utf-8"))
     mcp_release_markup = render_mcp_release(mcp_release)

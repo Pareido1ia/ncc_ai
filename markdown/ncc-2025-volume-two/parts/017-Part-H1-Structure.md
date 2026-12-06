@@ -134,7 +134,7 @@ This Part focuses on safeguarding people from injury caused by structural failur
 >
 > **Table: Equivalent probabilities of failure**
 >
-> | Additive load combination (gravity actions only) â€” All Importance Levels | Additive load combinations (combined gravity and other actions) â€” Importance Level 1 | Additive load combinations (combined gravity and other actions) â€” Importance Level 2 | Action reversal and stability load combinations (combined gravity and other actions) â€” Importance Level 1 | Action reversal and stability load combinations (combined gravity and other actions) â€” Importance Level 2 |
+> | Additive load combination (gravity actions only) — All Importance Levels | Additive load combinations (combined gravity and other actions) — Importance Level 1 | Additive load combinations (combined gravity and other actions) — Importance Level 2 | Action reversal and stability load combinations (combined gravity and other actions) — Importance Level 1 | Action reversal and stability load combinations (combined gravity and other actions) — Importance Level 2 |
 > | --- | --- | --- | --- | --- |
 > | $P_{F}$ = 1/117,000 per year | $P_{F}$ = 1/3,500 per year | $P_{F}$ = 1/9,200 per year | $P_{F}$ = 1/700 per year | $P_{F}$ = 1/2,400 per year |
 

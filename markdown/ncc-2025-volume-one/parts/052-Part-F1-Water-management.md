@@ -213,7 +213,7 @@ This Part is intended to minimise the risk of water leaking into or accumulating
 
 **Table: Cyclic pressure**
 
-| Stage number | Serviceability wind pressure (%) â€” Min | Serviceability wind pressure (%) â€” Max |
+| Stage number | Serviceability wind pressure (%) — Min | Serviceability wind pressure (%) — Max |
 | --- | --- | --- |
 | 1 | 15 | 30 |
 | 2 | 20 | 40 |

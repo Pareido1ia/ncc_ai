@@ -557,7 +557,7 @@ must have a thermal break, consisting of a material with an R-Value of greater t
 
 **Table: Adjusted minimum R-Value of ceiling insulation required to compensate for loss of ceiling insulation area**
 
-| Percentage of ceiling area uninsulated | Minimum R-Value of ceiling insulation required to satisfy J3D7(1) and J3D7(3) â€” 1.0 | Minimum R-Value of ceiling insulation required to satisfy J3D7(1) and J3D7(3) â€” 1.5 | Minimum R-Value of ceiling insulation required to satisfy J3D7(1) and J3D7(3) â€” 2.0 | Minimum R-Value of ceiling insulation required to satisfy J3D7(1) and J3D7(3) â€” 2.5 | Minimum R-Value of ceiling insulation required to satisfy J3D7(1) and J3D7(3) â€” 3.0 | Minimum R-Value of ceiling insulation required to satisfy J3D7(1) and J3D7(3) â€” 3.5 | Minimum R-Value of ceiling insulation required to satisfy J3D7(1) and J3D7(3) â€” 4.0 | Minimum R-Value of ceiling insulation required to satisfy J3D7(1) and J3D7(3) â€” 4.5 | Minimum R-Value of ceiling insulation required to satisfy J3D7(1) and J3D7(3) â€” 5.0 | Minimum R-Value of ceiling insulation required to satisfy J3D7(1) and J3D7(3) â€” 5.5 |
+| Percentage of ceiling area uninsulated | Minimum R-Value of ceiling insulation required to satisfy J3D7(1) and J3D7(3) — 1.0 | Minimum R-Value of ceiling insulation required to satisfy J3D7(1) and J3D7(3) — 1.5 | Minimum R-Value of ceiling insulation required to satisfy J3D7(1) and J3D7(3) — 2.0 | Minimum R-Value of ceiling insulation required to satisfy J3D7(1) and J3D7(3) — 2.5 | Minimum R-Value of ceiling insulation required to satisfy J3D7(1) and J3D7(3) — 3.0 | Minimum R-Value of ceiling insulation required to satisfy J3D7(1) and J3D7(3) — 3.5 | Minimum R-Value of ceiling insulation required to satisfy J3D7(1) and J3D7(3) — 4.0 | Minimum R-Value of ceiling insulation required to satisfy J3D7(1) and J3D7(3) — 4.5 | Minimum R-Value of ceiling insulation required to satisfy J3D7(1) and J3D7(3) — 5.0 | Minimum R-Value of ceiling insulation required to satisfy J3D7(1) and J3D7(3) — 5.5 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 0.5% to less than 1.0% | 1.0 | 1.6 | 2.2 | 2.8 | 3.4 | 4.0 | 4.7 | 5.4 | 6.2 | 6.9 |
 | 1.0% to less than 1.5% | 1.1 | 1.7 | 2.3 | 2.9 | 3.6 | 4.4 | 5.2 | 6.1 | 7.0 | X |
@@ -627,7 +627,7 @@ must have a thermal break, consisting of a material with an R-Value of greater t
 
 **Table: Solar absorptance – climate zones 7 and 8**
 
-| Opaque external wall to net floor area ratio | Shading device overhang (mm) â€” ≥ 0 to < 600 | Shading device overhang (mm) â€” ≥ 600 to < 900 | Shading device overhang (mm) â€” ≥ 900 to < 1200 | Shading device overhang (mm) â€” ≥ 1200 |
+| Opaque external wall to net floor area ratio | Shading device overhang (mm) — ≥ 0 to < 600 | Shading device overhang (mm) — ≥ 600 to < 900 | Shading device overhang (mm) — ≥ 900 to < 1200 | Shading device overhang (mm) — ≥ 1200 |
 | --- | --- | --- | --- | --- |
 | < 20% | Any | Any | ≥ 0.4 | X |
 | ≥ 20% to < 35% | Any | Any | X | X |

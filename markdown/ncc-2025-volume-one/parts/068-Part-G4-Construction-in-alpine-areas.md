@@ -115,7 +115,7 @@ This Part contains additional requirements for buildings constructed in an alpin
 
 **Table: Alternate stair riser and going dimensions**
 
-| Riser (R) â€” Max | Riser (R) â€” Min | Going (G) â€” Max | Going (G) â€” Min | Slope relationship (2R + G) â€” Max | Slope relationship (2R + G) â€” Min |
+| Riser (R) — Max | Riser (R) — Min | Going (G) — Max | Going (G) — Min | Slope relationship (2R + G) — Max | Slope relationship (2R + G) — Min |
 | --- | --- | --- | --- | --- | --- |
 | 150 | 115 | 375 | 355 | 675 | 605 |
 

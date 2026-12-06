@@ -2,9 +2,40 @@
   "version": "1.3.1",
   "date": "2026-12-06",
   "changes": [
+    "Browse volumes from the homepage, then navigate sections, parts and clauses from the reader sidebar.",
     "Removed misleading XML building/climate applicability labels. Determine applicability from the provisions and refresh older downloads.",
     "MCP search and source reads now include direct figure links and links to each figure in context.",
-    "Raw XML attributes are preserved separately for provenance; no inclusion/exclusion meaning is inferred."
+    "Raw XML attributes are preserved separately for provenance; no inclusion/exclusion meaning is inferred.",
+    "Fixed malformed dashes in converted multi-row table headings."
+  ],
+  "history": [
+    {
+      "version": "1.3.0",
+      "date": "2026-12-06",
+      "changes": [
+        "MCP search and source reads now include direct figure links and links to each figure in context.",
+        "Figures on the site open at full size when clicked. Assistants can share links when inline images are unavailable.",
+        "Clarified that project instruction setup and connector questions should not trigger NCC research.",
+        "Copy optional NCC AI-only project instructions from the connection guide."
+      ]
+    },
+    {
+      "version": "1.2.0",
+      "date": "2026-12-06",
+      "changes": [
+        "Copy optional NCC AI-only project instructions from the connection guide.",
+        "Improved guidance on source context, edition coverage, applicability and missing evidence.",
+        "Draft a GitHub issue link for you to review and submit."
+      ]
+    },
+    {
+      "version": "1.1.0",
+      "date": "2026-12-06",
+      "changes": [
+        "Draft a GitHub issue link for you to review and submit.",
+        "See available MCP tools and guidance for refreshing your connection."
+      ]
+    }
   ],
   "tools": [
     "list_ncc_volumes",

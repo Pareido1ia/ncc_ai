@@ -5,7 +5,9 @@ if (readerHeader) {
     document.documentElement.style.setProperty("--reader-header-height", `${height}px`);
   };
   updateHeaderHeight();
-  new ResizeObserver(updateHeaderHeight).observe(readerHeader, { box: "border-box" });
+  if ("ResizeObserver" in window) {
+    new ResizeObserver(updateHeaderHeight).observe(readerHeader, { box: "border-box" });
+  }
 }
 
 document.querySelectorAll(".markdown-body table").forEach((table) => {
@@ -24,13 +26,18 @@ document.querySelectorAll(".markdown-body table").forEach((table) => {
   }
 });
 
-const tocDetails = document.querySelector(".reader-toc details");
-if (tocDetails) {
-  const desktop = window.matchMedia("(min-width: 1000px)");
-  const setTocState = () => { tocDetails.open = desktop.matches; };
-  setTocState();
-  desktop.addEventListener("change", setTocState);
-  tocDetails.addEventListener("click", (event) => {
-    if (!desktop.matches && event.target.closest('a[href^="#"]')) tocDetails.open = false;
-  });
+const volumePicker = document.querySelector("#reader-volume-select");
+if (volumePicker) {
+  const volumeTrees = [...document.querySelectorAll("[data-volume-tree]")];
+  const showSelectedVolume = () => {
+    const selectedTree = volumeTrees.find((tree) => tree.dataset.volumeTree === volumePicker.value);
+    for (const tree of volumeTrees) {
+      const visible = tree === selectedTree;
+      tree.hidden = !visible;
+      tree.style.display = visible ? "block" : "none";
+    }
+    document.querySelector("#reader-volume-trees")?.scrollTo({ top: 0, behavior: "smooth" });
+  };
+  volumePicker.addEventListener("change", showSelectedVolume);
+  volumePicker.addEventListener("input", showSelectedVolume);
 }
