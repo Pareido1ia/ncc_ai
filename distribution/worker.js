@@ -3,7 +3,7 @@ import { WebStandardStreamableHTTPServerTransport } from '@modelcontextprotocol/
 import { z } from 'zod';
 import { clauseRank, prepareSearch } from './site/search.js';
 
-const instructions = `Search and read the NCC 2025 Markdown conversion. Cite the volume and exact clause, subclause, table or figure for every requirement. Check the relevant volume's Glossary for defined terms. Ask which jurisdiction applies; account for state and territory variations and follow cross-references, including Housing Provisions. Distinguish mandatory requirements from Explanatory Information, notes, applications, limitations and exemptions. Read surrounding clauses and subsequent pages when needed. Figures are linked in Markdown: do not infer dimensions from captions alone. Flag conversion gaps and verify consequential answers against https://ncc.abcb.gov.au/. Use list_ncc_volumes to identify the source version. Search is keyword based: try concise terms, synonyms and clause IDs rather than a whole question.`;
+const instructions = `Search and read the NCC 2025 Markdown conversion. Cite the volume and exact clause, subclause, table or figure for every requirement. Check the relevant volume's Glossary for defined terms. Ask which jurisdiction applies; account for state and territory variations and follow cross-references, including Housing Provisions. Distinguish mandatory requirements from Explanatory Information, notes, applications, limitations and exemptions. Read surrounding clauses and subsequent pages when needed. Figures are linked in Markdown: do not infer dimensions from captions alone. Flag conversion gaps and verify consequential answers against https://ncc.abcb.gov.au/. Use list_ncc_volumes to identify the source version. Search is keyword based: try concise terms, synonyms and clause IDs rather than a whole question. When the user asks to report a repository issue, use draft_github_issue to make a prefilled link for them to review and submit; it does not submit the issue.`;
 const annotations = { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false };
 const result = (value) => ({ content: [{ type: 'text', text: JSON.stringify(value) }] });
 let searchIndex;
@@ -88,6 +88,19 @@ function createServer(env, origin) {
     return result({ path, url: new URL('/source/' + path.replace(/\.md$/, '.html'), origin).href,
       start_line, end_line: end, total_lines: lines.length, next_line: end < lines.length ? end + 1 : null,
       text: output.join('\n') });
+  });
+  server.registerTool('draft_github_issue', {
+    description: 'Create a prefilled GitHub issue link for the user to review and submit. This does not create or submit an issue. Use only when the user asks to report a problem or suggestion. Include relevant volume, clause or figure, source details, and reproduction steps when available.',
+    inputSchema: {
+      title: z.string().trim().min(1).max(200),
+      body: z.string().trim().min(1).max(5000),
+    }, annotations,
+  }, async ({ title, body }) => {
+    const issueUrl = new URL('https://github.com/Pareido1ia/ncc_ai/issues/new');
+    issueUrl.searchParams.set('title', title);
+    issueUrl.searchParams.set('body', body);
+    return result({ url: issueUrl.href, submitted: false,
+      note: 'Review the prefilled issue on GitHub and submit it there if it looks right.' });
   });
   return server;
 }

@@ -85,10 +85,12 @@ the update to `main`.
 
 ## MCP server
 
-NCC AI offers three read-only tools over Streamable HTTP without
-authentication. `list_ncc_volumes` returns the available volumes and source
-versions. `search_ncc` finds passages and reader links. `read_ncc_file` reads
-the source Markdown with line numbers. The connected AI writes the answer.
+NCC AI offers four tools over Streamable HTTP without authentication.
+`list_ncc_volumes` returns the available volumes and source versions.
+`search_ncc` finds passages and reader links. `read_ncc_file` reads the source
+Markdown with line numbers. `draft_github_issue` creates a prefilled GitHub
+issue link for the user to review and submit; it does not submit an issue. The
+connected AI writes the answer.
 
 ## Source and use notes
 
