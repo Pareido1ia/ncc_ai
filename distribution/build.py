@@ -173,11 +173,15 @@ def write_reader_pages(
             toc = render_toc(original)
             style_href = Path(os.path.relpath(site / "styles.css", target.parent)).as_posix()
             theme_href = style_href.replace("styles.css", "theme.js")
+            favicon_href = Path(os.path.relpath(site / "favicon.svg", target.parent)).as_posix()
             search_href = Path(os.path.relpath(site / "index.html", target.parent)).as_posix()
             footer = render_footer(footer_template, repo_url or DEFAULT_REPO_URL, search_href)
             html = f'''<!doctype html>
 <html lang="en-AU" class="reader-page"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{source_file.stem}</title><script src="{theme_href}"></script><link rel="stylesheet" href="{style_href}"><script src="{style_href.replace('styles.css', 'reader.js')}" defer></script></head>
+<title>{source_file.stem}</title>
+<link rel="icon" href="{favicon_href.replace('.svg', '.ico')}" sizes="32x32">
+<link rel="icon" href="{favicon_href}" type="image/svg+xml" sizes="any">
+<script src="{theme_href}"></script><link rel="stylesheet" href="{style_href}"><script src="{style_href.replace('styles.css', 'reader.js')}" defer></script></head>
 <body><a class="skip-link" href="#content">Skip to NCC text</a>
 <header class="reader-header">
   <nav aria-label="Reader navigation">
