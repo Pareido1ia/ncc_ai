@@ -5,7 +5,6 @@
 The MIT License below applies only to these project-authored software files:
 
 - `ncc_to_md.py`
-- `ncc_mcp.py`
 - `distribution/build.py`
 - `distribution/serve.py`
 - files in `distribution/site/`

@@ -90,9 +90,6 @@ authentication. `list_ncc_volumes` returns the available volumes and source
 versions. `search_ncc` finds passages and reader links. `read_ncc_file` reads
 the source Markdown with line numbers. The connected AI writes the answer.
 
-The repository also retains a standalone Python prototype in
-[`ncc_mcp.py`](ncc_mcp.py), separate from the hosted Worker.
-
 ## Source and use notes
 
 The ZIPs contain the relevant converted volume, figures, the conversion
