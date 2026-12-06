@@ -141,3 +141,109 @@ test("MCP release notices reach existing tools and match the published site and 
     await client.close();
   }
 });
+
+test("project instructions share the MCP workflow and make source exclusivity an opt-in", async () => {
+  const guidance = JSON.parse(await readFile(new URL("../assistant-guidance.json", import.meta.url), "utf8"));
+  const project = await readFile(new URL("data/ncc-ai-project-instructions.txt", site), "utf8");
+  const client = new Client({ name: "instructions-check", version: "1" });
+  const transport = new StreamableHTTPClientTransport(new URL("https://test.example/mcp"), {
+    fetch: (input, init) => worker.fetch(new Request(input, init), {}),
+  });
+  try {
+    await client.connect(transport);
+    const instructions = client.getInstructions();
+    for (const requirement of [guidance.introduction, ...guidance.research_workflow, ...guidance.answer_requirements]) {
+      assert.ok(instructions.includes(requirement));
+      assert.ok(project.includes(requirement));
+    }
+    for (const restriction of guidance.source_restriction) {
+      assert.ok(project.includes(restriction));
+      assert.ok(!instructions.includes(restriction));
+    }
+    const { tools } = await client.listTools();
+    for (const { name, description } of tools) {
+      assert.equal(description, guidance.tools[name]);
+      assert.ok(project.includes(description));
+    }
+  } finally {
+    await client.close();
+  }
+});
+
+test("source failures return actionable tool errors without implying an NCC answer", async () => {
+  for (const failure of ["network", "http", "invalid-json"]) {
+    const env = { ASSETS: {
+      async fetch() {
+        if (failure === "network") throw new Error("Simulated source outage");
+        return new Response("Source unavailable", { status: failure === "http" ? 503 : 200 });
+      },
+    } };
+    const client = new Client({ name: "source-failure-check", version: "1" });
+    const transport = new StreamableHTTPClientTransport(new URL("https://test.example/mcp"), {
+      fetch: (input, init) => worker.fetch(new Request(input, init), env),
+    });
+    try {
+      await client.connect(transport);
+      const response = await client.callTool({ name: "list_ncc_volumes", arguments: {} });
+      assert.equal(response.isError, true, failure);
+      const payload = JSON.parse(response.content[0].text);
+      assert.match(payload.error, /could not be loaded/);
+      assert.match(payload.guidance, /reconnect NCC AI or provide the relevant NCC text/);
+      assert.ok(!Object.hasOwn(payload, "volumes"));
+      assert.equal(payload.service.version, client.getServerVersion().version);
+      if (failure !== "invalid-json") {
+        const read = await client.callTool({ name: "read_ncc_file", arguments: { path: `${housing}/index.md` } });
+        assert.equal(read.isError, true);
+        const unread = JSON.parse(read.content[0].text);
+        assert.match(unread.error, /could not be loaded/);
+        assert.match(unread.guidance, /reconnect NCC AI or provide the relevant NCC text/);
+        assert.ok(!Object.hasOwn(unread, "text"));
+      }
+    } finally {
+      await client.close();
+    }
+  }
+});
+
+test("pagination returns the full source and empty searches do not claim no requirement exists", async () => {
+  const records = await volumeIndex(housing);
+  const record = records.find(({ heading }) => heading === "10.4.1 Required facilities");
+  const path = `${housing}/parts/${record.file}`;
+  const source = (await readFile(new URL(`raw/${path}`, site), "utf8")).replace(/^\uFEFF/, "").split(/\r?\n/);
+  const env = { ASSETS: {
+    async fetch(request) {
+      return new Response(await readFile(new URL(new URL(request.url).pathname.slice(1), site)));
+    },
+  } };
+  const client = new Client({ name: "source-context-check", version: "1" });
+  const transport = new StreamableHTTPClientTransport(new URL("https://test.example/mcp"), {
+    fetch: (input, init) => worker.fetch(new Request(input, init), env),
+  });
+  try {
+    await client.connect(transport);
+    const pages = [];
+    let next = 1;
+    while (next !== null) {
+      const response = await client.callTool({ name: "read_ncc_file", arguments: { path, start_line: next, max_lines: 37 } });
+      assert.ok(!response.isError);
+      const page = JSON.parse(response.content[0].text);
+      assert.equal(page.total_lines, source.length);
+      assert.match(page.guidance, /Follow next_line/);
+      assert.ok(page.next_line === null || page.next_line > next);
+      pages.push(page.text);
+      next = page.next_line;
+    }
+    assert.ok(pages.length > 1);
+    assert.equal(pages.join("\n"), source.map((line, index) => `${index + 1}: ${line}`).join("\n"));
+
+    const invalid = await client.callTool({ name: "read_ncc_file", arguments: { path, start_line: source.length + 1 } });
+    assert.equal(invalid.isError, true);
+    const empty = await client.callTool({ name: "search_ncc", arguments: { query: "zzznccnomatchzzzz" } });
+    assert.ok(!empty.isError);
+    const payload = JSON.parse(empty.content[0].text);
+    assert.deepEqual(payload.results, []);
+    assert.match(payload.guidance, /No matches do not prove that no requirement exists/);
+  } finally {
+    await client.close();
+  }
+});

@@ -94,6 +94,8 @@ button:hover { background: var(--button-hover); }
 .mcp-copy-status { margin: .35rem 0 0; color: var(--muted); font-size: .9rem; }
 .mcp-copy-status:empty { margin: 0; }
 .mcp-updates code { overflow-wrap: anywhere; }
+.project-instructions { display: block; width: 100%; max-width: 100%; padding: .75rem; resize: vertical; color: var(--ink); background: var(--paper); border: 1px solid var(--line); border-radius: .35rem; font: .875rem/1.5 ui-monospace, monospace; }
+.project-instructions-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1rem; margin-top: .65rem; }
 .setup-option { border-top: 1px solid var(--line); }
 .setup-option > summary { padding: .65rem .5rem; cursor: pointer; }
 .setup-option > summary:hover { background: var(--surface-callout); }

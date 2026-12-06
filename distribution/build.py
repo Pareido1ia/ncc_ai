@@ -20,6 +20,7 @@ MARKDOWN = ROOT / "markdown"
 OUTPUT = ROOT / "dist"
 VERSION_FILE = ROOT / "distribution" / "content-version.json"
 MCP_RELEASE_FILE = ROOT / "distribution" / "mcp-release.json"
+ASSISTANT_GUIDANCE_FILE = ROOT / "distribution" / "assistant-guidance.json"
 DEFAULT_REPO_URL = "https://github.com/Pareido1ia/ncc_ai"
 VOLUME_NAMES = {
     "ncc-2025-abcb-housing-provisions": "ABCB Housing Provisions",
@@ -134,6 +135,20 @@ def render_source_basis(content_version: dict, version: str | None) -> str:
     return f"{edition} · {label}"
 
 
+def format_project_instructions(guidance: dict) -> str:
+    restriction = "\n\n".join(guidance["source_restriction"])
+    tools = "\n".join(f"- `{name}`: {description}" for name, description in guidance["tools"].items())
+    workflow = "\n".join(f"{number}. {step}" for number, step in enumerate(guidance["research_workflow"], 1))
+    answers = "\n".join(f"- {requirement}" for requirement in guidance["answer_requirements"])
+    return "\n\n".join([
+        guidance["introduction"],
+        "# Source restriction\n\n" + restriction,
+        "# Tools\n\n" + tools,
+        "# Research workflow\n\n" + workflow,
+        "# Answer requirements\n\n" + answers,
+    ]) + "\n"
+
+
 def render_mcp_release(release: dict) -> str:
     version = html.escape(release["version"])
     date = html.escape(release["date"], quote=True)
@@ -207,6 +222,8 @@ def main() -> None:
     content_version = json.loads(VERSION_FILE.read_text(encoding="utf-8"))
     mcp_release = json.loads(MCP_RELEASE_FILE.read_text(encoding="utf-8"))
     mcp_release_markup = render_mcp_release(mcp_release)
+    assistant_guidance = json.loads(ASSISTANT_GUIDANCE_FILE.read_text(encoding="utf-8"))
+    project_instructions = format_project_instructions(assistant_guidance)
     volume_versions = content_version["source_package_versions"]
     volume_ids = {folder.name for folder in volume_folders}
     if not volume_ids or volume_ids != volume_versions.keys():
@@ -233,6 +250,7 @@ def main() -> None:
         shutil.rmtree(out)
     data.mkdir(parents=True)
     shutil.copyfile(MCP_RELEASE_FILE, data / "mcp-release.json")
+    (data / "ncc-ai-project-instructions.txt").write_text(project_instructions, encoding="utf-8")
     downloads.mkdir(parents=True)
     shutil.copytree(ROOT / "distribution" / "site", site, dirs_exist_ok=True)
 
@@ -243,6 +261,7 @@ def main() -> None:
     source_basis = render_source_basis(content_version, content_version.get("source_package_version"))
     home_markup = home_markup.replace("{{SOURCE_BASIS}}", source_basis)
     home_markup = home_markup.replace("{{MCP_RELEASE}}", mcp_release_markup)
+    home_markup = home_markup.replace("{{PROJECT_INSTRUCTIONS}}", html.escape(project_instructions))
     home_markup = home_markup.replace("{{REPO_URL}}", html.escape(repo_url or DEFAULT_REPO_URL, quote=True))
     homepage.write_text(
         home_markup.replace("{{SITE_FOOTER}}", render_footer(footer_template, repo_url or DEFAULT_REPO_URL, "")),

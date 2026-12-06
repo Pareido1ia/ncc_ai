@@ -30,6 +30,23 @@ if (navigator.clipboard?.writeText) {
   });
 }
 
+const projectInstructions = document.querySelector("#project-instructions");
+const copyProjectInstructions = document.querySelector("#copy-project-instructions");
+const instructionsCopyStatus = document.querySelector("#project-instructions-copy-status");
+if (navigator.clipboard?.writeText) {
+  copyProjectInstructions.hidden = false;
+  copyProjectInstructions.addEventListener("click", async () => {
+    try {
+      await navigator.clipboard.writeText(projectInstructions.value);
+      instructionsCopyStatus.textContent = "Project instructions copied.";
+    } catch {
+      projectInstructions.focus();
+      projectInstructions.select();
+      instructionsCopyStatus.textContent = "Instructions selected. Copy them manually or use the text download.";
+    }
+  });
+}
+
 function openLinkedPanel() {
   const heading = document.getElementById(window.location.hash.slice(1));
   const panels = "details.info-panel, details.setup-option";

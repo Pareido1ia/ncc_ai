@@ -10,6 +10,8 @@ NCC AI makes the Australian National Construction Code (NCC) easier to search, r
 
 For an NCC question, include the jurisdiction, building class if known, and relevant project date. Ask the assistant to cite the volume and specific clause, check definitions and variations, and follow cross-references. Verify consequential answers against the [published NCC](https://ncc.abcb.gov.au/). These files are a conversion and may contain gaps.
 
+For a project that should use NCC AI exclusively for NCC requirements, copy the [optional project instructions](https://ncc-ai.rl-site.workers.dev/#project-instructions-heading) into your assistant's project or chat instructions. Your AI app controls whether it follows that source restriction.
+
 ## What’s in the repo
 
 | Path | Purpose |
@@ -20,6 +22,7 @@ For an NCC question, include the jurisdiction, building class if known, and rele
 | [`distribution/site/`](distribution/site/) | Website source files and setup screenshots |
 | [`distribution/worker.js`](distribution/worker.js) | Hosted MCP endpoint on Cloudflare Workers |
 | [`distribution/mcp-release.json`](distribution/mcp-release.json) | MCP release details and connection refresh guidance |
+| [`distribution/assistant-guidance.json`](distribution/assistant-guidance.json) | Shared assistant workflow and optional project instructions |
 | [`distribution/content-version.json`](distribution/content-version.json) | XML source release for each volume |
 
 ## Run it locally

@@ -116,6 +116,27 @@ For ChatGPT, open **Plugins**, select the NCC AI connection, choose **Refresh**,
 and start a new conversation. Other clients have their own refresh or
 reconnect controls. See the [ChatGPT refresh guidance](https://developers.openai.com/plugins/deploy/connect-chatgpt#refresh-metadata).
 
+### Assistant and project instructions
+
+[`distribution/assistant-guidance.json`](distribution/assistant-guidance.json)
+holds the common research workflow, answer requirements, tool descriptions
+and result guidance. The Worker uses it for MCP instructions and tool results.
+The site builder uses the same content for the optional project instruction
+under **Connect your AI with MCP → Optional project instructions**, including
+a copy button and a text download at `/data/ncc-ai-project-instructions.txt`.
+
+The project instruction adds an explicit NCC AI-only source restriction for
+users who choose it. That restriction is not automatically imposed by the
+MCP server; the host AI app controls which instructions it follows and which
+tools it can use. A reminder for the user to verify consequential answers
+against the published NCC does not authorize the assistant to browse outside
+NCC AI under that restriction.
+
+When changing this guidance, rebuild and deploy both the site and Worker,
+update the MCP release record, and refresh the connection metadata. Tests can
+check the instructions delivered and the tool behaviour, but cannot prove
+that external AI clients will comply.
+
 ## Source and use notes
 
 The ZIPs contain the relevant converted volume, figures, the conversion
