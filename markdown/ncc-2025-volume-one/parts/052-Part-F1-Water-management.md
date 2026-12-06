@@ -20,8 +20,6 @@ This Part is intended to minimise the risk of water leaking into or accumulating
 
 ### F1O1 Objective
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** The Objective of this Part is to—
 
 - (a) safeguard occupants from illness or injury and protect the building from damage caused by the entry of water; and
@@ -31,8 +29,6 @@ This Part is intended to minimise the risk of water leaking into or accumulating
 
 ### F1F1 Protection from water
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** A building, including any associated sitework, is to be constructed in a way that protects—
 
 - (a) people from the adverse effects of water; and
@@ -40,15 +36,11 @@ This Part is intended to minimise the risk of water leaking into or accumulating
 
 ### F1F2 Resistance to rising damp and ground water
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** A building is to be resistant to the effects of water from the ground.
 
 ## Performance Requirements
 
 ### F1P1 Managing rainwater impact on the building and adjoining properties
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Water, including water on the surface of the allotment that is collected by a building or associated sitework, must be redirected to a drainage system to prevent—
 
@@ -88,8 +80,6 @@ This Part is intended to minimise the risk of water leaking into or accumulating
 
 > **SA variation - F1P1 varies the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > > **SA variation — varies subclause (1)**
 > >
 > > **(1)** Moisture from the ground must be prevented from causing—
@@ -108,8 +98,6 @@ This Part is intended to minimise the risk of water leaking into or accumulating
 ## Verification Methods
 
 ### F1V1 Weatherproofing
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Compliance with F1P1 for weatherproofing of an external wall is verified when—
 
@@ -235,8 +223,6 @@ This Part is intended to minimise the risk of water leaking into or accumulating
 
 ### F1D1 Deemed-to-Satisfy Provisions
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Where a Deemed-to-Satisfy Solution is proposed, Performance Requirements F1P1 is satisfied by complying with F1D2 to F1D15.
 
 > **SA variation — replaces subclause (1)**
@@ -248,8 +234,6 @@ This Part is intended to minimise the risk of water leaking into or accumulating
 **(2)** Where a Performance Solution is proposed, the relevant Performance Requirements must be determined in accordance with A2G2(3) and A2G4(3) as applicable.
 
 ### F1D2 Application of Part
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** F1D4 to F1D7 and F1D10 do not apply to a roof with a covering complying with F1D12(a) to (d).
 
@@ -269,8 +253,6 @@ This Part is intended to minimise the risk of water leaking into or accumulating
 **(4)** For the purpose of this Part, reference to a horizontal element includes reference to a near horizontal element.
 
 ### F1D3 Stormwater drainage
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Stormwater drainage must be designed and constructed in accordance with AS/NZS 3500.3.
 
@@ -309,8 +291,6 @@ This Part is intended to minimise the risk of water leaking into or accumulating
 
 ### F1D6 Exposed joints
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Exposed joints in the drainage surface on a roof, balcony, podium or similar horizontal surface part of a building must—
 
 - (a) be located on the ridge line or high point of the structural substrate; and
@@ -323,8 +303,6 @@ This Part is intended to minimise the risk of water leaking into or accumulating
 
 ### F1D7 External waterproofing membranes
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** A roof, balcony, podium or similar horizontal surface part of a building must be provided with a waterproofing membrane—
 
 - (a) consisting of materials complying with AS 4654.1; and
@@ -333,8 +311,6 @@ This Part is intended to minimise the risk of water leaking into or accumulating
 **(2)** Where a membrane required by (1) is applied to a concrete roof, balcony, podium or similar horizontal surface, the membrane must be installed directly on a structural substrate complying with F1D5.
 
 ### F1D8 Damp-proofing
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Except for a building covered by (3), moisture from the ground must be prevented from reaching—
 
@@ -364,8 +340,6 @@ This Part is intended to minimise the risk of water leaking into or accumulating
 
 ### F1D9 Damp-proofing of floors on the ground
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** If a floor of a room is laid on the ground or on fill, moisture from the ground must be prevented from reaching the upper surface of the floor and adjacent walls by the insertion of a vapour barrier in accordance with AS 2870.
 
 **(2)** The requirements of (1) do not apply where—
@@ -374,8 +348,6 @@ This Part is intended to minimise the risk of water leaking into or accumulating
 - (b) the floor is the base of a stair, lift or similar shaft which is adequately drained by gravitation or mechanical means.
 
 > **SA variation - F1D9 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** If a floor of a room is laid on the ground or on fill, a damp-proofing membrane complying with Section 5.3.3 of AS 2870 must be installed.
 >
@@ -396,8 +368,6 @@ This Part is intended to minimise the risk of water leaking into or accumulating
 > F1D10(a) does not apply to areas subject to vehicular traffic or limited trafficability stone/pebble coverings (ballast) to roof membranes
 
 ### F1D11 Subfloor ventilation
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Subfloor spaces must—
 
@@ -450,8 +420,6 @@ The season with the highest relative humidity is used. Generally this will be Ju
 
 ### F1D12 Roof coverings
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** A roof must be covered with—
 
 - (a) roof tiles complying with AS 2049, fixed in accordance with AS 2050; or
@@ -462,13 +430,9 @@ The season with the highest relative humidity is used. Generally this will be Ju
 
 ### F1D13 Sarking
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Sarking-type material used for weatherproofing of roofs and walls must comply with AS 4200.1 and AS 4200.2.
 
 ### F1D14 Glazed assemblies
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Subject to (2) and (3), the following glazed assemblies in an external wall, must comply with AS 2047 requirements for resistance to water penetration:
 
@@ -495,8 +459,6 @@ The season with the highest relative humidity is used. Generally this will be Ju
 - (h) Heritage windows.
 
 ### F1D15 Wall cladding
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** External wall cladding must comply with one or a combination of the following:
 

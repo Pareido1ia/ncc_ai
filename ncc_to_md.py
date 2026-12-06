@@ -11,6 +11,7 @@ Each zip is one volume. For every volume the script writes:
     <out>/<volume>/index.md         table of contents linking to document files
     <out>/<volume>/parts/NNN-*.md   one file per Part / Specification / Schedule / page
     <out>/<volume>/images/*.svg     figures referenced from the markdown
+    <out>/<volume>/source-metadata.json  uninterpreted XML attributes for provenance
     <out>/AGENTS.md                 how an AI agent should read the output
 
 To regenerate the Markdown, place one or more ABCB source ZIP files beside this
@@ -27,6 +28,7 @@ The separate schema-only ZIP is not a volume and is ignored during discovery.
 """
 import argparse
 import difflib
+import json
 import re
 import shutil
 import sys
@@ -211,6 +213,7 @@ class Volume:
             if not xml_map:
                 raise SystemExit(f"{self.zip_path}: no contents.xml or XMLs/FlattenedFile.xml found; "
                                  "this is not a supported NCC source ZIP")
+            self.source_xml = xml_map
             base = xml_map[:-len("XMLs/FlattenedFile.xml")]
             for name in names:
                 rel_name = name[len(base):] if name.startswith(base) else name
@@ -250,6 +253,7 @@ class Volume:
 
     def _load_contents_xml(self, z, contents_name, names):
         """Load the current self-contained ABCB XML export format."""
+        self.source_xml = contents_name
         try:
             self.flat = ET.fromstring(z.read(contents_name))
         except ET.ParseError as ex:
@@ -689,9 +693,6 @@ class Volume:
         if not name:  # broken reference: the file name is all that is left to identify it
             name = re.sub(r"^.*[:/]|\.xml$", "", e.get("conref") or "Unidentified clause")
         lines = self.heading(level, name)
-        metadata = self._clause_metadata(src, e)
-        if metadata:
-            lines += metadata
         notes = []
         if state:
             notes.append(f"{state} variation")
@@ -753,43 +754,27 @@ class Volume:
         state = e.get("variation") or e.get("state") or "State"
         vtype = (e.get("variation-type") or e.get("type") or "").upper()
         num = getattr(self, "_clause_num", "")
-        metadata = self._clause_metadata(e)
         if vtype == "DELETE":
             return self.quote([f"**{state} variation - clause deleted in {state}**", "",
-                               *metadata, esc(e.get("deleted-text") or "")] +
+                               esc(e.get("deleted-text") or "")] +
                               self.blocks(e, level, skip=("title",)))
         # Current ABCB ZIPs embed replacement text in the variation element.
         if list(e):
             action = "replaces" if vtype == "REPLACE" else "varies"
-            return self.quote([f"**{state} variation - {num} {action} the national provision**", "",
-                              *metadata] +
+            return self.quote([f"**{state} variation - {num} {action} the national provision**", ""] +
                               self.blocks(e, level, skip=("title",)))
         hit = self.find_variation("clause", e, num, getattr(self, "_clause_stem", None))
         if hit and hit[1].get("id") in self.in_map:
             return self.quote([f"**{state} variation** - {num} is replaced in {state}; "
-                               f"see **{state} {num}** in this Part.", "", *metadata])
+                               f"see **{state} {num}** in this Part.", ""])
         if hit:
             keep = self._clause_num
             inner = self.blocks(hit[1], 6)
             self._clause_num = keep
-            return self.quote([f"**{state} variation - {state} {num} replaces {num} in {state}**", "",
-                               *metadata] + inner)
+            return self.quote([f"**{state} variation - {state} {num} replaces {num} in {state}**", ""] + inner)
         self.warn(f"{state} replacement for clause {num} not found in zip")
         return self.quote([f"**{state} variation** - {num} is replaced in {state} "
-                           "(replacement text not present in this download).", "", *metadata])
-
-    @staticmethod
-    def _clause_metadata(e, fallback=None):
-        lines = []
-        if fallback is None:
-            fallback = e
-        classes = ", ".join(x.strip() for x in (e.get("building") or fallback.get("building") or "").split(",") if x.strip())
-        zones = ", ".join(x.strip() for x in (e.get("climate") or fallback.get("climate") or "").split(",") if x.strip())
-        if classes:
-            lines += [f"*[XML building applicability: {classes}]*", ""]
-        if zones:
-            lines += [f"*[XML climate applicability: {zones}]*", ""]
-        return lines
+                           "(replacement text not present in this download).", ""])
 
     def b_intro_part_reference(self, e, level):
         target = self.by_id.get((e.get("reference") or "").rsplit("#", 1)[-1])
@@ -1022,6 +1007,34 @@ class Volume:
                 if child.tag in ("part", "specification", "schedule", "page", "abcb-map"):
                     yield section, child
 
+    def source_metadata(self):
+        """Keep raw filtering attributes without assigning applicability semantics."""
+        roots = [(self.source_xml, self.flat)]
+        xml_folder = str(PurePosixPath(self.source_xml).parent)
+        roots += [(f"{xml_folder}/{name}", root) for name, (_, root) in self.by_file.items()]
+        records, seen = [], set()
+        for source_file, root in roots:
+            for elem in root.iter():
+                if id(elem) in seen:
+                    continue
+                seen.add(id(elem))
+                attributes = {key: elem.get(key) for key in ("building", "climate") if elem.get(key) is not None}
+                if not attributes:
+                    continue
+                records.append({
+                    "source_file": source_file,
+                    "element": elem.tag,
+                    "id": elem.get("id"),
+                    "reference": self.plain(elem.find("sptc")) or elem.get("sptc") or elem.get("num"),
+                    "state": elem.get("state") or elem.get("variation"),
+                    "attributes": attributes,
+                })
+        return {
+            "source_archive": self.zip_path.name,
+            "notice": "Raw XML attributes retained for provenance only. Their inclusion/exclusion semantics are unverified. Do not use these values to determine building-class or climate applicability; read the provisions and their qualifying material.",
+            "records": records,
+        }
+
     def build(self, out_root):
         out = Path(out_root) / self.name
         if out.exists():
@@ -1030,6 +1043,8 @@ class Volume:
             shutil.rmtree(out)
         (out / "parts").mkdir(parents=True)
         (out / MARKER).write_text("Regenerated by ncc_to_md.py - this folder is deleted and rebuilt on each run.\n")
+        (out / "source-metadata.json").write_text(
+            json.dumps(self.source_metadata(), ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
         title = self.plain(self.flat.find("title")) or self.name
         year = self.flat.get("publishing-year") or ""
@@ -1112,11 +1127,12 @@ for its detailed requirements; follow that reference into the other folder.
   with a state prefix (`NSW D3D32`, `WA Part H9`) exist only in that state. If
   the question does not say where the building is, ask, or give the national
   answer and list the variations that would change it.
-- **XML building applicability** appears under clause headings as `XML building
-  applicability: Class ...`. This source metadata associates the clause or
-  variation with building classes; retain it when deciding whether it applies.
-- **XML climate applicability** gives any climate zones attached to a clause.
-  **XML variation position** preserves the XML's start/middle/end insertion
+- **Applicability** must be determined from the provision's text, Applications,
+  Limitations, exemptions and cross-references. Raw XML `building` and `climate`
+  attributes are kept separately in each volume's `source-metadata.json` for
+  provenance. Their inclusion/exclusion semantics are unverified; do not use
+  them as applicability statements or rely on such labels in older conversions.
+- **XML variation position** preserves the XML's start/middle/end insertion
   grouping for state subclause variations.
 - **Other quote blocks** are labelled Explanatory Information, Notes,
   Applications, Limitations or Exemptions. Explanatory Information is guidance

@@ -10,13 +10,9 @@ NSW Part I4 contains Deemed-to-Satisfy Provisions additional to those contained 
 
 > **NSW variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** This Part applies to every entertainment venue as described in the Environmental Planning and Assessment Regulation 2021.
 
 > **NSW variation - I3D18 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** If an entertainment venue forms part only of a building, then—
 >
@@ -27,8 +23,6 @@ NSW Part I4 contains Deemed-to-Satisfy Provisions additional to those contained 
 
 > **NSW variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Where an entertainment venue is used principally for the purpose of—
 >
 > - (a) exhibiting films; or
@@ -37,8 +31,6 @@ NSW Part I4 contains Deemed-to-Satisfy Provisions additional to those contained 
 > foyer space (excluding stairways and concession areas) must be provided on the basis of at least 0.25 m² for each person that the auditorium accommodates.
 
 > **NSW variation - I3D18 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** In an entertainment venue, where multiple auditoriums have a foyer in common, the following applies:
 >
@@ -49,25 +41,17 @@ NSW Part I4 contains Deemed-to-Satisfy Provisions additional to those contained 
 
 > **NSW variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** NSW I4D6 to NSW I4D9 apply to a conventional stage, that is, a stage which is separated from the auditorium by a proscenium wall incorporating a proscenium opening.
 
 > **NSW variation - I3D18 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** If a room or area is not separated from the remainder of a conventional stage by construction having an FRL of not less than 60/60/60, the room or area is, for the purposes of this Part, to be taken to form part of the stage.
 
 > **NSW variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** A stage which is more than 50 m² but not more than 150 m² in area must have 2 or more means of egress from the stage and backstage area provided otherwise than through the proscenium wall.
 
 > **NSW variation - I3D18 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** A stage which is more than 150 m² in area—
 >
@@ -78,31 +62,21 @@ NSW Part I4 contains Deemed-to-Satisfy Provisions additional to those contained 
 
 > **NSW variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** A stage which is more than 50 m² in area, and all areas below such a stage, must (with the exception of the proscenium opening) be separated from the backstage and the remainder of the building by construction having an FRL of not less than 60/60/60.
 
 > **NSW variation - I3D18 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** NSW I4D11 and NSW I4D12 apply to a stage that is not a conventional stage within the meaning of NSW I4D5.
 
 > **NSW variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** A stage which is more than 50 m² but not more than 150 m² in area must have at least 2 means of egress from the backstage area.
 
 > **NSW variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** A stage which is more than 150 m² in area must have at least 2 means of egress from the backstage area.
 
 > **NSW variation - I3D18 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Where there is a grid or other means of flying scenery over a conventional stage or non-conventional stage—
 >
@@ -124,8 +98,6 @@ NSW Part I4 contains Deemed-to-Satisfy Provisions additional to those contained 
 
 > **NSW variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** A notice indicating the actual distributed and concentrated load for which the stage floor has been designed must be conspicuously and permanently displayed in a position adjacent to the stage floor.
 >
 > **(2)** The notice must be in legible letters and figures—
@@ -134,8 +106,6 @@ NSW Part I4 contains Deemed-to-Satisfy Provisions additional to those contained 
 > - (b) on a contrasting background.
 
 > **NSW variation - I3D18 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10b, Class 10b, Class 10c]*
 >
 > **(1)** A safety curtain required by NSW I4D8 must—
 >
@@ -153,8 +123,6 @@ NSW Part I4 contains Deemed-to-Satisfy Provisions additional to those contained 
 
 > **NSW variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** A rigid safety curtain required by NSW I4D13 must comply with the requirements of NSW I4D15 and it must—
 >
 > - (a) be vertically hung from steel cables; and
@@ -164,13 +132,9 @@ NSW Part I4 contains Deemed-to-Satisfy Provisions additional to those contained 
 
 > **NSW variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** NSW I4D18 to NSW I4D25 do not apply to continental seating or seating at tables.
 
 > **NSW variation - I3D18 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Subject to NSW I4D22, where seating is arranged in rows, the maximum number of seats in each row must not exceed—
 >
@@ -178,8 +142,6 @@ NSW Part I4 contains Deemed-to-Satisfy Provisions additional to those contained 
 > - (b) 16 where there are aisles on both ends of the row.
 
 > **NSW variation - I3D18 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Chairs used for seating must—
 >
@@ -192,8 +154,6 @@ NSW Part I4 contains Deemed-to-Satisfy Provisions additional to those contained 
 
 > **NSW variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Chairs in an auditorium that has a level floor must be—
 >
 > - (a) securely fastened to the floor; or
@@ -201,13 +161,9 @@ NSW Part I4 contains Deemed-to-Satisfy Provisions additional to those contained 
 
 > **NSW variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Chairs in an auditorium having a sloping floor, or having stepped or inclined platforms, must be securely fastened to the floor or platform.
 
 > **NSW variation - I3D18 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Where seating is securely fastened to the floor and arranged in rows of concentric circles, semi-circles or segments of circles, with radiating aisles—
 >
@@ -219,8 +175,6 @@ NSW Part I4 contains Deemed-to-Satisfy Provisions additional to those contained 
 
 > **NSW variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Where aisles and cross-overs are provided—
 >
 > - (a) each aisle must have a width of at least 1000 mm and each cross-over must have a width of at least 1500 mm; and
@@ -228,8 +182,6 @@ NSW Part I4 contains Deemed-to-Satisfy Provisions additional to those contained 
 > - (c) if there is a step from a row to an aisle or from a landing to an aisle, the step must not project into the aisle.
 
 > **NSW variation - I3D18 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Where an aisle contains platforms or steps—
 >
@@ -245,8 +197,6 @@ NSW Part I4 contains Deemed-to-Satisfy Provisions additional to those contained 
 
 > **NSW variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Where stepped platforms without chairs or stepped platforms with bench seats, are used for seating—
 >
 > - (a) each platform must be at least 700 mm deep; and
@@ -258,25 +208,17 @@ NSW Part I4 contains Deemed-to-Satisfy Provisions additional to those contained 
 
 > **NSW variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** NSW I4D27 to NSW I4D35 apply to continental seating.
 
 > **NSW variation - I3D18 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Seating must be securely fastened to the floor.
 
 > **NSW variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** The number of seats in a row must not exceed 120.
 
 > **NSW variation - I3D18 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** The depth of each row of seating (that is, the distance between the back of the row in front or, if there is a guardrail in front, between the back of the row and the guardrail) must, in respect of a row containing a number of seats specified in Column 1 of NSW Table I4D29, be not less than the distance specified in Column 2 of that Table in respect of that number of seats.
 >
@@ -295,19 +237,13 @@ NSW Part I4 contains Deemed-to-Satisfy Provisions additional to those contained 
 
 > **NSW variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** The minimum lateral clearance between each row of seating must, in respect of a row containing a number of seats specified in Column 1 of NSW Table I4D29 be not less than the clearance specified in Column 3 of that Table in respect of that number of seats.
 
 > **NSW variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Chairs used for seating must comply with NSW I4D19(a) and (b).
 
 > **NSW variation - I3D18 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Egress doorways through the walls of the auditorium—
 >
@@ -320,8 +256,6 @@ NSW Part I4 contains Deemed-to-Satisfy Provisions additional to those contained 
 
 > **NSW variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** A clear area—
 >
 > - (a) must be provided from each end of each row to an egress doorway in the wall of the auditorium; and
@@ -332,19 +266,13 @@ NSW Part I4 contains Deemed-to-Satisfy Provisions additional to those contained 
 
 > **NSW variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** At the entrance from a row to a clear area, there must be a clear level floor space having a width of at least the clearance specified for the row in Column 3 of NSW Table I4D29.
 
 > **NSW variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** A door fitted to the egress doorway in the wall of an auditorium must comply with NSW D3D16 and NSW D3D24(2).
 
 > **NSW variation - I3D18 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Guardrails must be provided—
 >
@@ -354,16 +282,12 @@ NSW Part I4 contains Deemed-to-Satisfy Provisions additional to those contained 
 
 > **NSW variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** If seats with fixed backs are provided, guardrails that extend for the full width of the seating, must be provided at least 500 mm above the platform unless—
 >
 > - (a) fixed back seats of the next lower level project at least 500 mm above the level of the stepped platform; and
 > - (b) there is only one riser between the platform and next lower cross-over.
 
 > **NSW variation - I3D18 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** If—
 >
@@ -377,13 +301,9 @@ NSW Part I4 contains Deemed-to-Satisfy Provisions additional to those contained 
 
 > **NSW variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** NSW I4D40 to NSW I4D42 apply to seating areas.
 
 > **NSW variation - I3D18 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Where a guardrail is provided in front of a row of chairs—
 >
@@ -391,8 +311,6 @@ NSW Part I4 contains Deemed-to-Satisfy Provisions additional to those contained 
 > - (b) the minimum lateral clearance between the front of each chair in that row and the guardrail must be not less than the clearance specified in Column 3 of NSW Table I4D29 for the number of chairs in that row.
 
 > **NSW variation - I3D18 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** A guardrail provided along the fascia of a balcony or box—
 >
@@ -402,8 +320,6 @@ NSW Part I4 contains Deemed-to-Satisfy Provisions additional to those contained 
 > - (d) must have an unperforated kerb or toe guard extending for at least 300 mm above the floor.
 
 > **NSW variation - I3D18 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** A guardrail provided along the front edge of a cross-over on a stepped floor—
 >
@@ -421,21 +337,15 @@ NSW Part I4 contains Deemed-to-Satisfy Provisions additional to those contained 
 
 > **NSW variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** A storeroom must be separated from other parts of the building by construction having an FRL of not less than 60/60/60.
 
 > **NSW variation - I3D18 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** NSW I4D45 to NSW I4D48 apply to projection suites.
 >
 > **(2)** A projection suite must be provided in an entertainment venue intended to be used for the showing of films.
 
 > **NSW variation - I3D18 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** A projection suite in accordance with the staffing requirements of Section 72 of the Environmental Planning and Assessment Regulation 2021 must contain either—
 >
@@ -452,13 +362,9 @@ NSW Part I4 contains Deemed-to-Satisfy Provisions additional to those contained 
 
 > **NSW variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** A projection suite must be separated from all other internal parts of the building in which it is located by construction having an FRL of not less than 60/60/60.
 
 > **NSW variation - I3D18 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** If a projection or observation port is not more than 0.1 m² in area—
 >
@@ -467,16 +373,12 @@ NSW Part I4 contains Deemed-to-Satisfy Provisions additional to those contained 
 
 > **NSW variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Where an entertainment venue includes not more than 2 basement storeys—
 >
 > - (a) all required exits from the basement must be enclosed in non-combustible construction, with the exception of the main entry or exit; and
 > - (b) any auditorium and other public areas in the basement must be equipped with an air-handling system that complies with AS 1668.2.
 
 > **NSW variation - I3D18 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** If the entertainment venue includes more than 2 basement storeys—
 >
@@ -486,8 +388,6 @@ NSW Part I4 contains Deemed-to-Satisfy Provisions additional to those contained 
 
 > **NSW variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** The switchboard containing the main isolation switch must—
 >
 > - (a) be located in a position that is readily accessible to authorised persons, and to the fire brigade in the case of an emergency; and
@@ -495,13 +395,9 @@ NSW Part I4 contains Deemed-to-Satisfy Provisions additional to those contained 
 
 > **NSW variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Protection of the final sub-circuit originating at a switchboard or distribution board must be by means of circuit breakers.
 
 > **NSW variation - I3D18 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Where an entertainment venue has its mains supply in common with that of another building or where it is a part of a building—
 >
@@ -513,15 +409,11 @@ NSW Part I4 contains Deemed-to-Satisfy Provisions additional to those contained 
 
 > **NSW variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Any switch controlling the lighting system must not be accessible.
 >
 > **(2)** Where, during normal use, general lighting may be dimmed or switched off, an override switch to switch on all of the general lighting instantaneously must be installed in the auditorium in a position accessible to management.
 
 > **NSW variation - I3D18 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Where the lamps utilised in the general lighting are of a type that will not relight immediately after the restoration of the primary electricity supply to those lamps—
 >
@@ -532,19 +424,13 @@ NSW Part I4 contains Deemed-to-Satisfy Provisions additional to those contained 
 
 > **NSW variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Where general lighting is to be either dimmed or extinguished when the public is in attendance and where the floor is stepped or at an inclination greater than 1 in 12, aisle lights must be provided to illuminate the length of each aisle and the tread of each step therein.
 
 > **NSW variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Where an aisle light is installed in a seat frame, it must be supplied at a voltage of not more than 32 volts AC or 115 volts DC.
 
 > **NSW variation - I3D18 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Aisle lighting must be provided with an alternative electricity supply that—
 >
@@ -552,8 +438,6 @@ NSW Part I4 contains Deemed-to-Satisfy Provisions additional to those contained 
 > - (b) complies with the provisions applying to emergency lighting.
 
 > **NSW variation - I3D18 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** An automatic smoke-and-heat vent system required by NSW E2D16(c) for stages and backstages must—
 >
@@ -571,16 +455,12 @@ NSW Part I4 contains Deemed-to-Satisfy Provisions additional to those contained 
 
 > **NSW variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Fuel gas cylinders must—
 >
 > - (a) be housed in an enclosure that is located outside the building; and
 > - (b) comply with the ventilation requirements of AS/NZS 1596.
 
 > **NSW variation - I3D18 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** An enclosure referred to in NSW I4D61—
 >

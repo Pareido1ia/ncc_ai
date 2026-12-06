@@ -15,8 +15,6 @@ This Part sets out the application of the Deemed-to-Satisfy Provisions in Parts 
 
 ### J2D1 Deemed-to-Satisfy Provisions
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Where a Deemed-to-Satisfy Solution is proposed, Performance Requirements J1P1 to J1P4 are satisfied by complying with—
 
 - (a) J2D2; and
@@ -45,8 +43,6 @@ This Part sets out the application of the Deemed-to-Satisfy Provisions in Parts 
 **(2)** Where a Performance Solution is proposed, the relevant Performance Requirements must be determined in accordance with A2G2(3) and A2G4(3) as applicable.
 
 ### J2D2 Application of Section J
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** For a Class 3 to 9 building, other than a Class 4 part of a building, Performance Requirement J1P1 is satisfied by complying with—
 
@@ -79,8 +75,6 @@ This Part sets out the application of the Deemed-to-Satisfy Provisions in Parts 
 **(4)** For a Class 3 to 9 building, Performance Requirement J1P4 is satisfied by complying with J9D4(1), J9D4(2) and J9D5(1).
 
 > **NSW variation - J2D2 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** For a Class 3 and 5 to 9 building, Performance Requirement NSW J1P1 is satisfied by complying with—
 >

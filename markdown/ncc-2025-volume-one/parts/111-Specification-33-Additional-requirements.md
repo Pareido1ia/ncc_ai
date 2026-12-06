@@ -4,13 +4,9 @@
 
 ## S33C1 Scope
 
-*[XML building applicability: Class 1a, Class 1b, Class 4, Class 10a, Class 10b, Class 10c]*
-
 **(1)** This Specification contains requirements that must be complied with in addition to the modelling requirements of J1V1, J1V2 and J1V3.
 
 ## S33C2 Additional requirements — general
-
-*[XML building applicability: Class 1a, Class 1b, Class 4, Class 10a, Class 10b, Class 10c]*
 
 **(1)** In addition to the modelling requirements for J1V1, J1V2, and J1V3, a building must comply with—
 
@@ -53,8 +49,6 @@
 **(2)** In addition to the requirements of (1), a building using J1V1 must comply with J9D5(2) to (4) for facilities for solar photovoltaic panels.
 
 ## S33C3 Additional requirements — Green Star
-
-*[XML building applicability: Class 1a, Class 1b, Class 4, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Where not included in the building energy simulation to satisfy J1V2(1), compliance must be achieved with—
 

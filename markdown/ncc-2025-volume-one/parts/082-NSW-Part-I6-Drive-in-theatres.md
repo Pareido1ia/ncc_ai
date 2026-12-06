@@ -10,13 +10,9 @@ NSW Part I6 contains Deemed-to-Satisfy Provisions for drive-in theatres.
 
 > **NSW variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** This Part applies to drive-in theatres.
 
 > **NSW variation - I3D18 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Speaker standards must—
 >
@@ -25,13 +21,9 @@ NSW Part I6 contains Deemed-to-Satisfy Provisions for drive-in theatres.
 
 > **NSW variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Lines of speaker standards along parking ramps must be placed at a distance of not less than 12.2 m apart.
 
 > **NSW variation - I3D18 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** The following electrical services must be installed underground—
 >
@@ -41,13 +33,9 @@ NSW Part I6 contains Deemed-to-Satisfy Provisions for drive-in theatres.
 
 > **NSW variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Each public vehicular entrance to or exit from the drive-in theatre must be capable of being fully illuminated by flood lights that are so placed and so focussed as not to interfere with the vision of the driver of any motor vehicle.
 
 > **NSW variation - I3D18 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Driveways — Entrance and exit driveways, and the perimeter of the holding area, must be capable of being continuously illuminated by lamps capable of producing a minimum illumination of 0.5 lux at ground level.
 >

@@ -27,8 +27,6 @@ This Part sets out the requirements for any part of a sanitary drainage system o
 
 ### C2F2 Swimming pool wastewater disposal
 
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10c]*
-
 **(1)** Adequate means for the disposal of swimming pool water and drainage is to be provided for each swimming pool.
 
 ## Performance Requirements
@@ -45,8 +43,6 @@ This Part sets out the requirements for any part of a sanitary drainage system o
 > - (b) a connection to a Network Utility Operator's sewerage system.
 
 ### C2P2 Swimming pool drainage
-
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10c]*
 
 **(1)** An adequate means of draining a swimming pool must be designed and installed in a way that will not cause illness to people.
 
@@ -255,8 +251,6 @@ $$QTotal = K\sqrt{∑DU} + QOther$$
 
 ### C2D1 Deemed-to-Satisfy Provisions
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Where a Deemed-to-Satisfy Solution is proposed, Performance Requirements C2P1 to C2P7 are satisfied by complying with C2D2 to C2D5.
 
 **(2)** Where a Performance Solution is proposed, the relevant Performance Requirements must be determined in accordance with A2G2(3) and A2G4(3) as applicable.
@@ -266,8 +260,6 @@ $$QTotal = K\sqrt{∑DU} + QOther$$
 **(1)** The invert level of a trap or gully weir must be a minimum of 10 mm higher than the soffit of the pipe to which it connects.
 
 ### C2D3 Swimming pool drainage
-
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10c]*
 
 **(1)** Where pumped discharge from a swimming pool discharges into a sanitary drainage system it must be in accordance with AS/NZS 3500.2.
 

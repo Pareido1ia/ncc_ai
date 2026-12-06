@@ -39,8 +39,6 @@ For the purposes of (1), a primary building element consisting entirely of, or a
 
 > **NT variation - 13.7.9 varies the national provision**
 >
-> *[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10b, Class 10c]*
->
 > **(1)** A separating wall between two or more Class 1 buildings must—
 >
 > - (a) achieve the weighted sound reduction index (R<sub>W</sub>) and impact sound resistance required by Table NT 10.7.1; and
@@ -265,8 +263,6 @@ For the purposes of (1), a primary building element consisting entirely of, or a
 
 > **NT variation - 13.7.9 varies the national provision**
 >
-> *[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10b, Class 10c]*
->
 > **(1)** To achieve an appropriate R<sub>W</sub> and impact sound resistance, walls must—
 >
 > - (a) be installed in accordance with the appropriate requirements contained in (2) to (6); and
@@ -308,8 +304,6 @@ For the purposes of (1), a primary building element consisting entirely of, or a
 > **NT Figure: Typical installation of plaster sheets for sound insulation**
 
 > **NT variation - 13.7.9 varies the national provision**
->
-> *[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10b, Class 10c]*
 >
 > **(1)** If a soil or waste pipe passes through a separating wall—
 >

@@ -45,11 +45,12 @@ for its detailed requirements; follow that reference into the other folder.
   with a state prefix (`NSW D3D32`, `WA Part H9`) exist only in that state. If
   the question does not say where the building is, ask, or give the national
   answer and list the variations that would change it.
-- **XML building applicability** appears under clause headings as `XML building
-  applicability: Class ...`. This source metadata associates the clause or
-  variation with building classes; retain it when deciding whether it applies.
-- **XML climate applicability** gives any climate zones attached to a clause.
-  **XML variation position** preserves the XML's start/middle/end insertion
+- **Applicability** must be determined from the provision's text, Applications,
+  Limitations, exemptions and cross-references. Raw XML `building` and `climate`
+  attributes are kept separately in each volume's `source-metadata.json` for
+  provenance. Their inclusion/exclusion semantics are unverified; do not use
+  them as applicability statements or rely on such labels in older conversions.
+- **XML variation position** preserves the XML's start/middle/end insertion
   grouping for state subclause variations.
 - **Other quote blocks** are labelled Explanatory Information, Notes,
   Applications, Limitations or Exemptions. Explanatory Information is guidance

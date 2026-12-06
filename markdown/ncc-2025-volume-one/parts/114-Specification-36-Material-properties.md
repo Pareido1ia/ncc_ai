@@ -4,13 +4,9 @@
 
 ## S36C1 Scope
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** This Specification lists the thermal properties of some common construction materials.
 
 ## S36C2 Construction Deemed-to-Satisfy
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Tables S36C2a, S36C2b, S36C2c, S36C2d and S36C2e list the thermal conductivity considered to be achieved by some common construction materials.
 

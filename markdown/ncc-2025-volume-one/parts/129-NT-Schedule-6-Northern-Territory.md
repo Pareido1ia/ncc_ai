@@ -263,8 +263,6 @@ This Part is intended to reduce the likelihood of illness or loss of amenity as 
 
 > **NT variation - S48C2 varies the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Floors separating sole-occupancy units or a sole-occupancy unit from a plant room, lift shaft, stairway, public corridor must provide insulation against the transmission of airborne and impact generated sound sufficient to prevent illness or loss of amenity to the occupants.
 >
 > > **Note**
@@ -272,8 +270,6 @@ This Part is intended to reduce the likelihood of illness or loss of amenity as 
 > > NT F7P1 only applies to a Class 2 or 3 building or a Class 9c building.
 
 > **NT variation - S48C2 varies the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Walls separating—
 >
@@ -288,8 +284,6 @@ This Part is intended to reduce the likelihood of illness or loss of amenity as 
 
 > **NT variation - S48C2 varies the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** The required sound insulation of floors and walls must not be compromised by the incorporation or penetration of a pipe or other service element.
 >
 > > **Note**
@@ -297,8 +291,6 @@ This Part is intended to reduce the likelihood of illness or loss of amenity as 
 > > NT F7P3 only applies to a Class 2 or 3 building or a Class 9c building.
 
 > **NT variation - S48C2 varies the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Walls separating—
 >
@@ -317,21 +309,15 @@ This Part is intended to reduce the likelihood of illness or loss of amenity as 
 
 > **NT variation - S48C2 varies the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Where a Deemed-to-Satisfy Solution is proposed, Performance Requirements F7P1 to F7P4 are satisfied by complying with NT F7D2 to NT F7D9.
 >
 > **(2)** Where a Performance Solution is proposed, the relevant Performance Requirements must be determined in accordance with A2G2(3) and A2G4(3) as applicable.
 
 > **NT variation - S48C2 varies the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** The Deemed-to-Satisfy Provisions of this Part apply to Class 2 and 3 buildings and Class 9c aged care buildings.
 
 > **NT variation - S48C2 varies the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** A form of construction required to have a certain weighted sound reduction index (R<sub>W</sub>) must—
 >
@@ -340,13 +326,9 @@ This Part is intended to reduce the likelihood of illness or loss of amenity as 
 
 > **NT variation - S48C2 varies the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** A floor separating sole-occupancy units must have an R<sub>W</sub> not less than 45.
 
 > **NT variation - S48C2 varies the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** A wall must have an R<sub>W</sub> not less than 45 if it separates—
 >
@@ -355,8 +337,6 @@ This Part is intended to reduce the likelihood of illness or loss of amenity as 
 > - (c) a sole-occupancy unit in a Class 9c building from a kitchen, bathroom, sanitary compartment (not being an associated ensuite), laundry, plant room or utilities room.
 
 > **NT variation - S48C2 varies the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Except for a Class 9c building, a wall separating a bathroom, sanitary compartment, laundry or kitchen in one sole-occupancy unit from a habitable room (other than a kitchen) in an adjoining unit must—
 >
@@ -388,8 +368,6 @@ This Part is intended to reduce the likelihood of illness or loss of amenity as 
 
 > **NT variation - S48C2 varies the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** If a soil or waste pipe, including a pipe that is embedded in or passes through a floor, serves or passes through more than one sole-occupancy unit—
 >
 > - (a) the pipe must be separated from the rooms of any sole-occupancy unit by construction with an R<sub>W</sub> not less than—
@@ -403,13 +381,9 @@ This Part is intended to reduce the likelihood of illness or loss of amenity as 
 
 > **NT variation - S48C2 varies the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** A flexible coupling must be used at the point of connection between the service pipes in a building and any circulating or other pump.
 
 > **NT variation - S48C2 varies the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** In addition to NT F7D5, a wall separating a sole-occupancy unit in a Class 9c building from a kitchen or laundry must—
 >

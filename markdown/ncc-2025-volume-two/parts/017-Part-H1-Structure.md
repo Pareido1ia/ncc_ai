@@ -8,8 +8,6 @@ This Part focuses on safeguarding people from injury caused by structural failur
 
 ### H1O1 Objective
 
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
-
 **(1)** The Objective is to—
 
 - (a) safeguard people from injury caused by structural failure; and
@@ -21,8 +19,6 @@ This Part focuses on safeguarding people from injury caused by structural failur
 
 ### H1F1 Functional Statements
 
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
-
 **(1)** A building or structure is to withstand the combination of loads and other actions to which it may be reasonably subjected.
 
 **(2)** Glazing is to be installed in a building to avoid undue risk of injury to people.
@@ -30,8 +26,6 @@ This Part focuses on safeguarding people from injury caused by structural failur
 ## Performance Requirements
 
 ### H1P1 Structural reliability and resistance
-
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
 
 **(1)** By resisting the actions to which it may reasonably be expected to be subjected, a building or structure, during construction and use, with appropriate levels of reliability, must—
 
@@ -190,8 +184,6 @@ This Part focuses on safeguarding people from injury caused by structural failur
 
 ### H1P2 Buildings in flood areas
 
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
-
 **(1)** A building in a flood hazard area must be designed and constructed, to the degree necessary, to resist flotation, collapse or significant permanent movement resulting from the action of hydrostatic, hydrodynamic, erosion and scour, wind and other actions during the defined flood event.
 
 **(2)** The actions and requirements to be considered to satisfy (1) include but are not limited to—
@@ -223,8 +215,6 @@ This Part focuses on safeguarding people from injury caused by structural failur
 
 > **QLD variation - H1P2 varies the national provision**
 >
-> *[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
->
 > > **QLD variation — varies subclause (1)**
 > >
 > > **(1)** The risk of primary building element in a Class 1 or 10 building being damaged by subterranean termites must be adequately minimised by the use of a suitable termite management measure that—
@@ -253,8 +243,6 @@ This Part focuses on safeguarding people from injury caused by structural failur
 ## Verification Methods
 
 ### H1V1 Structural reliability of components
-
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
 
 **(1)** This Verification Method is applicable to components with a resistance coefficient of variation of not more than 40%.
 
@@ -362,8 +350,6 @@ This Part focuses on safeguarding people from injury caused by structural failur
 
 ### H1V2 Structural robustness
 
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
-
 **(1)** Compliance with H1P1(1)(c) is verified for structural robustness if (2) and (3) are complied with.
 
 **(2)** The structure is assessed such that the building remains stable and the resulting collapse does not extend further than the immediately adjacent storeys upon the notional removal in isolation of—
@@ -382,8 +368,6 @@ This Part focuses on safeguarding people from injury caused by structural failur
 
 ### H1D1 Deemed-to-Satisfy Provisions
 
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
-
 **(1)** Where a Deemed-to-Satisfy Solution is proposed, Performance Requirements H1P1 and H1P2 are satisfied by complying with H1D2 to H1D11.
 
 > **NSW variation — replaces subclause (1)**
@@ -396,8 +380,6 @@ This Part focuses on safeguarding people from injury caused by structural failur
 
 ### H1D2 Structural provisions
 
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
-
 **(1)** A Class 1 or Class 10 building must be constructed in accordance with—
 
 - (a) Section 2 of the ABCB Housing Provisions; or
@@ -405,8 +387,6 @@ This Part focuses on safeguarding people from injury caused by structural failur
 - (c) any combination thereof.
 
 ### H1D3 Site preparation
-
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
 
 **(1)** Performance RequirementH1P1 is satisfied for earthworks associated with the construction of a building or structure if they are in accordance with Part 3.2 of the ABCB Housing Provisions, provided that the site is classified as A, S, M, H or E in accordance with 4.2.2 of the ABCB Housing Provisions and the work is undertaken in normal site conditions.
 
@@ -447,8 +427,6 @@ This Part focuses on safeguarding people from injury caused by structural failur
 > The intent of these requirements is to provide for a termite management system that deters termites from gaining entry to a building via a concealed route. The installation of a termite management system will not stop termite activity from occurring on the site.
 
 ### H1D4 Footings and slabs
-
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 9a, Class 9b, Class 9c, Class 8]*
 
 **(1)** Performance RequirementH1P1 is satisfied for the design and construction of footings and slabs if they comply with either (a) or (b):
 
@@ -512,8 +490,6 @@ This Part focuses on safeguarding people from injury caused by structural failur
 > **Figure: Geometric slab with re-entrant corner**
 
 ### H1D5 Masonry
-
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
 
 **(1)** Performance RequirementH1P1 is satisfied for masonry veneer if it is designed and constructed in accordance with—
 
@@ -599,8 +575,6 @@ This Part focuses on safeguarding people from injury caused by structural failur
 > There are certain limitations on the application to domestic building structures such as Class 1a and Class 1b buildings in Appendix A of AS 1170.4. These limitations include height, roof slope, etc. For additional information refer to Appendix A of AS 1170.4.
 
 ### H1D6 Framing
-
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
 
 **(1)** Diagrams depicting framing members and associated terminology used to describe them are set out in Figures H1D6c, H1D6d and H1D6e, and in most cases are applicable for both steel and timber frame members.
 
@@ -748,8 +722,6 @@ The length of Span 3 must not be more than 0.5 x Span 2.
 
 ### H1D7 Roof and wall cladding
 
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
-
 **(1)** Diagrams depicting relevant roofing and supporting members and associated terminology used to describe them are set out in Figure H1D7a and Figure H1D7b.
 
 **(2)** Performance RequirementH1P1 is satisfied for sheet roofing if it complies with one or a combination of the following:
@@ -814,8 +786,6 @@ The length of Span 3 must not be more than 0.5 x Span 2.
 > If a system does not successfully resist the fatigue loading sequence in Table H1D7, it does not comply. The test section consists of cladding elements, fastenings and immediate supporting members assembled together in a manner identical to those parts of the particular roof which the test section is intended to replicate.
 
 ### H1D8 Glazing
-
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
 
 **(1)** Performance RequirementH1P1 is satisfied for glazing and windows if they are—
 
@@ -883,8 +853,6 @@ The length of Span 3 must not be more than 0.5 x Span 2.
 
 ### H1D9 Earthquake areas
 
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
-
 **(1)** Performance RequirementH1P1 for Class 1 and 10 buildings constructed in areas subject to seismic activity is satisfied if the building is constructed in accordance with Section 2 of the ABCB Housing Provisions.
 
 > **Note**
@@ -893,8 +861,6 @@ The length of Span 3 must not be more than 0.5 x Span 2.
 > - There are certain limitations on the application to domestic structures such as Class 1a and 1b buildings in Appendix A of AS 1170.4. These limitations include building height, roof slope, etc. For additional information refer to Appendix A of AS 1170.4.
 
 ### H1D10 Flood hazard areas
-
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Performance RequirementH1P2 for a Class 1 building constructed in a flood hazard area is satisfied if the building is constructed in accordance with the ABCB Standard for Construction of Buildings in Flood Hazard Areas.
 
@@ -912,8 +878,6 @@ The length of Span 3 must not be more than 0.5 x Span 2.
 
 > **VIC variation - H1D10 replaces the national provision**
 >
-> *[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Performance Requirement H1P2 for Class 1 buildings constructed in a flood hazard area is satisfied if the building is constructed in accordance with the ABCB Standard for Construction of Buildings in Flood Hazard Areas.
 >
 > **(2)** The definitions of flood hazard area and freeboard in the ABCB Standard for Construction of Buildings in Flood Hazard Areas are replaced with those in Vic Schedule 1.
@@ -921,8 +885,6 @@ The length of Span 3 must not be more than 0.5 x Span 2.
 > **(3)** The definition of defined flood level in the ABCB Standard for Construction of Buildings in Flood Hazard Areas is replaced with that in Schedule 1.
 
 ### H1D11 Attachment of framed decks and balconies to external walls of buildings using a waling plate
-
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10b]*
 
 **(1)** Performance RequirementH1P1 is satisfied for the attachment of a deck or balcony to an external wall if it complies with Part 12.3 of the ABCB Housing Provisions, provided—
 
@@ -966,8 +928,6 @@ The length of Span 3 must not be more than 0.5 x Span 2.
 > An alternative to attaching a deck or balcony directly to an external wall includes providing supporting piers, posts or columns or the like parallel to the wall line or at right angles to the wall.
 
 ### H1D12 Piled footings
-
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
 
 **(1)** Performance RequirementH1P1 is satisfied for piled footings if they are designed and installed in accordance with AS 2159.
 

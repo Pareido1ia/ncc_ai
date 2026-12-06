@@ -1,0 +1,366 @@
+{
+  "source_archive": "ncc-2025-volume-three-v1.2.zip",
+  "notice": "Raw XML attributes retained for provenance only. Their inclusion/exclusion semantics are unverified. Do not use these values to determine building-class or climate applicability; read the provisions and their qualifying material.",
+  "records": [
+    {
+      "source_file": "contents.xml",
+      "element": "clause",
+      "id": "_d5df8293-6dd2-4b03-ad7d-dfd446a4ef7b",
+      "reference": "A1G1",
+      "state": null,
+      "attributes": {
+        "building": "Class 1a,Class 10c"
+      }
+    },
+    {
+      "source_file": "contents.xml",
+      "element": "clause",
+      "id": "_31aedd23-c5d3-428c-ab49-77774319d972",
+      "reference": "A1G2",
+      "state": null,
+      "attributes": {
+        "building": "Class 2,Class 3,Class 4,Class 5,Class 6,Class 7a,Class 7b,Class 8,Class 9a,Class 9c,Class 9b"
+      }
+    },
+    {
+      "source_file": "contents.xml",
+      "element": "clause",
+      "id": "_aaefaaca-c6f4-4f31-b202-f2866a59e6ac",
+      "reference": "A6G2",
+      "state": null,
+      "attributes": {
+        "building": "Class 2,Class 3,Class 4,Class 5,Class 6,Class 7,Class 7a,Class 7b,Class 8,Class 9,Class 9b,Class 9c,Class 10,Class 10a,Class 10b,Class 10c"
+      }
+    },
+    {
+      "source_file": "contents.xml",
+      "element": "clause",
+      "id": "_759a8632-858b-4732-8105-c8ecb30ff64d",
+      "reference": "A6G3",
+      "state": null,
+      "attributes": {
+        "building": "Class 1a,Class 1b,Class 3,Class 4,Class 5,Class 6,Class 7a,Class 7b,Class 8,Class 9a,Class 9b,Class 9c,Class 10a,Class 10b,Class 10c"
+      }
+    },
+    {
+      "source_file": "contents.xml",
+      "element": "clause",
+      "id": "_fd0ae576-d2db-4e44-9b77-15ee44dc6f1a",
+      "reference": "A6G4",
+      "state": null,
+      "attributes": {
+        "building": "Class 1a,Class 1b,Class 2,Class 4,Class 5,Class 6,Class 7a,Class 7b,Class 8,Class 9a,Class 9b,Class 9c,Class 10a,Class 10b,Class 10c"
+      }
+    },
+    {
+      "source_file": "contents.xml",
+      "element": "clause",
+      "id": "_c9562e0f-302b-47d9-b60c-6481cda67f00",
+      "reference": "A6G5",
+      "state": null,
+      "attributes": {
+        "building": "Class 1a,Class 1b,Class 2,Class 3,Class 5,Class 6,Class 7a,Class 7b,Class 8,Class 9a,Class 9b,Class 9c,Class 10a,Class 10b,Class 10c"
+      }
+    },
+    {
+      "source_file": "contents.xml",
+      "element": "clause",
+      "id": "_ca3366af-7565-4b33-8f27-cdf22c393f5e",
+      "reference": "A6G6",
+      "state": null,
+      "attributes": {
+        "building": "Class 1a,Class 1b,Class 2,Class 3,Class 4,Class 6,Class 7a,Class 7b,Class 8,Class 9a,Class 9b,Class 9c,Class 10a,Class 10b,Class 10c"
+      }
+    },
+    {
+      "source_file": "contents.xml",
+      "element": "clause",
+      "id": "_203fbf05-2f6f-425e-85e9-7df8a7b3e3df",
+      "reference": "A6G7",
+      "state": null,
+      "attributes": {
+        "building": "Class 1a,Class 1b,Class 2,Class 3,Class 4,Class 5,Class 7a,Class 7b,Class 8,Class 9a,Class 9b,Class 9c,Class 10a,Class 10b,Class 10c"
+      }
+    },
+    {
+      "source_file": "contents.xml",
+      "element": "clause-variation",
+      "id": "_7ff9dfae-bcbd-4884-b133-ca2716412f34",
+      "reference": "A6G7",
+      "state": "NSW",
+      "attributes": {
+        "building": "Class 1a,Class 1b,Class 2,Class 3,Class 4,Class 5,Class 7a,Class 7b,Class 8,Class 9a,Class 9b,Class 9c,Class 10a,Class 10b,Class 10c"
+      }
+    },
+    {
+      "source_file": "contents.xml",
+      "element": "clause-variation",
+      "id": "_426d375b-b2f2-452a-a372-c072e6a8e0c5",
+      "reference": "A6G7",
+      "state": "SA",
+      "attributes": {
+        "building": "Class 1a,Class 1b,Class 2,Class 3,Class 4,Class 5,Class 7a,Class 7b,Class 8,Class 9a,Class 9b,Class 9c,Class 10a,Class 10b,Class 10c"
+      }
+    },
+    {
+      "source_file": "contents.xml",
+      "element": "clause",
+      "id": "_dae0b059-8a80-4651-a68a-a52cdd55f8f2",
+      "reference": "A6G8",
+      "state": null,
+      "attributes": {
+        "building": "Class 1a,Class 1b,Class 2,Class 3,Class 4,Class 5,Class 6,Class 8,Class 9a,Class 9b,Class 9c,Class 10a,Class 10b,Class 10c"
+      }
+    },
+    {
+      "source_file": "contents.xml",
+      "element": "clause",
+      "id": "_b88018c6-f492-4421-8ed1-08dbb2d4b61b",
+      "reference": "A6G9",
+      "state": null,
+      "attributes": {
+        "building": "Class 1a,Class 1b,Class 2,Class 3,Class 4,Class 5,Class 6,Class 7a,Class 7b,Class 9a,Class 9b,Class 9c,Class 10a,Class 10b,Class 10c"
+      }
+    },
+    {
+      "source_file": "contents.xml",
+      "element": "clause",
+      "id": "_00b3f931-804a-4e9d-ab68-e46968a51f62",
+      "reference": "A6G10",
+      "state": null,
+      "attributes": {
+        "building": "Class 1a,Class 1b,Class 2,Class 3,Class 4,Class 5,Class 6,Class 7a,Class 7b,Class 8,Class 10a,Class 10b,Class 10c"
+      }
+    },
+    {
+      "source_file": "contents.xml",
+      "element": "clause",
+      "id": "_9ce3191e-ddcf-4d8e-9162-3d2699b834a5",
+      "reference": "A6G11",
+      "state": null,
+      "attributes": {
+        "building": "Class 1a,Class 1b,Class 2,Class 3,Class 4,Class 5,Class 6,Class 7a,Class 7b,Class 8,Class 9a,Class 9b,Class 9c"
+      }
+    },
+    {
+      "source_file": "contents.xml",
+      "element": "clause",
+      "id": "_507ef424-a7d2-4f4a-8a64-511edcf1abc5",
+      "reference": "A7G1",
+      "state": null,
+      "attributes": {
+        "building": "Class 1a,Class 1b,Class 10a,Class 10b,Class 10c"
+      }
+    },
+    {
+      "source_file": "contents.xml",
+      "element": "clause",
+      "id": "_1103fbb5-c3a0-45a7-ac42-ac46ec6c5e96",
+      "reference": "A7G2",
+      "state": null,
+      "attributes": {
+        "building": "Class 1a,Class 1b"
+      }
+    },
+    {
+      "source_file": "contents.xml",
+      "element": "clause",
+      "id": "_3415734d-3f40-442c-a2d9-bbf5e2964224",
+      "reference": "B2D2",
+      "state": null,
+      "attributes": {
+        "building": "Class 2,Class 3,Class 4,Class 5,Class 6,Class 7a,Class 7b,Class 8,Class 9a,Class 9b,Class 9c"
+      }
+    },
+    {
+      "source_file": "contents.xml",
+      "element": "clause-variation",
+      "id": "_3473aeb6-8d8e-4909-81f8-c65bd952117e",
+      "reference": "B2D2",
+      "state": "SA",
+      "attributes": {
+        "building": "Class 2,Class 3,Class 4,Class 5,Class 6,Class 7a,Class 7b,Class 8,Class 9a,Class 9b,Class 9c"
+      }
+    },
+    {
+      "source_file": "contents.xml",
+      "element": "clause-variation",
+      "id": "_68057f06-c873-4821-ba43-60b269552c32",
+      "reference": "B2D2",
+      "state": "TAS",
+      "attributes": {
+        "building": "Class 2,Class 3,Class 4,Class 5,Class 6,Class 7a,Class 7b,Class 8,Class 9a,Class 9b,Class 9c"
+      }
+    },
+    {
+      "source_file": "contents.xml",
+      "element": "clause",
+      "id": "_64b0f792-0f1a-4e01-975b-1ecf0c8cd088",
+      "reference": "B2D11",
+      "state": null,
+      "attributes": {
+        "climate": "Climate zone 4,Climate zone 5,Climate zone 6,Climate zone 7,Climate zone 8"
+      }
+    },
+    {
+      "source_file": "contents.xml",
+      "element": "clause",
+      "id": "_21d1ae89-1aff-4db1-8482-860226d709a9",
+      "reference": "B4D2",
+      "state": null,
+      "attributes": {
+        "building": "Class 1a,Class 1b,Class 10a,Class 10b,Class 10c"
+      }
+    },
+    {
+      "source_file": "contents.xml",
+      "element": "clause-variation",
+      "id": "_573a6fe3-df19-46a8-aa64-6cac69db8c1f",
+      "reference": "B4D2",
+      "state": "VIC",
+      "attributes": {
+        "building": "Class 1a,Class 1b,Class 10a,Class 10b,Class 10c"
+      }
+    },
+    {
+      "source_file": "contents.xml",
+      "element": "clause",
+      "id": "_8aaa0080-3fd7-4718-bed6-9d6b60d70722",
+      "reference": "C1O1",
+      "state": null,
+      "attributes": {
+        "building": "Class 1a,Class 1b,Class 10a,Class 10b,Class 10c"
+      }
+    },
+    {
+      "source_file": "contents.xml",
+      "element": "clause",
+      "id": "_aeb36668-2d49-4286-b70c-8702a1e016c7",
+      "reference": "C2F2",
+      "state": null,
+      "attributes": {
+        "building": "Class 1a,Class 1b,Class 2,Class 3,Class 4,Class 5,Class 6,Class 7a,Class 7b,Class 8,Class 9a,Class 9b,Class 9c,Class 10a,Class 10c"
+      }
+    },
+    {
+      "source_file": "contents.xml",
+      "element": "clause",
+      "id": "_4634c58a-c9ed-4f5e-8001-5c321d877249",
+      "reference": "C2P2",
+      "state": null,
+      "attributes": {
+        "building": "Class 1a,Class 1b,Class 2,Class 3,Class 4,Class 5,Class 6,Class 7a,Class 7b,Class 8,Class 9a,Class 9b,Class 9c,Class 10a,Class 10c"
+      }
+    },
+    {
+      "source_file": "contents.xml",
+      "element": "clause",
+      "id": "_7a8c0fbb-653f-4b21-8668-b085635216de",
+      "reference": "C2D1",
+      "state": null,
+      "attributes": {
+        "building": "Class 1a,Class 1b,Class 10a,Class 10b,Class 10c"
+      }
+    },
+    {
+      "source_file": "contents.xml",
+      "element": "clause",
+      "id": "_3cf77886-61b5-45dd-ac1b-dd84a98460d4",
+      "reference": "C2D3",
+      "state": null,
+      "attributes": {
+        "building": "Class 1a,Class 1b,Class 2,Class 3,Class 4,Class 5,Class 6,Class 7a,Class 8,Class 9a,Class 9b,Class 9c,Class 10a,Class 10c"
+      }
+    },
+    {
+      "source_file": "contents.xml",
+      "element": "clause",
+      "id": "_86705450-8d77-48e7-a437-f048581c7269",
+      "reference": "C3D1",
+      "state": null,
+      "attributes": {
+        "building": "Class 1a,Class 1b,Class 10a,Class 10b,Class 10c"
+      }
+    },
+    {
+      "source_file": "contents.xml",
+      "element": "clause",
+      "id": "_ce1cdd3e-40ac-4fd5-9517-b06e9605f8a5",
+      "reference": "D1O1",
+      "state": null,
+      "attributes": {
+        "building": "Class 1a,Class 1b,Class 10a,Class 10b,Class 10c"
+      }
+    },
+    {
+      "source_file": "contents.xml",
+      "element": "clause",
+      "id": "_9a041093-52a0-44c6-b9e6-f89d769ed8f4",
+      "reference": "D1P2",
+      "state": null,
+      "attributes": {
+        "building": "Class 4,Class 5,Class 6,Class 7a,Class 7b,Class 8,Class 9a,Class 9b,Class 10b,Class 10c"
+      }
+    },
+    {
+      "source_file": "contents.xml",
+      "element": "clause",
+      "id": "_60be0c71-bc95-4b3b-ace6-e1b3bfb884b8",
+      "reference": "D1D3",
+      "state": null,
+      "attributes": {
+        "building": "Class 4,Class 5,Class 6,Class 7a,Class 7b,Class 8,Class 9a,Class 9b,Class 10b,Class 10c"
+      }
+    },
+    {
+      "source_file": "contents.xml",
+      "element": "clause",
+      "id": "_43725750-70cc-4e4f-8075-6ff8892dc005",
+      "reference": "E1O1",
+      "state": null,
+      "attributes": {
+        "building": "Class 1a,Class 1b,Class 10a,Class 10b,Class 10c"
+      }
+    },
+    {
+      "source_file": "contents.xml",
+      "element": "clause",
+      "id": "_6fab5c46-fe3d-4f5b-8484-138528434853",
+      "reference": "E1F1",
+      "state": null,
+      "attributes": {
+        "building": "Class 10b"
+      }
+    },
+    {
+      "source_file": "contents.xml",
+      "element": "clause",
+      "id": "_d9987a44-eec1-4213-8e7d-3435e7a9a5e5",
+      "reference": "E1P1",
+      "state": null,
+      "attributes": {
+        "building": "Class 10b"
+      }
+    },
+    {
+      "source_file": "contents.xml",
+      "element": "clause",
+      "id": "_76895d33-ba00-4370-b97e-005cad6cd3de",
+      "reference": "E1D1",
+      "state": null,
+      "attributes": {
+        "building": "Class 10b"
+      }
+    },
+    {
+      "source_file": "contents.xml",
+      "element": "clause",
+      "id": "_45b872bb-410b-4842-99fa-8dce42cdbbc5",
+      "reference": "E1D2",
+      "state": null,
+      "attributes": {
+        "building": "Class 10b"
+      }
+    }
+  ]
+}

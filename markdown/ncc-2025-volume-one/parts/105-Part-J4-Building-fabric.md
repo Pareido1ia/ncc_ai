@@ -15,8 +15,6 @@ This Part contains Deemed-to-Satisfy Provisions for compliance with Part J1. It 
 
 ### J4D1 Deemed-to-Satisfy Provisions
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Where a Deemed-to-Satisfy Solution is proposed, Performance Requirements J1P1 to J1P4 are satisfied by complying with—
 
 - (a) J2D2; and
@@ -46,8 +44,6 @@ This Part contains Deemed-to-Satisfy Provisions for compliance with Part J1. It 
 
 ### J4D2 Application of Part
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** The Deemed-to-Satisfy Provisions of this Part apply to building elements forming the envelope of a Class 3 to 9 building other than J4D3(5), J4D4, J4D5, J4D6 and J4D7 which do not apply to a Class 4 part of a building.
 
 > **NSW variation - J4D2 replaces the national provision**
@@ -55,8 +51,6 @@ This Part contains Deemed-to-Satisfy Provisions for compliance with Part J1. It 
 > **(1)** The Deemed-to-Satisfy Provisions of this Part apply to building elements forming the envelope of a Class 3 and Class 5 to 9 building.
 
 ### J4D3 Thermal construction — general
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Where required, insulation must comply with AS/NZS 4859.1 and be installed so that it—
 
@@ -89,8 +83,6 @@ This Part contains Deemed-to-Satisfy Provisions for compliance with Part J1. It 
 
 ### J4D4 Roof and ceiling construction
 
-*[XML building applicability: Class 1a, Class 1b, Class 4, Class 10a, Class 10b, Class 10c]*
-
 **(1)** A roof or ceiling must achieve a Total R-Value greater than or equal to—
 
 - (a) for a Class 5, 6, 7, 8 or 9b building or a Class 9a building other than a ward area—
@@ -120,8 +112,6 @@ This Part contains Deemed-to-Satisfy Provisions for compliance with Part J1. It 
 
 ### J4D5 Roof lights
 
-*[XML building applicability: Class 1a, Class 1b, Class 4, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Roof lights must have—
 
 - (a) a total area of not more than 5% of the floor area of the room or space served; and
@@ -144,8 +134,6 @@ This Part contains Deemed-to-Satisfy Provisions for compliance with Part J1. It 
 - (c) The total area of roof lights is the combined area for all roof lights serving the room or space.
 
 ### J4D6 Walls and glazing
-
-*[XML building applicability: Class 1a, Class 1b, Class 4, Class 10a, Class 10b, Class 10c]*
 
 **(1)** The Total System U-Value of wall-glazing construction, including wall-glazing construction which wholly or partly forms the envelope internally, must not be greater than the values specified in Table J4D6a.
 
@@ -210,8 +198,6 @@ This Part contains Deemed-to-Satisfy Provisions for compliance with Part J1. It 
 | All | 0.06 | 0.06 | 0.06 | 0.06 |
 
 ### J4D7 Floors
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A floor must achieve the Total R-Value specified in Table J4D7.
 

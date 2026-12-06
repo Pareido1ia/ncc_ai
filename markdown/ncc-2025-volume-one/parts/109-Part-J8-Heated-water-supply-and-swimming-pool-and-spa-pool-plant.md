@@ -15,8 +15,6 @@ This Part contains Deemed-to-Satisfy Provisions for compliance with Part J1. It 
 
 ### J8D1 Deemed-to-Satisfy Provisions
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10c]*
-
 **(1)** Where a Deemed-to-Satisfy Solution is proposed, Performance Requirements J1P1 to J1P4 are satisfied by complying with—
 
 - (a) J2D2; and
@@ -54,8 +52,6 @@ This Part contains Deemed-to-Satisfy Provisions for compliance with Part J1. It 
 
 ### J8D3 Heated water supply
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Pipework circulating heated water for food preparation and sanitary purposes must be insulated in accordance with J6D9, including 500 mm along each branch line.
 
 **(2)** Trace-heated pipework carrying heated water for food preparation and sanitary purposes must be insulated in accordance with J6D9.
@@ -84,8 +80,6 @@ This Part contains Deemed-to-Satisfy Provisions for compliance with Part J1. It 
 > This sub-clause has deliberately been left blank.
 
 ### J8D4 Swimming pool heating and pumping
-
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10c]*
 
 **(1)** Heating for a swimming pool must be by—
 
@@ -134,8 +128,6 @@ This Part contains Deemed-to-Satisfy Provisions for compliance with Part J1. It 
 **(8)** For the purpose of J8D4, a swimming pool does not include a spa pool.
 
 ### J8D5 Spa pool heating and pumping
-
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10c]*
 
 **(1)** Heating for a spa pool that shares a water recirculation system with a swimming pool must be by—
 

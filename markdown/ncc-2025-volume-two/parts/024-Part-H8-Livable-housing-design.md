@@ -17,8 +17,6 @@ This Part sets out requirements for dwellings to include features that are desig
 
 ### H8O1 Objective
 
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
-
 **(1)** The Objective of this Part is to ensure that housing is designed to meet the needs of the community, including older people and those with a mobility-related disability.
 
 > **Note**
@@ -28,8 +26,6 @@ This Part sets out requirements for dwellings to include features that are desig
 ## Functional Statements
 
 ### H8F1 Livable housing design
-
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A dwelling should be designed such that it is—
 
@@ -45,8 +41,6 @@ This Part sets out requirements for dwellings to include features that are desig
 ## Performance Requirements
 
 ### H8P1 Livable housing design
-
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A Class 1a building must be provided with—
 
@@ -73,15 +67,11 @@ This Part sets out requirements for dwellings to include features that are desig
 
 ### H8D1 Deemed-to-Satisfy Provisions
 
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Where a Deemed-to-Satisfy Solution is proposed, Performance Requirement H8P1 is satisfied by complying with H8D2.
 
 **(2)** Where a Performance Solution is proposed, the relevant Performance Requirements must be determined in accordance with A2G2(3) and A2G4(3).
 
 ### H8D2 Livable housing design
-
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A Class 1a dwelling must comply with the ABCB Standard for Livable Housing Design.
 
@@ -110,8 +100,6 @@ This Part sets out requirements for dwellings to include features that are desig
 > It is important to note that under H8D2(2), an exemption may only be applied if, in a particular case, both (a) and (b) are applicable, not just one or the other.
 
 > **SA variation - H8D2 replaces the national provision**
->
-> *[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** A Class 1a dwelling must comply with the ABCB Standard for Livable Housing Design.
 >

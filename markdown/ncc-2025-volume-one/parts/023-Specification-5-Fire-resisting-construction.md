@@ -4,15 +4,11 @@
 
 ## S5C1 Scope
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** This Specification contains requirements for the fire-resisting construction of building elements.
 
 ### General requirements
 
 ### S5C2 Exposure to fire-source features
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A part of a building element is exposed to a fire-source feature if any of the horizontal straight lines between that part and the fire-source feature, or vertical projection of the feature, is not obstructed by another part of the building that—
 
@@ -32,8 +28,6 @@
 **(4)** The requirements of (3) do not override or permit any exemption from S5C3.
 
 ### S5C3 Fire protection for a support of another part
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Where a part of a building required to have an FRL depends upon direct vertical or lateral support from another part to maintain its FRL, that supporting part, subject to (2), must—
 
@@ -57,8 +51,6 @@
 
 ### S5C4 Lintels
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** A lintel must have the FRL required for the part of the building in which it is situated.
 
 **(2)** A lintel need not comply with (1) if it does not contribute to the support of a fire door, fire window or fire shutter, and—
@@ -72,13 +64,9 @@
 
 ### S5C5 Method of attachment not to reduce the fire-resistance of building elements
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** The method of attaching or installing a finish, lining, ancillary element or service installation to the building element must not reduce the fire-resistance of that element to below that required.
 
 ### S5C6 General concessions
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Steel columns — A steel column, other than one in a fire wall or common wall, need not have an FRL in a building that contains—
 
@@ -114,8 +102,6 @@
 
 ### S5C7 Mezzanine floors: Concession
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** This Clause does not apply to a Class 9b building that is a spectator stand or audience viewing area accommodating more than 100 persons as calculated according to D2D18.
 
 **(2)** A mezzanine and its supports need not have an FRL or be non-combustible provided—
@@ -139,8 +125,6 @@ The increase in level applies to each FRL criterion (structural adequacy, integr
 
 ### S5C8 Enclosure of shafts
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Shaftsrequired to have an FRL must be enclosed at the top and bottom by construction having an FRL not less than that required for the walls of a non-load bearing shaft in the same building.
 
 **(2)** The provisions of (1) need not apply to—
@@ -149,8 +133,6 @@ The increase in level applies to each FRL criterion (structural adequacy, integr
 - (b) the bottom of a shaft if it is non-combustible and laid directly on the ground.
 
 ### S5C9 Carparks and ancillary uses for Class 2 and 3 buildings
-
-*[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A Class 7 part of a building may be regarded as Class 2 for the purpose of determining the relevant fire-resisting requirements of this Specification where—
 
@@ -178,8 +160,6 @@ The increase in level applies to each FRL criterion (structural adequacy, integr
 
 ### S5C10 Residential care building: Concession
 
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
-
 **(1)** In a Class 3 building protected with a sprinkler system complying with Specification 17 and used as a residential care building, any FRL criterion prescribed in Tables S5C11a, S5C11d, S5C11e, S5C11f, S5C11g, S5C21a, S5C21d, S5C21e, S5C21f, S5C21g, S5C24a, S5C24c or S5C24d—
 
 - (a) for any floor and any load bearing wall, may be reduced to 60, except any FRL criterion of 90 for an external wall must be maintained when tested from the outside; and
@@ -197,8 +177,6 @@ The increase in level applies to each FRL criterion (structural adequacy, integr
 ### Type A Fire-Resisting Construction
 
 ### S5C11 Type A fire-resisting construction — fire-resistance of building elements
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** In a building required to be of Type A construction—
 
@@ -299,8 +277,6 @@ The increase in level applies to each FRL criterion (structural adequacy, integr
 
 ### S5C12 Type A fire-resisting construction — concessions for floors
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** A floor need not comply with Table S5C11g if—
 
 - (a) it is laid directly on the ground; or
@@ -311,8 +287,6 @@ The increase in level applies to each FRL criterion (structural adequacy, integr
 
 ### S5C13 Type A fire-resisting construction — floor loading of Class 5 and 9b buildings: Concession
 
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9c, Class 10a, Class 10b, Class 10c]*
-
 **(1)** If a floor in a Class 5 or 9b building is designed for a live load not exceeding 3 kPa—
 
 - (a) the floor next above (including floor beams) may have an FRL of 90/90/90; or
@@ -320,16 +294,12 @@ The increase in level applies to each FRL criterion (structural adequacy, integr
 
 ### S5C14 Type A fire-resisting construction — roof superimposed on concrete slab: Concession
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** A roof superimposed on a concrete slab roof need not comply with S5C11 as to fire-resisting construction if—
 
 - (a) the superimposed roof and any construction between it and the concrete slab roof are non-combustible throughout; and
 - (b) the concrete slab roof complies with Table S5C11g.
 
 ### S5C15 Type A fire-resisting construction — roof: Concession
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A roof need not comply with Table S5C11g if its covering is non-combustible and the building—
 
@@ -339,8 +309,6 @@ The increase in level applies to each FRL criterion (structural adequacy, integr
 - (d) has an effective height of not more than 25 m and the ceiling immediately below the roof has a resistance to the incipient spread of fire to the roof space of not less than 60 minutes.
 
 ### S5C16 Type A fire-resisting construction — roof lights
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** If a roof is required to have an FRL or its covering is required to be non-combustible, roof lights or the like installed in that roof must—
 
@@ -354,8 +322,6 @@ The increase in level applies to each FRL criterion (structural adequacy, integr
 
 ### S5C17 Type A fire-resisting construction — internal columns and walls: Concession
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** For a building with an effective height of not more than 25 m and having a roof without an FRL in accordance with S5C15, in the storey immediately below that roof, internal columns other than those referred to in S5C11(1)(d) and internal walls other than fire walls and shaft walls may have—
 
 - (a) in a Class 2 or 3 building: FRL 60/60/60; or
@@ -364,8 +330,6 @@ The increase in level applies to each FRL criterion (structural adequacy, integr
   - (ii) with rise in storeys not exceeding 3: no FRL.
 
 ### S5C18 Type A fire-resisting construction — open spectator stands and indoor sports stadiums: Concession
-
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** In an open spectator stand or indoor sports stadium, the following building elements need not have the FRL specified in Tables S5C11a, S5C11b, S5C11c, S5C11e and S5C11g:
 
@@ -376,8 +340,6 @@ The increase in level applies to each FRL criterion (structural adequacy, integr
   - (ii) from an external wall of another open spectator stand if it is non-combustible.
 
 ### S5C19 Type A fire-resisting construction — carparks
-
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Notwithstanding S5C11, a carpark may comply with this clause if it is—
 
@@ -435,8 +397,6 @@ The increase in level applies to each FRL criterion (structural adequacy, integr
 
 ### S5C20 Type A fire-resisting construction — Class 2 and 3 buildings: Concession
 
-*[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
-
 **(1)** In a Class 2 or 3 building with a rise in storeys of not more than 3—
 
 - (a) notwithstanding C2D10(1) and (2) and C3D7, timber framing may be used for—
@@ -474,8 +434,6 @@ The increase in level applies to each FRL criterion (structural adequacy, integr
 ### Type B Fire-Resisting Construction
 
 ### S5C21 Type B fire-resisting construction — fire-resistance of building elements
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** In a building required to be of Type B construction—
 
@@ -574,8 +532,6 @@ The increase in level applies to each FRL criterion (structural adequacy, integr
 
 ### S5C22 Type B fire-resisting construction — carparks
 
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Notwithstanding S5C21, a carpark may comply with this clause if it is—
 
 - (a) an open-deck carpark which is a separate building; or
@@ -626,8 +582,6 @@ The increase in level applies to each FRL criterion (structural adequacy, integr
 
 ### S5C23 Type B fire-resisting construction — Class 2 and 3 buildings: Concession
 
-*[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
-
 **(1)** In a Class 2 or 3 building with a rise in storeys of not more than 2—
 
 - (a) notwithstanding C2D10(1) and (2), timber framing may be used for—
@@ -663,8 +617,6 @@ The increase in level applies to each FRL criterion (structural adequacy, integr
 ### Type C Fire-Resisting Construction
 
 ### S5C24 Type C fire-resisting construction — fire-resistance of building elements
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** In a building required to be of Type C construction—
 
@@ -722,8 +674,6 @@ The increase in level applies to each FRL criterion (structural adequacy, integr
 | Roofs | –/–/– | –/–/– | –/–/– | –/–/– |
 
 ### S5C25 Type C fire-resisting construction — carparks
-
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Notwithstanding S5C24, a carpark may comply with this clause if it is an open-deck carpark or is protected with a sprinkler system (other than a FPAA101D or FPAA101H system) complying with Specification 17 and is—
 

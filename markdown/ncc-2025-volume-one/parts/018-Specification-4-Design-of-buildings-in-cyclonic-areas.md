@@ -4,15 +4,11 @@
 
 ## S4C1 Scope
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** This specification contains requirements for the design of buildings in cyclonic areas in addition to the requirements of AS/NZS 1170.2.
 
 **(2)** For the purposes of Specification 4, cyclonic areas are those determined as being located in wind regions B2, C and D in accordance with AS/NZS 1170.2.
 
 ## S4C2 Roof cladding
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Test for strength: Metal roof cladding, its connections and immediate supporting members must be capable of remaining in position notwithstanding any permanent distortion, fracture or damage that might occur in the sheet or fastenings under the pressure sequences A to G defined in Table S4C2.
 

@@ -180,8 +180,6 @@ This Part is intended to improve the efficient use of energy in building design 
 
 ### H6O1 Objective
 
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10c]*
-
 **(1)** The Objective of this Part is to —
 
 - (a) reduce energy consumption and energy peak demand; and
@@ -191,8 +189,6 @@ This Part is intended to improve the efficient use of energy in building design 
 ## Functional Statements
 
 ### H6F1 Energy efficiency
-
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10c]*
 
 **(1)** A building must—
 
@@ -204,8 +200,6 @@ This Part is intended to improve the efficient use of energy in building design 
 
 ### H6P1 Thermal performance
 
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10b, Class 10c]*
-
 **(1)** The total heating load of the habitable rooms and conditioned spaces in a building must not exceed the heating load limit in Specification 44.
 
 **(2)** The total cooling load of the habitablerooms and conditioned spaces in a building must not exceed the cooling load limit in Specification 44.
@@ -213,8 +207,6 @@ This Part is intended to improve the efficient use of energy in building design 
 **(3)** The total thermal energy load of the habitable rooms and conditioned spaces in a building must not exceed the thermal energy load limit in Specification 44.
 
 ### H6P2 Energy usage
-
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10c]*
 
 **(1)** The energy value of a building’s domestic services must not exceed 70% of the energy value with—
 
@@ -234,8 +226,6 @@ This Part is intended to improve the efficient use of energy in building design 
 
 ### H6V1 Application of H6V2 and H6V3
 
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10b, Class 10c]*
-
 **(1)** The Verification Methods in this Part only apply to—
 
 - (a) a Class 1 building; and
@@ -246,8 +236,6 @@ This Part is intended to improve the efficient use of energy in building design 
 > The Verification Methods in this Part are intended to apply to whole Class 1 buildings and to whole Class 1 buildings that incorporate attached and enclosed Class 10a parts, such as attached garages. The Verification Methods are not intended to apply to detached garages or to open carports.
 
 ### H6V2 Verification using a reference building
-
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10b, Class 10c]*
 
 **(1)** Compliance with H6P1 is verified when a proposed building—
 
@@ -426,8 +414,6 @@ This Part is intended to improve the efficient use of energy in building design 
 
 ### H6V3 Verification of building envelope sealing
 
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10b, Class 10c]*
-
 **(1)** Compliance with H6P1 is verified for building envelope sealing when a building envelope is sealed at an air permeability of not more than 10 m³/hr.m² at 50 Pa reference pressure when tested in accordance with AS/NZS ISO 9972 Method 1.
 
 **(2)** Where an air permeability of not more than 5 m³/hr.m² at 50 Pa reference pressure is achieved—
@@ -457,15 +443,11 @@ This Part is intended to improve the efficient use of energy in building design 
 
 ### H6D1 Deemed-to-Satisfy Provisions
 
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10c]*
-
 **(1)** Where a Deemed-to-Satisfy Solution is proposed, Performance Requirements H6P1 and H6P2 are satisfied by complying with H6D2.
 
 **(2)** Where a Performance Solution is proposed, the relevant Performance Requirements must be determined in accordance with A2G2(3) and A2G4(3) as applicable.
 
 ### H6D2 Application of Part H6
-
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10c]*
 
 **(1)** Performance RequirementH6P1 for the thermal performance of the building is satisfied by—
 

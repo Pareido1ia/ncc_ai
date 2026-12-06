@@ -8,8 +8,6 @@ This Part is intended to ensure that lifts are safe to use, including by people 
 
 ### E3O1 Objective
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** The Objective of this Part is to—
 
 - (a) facilitate the safe movement of occupants; and
@@ -19,16 +17,12 @@ This Part is intended to ensure that lifts are safe to use, including by people 
 
 ### E3F1 Passenger lifts
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Where a passenger lift is provided, it is to facilitate safe and easy—
 
 - (a) movement for occupants with a disability; and
 - (b) evacuation of occupants, who due to illness or injury need stretcher assistance.
 
 ### E3F2 Emergency lifts
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A building is to be provided with one or more passenger lifts to facilitate—
 
@@ -44,15 +38,11 @@ This Part is intended to ensure that lifts are safe to use, including by people 
 
 ### E3F3 Emergency alerts
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** A building having a passenger lift is to be provided with measures to alert occupants about the use of the lift in an emergency.
 
 ## Performance Requirements
 
 ### E3P1 Stretcher facilities
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Stretcher facilities must be provided, to the degree necessary—
 
@@ -60,8 +50,6 @@ This Part is intended to ensure that lifts are safe to use, including by people 
 - (b) where an emergency lift is not required and a passenger lift is provided, in at least one lift, to serve each floor in the building served by the passenger lift.
 
 ### E3P2 Emergency lifts
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** One or more passenger lifts fitted as emergency lifts to serve each floor served by the lifts in a building must be installed to facilitate the activities of the fire brigade and other emergency services personnel.
 
@@ -74,13 +62,9 @@ This Part is intended to ensure that lifts are safe to use, including by people 
 
 ### E3P3 Emergency alerts
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Signs or other means must be provided to alert occupants about the use of a lift during an emergency.
 
 ### E3P4 Lift access for people with a disability
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** When a passenger lift is provided in a building required to be accessible, it must be suitable for use by people with a disability.
 
@@ -88,13 +72,9 @@ This Part is intended to ensure that lifts are safe to use, including by people 
 
 ### E3V1 Fire Safety Verification Method
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Compliance with E3P2 is verified when a building is designed in accordance with C1V4.
 
 ### E3V2 Emergency alerts on the use of lifts
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Compliance with E3P3 is verified when building occupants are provided with automatic warning that lifts must not be used during a fire emergency.
 
@@ -108,8 +88,6 @@ This Part is intended to ensure that lifts are safe to use, including by people 
 
 ### E3D1 Deemed-to-Satisfy Provisions
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Where a Deemed-to-Satisfy Solution is proposed, Performance Requirements E3P1 to E3P4 are satisfied by complying with—
 
 - (a) E3D2 to E3D12; and
@@ -120,13 +98,9 @@ This Part is intended to ensure that lifts are safe to use, including by people 
 
 ### E3D2 Lift installations
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** An electric passenger lift installation and an electrohydraulic passenger lift installation must comply with Specification 24.
 
 ### E3D3 Stretcher facility in lifts
-
-*[XML building applicability: Class 1b, Class 10a, Class 10b, Class 10c, Class 1a]*
 
 **(1)** A stretcher facility in accordance with (2) must be provided—
 
@@ -136,8 +110,6 @@ This Part is intended to ensure that lifts are safe to use, including by people 
 **(2)** A stretcher facility must accommodate a raised stretcher with a patient lying on it horizontally by providing a clear space not less than 600 mm wide x 2000 mm long x 1400 mm high above the floor level.
 
 ### E3D4 Warning against use of lifts in fire
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A warning sign must be displayed where it can be readily seen near every call button for a passenger lift or group of lifts throughout a building.
 
@@ -153,8 +125,6 @@ This Part is intended to ensure that lifts are safe to use, including by people 
 **Figure: Warning sign for passenger lifts**
 
 ### E3D5 Emergency lifts
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** At least one emergency lift complying with (5) must be installed in—
 
@@ -193,13 +163,9 @@ This Part is intended to ensure that lifts are safe to use, including by people 
 
 ### E3D6 Landings
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Access and egress to and from lift well landings must comply with Parts D2, D3 and D4.
 
 ### E3D7 Passenger lift types and their limitations
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** In an accessible building, every passenger lift must be one of the following lift types, subject to the limitations (if any) of each lift type:
 
@@ -220,8 +186,6 @@ This Part is intended to ensure that lifts are safe to use, including by people 
 **(2)** A passenger lift referred to in (1) must not rely on a constant pressure device for its operation if the lift car is fully enclosed.
 
 ### E3D8 Accessible features required for passenger lifts
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** In an accessible building, every passenger lift must have the following features where applicable:
 
@@ -246,8 +210,6 @@ This Part is intended to ensure that lifts are safe to use, including by people 
 
 ### E3D9 Fire service controls
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Where lifts serve any storey above an effective height of 12 m, the following must be provided:
 
 - (a) A fire service recall control switch complying with E3D11 for—
@@ -257,8 +219,6 @@ This Part is intended to ensure that lifts are safe to use, including by people 
 
 ### E3D10 Residential care buildings
 
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Where residents in a Class 9c residential care building are on levels which do not have direct access to a road or open space, the building must be provided with either—
 
 - (a) at least one lift to accommodate a stretcher in accordance with E3D3(2); or
@@ -267,8 +227,6 @@ This Part is intended to ensure that lifts are safe to use, including by people 
 **(2)** The lift or ramp required by (1) must discharge at a level providing direct access to a road or open space.
 
 ### E3D11 Fire service recall control switch
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Each group of lifts must be provided with a single fire service recall control switch required by E3D9 that activates the fire service recall operation at (6).
 
@@ -316,8 +274,6 @@ This Part is intended to ensure that lifts are safe to use, including by people 
 - (c) be labelled “FIRE SERVICE LIFT KEYS” in capital letters not less than 20 mm in height and in a colour contrasting with the background.
 
 ### E3D12 Lift car fire service drive control switch
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** The lift car fire service drive control switch required by E3D9 must be activated from within the lift car.
 

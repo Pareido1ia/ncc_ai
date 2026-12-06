@@ -10,8 +10,6 @@ This Part sets out miscellaneous additional requirements.
 
 > **SA variation - G7D2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** The Objectives of this Part are—
 >
 > - (a) to safeguard people from injury while cleaning windows; and
@@ -21,13 +19,9 @@ This Part sets out miscellaneous additional requirements.
 
 > **SA variation - G7D2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** A building is to provide people with safe conditions for carrying out window cleaning operations.
 
 > **SA variation - G7D2 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** The space between buildings must not allow hazardous conditions to arise due to accumulation of rubbish that cannot readily be removed.
 
@@ -35,13 +29,9 @@ This Part sets out miscellaneous additional requirements.
 
 > **SA variation - G7D2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Where any part of a window in a building is more than 5.5 m above ground level, provision must be made for safe access to the external surface of the window for minor maintenance and cleaning.
 
 > **SA variation - G7D2 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** The space between buildings must be sufficient to allow access for inspection and maintenance, to avoid hazardous conditions arising due to accumulation of rubbish that could—
 >
@@ -53,19 +43,13 @@ This Part sets out miscellaneous additional requirements.
 
 > **SA variation - G7D2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Performance RequirementsSA G8P1 and SA G8P2 are satisfied by complying with SA G8D2 to SA G8D4.
 
 > **SA variation - G7D2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** SA G8D3 and SA G8D4 apply to Class 2 to 9 buildings.
 
 > **SA variation - G7D2 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Where any part of a window in a building is more than 5.5 m above ground level, access to the external surface of the window for minor maintenance and cleaning must be provided.
 >
@@ -79,8 +63,6 @@ This Part sets out miscellaneous additional requirements.
 > - (d) by means of opening sashes, in which the maximum reach to the farthest part of the window must not exceed 500 mm upwards or 1 m sideways or downwards and provided that where the window sill is less than 900 mm above floor level, safety anchorages are provided.
 
 > **SA variation - G7D2 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Every part of an external wall of a building must be not less than 600 mm from—
 >

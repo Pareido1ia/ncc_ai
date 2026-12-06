@@ -8,8 +8,6 @@ This Part focuses on provision of fire-fighting equipment which can enable occup
 
 ### E1O1 Objective
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** The Objective of this Part is to—
 
 - (a) safeguard occupants from illness or injury while evacuating during a fire; and
@@ -19,8 +17,6 @@ This Part focuses on provision of fire-fighting equipment which can enable occup
 ## Functional Statements
 
 ### E1F1 Fire-fighting equipment
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A building is to be provided with fire-fighting equipment to safeguard against fire spread—
 
@@ -34,8 +30,6 @@ This Part focuses on provision of fire-fighting equipment which can enable occup
 
 ### E1P1 Fire hose reels
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** A fire hose reel system must be installed to the degree necessary to allow occupants to safely undertake initial attack on a fire appropriate to—
 
 - (a) the size of the fire compartment; and
@@ -45,8 +39,6 @@ This Part focuses on provision of fire-fighting equipment which can enable occup
 
 ### E1P2 Fire extinguishers
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Fire extinguishers must be installed to the degree necessary to allow occupants to undertake initial attack on a fire appropriate to—
 
 - (a) the function or use of the building; and
@@ -54,8 +46,6 @@ This Part focuses on provision of fire-fighting equipment which can enable occup
 - (c) the fire hazard.
 
 ### E1P3 Fire hydrants
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A fire hydrant system must be provided to the degree necessary to facilitate the needs of the fire brigade appropriate to—
 
@@ -69,8 +59,6 @@ This Part focuses on provision of fire-fighting equipment which can enable occup
 
 ### E1P4 Automatic fire suppression systems
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** An automatic fire suppression system must be installed to the degree necessary to control the development and spread of fire appropriate to—
 
 - (a) the size of the fire compartment; and
@@ -80,16 +68,12 @@ This Part focuses on provision of fire-fighting equipment which can enable occup
 
 ### E1P5 Fire-fighting services in buildings under construction
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Suitable means of fire-fighting must be installed to the degree necessary in a building under construction to allow initial fire attack by construction workers and for the fire brigade to undertake attack on the fire appropriate to—
 
 - (a) the fire hazard; and
 - (b) the height the building has reached during its construction.
 
 ### E1P6 Fire control centres
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Suitable facilities must be provided to the degree necessary in a building to co-ordinate fire brigade intervention during an emergency appropriate to—
 
@@ -98,8 +82,6 @@ This Part focuses on provision of fire-fighting equipment which can enable occup
 - (c) the height of the building.
 
 > **TAS variation - E1P6 varies the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > > **TAS variation — varies subclause (1)**
 > >
@@ -125,8 +107,6 @@ This Part focuses on provision of fire-fighting equipment which can enable occup
 ## Verification Methods
 
 ### E1V1 Fire Safety Verification Method
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Compliance with E1P1, E1P2, E1P3, E1P4 and E1P6 is verified when a building is designed in accordance with C1V4.
 
@@ -161,13 +141,9 @@ This Part focuses on provision of fire-fighting equipment which can enable occup
 
 > **TAS variation - E1D1 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Performance RequirementsE1P1 to E1P6 and TAS E1P7 are satisfied by complying with E1D2 to E1D16, TAS E1D17, and for farm buildings and farm sheds, Part I3.
 
 ### E1D2 Fire hydrants
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A fire hydrant system must be provided to serve a building—
 
@@ -195,8 +171,6 @@ This Part focuses on provision of fire-fighting equipment which can enable occup
 - (b) of not more than 2 storeys in a Class 5, 6, 7, 8 or 9 building may be served by a single fire hydrant located at the level of egress from that sole-occupancy unit provided the fire hydrant can provide coverage to the whole of the sole-occupancy unit.
 
 ### E1D3 Fire hose reels
-
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 10a, Class 10b, Class 10c, Class 9c]*
 
 **(1)** E1D3 does not apply to—
 
@@ -243,8 +217,6 @@ must be installed to provide the minimum flow and pressures required by clause 6
 
 ### E1D4 Sprinklers
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** A sprinkler system must—
 
 - (a) be installed in a building or part of a building when required by E1D5 to E1D13 as applicable; and
@@ -258,8 +230,6 @@ must be installed to provide the minimum flow and pressures required by clause 6
 
 ### E1D5 Where sprinklers are required: all classifications
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Sprinklers are required throughout the whole building if any part of the building has an effective height of more than 25 m.
 
 > **Note**
@@ -270,8 +240,6 @@ must be installed to provide the minimum flow and pressures required by clause 6
 > - (b) a Class 8 electricity network substation with a floor area not more than 200 m² located within a multi-classified building.
 
 ### E1D6 Where sprinklers are required: Class 2 and 3 buildings other than residential care buildings
-
-*[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** In a Class 2 or 3 building, or any multi-classified building containing a Class 2 or 3 part, sprinklers are required throughout the whole building if any part of the building has—
 
@@ -299,8 +267,6 @@ must be installed to provide the minimum flow and pressures required by clause 6
 
 ### E1D7 Where sprinklers are required: Class 3 building used as a residential care building
 
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Sprinklers are required throughout—
 
 - (a) a Class 3 building used as a residential care building; and
@@ -308,16 +274,12 @@ must be installed to provide the minimum flow and pressures required by clause 6
 
 ### E1D8 Where sprinklers are required: Class 6 building
 
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
-
 **(1)** In a Class 6 building, sprinklers are required in fire compartments where either of the following apply:
 
 - (a) A floor area of more than 3 500 m².
 - (b) A volume of more than 21 000 m³.
 
 ### E1D9 Where sprinklers are required: Class 7a building
-
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** In a Class 7a building, other than an open-deck carpark which is a separate building, sprinklers are required in fire compartments where—
 
@@ -329,8 +291,6 @@ must be installed to provide the minimum flow and pressures required by clause 6
 > A carstacker is a machine that stores 2 or more cars in a vertical arrangement such that one or more cars may not be accessible from floor level.
 
 ### E1D10 Where sprinklers are required: Class 9a health-care building used as a residential care building and Class 9c buildings
-
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** In a Class 9a health-care building used as a residential care building, sprinklers are required throughout the building and in any fire compartment containing a Class 9a part used for residential care.
 
@@ -346,8 +306,6 @@ must be installed to provide the minimum flow and pressures required by clause 6
 
 ### E1D11 Where sprinklers are required: Class 9b buildings
 
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9c, Class 10a, Class 10b, Class 10c]*
-
 **(1)** In a Class 9b building, other than an early childhood centre, see Part I1.
 
 **(2)** In a Class 9b early childhood centre and in a building containing a Class 9b early childhood centre, sprinklers are required throughout the whole building, including any part of another class.
@@ -361,15 +319,11 @@ must be installed to provide the minimum flow and pressures required by clause 6
 
 ### E1D12 Where sprinklers are required: additional requirements
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** For sprinkler requirements for atriums, see Part G3.
 
 **(2)** For sprinkler requirements for large isolated buildings, see C3D4.
 
 ### E1D13 Where sprinklers are required: occupancies of excessive hazard
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** In occupancies of excessive hazard, sprinklers are required in fire compartments where either of the following apply:
 
@@ -400,8 +354,6 @@ must be installed to provide the minimum flow and pressures required by clause 6
   - (xii) All materials having wrappings or preformed containers of foamed plastics.
 
 ### E1D14 Portable fire extinguishers
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Portable fire extinguishers must be—
 
@@ -446,16 +398,12 @@ must be installed to provide the minimum flow and pressures required by clause 6
 
 ### E1D15 Fire control centres
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** A fire control centre facility in accordance with Specification 19 must be provided for—
 
 - (a) a building with an effective height of more than 25 m; and
 - (b) a Class 6, 7, 8 or 9 building with a total floor area of more than 18 000 m².
 
 ### E1D16 Fire precautions during construction
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** In a building under construction—
 
@@ -466,16 +414,12 @@ must be installed to provide the minimum flow and pressures required by clause 6
 
 ### E1D17 Provision for special hazards
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Suitable additional provision must be made if special problems of fighting fire could arise because of—
 
 - (a) the nature or quantity of materials stored, displayed or used in a building or on the allotment; or
 - (b) the location of the building in relation to a water supply for fire-fighting purposes.
 
 > **TAS variation - E1D17 varies the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > > **TAS variation — varies subclause (1)**
 > >

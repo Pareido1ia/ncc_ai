@@ -151,6 +151,15 @@ that external AI clients will comply.
 
 ## Source and use notes
 
+Raw XML `building` and `climate` attributes are retained in each volume's
+`source-metadata.json`, including in downloads and at
+`/raw/<volume-id>/source-metadata.json`. Their inclusion/exclusion semantics
+are not defined by the supplied schemas, so the converter does not present
+these values as applicability statements. Determine applicability from the
+provisions and their qualifying material. Older conversions labelled these
+attributes **XML building applicability** and **XML climate applicability**;
+replace those downloads and refresh copied assistant instructions.
+
 The ZIPs contain the relevant converted volume, figures, the conversion
 warnings (when present), and the AI reading instructions. An assistant should
 cite the volume and clause, inspect definitions and jurisdictional variations,

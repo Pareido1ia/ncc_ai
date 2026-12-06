@@ -10,8 +10,6 @@ This Part sets out miscellaneous addition requirements.
 
 > **SA variation - G7D2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** An attachment to a building must incorporate features that will—
 >
 > - (a) protect it against corrosion; and
@@ -25,19 +23,13 @@ This Part sets out miscellaneous addition requirements.
 
 > **SA variation - G7D2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Performance RequirementSA G9P1 is satisfied by complying with SA G9D2 and SA G9D3.
 
 > **SA variation - G7D2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** SA G9D3 applies to Class 2 to 9 buildings.
 
 > **SA variation - G7D2 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** An attachment to a building that is in the nature of a balcony or awning, bridge, gangway, hoarding or trade sign, sky sign, mast, flagpole, tower, aerial or antenna, lantern, cathead, crane, chimney, flue or duct, or an installation for cleaning and maintenance must—
 >

@@ -4,13 +4,9 @@
 
 ## S7C1 Scope
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** This Specification sets out requirements in relation to the fire hazard properties of linings, materials and assemblies in Class 2 to 9 buildings as set out in Table S7C2.
 
 ## S7C2 Application
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Linings, materials and assemblies must comply with the appropriate requirement described in Table S7C2.
 
@@ -30,8 +26,6 @@
 | Other materials including insulation | S7C7 |
 
 ## S7C3 Floor linings and floor coverings
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A floor lining or floor covering must have—
 
@@ -53,8 +47,6 @@
 | Class 9c areas other than resident use areas | N/A | 1.2 kW/m² | 4.5 kW/m² |
 
 ## S7C4 Wall and ceiling linings
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A wall or ceiling lining system must comply with the group number specified in Table S7C4 and for buildings not fitted with a sprinkler system (other than a FPAA101D or FPAA101H system) complying with Specification 17 have—
 
@@ -104,8 +96,6 @@
 
 > **NSW variation - S7C4 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** A wall or ceiling lining system must comply with the group number specified in Table S7C4 and for buildings not fitted with a sprinkler system (other than a FPAA101D or FPAA101H system) complying with Specification 17 have—
 >
 > - (a) a smoke growth rate index not more than 100; or
@@ -150,13 +140,9 @@
 
 ## S7C5 Air-handling ductwork
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Rigid and flexible ductwork in a Class 2 to 9 building must comply with the fire hazard properties set out in AS 4254.1 and AS 4254.2.
 
 ## S7C6 Lift cars
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Materials used as—
 
@@ -164,8 +150,6 @@
 - (b) wall and ceiling linings must be a Group 1 material or a Group 2 material in accordance with AS 5637.1.
 
 ## S7C7 Other materials
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Materials and assemblies not included in S7C3, S7C4, S7C5 or S7C6 must not exceed the indices set out in Table S7C7.
 

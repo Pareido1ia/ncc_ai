@@ -4,13 +4,9 @@
 
 ## S24C1 Scope
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** This Specification contains requirements for electric passenger lift installations and electrohydraulic passenger lift installations.
 
 ## S24C2 Lift cars exposed to solar radiation
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A lift car exposed to solar radiation directly, or indirectly by re-radiation, must have—
 
@@ -21,8 +17,6 @@
 
 ## S24C3 Lift car emergency lighting
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** A lift car must have an emergency lighting system designed—
 
 - (a) to come on automatically upon failure of the normal lighting supply; and
@@ -30,16 +24,12 @@
 
 ## S24C4 Cooling of lift shaft
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** While a lift in a lift shaft is in service, the cooling of the lift shaft must—
 
 - (a) ensure that the dry bulb air temperature in the lift shaft does not exceed 40°C; and
 - (b) if the cooling is by a ventilation system, be provided with an air change rate determined using a temperature rise of no more than 5 K.
 
 ## S24C5 Lift foyer access
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Where there is a security foyer in a building, access may be via locked security doors provided—
 
@@ -49,8 +39,6 @@
 - (b) locked foyer areas are monitored by closed circuit television and intercom system to a 24 hour staffed location.
 
 ## S24C6 Emergency access doors in enclosed lift shafts
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Where lifts are installed in enclosed lift shafts, having a distance between normal landing entrances greater than 11 m, emergency access doors must be provided and constructed as follows:
 

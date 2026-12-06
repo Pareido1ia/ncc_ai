@@ -10,8 +10,6 @@ VIC Part I4 — Class 3 and 9a residential aged care buildings and Class 9c buil
 
 > **VIC variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** An electronic communication system must be provided to enable residents and staff to summon assistance in habitable rooms (other than kitchens), water closets, shower rooms and bathrooms.
 >
 > > **Note**
@@ -25,8 +23,6 @@ VIC Part I4 — Class 3 and 9a residential aged care buildings and Class 9c buil
 > **(1)** Performance RequirementVIC I4P1 is satisfied by complying with VIC I4D2.
 
 > **VIC variation - I3D18 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** A communication system must—
 >

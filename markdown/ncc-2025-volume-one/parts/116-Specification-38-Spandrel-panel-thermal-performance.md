@@ -4,13 +4,9 @@
 
 ## S38C1 Scope
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** This Specification describes methods of determining the thermal performance of spandrel panels.
 
 ## S38C2 Spandrel panel R-Value: Calculation method 1
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Spandrel panels are deemed to have the thermal properties nominated in Table S38C2, where—
 
@@ -49,8 +45,6 @@
 | Configuration 4 | 0.91 | 1.00 | 1.05 | 1.09 | 1.11 |
 
 ## S38C3 Spandrel panel R-Value: Calculation method 2
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** The Total R-Value of a spandrel panel is determined in accordance with the following formula:
 

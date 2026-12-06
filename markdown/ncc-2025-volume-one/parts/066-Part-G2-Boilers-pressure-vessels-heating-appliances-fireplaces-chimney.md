@@ -12,8 +12,6 @@ This Part is intended to reduce the risk to building occupants from the operatio
 
 ### G2O1 Objective
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** The Objective of this Part is to—
 
 - (a) safeguard occupants from illness or injury caused by—
@@ -25,21 +23,15 @@ This Part is intended to reduce the risk to building occupants from the operatio
 
 ### G2F1 Combustion appliances
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Combustion appliances using controlled combustion located in a building are to be installed in a way which reduces the likelihood of fire spreading beyond the appliance.
 
 ### G2F2 Boilers and pressure vessels
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Boilers and pressure vessels located in a building are to be installed in a manner which will provide adequate safety for occupants.
 
 ## Performance Requirements
 
 ### G2P1 Combustion heating appliances
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Where provided in a building, a combustion appliance and its associated components, including an open fire-place, chimney, flue, chute, hopper or the like, must be installed—
 
@@ -51,8 +43,6 @@ This Part is intended to reduce the risk to building occupants from the operatio
 
 ### G2P2 Boilers and pressure vessels
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** When located in a building, boilers and pressure vessels must be installed to avoid, during reasonably foreseeable conditions, the likelihood of—
 
 - (a) leakage from the vessel which could cause damage to the building; and
@@ -61,8 +51,6 @@ This Part is intended to reduce the risk to building occupants from the operatio
 ## Verification Methods
 
 ### G2V1 Combustion appliances
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Compliance with G2P1(a) and G2P1(b) is verified when—
 
@@ -81,15 +69,11 @@ This Part is intended to reduce the risk to building occupants from the operatio
 
 ### G2D1 Deemed-to-Satisfy Provisions
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Where a Deemed-to-Satisfy Solution is proposed, Performance Requirements G2P1 and G2P2 are satisfied by complying with G2D2 to G2D4.
 
 **(2)** Where a Performance Solution is proposed, the relevant Performance Requirements must be determined in accordance with A2G2(3) and A2G4(3) as applicable.
 
 ### G2D2 Installation of appliances
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** The installation of a stove, heater or similar appliance in a building must comply with:
 
@@ -97,8 +81,6 @@ This Part is intended to reduce the risk to building occupants from the operatio
 - (b) For boilers and pressure vessels: Specification 30.
 
 ### G2D3 Open fireplaces
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** An open fireplace, or solid-fuel burning appliance in which the fuel-burning compartment is not enclosed, must have—
 
@@ -116,8 +98,6 @@ This Part is intended to reduce the risk to building occupants from the operatio
 - (d) suitable damp-proof courses or flashings to maintain weatherproofing.
 
 ### G2D4 Incinerator rooms
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** If an incinerator is installed in a building, any hopper giving access to a charging chute must be—
 

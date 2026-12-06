@@ -8,8 +8,6 @@ This Part provides additional Deemed-to-Satisfy Provisions for Class 7 and Class
 
 ### I3D1 Application of Part
 
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
-
 **(1)** The Deemed-to-Satisfy Provisions of this Part apply to farm buildings and farm sheds.
 
 **(2)** The Deemed-to-Satisfy Provisions of this Part take precedence where there is a difference to the Deemed-to-Satisfy Provisions of Sections C, D, E, and F.
@@ -24,8 +22,6 @@ This Part provides additional Deemed-to-Satisfy Provisions for Class 7 and Class
 
 > **SA variation - I3D1 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** The Deemed-to-Satisfy Provisions of this Part apply to farm buildings in South Australia.
 >
 > **(2)** The Deemed-to-Satisfy Provisions of this Part take precedence where there is a difference to the Deemed-to-Satisfy Provisions of Sections C, D, E and F.
@@ -38,8 +34,6 @@ This Part provides additional Deemed-to-Satisfy Provisions for Class 7 and Class
 
 ### I3D2 Fire resistance and separation
 
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
-
 **(1)** A farm shed need not comply with the provisions of Parts C2, C3 and C4, except for C2D12, if it is separated from any other building or allotment boundary by a distance of not less than 6 m.
 
 > **SA variation - clause deleted in SA**
@@ -48,8 +42,6 @@ This Part provides additional Deemed-to-Satisfy Provisions for Class 7 and Class
 > This clause has deliberately been left blank.
 
 ### I3D3 Provision for escape
-
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Except for D2D3, D2D5 to D2D11, D2D14, D2D15(1), D2D18(c), D2D19 and D2D20, the Deemed-to-Satisfy Provisions of Part D2 do not apply to a farm shed.
 
@@ -66,8 +58,6 @@ This Part provides additional Deemed-to-Satisfy Provisions for Class 7 and Class
 
 ### I3D4 Construction of exits
 
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Except for D3D14, D3D15, D3D17 to D3D21, D3D22 and D3D29, the Deemed-to-Satisfy Provisions of Part D3 do not apply to a farm shed.
 
 > **SA variation - clause deleted in SA**
@@ -77,8 +67,6 @@ This Part provides additional Deemed-to-Satisfy Provisions for Class 7 and Class
 
 ### I3D5 Fixed platforms, walkways, stairways and ladders
 
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
-
 **(1)** A fixed platform, stairway, ladder and any going and riser, landing, handrail or barrier may comply with AS 1657 in lieu of D3D14, D3D15, D3D17 to D3D21 and D3D22 where it serves a farm building or a farm shed.
 
 > **SA variation - I3D5 replaces the national provision**
@@ -87,19 +75,13 @@ This Part provides additional Deemed-to-Satisfy Provisions for Class 7 and Class
 
 ### I3D6 Thresholds
 
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
-
 **(1)** The threshold of a doorway that serves an area not required to be accessible by D4D2 in a farm building need not comply with D3D16 where the door sill is not more than 700 mm above the finished surface of the ground, floor or the like, to which the doorway opens.
 
 ### I3D7 Swinging doors
 
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
-
 **(1)** A swinging door in a required exit or forming part of a required exit need not swing in the direction of egress if it serves a farm building.
 
 ### I3D8 Fire fighting equipment
-
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** The Deemed-to-Satisfy Provisions of Part E1 do not apply to a farm shed.
 
@@ -109,8 +91,6 @@ This Part provides additional Deemed-to-Satisfy Provisions for Class 7 and Class
 > This clause has deliberately been left blank.
 
 ### I3D9 Fire hydrants and water supplies
-
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** This provision applies to a farm building—
 
@@ -188,8 +168,6 @@ This Part provides additional Deemed-to-Satisfy Provisions for Class 7 and Class
 
 ### I3D10 Fire hose reels
 
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
-
 **(1)** A fire hose reel system need not be provided to serve a farm building where portable fire extinguishers are installed in accordance with I3D11.
 
 > **SA variation - I3D10 replaces the national provision**
@@ -197,8 +175,6 @@ This Part provides additional Deemed-to-Satisfy Provisions for Class 7 and Class
 > **(1)** E1D3 does not apply to a farm building except when it is used for hay storage exceeding 500 m² or 1,000 m³.
 
 ### I3D11 Portable fire extinguishers
-
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A farm building not provided with a fire hose reel system in accordance with E1D3 must be provided with—
 
@@ -232,8 +208,6 @@ This Part provides additional Deemed-to-Satisfy Provisions for Class 7 and Class
 
 ### I3D12 Emergency lighting requirements
 
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
-
 **(1)** An emergency lighting system need not be installed in a farm building—
 
 - (a) with no artificial lighting as permitted by I3D18; or
@@ -251,8 +225,6 @@ This Part provides additional Deemed-to-Satisfy Provisions for Class 7 and Class
 
 ### I3D13 Exit signs
 
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
-
 **(1)** An exit serving a farm shed need not be provided with an exit sign where the exit is a permanent opening not less than 2 m wide.
 
 > **SA variation - I3D13 replaces the national provision**
@@ -260,8 +232,6 @@ This Part provides additional Deemed-to-Satisfy Provisions for Class 7 and Class
 > **(1)** An exit sign must be clearly visible to persons approaching the exit, and must be installed on, above or adjacent to each required exit in a farm building.
 
 ### I3D14 Direction signs
-
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** In a farm building or a farm shed, if an exit is not readily apparent to persons occupying or visiting the building, exit signs complying with I3D15 must be installed in appropriate positions in corridors, hallways, lobbies and the like, indicating the direction to a required exit.
 
@@ -276,8 +246,6 @@ This Part provides additional Deemed-to-Satisfy Provisions for Class 7 and Class
 > **(1)** In a farm building, if an exit is not readily apparent to persons occupying or visiting the building, exit signs complying with SA I3D15 must installed in appropriate positions in corridors, hallways, lobbies and the like, indicating the direction to a required exit.
 
 ### I3D15 Design and operation of exit signs
-
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** In a farm building, each required exit sign provided under E4D5 and I3D14 need not comply with E4D8 if—
 
@@ -298,8 +266,6 @@ This Part provides additional Deemed-to-Satisfy Provisions for Class 7 and Class
 
 ### I3D16 Sanitary facilities
 
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
-
 **(1)** F4D4 does not apply to a farm shed.
 
 > **SA variation - clause deleted in SA**
@@ -308,8 +274,6 @@ This Part provides additional Deemed-to-Satisfy Provisions for Class 7 and Class
 > This clause has deliberately been left blank.
 
 ### I3D17 Height of rooms and other spaces
-
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** F5D2 does not apply to a farm shed which has ceiling heights not less than—
 
@@ -323,8 +287,6 @@ This Part provides additional Deemed-to-Satisfy Provisions for Class 7 and Class
 > This clause has deliberately been left blank.
 
 ### I3D18 Artificial lighting
-
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** An artificial lighting system need not be provided in a farm building where—
 

@@ -4,21 +4,15 @@
 
 ## S13C1 Scope
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** This Specification prescribes materials and methods of installation for services that penetrate walls, floors and ceilings required to have an FRL.
 
 ## S13C2 Application
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** This Specification applies to installations permitted under the Deemed-to-Satisfy Provisions of the NCC as alternatives to systems that have been demonstrated by test to fulfil the requirements of C4D15(2)(a).
 
 **(2)** This Specification does not apply to installations in ceilings required to have a resistance to the incipient spread of fire nor to the installation of piping that contains or is intended to contain a flammable liquid or gas.
 
 ## S13C3 Metal pipe systems
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A pipe system comprised entirely of metal (excluding pipe seals or the like) that is not normally filled with liquid must not be located within 100 mm, for a distance of 2 m from the penetration, of any combustible building element or a position where combustible material may be located, and must be constructed of—
 
@@ -37,16 +31,12 @@
 
 ## S13C4 Pipes penetrating sanitary compartments
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** If a pipe of metal or UPVC penetrates the floor of a sanitary compartment in accordance with C4D15(2)(c)(ii)—
 
 - (a) the opening must be neatly formed and no larger than is necessary to accommodate the pipe or fitting; and
 - (b) the gap between pipe and floor must be fire-stopped in accordance with S13C7.
 
 ## S13C5 Wires and cables
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** If a wire or cable or cluster of wires or cables penetrates a floor, wall or ceiling—
 
@@ -58,8 +48,6 @@
 
 ## S13C6 Electrical switches and outlets
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** If an electrical switch, outlet, socket or the like is accommodated in an opening or recess in a wall, floor or ceiling—
 
 - (a) the opening or recess must not—
@@ -68,8 +56,6 @@
 - (b) the gap between the service and the wall, floor or ceiling must be fire-stopped in accordance with S13C7.
 
 ## S13C7 Fire-stopping
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Material: The material used for the fire-stopping of service penetrations must be concrete, high-temperature mineral fibre, high-temperature ceramic fibre or other material that does not flow at a temperature below 1120°C when tested in accordance with ISO 540, and must have—
 

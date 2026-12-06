@@ -8,8 +8,6 @@ This Part provides additional Deemed-to-Satisfy Provisions for certain types of 
 
 ### I1D1 Application of Part
 
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9c, Class 10a, Class 10b, Class 10c]*
-
 **(1)** The Deemed-to-Satisfy Provisions of this Part apply to every enclosed Class 9b building or part of a building which—
 
 - (a) is a school assembly, church or community hall with a stage and any backstage area with a total floor area of more than 300 m²; or
@@ -27,8 +25,6 @@ This Part provides additional Deemed-to-Satisfy Provisions for certain types of 
 
 > **NSW variation - I1D1 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9c, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** For a Class 9b building or part of a building that is not an entertainment venue—
 >
 > - (a) the Deemed-to-Satisfy Provisions of Part I1 apply to every enclosed Class 9b building or part of a building which—
@@ -43,8 +39,6 @@ This Part provides additional Deemed-to-Satisfy Provisions for certain types of 
 
 ### I1D2 Separation
 
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9c, Class 10a, Class 10b, Class 10c]*
-
 **(1)** A theatre, public hall or the like must—
 
 - (a) have a sprinkler system (other than a FPAA101D or FPAA101H system) complying with Specification 17; or
@@ -52,13 +46,9 @@ This Part provides additional Deemed-to-Satisfy Provisions for certain types of 
 
 ### I1D3 Proscenium wall construction
 
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9c, Class 10a, Class 10b, Class 10c]*
-
 **(1)** A proscenium wall must comply with Specification 32.
 
 ### I1D4 Seating area
-
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** In a seating area—
 
@@ -76,20 +66,14 @@ This Part provides additional Deemed-to-Satisfy Provisions for certain types of 
 
 ### I1D5 Exits from stages
 
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9c, Class 10a, Class 10b, Class 10c]*
-
 **(1)** The path of travel to an exit from a stage or performing area must not pass through the proscenium wall if the stage area is separated from the audience area with a proscenium wall.
 
 **(2)** Requiredexits from backstage and under-stage areas must be independent of those provided for the audience area.
 
 ### I1D6 Access to platforms and lofts
 
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9c, Class 10a, Class 10b, Class 10c]*
-
 **(1)** A stairway that provides access to a service platform, rigging loft, or the like, must comply with AS 1657.
 
 ### I1D7 Aisle lights
-
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** In every enclosed Class 9b building, where in any part of the auditorium, the general lighting is dimmed or extinguished during public occupation and the floor is stepped or is inclined at a slope steeper than 1 in 12, aisle lights must be provided to illuminate the full length of the aisle and tread of each step.

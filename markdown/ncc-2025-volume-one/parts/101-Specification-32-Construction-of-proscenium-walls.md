@@ -4,13 +4,9 @@
 
 ## S32C1 Scope
 
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9c, Class 10a, Class 10b, Class 10c]*
-
 **(1)** This Specification contains the requirements for the construction of proscenium walls for theatres, public halls, or the like.
 
 ## S32C2 Separation of stage areas, etc
-
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Dressing rooms, scene docks, property rooms, workshops, associated store rooms and other ancillary areas must be—
 
@@ -23,8 +19,6 @@
 
 ## S32C3 Proscenium wall construction
 
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9c, Class 10a, Class 10b, Class 10c]*
-
 **(1)** A proscenium wall must—
 
 - (a) extend to the underside of the roof covering or the underside of the structural floor next above; and
@@ -32,13 +26,9 @@
 
 ## S32C4 Combustible materials not to cross proscenium wall
 
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9c, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Timber purlins or other combustible material must not pass through or cross any proscenium wall.
 
 ## S32C5 Protection of openings in proscenium wall
-
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Every opening in a proscenium wall must be protected—
 
@@ -49,8 +39,6 @@
 - (b) at any doorway in the wall, by a self-closing –/60/30 fire door.
 
 ## S32C6 Proscenium curtains
-
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A curtain required by S32C5 must be—
 

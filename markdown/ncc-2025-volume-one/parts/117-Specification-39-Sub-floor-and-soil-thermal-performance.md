@@ -4,13 +4,9 @@
 
 ## S39C1 Scope
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** This Specification describes the thermal performance of sub-floor spaces and soil in direct contact with a floor for the purposes of calculating the Total R-Value of a floor.
 
 ## S39C2 Sub-floor space and soil thermal performance
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Table S39C2a details the R-Values considered to be achieved by enclosed sub-floor spaces that are—
 

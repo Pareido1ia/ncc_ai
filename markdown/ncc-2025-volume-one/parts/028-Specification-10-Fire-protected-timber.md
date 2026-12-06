@@ -4,15 +4,11 @@
 
 ## S10C1 Scope
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** This Specification contains requirements for fire-protected timber and procedures for determining the time at which the temperature at the interface between the protection system and the timber is exceeded.
 
 ### Requirements
 
 ### S10C2 General requirements
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Fire-protected timber must—
 
@@ -26,8 +22,6 @@
 **(2)** For the purposes of (1), the non-combustible fire-protective covering provided under (1)(b) may form all or part of the non-combustible fire-protective covering provided under (1)(a).
 
 ### S10C3 Massive timber
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Fire-protected timber, where the timber is massive timber, need not comply with S10C2 if the fire-protected timber—
 
@@ -53,8 +47,6 @@
 
 ### S10C4 Form of test
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Tests must be carried out in accordance with the Standard Fire Test, or an equivalent or more severe test, on the timber element with the proposed non-combustible coverings fixed in a representative manner, with the time the timber interface temperatures exceeded 300°C confirmed in a report from an Accredited Testing Laboratory.
 
 **(2)** If a fire protection system incorporates joints, the test specimens must incorporate representative joints.
@@ -70,8 +62,6 @@
 
 ### S10C5 Smaller specimen permitted
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** An Accredited Testing Laboratory may carry out the test specified in S10C4 at pilot scale provided—
 
 - (a) a specimen (which must be not less than 1000 mm x 1000 mm) adequately represents the proposed construction in the building; and
@@ -79,7 +69,5 @@
 - (c) the results of the test do not apply to construction larger than limits defined by the Accredited Testing Laboratory conducting the pilot examination.
 
 ### S10C6 Acceptance criteria
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** The time the timber interface temperature exceeds 300°C must be taken as the minimum time any of the thermocouples specified in S10C4 exceeded 300°C.

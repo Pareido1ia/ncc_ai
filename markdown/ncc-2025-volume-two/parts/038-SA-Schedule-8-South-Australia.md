@@ -198,8 +198,6 @@ This Part contains additional requirements for access for people with a disabili
 
 > **SA variation - S44C4 replaces the national provision**
 >
-> *[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
->
 > **(1)** Provide, as far as is reasonable, people with safe, equitable and dignified access to a degree necessary to—
 >
 > - (a) buildings; and
@@ -213,8 +211,6 @@ This Part contains additional requirements for access for people with a disabili
 
 > **SA variation - S44C4 replaces the national provision**
 >
-> *[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
->
 > **(1)** A building to the degree necessary is, as far as is reasonable, to provide safe, equitable and dignified access for people to the services and facilities within.
 >
 > > **Note**
@@ -224,8 +220,6 @@ This Part contains additional requirements for access for people with a disabili
 ### Performance Requirements
 
 > **SA variation - S44C4 replaces the national provision**
->
-> *[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
 >
 > **(1)** Buildings and immediate surrounds must have appropriate features to a degree necessary to enable people with a disability to safely and equitably—
 >
@@ -240,25 +234,17 @@ This Part contains additional requirements for access for people with a disabili
 
 > **SA variation - S44C4 replaces the national provision**
 >
-> *[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
->
 > **(1)** Compliance with SA H10D2 to SA H10D4 for access for people with a disability satisfies Performance Requirement SA H10P1.
 
 > **SA variation - S44C4 replaces the national provision**
->
-> *[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
 >
 > **(1)** This Part applies to certain Class 1 buildings where access is required under SA H10D3.
 
 > **SA variation - S44C4 replaces the national provision**
 >
-> *[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
->
 > **(1)** In developments consisting of 20 or more dwellings, access must be provide to and within one dwelling or 5% of the total number of dwellings, whichever is the greater.
 
 > **SA variation - S44C4 replaces the national provision**
->
-> *[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
 >
 > **(1)** Access for people with a disability must be provided from the entrance doorway to areas normally used by the occupants.
 >

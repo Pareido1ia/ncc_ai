@@ -8,8 +8,6 @@ This Part sets out the requirements for any part of a sanitary plumbing system o
 
 ### C1O1 Objective
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** The Objective of this Part is to—
 
 - (a) safeguard people from illness, injury or loss (including loss of amenity) due to the failure of a sanitary plumbing installation; and

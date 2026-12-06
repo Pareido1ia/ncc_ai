@@ -339,6 +339,9 @@ def main() -> None:
             target = site / 'raw' / source_file.relative_to(MARKDOWN)
             target.parent.mkdir(parents=True, exist_ok=True)
             shutil.copyfile(source_file, target)
+        metadata = folder / 'source-metadata.json'
+        if metadata.is_file():
+            shutil.copyfile(metadata, site / 'raw' / slug / metadata.name)
         (data / f"{slug}.json").write_text(
             json.dumps(records, ensure_ascii=False, separators=(",", ":")), encoding="utf-8"
         )

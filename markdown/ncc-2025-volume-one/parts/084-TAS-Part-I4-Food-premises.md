@@ -10,23 +10,17 @@ This Part contains additional requirements for food premises.
 
 > **TAS variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** The objective of this Part is to facilitate the safe manufacture, preparation, storage and packing of food for sale for human consumption.
 
 ## Functional Statements
 
 > **TAS variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Each building or part of a building constructed as a food premise must be able to be used in such a manner that minimises opportunities for food contamination.
 
 ## Performance Requirements
 
 > **TAS variation - I3D18 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** TAS I4P2 to TAS I4P13 applies to any premises where food intended for human consumption is manufactured, processed, prepared, packed, stored or sold and to which the following apply—
 >
@@ -63,8 +57,6 @@ This Part contains additional requirements for food premises.
 
 > **TAS variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** The design and construction of food premises must—
 >
 > - (a) be appropriate for the activities for which the premises are used; and
@@ -78,8 +70,6 @@ This Part contains additional requirements for food premises.
 
 > **TAS variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Food premises must have an adequate supply of water if water is to be used at the food premises for any of the activities conducted on the food premises.
 >
 > **(2)** A food premises must use potable water for all activities that use water that are conducted on the food premises.
@@ -90,16 +80,12 @@ This Part contains additional requirements for food premises.
 
 > **TAS variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Food premises must have a sewage and waste water disposal system that—
 >
 > - (a) will effectively dispose of all sewage and waste water; and
 > - (b) is constructed and located so that there is no likelihood of the sewage and waste water polluting the water supply or contaminating food.
 
 > **TAS variation - I3D18 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Food premises must have facilities for the storage of garbage and recyclable matter that—
 >
@@ -109,19 +95,13 @@ This Part contains additional requirements for food premises.
 
 > **TAS variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Food premises must have sufficient natural or mechanical ventilation to remove fumes, smoke and vapours from the food premises.
 
 > **TAS variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Food premises must have lighting systems that provide sufficient natural or artificial light for the activities conducted on the food premises.
 
 > **TAS variation - I3D18 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Floors must be designed and constructed in a way that is appropriate for the activities conducted on the food premises.
 >
@@ -149,8 +129,6 @@ This Part contains additional requirements for food premises.
 
 > **TAS variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Walls and ceilings—
 >
 > - (a) must be designed and constructed in a way that is appropriate for the activities conducted on the food premises; and
@@ -173,8 +151,6 @@ This Part contains additional requirements for food premises.
 
 > **TAS variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Food premises must have hand washing facilities that are located where they can be easily accessed by food handlers—
 >
 > - (a) within areas where food handlers work if their hands are likely to be a source of contamination of food; and
@@ -188,8 +164,6 @@ This Part contains additional requirements for food premises.
 > - (d) clearly designated for the sole purpose of washing hands, arms and face.
 
 > **TAS variation - I3D18 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Fixtures, fittings and equipment must—
 >
@@ -207,16 +181,12 @@ This Part contains additional requirements for food premises.
 
 > **TAS variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Food premises must have adequate storage facilities—
 >
 > - (a) for the storage of items that are likely to be the source of contamination of food, including chemicals, clothing and personal belongings; and
 > - (b) located where there is no likelihood of stored items contaminating food or food contact surfaces.
 
 > **TAS variation - I3D18 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** All refrigerated and cooling chambers must be constructed so that the stored products will not be contaminated.
 
@@ -257,13 +227,9 @@ This Part contains additional requirements for food premises.
 
 > **TAS variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Performance RequirementsTAS I4P1 to TAS I4P13 are satisfied by complying with the relevant provisions of TAS I4D3 to TAS I4D18.
 
 > **TAS variation - I3D18 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** The provision of—
 >
@@ -305,13 +271,9 @@ This Part contains additional requirements for food premises.
 
 > **TAS variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Premises where customers are served outside the premises through an opening, that has an appliance for the elimination of flies and mechanical ventilation adequate to exhaust air through the opening at a rate of not less than 5 litres per second for each square metre of opening, satisfies TAS I4P2(d).
 
 > **TAS variation - I3D18 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Premises satisfy TAS I4P4 where—
 >
@@ -319,8 +281,6 @@ This Part contains additional requirements for food premises.
 > - (b) as far as is practicable, service pipes are concealed beneath the surface of walls, floors or ceilings, or are fixed clear of the wall, floor or ceiling, at such distance as to facilitate cleaning.
 
 > **TAS variation - I3D18 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Where offensive material or trade waste is stored, a separate area or room which—
 >
@@ -332,13 +292,9 @@ This Part contains additional requirements for food premises.
 
 > **TAS variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** A mechanical ventilating exhaust system complying with the requirements of AS/NZS 1668.1 and AS 1668.2 satisfies TAS I4P6.
 
 > **TAS variation - I3D18 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** A lighting system that—
 >
@@ -351,15 +307,11 @@ This Part contains additional requirements for food premises.
 
 > **TAS variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Floors, walls and ceilings constructed in accordance with Section 3 of AS 4674, satisfy TAS I4P8 and TAS I4P9.
 >
 > **(2)** The wall and ceiling provisions of (1) do not apply to areas in which all food for sale is completely enclosed and otherwise protected from contamination by processing plants, other appliances or other means.
 
 > **TAS variation - I3D18 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** A room where food for sale is processed, manufactured, prepared, deposited, treated, stored or packed, that does not have direct communication with a room containing sanitary facilities, living quarters, laundry, bathroom or garage or a room where animals are housed, satisfies TAS I4P9(b).
 >
@@ -368,8 +320,6 @@ This Part contains additional requirements for food premises.
 > **(3)** Access between the areas referred to in (2) via another room, a hallway, or an airlock, satisfies TAS I4P9(b).
 
 > **TAS variation - I3D18 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Premises or places for preparation or storage of food for sale provided with not less than one washbasin complying with (2) within five metres of any activities where hands are likely to be a source of contamination of food, satisfies TAS I4P10.
 >
@@ -381,8 +331,6 @@ This Part contains additional requirements for food premises.
 > - (d) be in a position that is not obstructed.
 
 > **TAS variation - I3D18 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Where equipment and utensils are required to be manually cleaned and sanitised, or food preparation requires a sink, premises that are provided with a suitably sized double bowl sink for equipment washing and a separate suitably sized sink for food preparation of stainless steel supplied with—
 >
@@ -399,8 +347,6 @@ This Part contains additional requirements for food premises.
 
 > **TAS variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** The provision of fixtures, fittings and equipment designed, constructed and installed in accordance with clause 4.2 and clause 4.3 of AS 4674 satisfies TAS I4P11.
 >
 > **(2)** The provision of—
@@ -412,21 +358,15 @@ This Part contains additional requirements for food premises.
 
 > **TAS variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Separate areas for the storage of fuel, cleaning compounds and general maintenance equipment provided so as to prevent contamination of the product in the event of a spillage of any other form of breakdown, satisfies TAS I4P12.
 >
 > **(2)** A separate area for the storage of staff clothing and personal effects, satisfies TAS I4P12.
 
 > **TAS variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** An eating house provided with a dry-food store, satisfies TAS I4P12.
 
 > **TAS variation - I3D18 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Premises used for the preparation or sale of red meat, other than those licensed under the Primary Produce Safety Act 2011, that comply with—
 >
@@ -435,16 +375,12 @@ This Part contains additional requirements for food premises.
 
 > **TAS variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Definition:
 >
 > - (a) Dairy produce products include milk, colostrum, liquid milk products, cream and thickened cream, butter, butter concentrate, buttermilk, concentrated buttermilk, dairy blend, ghee, anhydrous milk fat (butter oil), casein, caseinate, cheese, whey, whey cream, concentrated whey cream, cultured milk, yoghurt, ice cream, ice cream mix, buttermilk powder, lactose powder, milk sugar, powdered milk, skim milk powder, whey powder, milk protein powder and other milk concentrates.
 > - (b) Premises designed and constructed in compliance with the Export Control (Milk and Dairy) Orders, satisfy the special requirements of this code for premises to be used for the manufacture of dairy produce.
 
 > **TAS variation - I3D18 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** The construction of a refrigerated chamber or cooling chamber installed in premises for storage of food complying with the requirements for that premises, satisfies TAS I4P13 where they have—
 >

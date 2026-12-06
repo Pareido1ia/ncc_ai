@@ -29,8 +29,6 @@ This Part contains Deemed-to-Satisfy Provisions (elemental) for compliance with 
 
 ### J3D1 Deemed-to-Satisfy Provisions
 
-*[XML building applicability: Class 1a, Class 1b, Class 3, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Where a Deemed-to-Satisfy Solution is proposed, Performance RequirementsJ1P1 to J1P4 are satisfied by complying with—
 
 - (a) J2D2; and
@@ -46,13 +44,9 @@ This Part contains Deemed-to-Satisfy Provisions (elemental) for compliance with 
 
 ### J3D2 Application of Part
 
-*[XML building applicability: Class 1a, Class 1b, Class 3, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
-
 **(1)** The Deemed-to-Satisfy Provisions of this Part apply to building elements forming the external building fabric and domestic services of a Class 4 part of a building.
 
 ### J3D3 Reducing heating and cooling loads of a Class 4 part of a building using house energy rating software
-
-*[XML building applicability: Class 1a, Class 1b, Class 3, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** The Class 4 part of a building must—
 
@@ -71,10 +65,6 @@ This Part contains Deemed-to-Satisfy Provisions (elemental) for compliance with 
 - (b) the load limits specified in the ABCB Standard for NatHERS Heating and Cooling Load Limits.
 
 ### J3D4 Ceiling fans in a Class 4 part of a building
-
-*[XML building applicability: Class 1a, Class 1b, Class 3, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
-
-*[XML climate applicability: Climate zone 4, Climate zone 6, Climate zone 7, Climate zone 8]*
 
 **(1)** Ceiling fans must be installed in accordance with Table J3D4 in—
 
@@ -100,8 +90,6 @@ This Part contains Deemed-to-Satisfy Provisions (elemental) for compliance with 
 
 ### J3D5 Roof thermal breaks of a Class 4 part of a building
 
-*[XML building applicability: Class 1a, Class 1b, Class 3, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
-
 **(1)** A metal-framed flat, skillion or cathedral roof that—
 
 - (a) has metal sheet roofing directly fixed to metal purlins, metal rafters, metal battens or the like; and
@@ -114,13 +102,9 @@ must have a thermal break, consisting of a material with an R-Value of greater t
 
 ### J3D6 * * * * *
 
-*[XML building applicability: Class 1a, Class 1b, Class 3, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
-
 **(1)** This clause has deliberately been left blank.
 
 ### J3D7 Roofs and ceilings of a Class 4 part of a building
-
-*[XML building applicability: Class 1a, Class 1b, Class 3, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Roof and ceiling insulation must achieve the minimum R-Value—
 
@@ -611,8 +595,6 @@ must have a thermal break, consisting of a material with an R-Value of greater t
 
 ### J3D8 External walls of a Class 4 part of a building
 
-*[XML building applicability: Class 1a, Class 1b, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
-
 **(1)** The Total R-Value of an external wall—
 
 - (a) in climate zones 1, 2, 3, 5 and 6—
@@ -658,8 +640,6 @@ X = not permitted
 
 ### J3D9 Wall-glazing construction of a Class 4 part of a building
 
-*[XML building applicability: Class 1a, Class 1b, Class 3, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
-
 **(1)** The Total System U-Value of wall-glazing construction that forms part of the external building fabric must not be greater than—
 
 - (a) in climate zones 1 to 5, U2.2; or
@@ -696,8 +676,6 @@ X = not permitted
 
 ### J3D10 Floors of a Class 4 part of a building
 
-*[XML building applicability: Class 1a, Class 1b, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Where a Class 4 part of a building has a concrete floor above an unenclosed carpark, undercroft or the like, underfloor insulation must be installed with an R-Value at least—
 
 - (a) in climate zone 2 and climate zones 5 to 8, R2.0; and
@@ -731,10 +709,6 @@ X = not permitted
 **(6)** The requirements of (3) do not apply to an in-screed heating or cooling system used solely in a bathroom, amenity area or the like.
 
 ### J3D11 External winter glazing of a Class 4 part of a building
-
-*[XML building applicability: Class 1a, Class 1b, Class 3, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
-
-*[XML climate applicability: Climate zone 1]*
 
 **(1)** In climate zones 2 to 8, the ratio of the conductance (C<sub>U</sub>) and solar heat gain (C<sub>SHGC</sub>) of the glazing of each storey, including any mezzanine, of a Class 4 part of a building must—
 
@@ -1027,10 +1001,6 @@ Interpolation is allowed for values between those shown.
 
 ### J3D12 External summer glazing of a Class 4 part of a building
 
-*[XML building applicability: Class 1a, Class 1b, Class 3, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
-
-*[XML climate applicability: Climate zone 8]*
-
 **(1)** In climate zones 1 to 7, the aggregate solar heat gain of the glazing in each storey, including any mezzanine, of a Class 4 part of a building must—
 
 - (a) not exceed the allowance resulting from multiplying the floor area of the storey, including any mezzanine, measured within the enclosing walls, by the constant C<sub>SHGC</sub> obtained from Table J3D12a; and
@@ -1222,8 +1192,6 @@ Interpolation is allowed for values between those shown.
 
 ### J3D13 Shading of a Class 4 part of a building
 
-*[XML building applicability: Class 1a, Class 1b, Class 3, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Where shading is required to comply with J3D11 or J3D12, it must—
 
 - (a) be provided by an external permanent projection, such as a verandah, balcony, fixed canopy, eaves, shading hood or carport, which—
@@ -1234,8 +1202,6 @@ Interpolation is allowed for values between those shown.
   - (ii) if adjustable, is readily operated either manually, mechanically or electronically by the building occupants.
 
 ### J3D14 Net equivalent energy usage of a Class 4 part of a building
-
-*[XML building applicability: Class 1a, Class 1b, Class 3, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** The net equivalent energy usage of a Class 4 part of a building must not exceed the allowance determined in accordance with the following formula:
 
@@ -1415,7 +1381,5 @@ Interpolation is allowed for values between those shown.
 If the electricity tariff of the centralised heated water system is unknown, select “standard” from the ABCB Standard for Whole-of-Home Efficiency Factors.
 
 ### J3D15 Net equivalent energy usage for Class 4 part of building – home energy rating software
-
-*[XML building applicability: Class 1a, Class 1b, Class 3, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A Class 4 part of a building must achieve a whole-of-home rating of not less than 50 using house energy rating software.

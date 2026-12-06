@@ -10,8 +10,6 @@ This Part contains additional requirements for temporary structures.
 
 > **TAS variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** TAS I18P2 to TAS I18P16 only apply to a temporary structure that—
 >
 > - (a) is used by the public as a place of assembly as described in the Public Health Act 1997; and
@@ -19,19 +17,13 @@ This Part contains additional requirements for temporary structures.
 
 > **TAS variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** A temporary structure must, to the degree necessary, be capable of sustaining at an acceptable level of safety and serviceability the most adverse combination of loads and other actions to which it may reasonably be expected to be subjected.
 
 > **TAS variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** The material used in a temporary structure must, to the degree necessary, be capable of resisting the spread of fire to limit the generation of smoke and heat, and any toxic gases likely to be produced.
 
 > **TAS variation - I3D18 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Access must be provided, to the degree necessary, to enable safe, equitable and dignified movement of people to and within a temporary structure.
 >
@@ -47,8 +39,6 @@ This Part contains additional requirements for temporary structures.
 
 > **TAS variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Exits must be provided to the degree necessary, from a temporary structure to enable the safe evacuation of occupants, with their number, location and dimensions being appropriate to the—
 >
 > - (a) travel distances to exits; and
@@ -62,8 +52,6 @@ This Part contains additional requirements for temporary structures.
 
 > **TAS variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Where a person could fall 1 m or more, due to a sudden change of level within or associated with a temporary structure, a barrier must to the degree necessary, be provided which must be—
 >
 > - (a) continuous and extend for the full extent of the hazard; and
@@ -74,8 +62,6 @@ This Part contains additional requirements for temporary structures.
 
 > **TAS variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** A level of illumination for safe evacuation from a temporary structure in an emergency must be provided, to the degree necessary, appropriate to the—
 >
 > - (a) function or use of the structure; and
@@ -83,8 +69,6 @@ This Part contains additional requirements for temporary structures.
 > - (c) distance of travel to an exit.
 
 > **TAS variation - I3D18 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** To facilitate evacuation from a temporary structure suitable signs or other means of identification must, to the degree necessary—
 >
@@ -95,16 +79,12 @@ This Part contains additional requirements for temporary structures.
 
 > **TAS variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Fire equipment must be installed in a temporary structure to the degree necessary, to allow the occupants to undertake initial attack on a fire appropriate to the—
 >
 > - (a) function or use of the structure; and
 > - (b) fire hazard.
 
 > **TAS variation - I3D18 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Sanitary facilities for personal hygiene must be provided in a convenient location associated with a temporary structure, to the degree necessary, appropriate to the—
 >
@@ -114,15 +94,11 @@ This Part contains additional requirements for temporary structures.
 
 > **TAS variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** A temporary structure must be provided with natural or artificial lighting to enable the safe use and movement of people using the structure.
 >
 > **(2)** Lighting must be installed to the degree necessary, to provide a level of illumination appropriate to the function or use of a temporary structure to enable safe use and movement by the occupants.
 
 > **TAS variation - I3D18 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** A temporary structure must be provided with a means of ventilation which will maintain adequate air quality.
 >
@@ -130,13 +106,9 @@ This Part contains additional requirements for temporary structures.
 
 > **TAS variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Electrical services must be installed to the degree necessary, to provide a level of safety appropriate to the environment and function or use of a temporary structure by the occupants.
 
 > **TAS variation - I3D18 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Where provided for a temporary structure, a heating appliance and its associated components must be installed to the degree necessary—
 >
@@ -149,13 +121,9 @@ This Part contains additional requirements for temporary structures.
 
 > **TAS variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** A temporary structure of tiered seating must be designed and constructed to the degree necessary, to provide for the safety of occupants and orderly means of evacuation in an emergency.
 
 > **TAS variation - I3D18 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** A temporary structure must, to the degree necessary, be a safe and hazard free environment for the people using the structure.
 
@@ -163,16 +131,12 @@ This Part contains additional requirements for temporary structures.
 
 > **TAS variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** This Part only applies to a temporary structure that—
 >
 > - (a) is used by the public as a place of assembly as described in the Public Health Act 1997; and
 > - (b) is a temporary structure as described in the Building Act 2016.
 
 > **TAS variation - I3D18 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Performance RequirementsTAS I18P1 to TAS I18P16 are satisfied by complying with the provisions of the ABCB Temporary Structures Standard, except for the following:
 >
@@ -183,8 +147,6 @@ This Part contains additional requirements for temporary structures.
 > - (e) Heating appliance requirements, which are included in TAS I18D7.
 
 > **TAS variation - I3D18 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Access for people with disabilities must be provided to and within a temporary structure by means of a continuous path of travel.
 >
@@ -203,8 +165,6 @@ This Part contains additional requirements for temporary structures.
 
 > **TAS variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Natural or artificial lighting must be provided to all enclosed areas in a temporary structure.
 >
 > **(2)** Natural lighting must as far as practicable be not less than 10% of the floor area of the enclosed area.
@@ -221,13 +181,9 @@ This Part contains additional requirements for temporary structures.
 
 > **TAS variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** All electrical installations in a temporary structure must be installed in accordance with AS/NZS 3000.
 
 > **TAS variation - I3D18 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** The installation of a stove, heater or similar appliance in a temporary structure must as far as practicable comply with the following standards:
 >

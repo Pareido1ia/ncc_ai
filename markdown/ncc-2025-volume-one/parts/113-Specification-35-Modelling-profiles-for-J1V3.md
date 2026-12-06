@@ -4,13 +4,9 @@
 
 ## S35C1 Scope
 
-*[XML building applicability: Class 1a, Class 1b, Class 4, Class 10a, Class 10b, Class 10c]*
-
 **(1)** This Specification contains modelling profiles as referenced in S34C3(6)(g).
 
 ## S35C2 Modelling profiles
-
-*[XML building applicability: Class 1a, Class 1b, Class 4, Class 10a, Class 10b, Class 10c]*
 
 **(1)** The air-conditioning, must be modelled on the basis of—
 

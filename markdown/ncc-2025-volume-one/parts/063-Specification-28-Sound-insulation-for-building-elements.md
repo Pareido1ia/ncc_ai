@@ -4,19 +4,13 @@
 
 ## S28C1 Scope
 
-*[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** This Specification lists the weighted sound reduction index R<sub>W</sub> for some common forms of construction.
 
 > **NT variation - S28C1 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** This Specification lists the weighted sound reduction index R<sub>W</sub> for some common forms of construction.
 
 ## S28C2 Discontinuous construction
-
-*[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Wall systems listed in S28C4 to S28C7 having a minimum 20 mm cavity between 2 separate leaves are deemed to be discontinuous construction if—
 
@@ -24,8 +18,6 @@
 - (b) for other than masonry, there is no mechanical linkage between leaves except at the periphery.
 
 > **NT variation - S28C2 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** The forms of construction listed in NT S28C3 are considered to have the R<sub>W</sub> stated in that clause if installed as follows:
 >
@@ -43,8 +35,6 @@
 >   - (iv) all steel members at the perimeter of the wall must be securely fixed to the adjoining structure and be bedded in resilient compound or the joints must be caulked so that there are no voids between the steel members and the wall.
 
 ## S28C3 Construction Deemed-to-Satisfy
-
-*[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** The forms of wall construction described in S28C4 to S28C7 and floor construction described in S28C8 to S28C10, are considered to have the R<sub>w</sub>, R<sub>w</sub> + C<sub>tr</sub>and L<sub>n,w</sub>stated in those clauses.
 
@@ -74,8 +64,6 @@
   - (ii) in timber or steel-framed walling, not less than 300 mm.
 
 > **NT variation - S28C3 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Construction in accordance with the following has an R<sup><sub>W</sub></sup> of not less than 45:
 >
@@ -124,8 +112,6 @@
 >   - (ii) Each 13 mm thick, one on each side of steel studs not less than 50 mm deep and spaced at not more than 400 mm centres.
 
 ## S28C4 Acceptable forms of construction for walls — masonry
-
-*[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Acceptable forms of construction for masonry walls are set out in (2) to (9).
 
@@ -200,8 +186,6 @@ has an R<sub>w</sub> + C<sub>tr</sub> of not less than 50 and an R<sub>w</sub> o
 **Figure: 110 mm thick concrete brickwork**
 
 ## S28C5 Acceptable forms of construction for walls — concrete
-
-*[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Acceptable forms of construction for concrete walls are set out in (3) to (12).
 
@@ -286,8 +270,6 @@ has an R<sub>w</sub> of not less than 45, if constructed as shown in Figure S28C
 
 ## S28C6 Acceptable forms of construction for walls — autoclaved aerated concrete
 
-*[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Acceptable forms of construction for autoclaved aerated concrete walls are set out in (2) to (5).
 
 **(2)** A 75 mm thick autoclaved aerated concrete wall panel with—
@@ -338,8 +320,6 @@ has an R<sub>w</sub> of not less than 50, if constructed as shown in Figure S28C
 **Figure: 75 mm thick autoclaved aerated concrete wall panel (method 3)**
 
 ## S28C7 Acceptable forms of construction for walls — timber and steel framing
-
-*[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Acceptable forms of construction for timber and steel framing walls are set out in (2) to (11).
 
@@ -449,8 +429,6 @@ has an R<sub>w</sub> of not less than 45, if constructed as shown in Figure S28C
 
 ## S28C8 Acceptable forms of construction for floors — concrete
 
-*[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Acceptable forms of construction for concrete floors are set out in (2) to (4).
 
 **(2)** 150 mm thick concrete slab with—
@@ -479,8 +457,6 @@ has an R<sub>w</sub> + C<sub>tr</sub> of not less than 50, an L<sub>n,w</sub>of 
 
 ## S28C9 Acceptable forms of construction for floors — autoclaved aerated concrete
 
-*[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** An acceptable form of construction for autoclaved aerated concrete floors is set out in (2).
 
 **(2)** 75 mm thick autoclaved aerated concrete floor panel with—
@@ -498,8 +474,6 @@ has an R<sub>w</sub> + C<sub>tr</sub> of not less than 50, an L<sub>n,w</sub> of
 **Figure: 75 mm thick autoclaved aerated concrete floor panel**
 
 ## S28C10 Acceptable forms of construction for floors — timber
-
-*[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Acceptable forms of construction for timber floors are set out in (2) and (3).
 

@@ -194,8 +194,6 @@ This Part sets the thermal performance properties of building fabric, the energy
 
 ### J1O1 Objective
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** The Objective of this Section is to—
 
 - (a) reduce energy consumption and energy peak demand; and
@@ -205,8 +203,6 @@ This Part sets the thermal performance properties of building fabric, the energy
 ## Functional Statements
 
 ### J1F1 Energy efficiency
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A building must—
 
@@ -220,8 +216,6 @@ This Part sets the thermal performance properties of building fabric, the energy
 
 ### J1P1 Operational energy use and greenhouse gas emissions
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** A building, other than a Class 4 part of a building, including its services, must have features that—
 
 - (a) facilitate the efficient use of energy and near zero operational greenhouse gas emissions appropriate to—
@@ -234,8 +228,6 @@ This Part sets the thermal performance properties of building fabric, the energy
 
 ### J1P2 Thermal performance of a Class 4 part of a building
 
-*[XML building applicability: Class 1a, Class 1b, Class 3, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
-
 **(1)** The total heating load of the habitable rooms and conditioned spaces in a Class 4 part of a building must not exceed the heating load limit in Specification 44.
 
 **(2)** The total cooling load of the habitable rooms and conditioned spaces in a Class 4 part of a building must not exceed the cooling load limit in Specification 44.
@@ -243,8 +235,6 @@ This Part sets the thermal performance properties of building fabric, the energy
 **(3)** The total thermal energy load of the habitable rooms and conditioned spaces in a Class 4 part of a building must not exceed the thermal energy load limit in Specification 44.
 
 ### J1P3 Energy usage of a Class 4 part of a building
-
-*[XML building applicability: Class 1a, Class 1b, Class 3, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** The energy value of the domestic services of a Class 4 part of a building must not exceed the energy value with—
 
@@ -262,15 +252,11 @@ This Part sets the thermal performance properties of building fabric, the energy
 
 ### J1P4 Renewable energy, energy storage and electric vehicle charging
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** A building must have features that facilitate the future installation of on-site renewable energy generation and energy storage equipment, except where this is already installed to the maximum practicable extent, and electric vehicle charging equipment.
 
 ## Verification Methods
 
 ### J1V1 NABERS Energy
-
-*[XML building applicability: Class 1a, Class 1b, Class 4, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** For a Class 5 building, compliance with J1P1 is verified when—
 
@@ -317,8 +303,6 @@ This Part sets the thermal performance properties of building fabric, the energy
 
 ### J1V2 Green Star
 
-*[XML building applicability: Class 1a, Class 1b, Class 4, Class 10a, Class 10b, Class 10c]*
-
 **(1)** For a Class 3, 5, 6, 7, 8 or 9 building, compliance with J1P1 is verified when—
 
 - (a) the building complies with the simulation requirements, and is registered, for a Green Star Buildings rating; and
@@ -329,8 +313,6 @@ This Part sets the thermal performance properties of building fabric, the energy
 **(2)** The calculation method used for (1) must comply with ANSI/ASHRAE Standard 140.
 
 ### J1V3 Verification using a reference building
-
-*[XML building applicability: Class 1a, Class 1b, Class 4, Class 10a, Class 10b, Class 10c]*
 
 **(1)** For a Class 3, 5, 6, 7, 8 or 9 building, compliance with J1P1 is verified when—
 
@@ -356,8 +338,6 @@ This Part sets the thermal performance properties of building fabric, the energy
 - (c) Specification 48.
 
 ### J1V4 Verification of building envelope sealing
-
-*[XML building applicability: Class 1a, Class 1b, Class 7a, Class 7b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Compliance with J1P1(a) and J1P2 is verified for building envelope sealing when the envelope is sealed at an air permeability rate, tested in accordance with Method 1 of AS/NZS ISO 9972, of not more than—
 

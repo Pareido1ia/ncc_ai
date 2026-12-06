@@ -15,8 +15,6 @@ This Part contains Deemed-to-Satisfy Provisions for compliance with Part J1. It 
 
 ### J9D1 Deemed-to-Satisfy Provisions
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Where a Deemed-to-Satisfy Solution is proposed, Performance Requirements J1P1 to J1P4 are satisfied by complying with—
 
 - (a) J2D2; and
@@ -46,8 +44,6 @@ This Part contains Deemed-to-Satisfy Provisions for compliance with Part J1. It 
 
 ### J9D2 Application of Part
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** The Deemed-to-Satisfy Provisions of this Part do not apply—
 
 - (a) within a Class 4 part of a building; or
@@ -58,8 +54,6 @@ This Part contains Deemed-to-Satisfy Provisions for compliance with Part J1. It 
 > **(1)** The Deemed-to-Satisfy Provisions of this Part do not apply to a Class 8 electricity network substation.
 
 ### J9D3 Facilities for energy monitoring
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A building or sole-occupancy unit with a floor area of more than 500 m² must have energy meters configured to record the time-of-use consumption of gas and electricity.
 
@@ -117,8 +111,6 @@ This Part contains Deemed-to-Satisfy Provisions for compliance with Part J1. It 
 
 ### J9D4 Facilities for electric vehicle charging equipment
 
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Subject to (2), a carpark associated with a Class 3, 5, 6, 7b, 8 or 9 building must be provided with electrical distribution boards dedicated to electric vehicle charging—
 
 - (a) in accordance with Table J9D4 in each storey of the carpark; and
@@ -158,8 +150,6 @@ This Part contains Deemed-to-Satisfy Provisions for compliance with Part J1. It 
 - (b) The number of distribution boards required is determined by application of J9D4(2)(d).
 
 ### J9D5 Facilities for solar photovoltaic and battery systems
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** The main electrical switchboard of a building must contain at least 2 empty three-phrase circuit breaker slots and 4 DIN rail spaces labelled to indicate the use of each space for a battery system.
 

@@ -13,8 +13,6 @@ This Part sets requirements for dwellings to include features that are designed 
 
 ### G7O1 Objective
 
-*[XML building applicability: Class 1a, Class 1b, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
-
 **(1)** The Objective of this Part is to ensure that housing is designed to meet the needs of the community, including older people and those with a mobility-related disability.
 
 > **Note**
@@ -24,8 +22,6 @@ This Part sets requirements for dwellings to include features that are designed 
 ## Functional Statements
 
 ### G7F1 Livable housing design
-
-*[XML building applicability: Class 1a, Class 1b, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A Class 2 sole-occupancy unit is to be designed such that it is—
 
@@ -41,8 +37,6 @@ This Part sets requirements for dwellings to include features that are designed 
 ## Performance Requirements
 
 ### G7P1 Livable housing design
-
-*[XML building applicability: Class 1a, Class 1b, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Each sole-occupancy unit in a Class 2 building must be provided with—
 
@@ -62,15 +56,11 @@ This Part sets requirements for dwellings to include features that are designed 
 
 ### G7D1 Deemed-to-Satisfy Provisions
 
-*[XML building applicability: Class 1a, Class 1b, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Where a Deemed-to-Satisfy Solution is proposed, Performance Requirement G7P1 is satisfied by complying with G7D2.
 
 **(2)** Where a Performance Solution is proposed, the relevant Performance Requirements must be determined in accordance with A2G2(3) and A2G4(3) as applicable.
 
 ### G7D2 Livable housing design
-
-*[XML building applicability: Class 1a, Class 1b, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Each sole-occupancy unit in a Class 2 building must comply with the ABCB Standard for Livable Housing Design, except for Part 1.
 

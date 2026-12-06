@@ -6,13 +6,9 @@
 
 ## S42C1 Scope
 
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 9, Class 9a, Class 9b, Class 9c, Class 10c]*
-
 **(1)** This Specification sets out requirements for satisfying H6P1 and H6P2 using house energy rating software.
 
 ## S42C2 Heating and cooling loads
-
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10c]*
 
 **(1)** A building must achieve an energy rating, including the separate heating and cooling load limits, using house energy rating software, of greater than or equal to—
 
@@ -61,13 +57,9 @@
 
 ## S42C3 Net equivalent energy usage
 
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10c]*
-
 **(1)** A building must achieve a whole-of-home rating of not less than 60 using house energy rating software.
 
 ## S42C4 Additional Deemed-to-Satisfy Provisions when using house energy rating software
-
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10c]*
 
 **(1)** To comply with H6P1, in addition to S42C2, a building must comply with Section 13 of the ABCB Housing Provisions clauses—
 

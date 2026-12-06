@@ -8,8 +8,6 @@ This Part is intended to reduce the risk of injury or loss of life for occupants
 
 ### E2O1 Objective
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** The Objective of this Part is to—
 
 - (a) safeguard occupants from illness or injury by warning them of a fire so that they may safely evacuate; and
@@ -18,8 +16,6 @@ This Part is intended to reduce the risk of injury or loss of life for occupants
 ## Functional Statements
 
 ### E2F1 Adequate safeguards
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A building is to be provided with safeguards so that—
 
@@ -30,8 +26,6 @@ This Part is intended to reduce the risk of injury or loss of life for occupants
 
 ### E2P1 Automatic warning for sleeping occupants
 
-*[XML building applicability: Class 1a, Class 1b, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** In a building providing sleeping accommodation, occupants must be provided with automatic warning on the detection of smoke so they may evacuate in the event of a fire to a safe place.
 
 > **Note**
@@ -39,8 +33,6 @@ This Part is intended to reduce the risk of injury or loss of life for occupants
 > E2P1 only applies to a Class 2, 3, 9a or 9c building or Class 4 part of a building.
 
 ### E2P2 Safe evacuation routes
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** In the event of a fire in a building the conditions in any evacuation route must be maintained for the period of time occupants take to evacuate the part of the building so that—
 
@@ -67,15 +59,11 @@ This Part is intended to reduce the risk of injury or loss of life for occupants
 
 ### E2V1 Fire Safety Verification Method
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Compliance with E2P1 and E2P2 is verified when a building is designed in accordance with C1V4.
 
 ## Deemed-to-Satisfy Provisions
 
 ### E2D1 Deemed-to-Satisfy Provisions
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Where a Deemed-to-Satisfy Solution is proposed, Performance Requirements E2P1 and E2P2 are satisfied by complying with—
 
@@ -110,8 +98,6 @@ This Part is intended to reduce the risk of injury or loss of life for occupants
 **(2)** Where a Performance Solution is proposed, the relevant Performance Requirements must be determined in accordance with A2G2(3) and A2G4(3) as applicable.
 
 ### E2D2 Application of part
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** The Deemed-to-Satisfy Provisions of this Part do not apply to—
 
@@ -150,8 +136,6 @@ This Part is intended to reduce the risk of injury or loss of life for occupants
 
 ### E2D3 General requirements
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** An air-handling system which does not form part of a smoke hazard management system in accordance with E2D4 to E2D20 and which recycles air from one fire compartment to another fire compartment or operates in a manner that may unduly contribute to the spread of smoke from one fire compartment to another fire compartment must, subject to (2), be designed and installed—
 
 - (a) to operate as a shutdown system in accordance with AS 1668.1; or
@@ -166,8 +150,6 @@ This Part is intended to reduce the risk of injury or loss of life for occupants
 **(4)** A smoke detection system must be installed in accordance with S20C6 to operate AS 1668.1 systems that are provided for zone pressurisation and automatic air pressurisation for fire-isolated exits.
 
 ### E2D4 Fire-isolated exits
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A part of a building listed in (2) must be provided with—
 
@@ -193,8 +175,6 @@ This Part is intended to reduce the risk of injury or loss of life for occupants
 
 ### E2D5 Buildings more than 25 m in effective height: Class 2 and 3 buildings and Class 4 parts of a building
 
-*[XML building applicability: Class 1a, Class 1b, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
-
 **(1)** An automatic smoke detection and alarm system complying with Specification 20 must be provided to the following:
 
 - (a) A Class 2 or 3 building which is more than 25 m in effective height.
@@ -205,8 +185,6 @@ This Part is intended to reduce the risk of injury or loss of life for occupants
 > Refer to C3D15 for division of public corridors greater than 40 m in length.
 
 ### E2D6 Buildings more than 25 m in effective height: Class 5, 6, 7b, 8 and 9b buildings
-
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 7a, Class 9a, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A Class 5, 6, 7b, 8 or 9b building or part of a building must be provided with a zone pressurisation system between vertically separated fire compartments in accordance with AS 1668.1, if the building is more than 25 m in effective height.
 
@@ -219,8 +197,6 @@ This Part is intended to reduce the risk of injury or loss of life for occupants
 > Refer to E2D14 to E2D20 for specific provisions applicable to a Class 6 (in a fire compartment having a floor area of more than 2000 m²) and Class 9b building or part of a building.
 
 ### E2D7 Buildings more than 25 m in effective height: Class 9a buildings
-
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A Class 9a building must be provided with—
 
@@ -236,8 +212,6 @@ if the building is more than 25 m in effective height.
 > A building more than 25 m in effective height requires a sprinkler system under E1D4.
 
 ### E2D8 Buildings not more than 25 m in effective height: Class 2 and 3 buildings and Class 4 part of a building
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** In a Class 2 and 3 building or part of a building, or Class 4 part of a building, if the building is not more than 25 m in effective height—
 
@@ -257,8 +231,6 @@ if the building is more than 25 m in effective height.
 > - (b) Refer to E2D14 to E2D20 for specific provisions applicable to a Class 6 (in a fire compartment having a floor area of more than 2000 m²) and Class 9b building or part of a building.
 
 ### E2D9 Buildings not more than 25 m in effective height: Class 5, 6, 7b, 8 and 9b buildings
-
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 7a, Class 9a, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A building not more than 25 m in effective height that—
 
@@ -280,8 +252,6 @@ must meet the requirements of (2).
 **(3)** For the purposes of (2), vertically separated fire compartments are fire compartments above and below each other, and not fire compartments within the same storey.
 
 ### E2D10 Buildings not more than 25 m in effective height: large isolated buildings subject to C3D4
-
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 10a, Class 10c, Class 10b]*
 
 **(1)** In a Class 7 or 8 building of not more than 25 m in effective height, and which does not exceed 18 000 m² in floor area nor exceed 108 000 m³ in volume, the building must be provided with—
 
@@ -324,8 +294,6 @@ must meet the requirements of (2).
 
 ### E2D11 Buildings not more than 25 m in effective height: Class 9a and 9c buildings
 
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** A Class 9a health-care building or a Class 9c building, or a building containing a part thereof, which is not more than 25 m in effective height, must be provided throughout with—
 
 - (a) an automatic smoke detection and alarm system complying with Specification 20; and
@@ -344,13 +312,9 @@ must meet the requirements of (2).
 
 ### E2D12 Class 7a buildings
 
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
-
 **(1)** In a Class 7a building, including a basement, provided with a mechanical ventilation system in accordance with AS 1668.2, the carpark ventilation system must be designed and installed as a carpark ventilation system in accordance with AS 1668.1.
 
 ### E2D13 Basements (other than Class 7a buildings)
-
-*[XML building applicability: Class 1a, Class 1b, Class 7a, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A basement, other than a Class 7a basement, not counted in the rise in storeys in accordance with C2D3, must—
 
@@ -371,8 +335,6 @@ must meet the requirements of (2).
 
 ### E2D14 Class 6 buildings – in fire compartments more than 2000 m²: Class 6 building (not containing an enclosed common walkway or mall serving more than one Class 6 sole-occupancy unit)
 
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
-
 **(1)** This clause applies to a Class 6 building not containing an enclosed common walkway or mall serving more than one Class 6 sole-occupancy unit, except for—
 
 - (a) a Class 6 sole-occupancy unit that—
@@ -390,8 +352,6 @@ must meet the requirements of (2).
   - (ii) has a rise in storeys of not more than 2, a sprinkler system (other than a FPAA101D or FPAA101H system) complying with Specification 17.
 
 ### E2D15 Class 6 buildings – in fire compartments more than 2000 m²: Class 6 building (containing an enclosed common walkway or mall serving more than one Class 6 sole-occupancy unit)
-
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** This clause applies to a Class 6 building containing an enclosed common walkway or mall serving more than one Class 6 sole-occupancy unit, except for—
 
@@ -414,8 +374,6 @@ must meet the requirements of (2).
 > A fire compartment having a floor area of more than 3500 m² in a Class 6 building requires a sprinkler system under E1D4.
 
 ### E2D16 Class 9b – assembly buildings: nightclubs, discotheques and the like
-
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A Class 9b assembly building which is a nightclub, discotheque or the like must be provided with—
 
@@ -452,8 +410,6 @@ must meet the requirements of (2).
 
 ### E2D17 Class 9b – assembly buildings: exhibition halls
 
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9c, Class 10a, Class 10b, Class 10c]*
-
 **(1)** A Class 9b assembly building which is an exhibition hall must be provided with—
 
 - (a) automatic shutdown of any air-handling system (other than miscellaneous exhaust air systems installed in accordance with Sections 5 and 6 of AS 1668.1) which does not form part of the smoke hazard management system, on the activation of—
@@ -468,8 +424,6 @@ must meet the requirements of (2).
   - (ii) automaticsmoke-and-heat vents complying with Specification 22, if the building is single storey.
 
 > **NSW variation - E2D17 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9c, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** A building or part of a building being a night club, discotheque or the like, must be provided with—
 >
@@ -489,8 +443,6 @@ must meet the requirements of (2).
 > > - (b) Smoke hazard management provisions for an assembly building used for multiple purposes must comply with all the relevant provisions of NSW E2D16, NSW E2D17, NSW E2D18 and NSW E2D19 according to usage.
 
 ### E2D18 Class 9b – assembly buildings: theatres and public halls
-
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** This clause applies to a Class 9b assembly building where the building or part of the building is used as a theatre or public hall which—
 
@@ -521,8 +473,6 @@ must meet the requirements of (2).
 
 ### E2D19 Class 9b – assembly buildings: theatres and public halls (not listed in E2D18) including lecture theatres and cinema/auditorium complexes
 
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9c, Class 10a, Class 10b, Class 10c]*
-
 **(1)** This clause applies to a Class 9b assembly building where the building or part of the building is used as a theatre or public hall not listed in E2D18 and includes lecture theatres and cinema/auditorium complexes.
 
 **(2)** A building or part of a building referred to in (1)—
@@ -539,13 +489,9 @@ must meet the requirements of (2).
 
 > **NSW variation - E2D19 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9c, Class 10a, Class 10b, Class 10c]*
->
 > This clause has deliberately been left blank.
 
 ### E2D20 Class 9b assembly buildings: other assembly buildings (not listed in E2D16 to E2D19)
-
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** The requirements of (2)—
 
@@ -575,8 +521,6 @@ must meet the requirements of (2).
 
 ### E2D21 Provision for special hazards
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Additional smoke hazard management measures may be necessary due to the—
 
 - (a) special characteristics of the building; or
@@ -587,8 +531,6 @@ must meet the requirements of (2).
 which are not addressed in E2D4 to E2D20.
 
 > **NSW variation - E2D21 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Additional smoke hazard management measures may be necessary due to the—
 >

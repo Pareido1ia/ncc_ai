@@ -8,8 +8,6 @@ This Part contains Deemed-to-Satisfy Provisions for Part D1. It sets out require
 
 ### D2D1 Deemed-to-Satisfy Provisions
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Where a Deemed-to-Satisfy Solution is proposed, Performance Requirements D1P1 to D1P6, D1P8 and D1P10 are satisfied by complying with—
 
 - (a) D2D2 to D2D23, D3D2 to D3D31 and D4D2 to D4D13; and
@@ -73,13 +71,9 @@ This Part contains Deemed-to-Satisfy Provisions for Part D1. It sets out require
 
 ### D2D2 Application of Part
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** The Deemed-to-Satisfy Provisions of this Part do not apply to the internal parts of a sole-occupancy unit in a Class 2 or 3 building or a Class 4 part of a building.
 
 ### D2D3 Number of exits required
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** All buildings — Every building must have at least one exit from each storey.
 
@@ -141,8 +135,6 @@ This Part contains Deemed-to-Satisfy Provisions for Part D1. It sets out require
 
 ### D2D4 When fire-isolated stairways and ramps are required
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Class 2 and 3 buildings — The following applies:
 
 - (a) Subject to (b), every stairway or ramp serving as a required exit must be fire-isolated unless it connects, passes through or passes by not more than—
@@ -176,8 +168,6 @@ This Part contains Deemed-to-Satisfy Provisions for Part D1. It sets out require
 
 ### D2D5 Exit travel distances
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Class 2 and 3 buildings —
 
 - (a) The entrance doorway of any sole-occupancy unit must be not more than—
@@ -207,8 +197,6 @@ This Part contains Deemed-to-Satisfy Provisions for Part D1. It sets out require
 
 ### D2D6 Distance between alternative exits
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Exits that are required as alternative means of egress must be—
 
 - (a) distributed as uniformly as practicable within or around the storey served and in positions where unobstructed access to at least 2 exits is readily available from all points on the floor including lift lobby areas; and
@@ -221,13 +209,9 @@ This Part contains Deemed-to-Satisfy Provisions for Part D1. It sets out require
 
 ### D2D7 Height of exits, paths of travel to exits and doorways
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** In a required exit or path of travel to an exit the unobstructed height throughout must be not less than 2 m, except the unobstructed height of any doorway may be reduced to not less than 1980 mm.
 
 ### D2D8 Width of exits and paths of travel to exits
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** The unobstructed width of each required exit or path of travel to an exit, except for ladders provided in accordance with D2D21, D3D23 or I3D5, and doorways, must be not less than—
 
@@ -262,8 +246,6 @@ This Part contains Deemed-to-Satisfy Provisions for Part D1. It sets out require
 
 ### D2D9 Width of doorways in exits or paths of travel to exits
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** In a required exit or path of travel to an exit, the unobstructed width of a doorway must be not less than—
 
 - (a) in patient care areas through which patients would normally be transported in beds—
@@ -280,8 +262,6 @@ This Part contains Deemed-to-Satisfy Provisions for Part D1. It sets out require
 - (e) in any other case except where it opens to a sanitary compartment or bathroom — 750 mm wide.
 
 > **NSW variation - D2D9 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** In a required exit or path of travel to an exit, the unobstructed width of a doorway must be not less than—
 >
@@ -303,8 +283,6 @@ This Part contains Deemed-to-Satisfy Provisions for Part D1. It sets out require
 
 > **VIC variation - D2D9 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** In a required exit or path of travel to an exit, the unobstructed width of a doorway must be not less than—
 >
 > - (a) in patient care areas through which patients would normally be transported in beds—
@@ -320,13 +298,9 @@ This Part contains Deemed-to-Satisfy Provisions for Part D1. It sets out require
 
 ### D2D10 Exit width not to diminish in direction of travel
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** The unobstructed width of a required exit must not diminish in the direction of travel to a road or open space, except where the width is increased in accordance with D2D8(1)(b) or D2D9(a)(i).
 
 ### D2D11 Determination and measurement of exits and paths of travel to exits
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** For the purposes of D2D7 to D2D10 the following apply:
 
@@ -336,8 +310,6 @@ This Part contains Deemed-to-Satisfy Provisions for Part D1. It sets out require
 - (b) To determine the aggregate unobstructed width, the number of persons accommodated must be calculated according to D2D18.
 
 ### D2D12 Travel via fire-isolated exits
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A doorway from a room must not open directly into a stairway, passageway or ramp that is required to be fire-isolated unless it is from—
 
@@ -373,8 +345,6 @@ This Part contains Deemed-to-Satisfy Provisions for Part D1. It sets out require
 
 ### D2D13 External stairways or ramps in lieu of fire-isolated exits
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** An external stairway or ramp may serve as a required exit in lieu of a fire-isolated exit serving a storey below an effective height of 25 m, if the stairway or ramp is—
 
 - (a) non-combustible throughout; and
@@ -404,8 +374,6 @@ This Part contains Deemed-to-Satisfy Provisions for Part D1. It sets out require
 
 ### D2D14 Travel by non-fire-isolated stairways or ramps
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** A non-fire-isolated stairway or non-fire-isolated ramp serving as a required exit must provide a continuous means of travel by its own flights and landings from every storey served to the level at which egress to a road or open space is provided.
 
 **(2)** In a Class 2, 3 or 4 building, the distance between the doorway of a room or sole-occupancy unit and the point of egress to a road or open space by way of a stairway or ramp that is not fire-isolated and is required to serve that room or sole-occupancy unit must not exceed—
@@ -431,8 +399,6 @@ This Part contains Deemed-to-Satisfy Provisions for Part D1. It sets out require
 - (b) be suitably smoke-separated from each other at the level of discharge.
 
 ### D2D15 Discharge from exits
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** An exit must not be blocked at the point of discharge and where necessary, suitable barriers must be provided to prevent vehicles from blocking the exit, or access to it.
 
@@ -464,8 +430,6 @@ whichever is the greater.
 
 ### D2D16 Horizontal exits
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Horizontal exits must not be counted as required exits—
 
 - (a) between sole-occupancy units; or
@@ -493,8 +457,6 @@ whichever is the greater.
 
 ### D2D17 Non-required stairways, ramps or escalators
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** An escalator, moving walkway or non-required non fire-isolated stairway or pedestrian ramp—
 
 - (a) must not be used between storeys in—
@@ -513,8 +475,6 @@ whichever is the greater.
 - (d) except where permitted in (b) or (c), must not connect, directly or indirectly, more than 2 storeys at any level in a Class 5, 6, 7, 8 or 9 building and those storeys must be consecutive.
 
 ### D2D18 Number of persons accommodated
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** For the purposes of the Deemed-to-Satisfy Provisions, the number of persons accommodated in a storey, room or mezzanine must be determined with consideration to the purpose for which it is used and the layout of the floor area by—
 
@@ -653,8 +613,6 @@ Bar standing is an area used by the standing patrons and extends not less than 1
 
 ### D2D19 Measurement of distances
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** The nearest part of an exit means in the case of—
 
 - (a) a fire-isolated stairway, fire-isolated passageway, or fire-isolated ramp, the nearest part of the doorway providing access to them; and
@@ -664,8 +622,6 @@ Bar standing is an area used by the standing patrons and extends not less than 1
 - (e) a horizontal exit, the nearest part of the doorway.
 
 ### D2D20 Method of measurement
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** The following rules apply:
 
@@ -679,8 +635,6 @@ Bar standing is an area used by the standing patrons and extends not less than 1
 - (h) In the case of a non-fire-isolated stairway or non-fire-isolated ramp, the distance is measured along a line connecting the nosings of the treads, or along the slope of the ramp, together with the distance connecting those lines across any intermediate landings.
 
 ### D2D21 Plant rooms, lift machine rooms and electricity network substations: Concession
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A ladder may be used in lieu of a stairway to provide egress from—
 
@@ -704,8 +658,6 @@ Bar standing is an area used by the standing patrons and extends not less than 1
 
 ### D2D22 Access to lift pits
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10a, Class 10c]*
-
 **(1)** Access to lift pits must—
 
 - (a) where the pit depth is not more than 3 m, be through the lowest landing doors; or
@@ -721,8 +673,6 @@ Bar standing is an area used by the standing patrons and extends not less than 1
       **DANGER LIFTWELL – ENTRY OF UNAUTHORIZED PERSONS PROHIBITED – KEEP CLEAR AT ALL TIMES**
 
 ### D2D23 Egress from primary schools
-
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Every part of a Class 9b primary school must be wholly within a storey that provides direct egress to a road or open space.
 

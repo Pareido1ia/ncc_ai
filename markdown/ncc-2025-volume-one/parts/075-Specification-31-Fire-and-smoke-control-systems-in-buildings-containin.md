@@ -4,21 +4,15 @@
 
 ## S31C1 Scope
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** This Specification sets out the requirements for the design and operation of systems of fire and smoke control in buildings containing an atrium.
 
 ### Automatic fire sprinkler system
 
 ### S31C2 General requirement — automatic fire sprinkler system
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** A sprinkler system (other than a FPAA101D or FPAA101H system) complying with Specification 17 must be installed in every building containing an atrium, except where varied or superseded by this Specification.
 
 ### S31C3 Roof protection
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A roof of an atrium which does not have the FRL prescribed in Specification 5 or the Deemed-to-Satisfy Provisions of Part C3 must be protected by automatic sprinklers arranged to wet both the covering membrane and supporting structure if the roof is—
 
@@ -29,16 +23,12 @@
 
 ### S31C4 Atrium floor protection
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** The floor of the atrium must be protected by sprinklers with—
 
 - (a) the use of sidewall pattern sprinkler heads together with overhead sprinklers where dictated by the dimensions of the atrium; and
 - (b) sprinkler heads of the quick response type.
 
 ### S31C5 Sprinkler systems to glazed walls
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Where an atrium is separated from the remainder of the building by walls or doors incorporating glazing, a wall wetting system must be provided to protect the glazing as follows:
 
@@ -68,8 +58,6 @@
 
 ### S31C6 Stop valves
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Basic sprinkler and wall wetting systems protecting a building containing an atrium must be provided with easily accessible and identified stop valves.
 
 **(2)** Sprinkler and wall wetting systems must be provided with independent stop valves.
@@ -84,13 +72,9 @@
 
 ### S31C7 General requirements — smoke control system
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Except where varied or superseded by this Specification, mechanical air handling systems in a building containing an atrium must comply with AS 1668.1.
 
 ### S31C8 Operation of atrium mechanical air-handling systems
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Mechanical air-handling systems serving an atrium must be designed to operate so that during a fire—
 
@@ -110,8 +94,6 @@
 
 ### S31C9 Activation of smoke control system
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** The smoke control system must be activated by—
 
 - (a) operation of an automatic fire alarm; or
@@ -126,8 +108,6 @@
 - (d) incorporated in the Fire Indicator Panel.
 
 ### S31C10 Smoke exhaust system
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A smoke exhaust system serving an atrium must be designed on the basis of—
 
@@ -147,8 +127,6 @@
 
 ### S31C11 Upward air velocity
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Notwithstanding S31C10(c), the average upward air velocity in the atrium, due to the required smoke exhaust quantity must—
 
 - (a) be not less than 0.2 m/s at any level over an 18 m height above the floor of the atrium; and
@@ -158,8 +136,6 @@
 
 ### S31C12 Exhaust fans
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Smoke exhaust must be provided by fans capable of continuous and required operation for a period of not less than 1 hour when handling exhaust gases at 200°C.
 
 **(2)** Where a Class 2, 3 or 9 part of a building adjoins an atrium, the atrium must be provided with a minimum of 3 fans each capable of 50% of the total required smoke exhaust capacity.
@@ -168,16 +144,12 @@
 
 ### S31C13 Smoke-and-heat vents
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Notwithstanding S31C12, automatic vents complying with AS 2665 may be used, except where a Class 6 part of a building adjoins the atrium, in lieu of exhaust fans provided that—
 
 - (a) the height from the atrium floor to the bottom of the highest vent is not more than 12 m; and
 - (b) the vents are fitted with a remote manual operation switch located adjacent to the sprinkler control valves or incorporated in the Fire Indicator Panel.
 
 ### S31C14 Make-up air supply
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Uniformly distributed make-up air must be provided to the atrium exhaust system from—
 
@@ -196,13 +168,9 @@
 
 ### S31C15 General requirements—fire detection and alarm system
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Except where superseded by this Specification, automatic fire detection and alarm systems in a building containing an atrium must comply with AS 1670.1.
 
 ### S31C16 Smoke detection system
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Smoke detection within an atrium—
 
@@ -216,16 +184,12 @@
 
 ### S31C17 Smoke detection in spaces separated from the atrium by bounding walls
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Smoke detection systems must be located at all return and relief air openings associated with the building air-handling systems and be—
 
 - (a) of the sampling type system as required in S31C16; or
 - (b) of the point type photoelectric smoke detector.
 
 ### S31C18 Alarm systems
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A break-glass fire alarm point must be provided at each door to a fire-isolated stairway, fire-isolated ramp or fire-isolated passageway.
 
@@ -241,8 +205,6 @@
 
 ### S31C19 Emergency warning and intercom systems
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** A building containing an atrium must be provided with an emergency warning and intercom system which—
 
 - (a) complies with AS 1670.4; and
@@ -251,8 +213,6 @@
   - (ii) display the word “EVACUATE” in red with letters conforming with the requirements of the Deemed-to-Satisfy Provisions of Part E4 for exit signs.
 
 ### S31C20 Standby power system
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** If a required path of travel to an exit is within an atrium, a suitable alternative power supply must be provided to operate required safety systems, including sprinkler systems and fire hydrant pumps, air handling systems, alarms, warning and communication systems and emergency lighting circuits.
 
@@ -273,7 +233,5 @@
   - (ii) starting and taking the required electrical load within a period of not more than 30 seconds from the time of normal supply failure.
 
 ### S31C21 System for excluding smoke from fire-isolated exits
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Required fire-isolated exits in a building containing an atrium must be protected from the entry of smoke in accordance with E2D3.

@@ -8,8 +8,6 @@ This Part focuses on safeguarding people from injury caused by structural failur
 
 ### B1O1 Objective
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** The Objective of this Part is to—
 
 - (a) safeguard people from injury caused by structural failure; and
@@ -21,13 +19,9 @@ This Part focuses on safeguarding people from injury caused by structural failur
 
 ### B1F1 Structure
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** A building or structure is to withstand the combination of loads and other actions to which it may be reasonably subjected.
 
 ### B1F2 Glazing
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Glazing is to be installed in a building to avoid undue risk of injury to people.
 
@@ -36,8 +30,6 @@ This Part focuses on safeguarding people from injury caused by structural failur
 ## Performance Requirements
 
 ### B1P1 Structural reliability
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** By resisting the actions to which it may reasonably be expected to be subjected, a building or structure, during construction and use, with appropriate levels of reliability, must—
 
@@ -202,8 +194,6 @@ This Part focuses on safeguarding people from injury caused by structural failur
 
 ### B1P2 Glass installations at risk of human impact
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Glass installations that are at risk of being subjected to human impact must have glazing that—
 
 - (a) if broken on impact, will break in a way that is not likely to cause injury to people; and
@@ -211,8 +201,6 @@ This Part focuses on safeguarding people from injury caused by structural failur
 - (c) is protected or marked in a way that will reduce the likelihood of human impact.
 
 ### B1P3 Buildings in flood areas
-
-*[XML building applicability: Class 1a, Class 1b, Class 5, Class 6, Class 7b, Class 8, Class 9b, Class 10b, Class 10a, Class 10c]*
 
 - [Construction of Buildings in Flood Hazard Areas](https://www.abcb.gov.au/-/media/Files/Resources/Education-Training/Handbook-Flood-2012.pdf)
 
@@ -264,8 +252,6 @@ This Part focuses on safeguarding people from injury caused by structural failur
 ## Verification Methods
 
 ### B1V1 Structural reliability of components
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** This Verification Method is applicable to components with a resistance coefficient of variation of not more than 40%.
 
@@ -380,8 +366,6 @@ This Part focuses on safeguarding people from injury caused by structural failur
 
 ### B1V2 Structural robustness
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Compliance with B1P1(1)(c) is verified for structural robustness if (2) and (3) are complied with.
 
 **(2)** The structure is assessed such that the building remains stable and the resulting collapse does not extend further than the immediately adjacent storeys upon the notional removal in isolation of—
@@ -396,8 +380,6 @@ This Part focuses on safeguarding people from injury caused by structural failur
 
 ### B1D1 Deemed-to-Satisfy Provisions
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Where a Deemed-to-Satisfy Solution is proposed, Performance Requirements B1P1 to B1P3 are satisfied by complying with B1D2 to B1D6.
 
 > **NSW variation — replaces subclause (1)**
@@ -410,8 +392,6 @@ This Part focuses on safeguarding people from injury caused by structural failur
 
 ### B1D2 Resistance to actions
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** The resistance of a building or structure must be greater than the most critical action effect resulting from different combinations of actions, where—
 
 - (a) the most critical action effect on a building or structure is determined in accordance with B1D3 and the general design procedures contained in AS/NZS 1170.0; and
@@ -419,8 +399,6 @@ This Part focuses on safeguarding people from injury caused by structural failur
 - (c) the resistance of a building or structure is determined in accordance with B1D4.
 
 ### B1D3 Determination of individual actions
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** The magnitude of individual actions must be determined in accordance with the following:
 
@@ -488,8 +466,6 @@ This Part focuses on safeguarding people from injury caused by structural failur
 > - (c) where more than 50% of the roof area is used as a terrace, carpark, roof garden, roof light or the like.
 
 ### B1D4 Determination of structural resistance of materials and forms of construction
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** The structural resistance of materials and forms of construction must be determined in accordance with the following, as appropriate:
 
@@ -572,8 +548,6 @@ This Part focuses on safeguarding people from injury caused by structural failur
 | Polycarbonate sheet | 13 mm | 6 mm |
 
 > **NT variation - B1D4 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** The structural resistance of materials and forms of construction must be determined in accordance with the following, as appropriate:
 >
@@ -658,8 +632,6 @@ This Part focuses on safeguarding people from injury caused by structural failur
 
 > **QLD variation - B1D4 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** The structural resistance of materials and forms of construction must be determined in accordance with the following, as appropriate:
 >
 > - (a) Masonry (including masonry-veneer, unreinforced masonry and reinforced masonry): AS 3700, except—
@@ -742,8 +714,6 @@ This Part focuses on safeguarding people from injury caused by structural failur
 
 ### B1D5 Structural software
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Structural software used in computer aided design of a building or structure, that uses design criteria based on the Deemed-to-Satisfy Provisions of the BCA, including its referenced documents, for the design of steel or timber trussed roof and floor systems and framed building systems, must comply with the ABCB Protocol for Structural Software.
 
 **(2)** Structural software referred to in (1) can only be used for buildings within the following geometric limits:
@@ -760,8 +730,6 @@ This Part focuses on safeguarding people from injury caused by structural failur
 - (b) NASH Standard Residential and Low-Rise Steel Framing Part 2.
 
 ### B1D6 Construction of buildings in flood hazard areas
-
-*[XML building applicability: Class 1a, Class 1b, Class 5, Class 6, Class 7a, Class 7b, Class 9b, Class 10a, Class 10b, Class 10c, Class 8]*
 
 **(1)** A building in a flood hazard area must comply with the ABCB Standard for Construction of Buildings in Flood Hazard Areas.
 
@@ -780,8 +748,6 @@ This Part focuses on safeguarding people from injury caused by structural failur
 > This clause has deliberately been left blank.
 
 > **VIC variation - B1D6 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** A Class 2 or 3 building, Class 9a health-care building, Class 9c building or Class 4 part of a building, in a flood hazard area must comply with the ABCB Standard for Construction of Buildings in Flood Hazard Areas.
 >

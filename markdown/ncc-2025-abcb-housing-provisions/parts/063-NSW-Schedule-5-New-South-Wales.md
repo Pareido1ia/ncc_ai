@@ -93,8 +93,6 @@ This Section sets out the Deemed-to-Satisfy Provisions for—
 
 > **NSW variation - 13.7.9 varies the national provision**
 >
-> *[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
->
 > **(1)** A garage top dwelling must be separated from a non-associated private garage by a floor complying with NSW 9.4.2.
 >
 > **(2)** Where a garage top dwelling is served by an internal stair, the garage top dwelling must be separated from a non-associated private garage by a wall complying with NSW 9.4.3.
@@ -105,8 +103,6 @@ This Section sets out the Deemed-to-Satisfy Provisions for—
 > - (b) where a garage top dwelling is not served by an internal stair, the garage top dwelling may be separated from the private garages by a floor complying with NSW 9.4.2.
 
 > **NSW variation - 13.7.9 varies the national provision**
->
-> *[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
 >
 > **(1)** A floor required by NSW 9.4.1(1) or NSW 9.4.1(3)(b) must—
 >
@@ -119,8 +115,6 @@ This Section sets out the Deemed-to-Satisfy Provisions for—
 > **(3)** Where a service passes through a floor referred to in (1), the penetration must not reduce the performance of the floor or covering.
 
 > **NSW variation - 13.7.9 varies the national provision**
->
-> *[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c]*
 >
 > **(1)** A wall required by NSW 9.4.1(2) or NSW 9.4.1(3)(a) must—
 >

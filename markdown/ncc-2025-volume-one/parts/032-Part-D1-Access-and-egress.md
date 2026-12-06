@@ -8,8 +8,6 @@ This Part focuses on specifying the number and location of exits, construction o
 
 ### D1O1 Objective
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** The Objective of this Section is to—
 
 - (a) provide, as far as is reasonable, people with safe, equitable and dignified access to—
@@ -20,8 +18,6 @@ This Part focuses on specifying the number and location of exits, construction o
 ## Functional Statements
 
 ### D1F1 Access
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A building is to provide, as far as is reasonable—
 
@@ -36,8 +32,6 @@ access for people to the services and facilities within.
 
 ### D1F2 Egress
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** A building is to be provided with means of evacuation which allow occupants time to evacuate safely without being overcome by the effects of an emergency.
 
 > **Note**
@@ -47,8 +41,6 @@ access for people to the services and facilities within.
 ## Performance Requirements
 
 ### D1P1 Access for people with a disability
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c, Class 4]*
 
 **(1)** Access must be provided, to the degree necessary, to enable—
 
@@ -63,8 +55,6 @@ access for people to the services and facilities within.
 > D1P1 does not apply to a Class 4 part of a building.
 
 ### D1P2 Safe movement to and within a building
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** So that people can move safely to and within a building, it must have—
 
@@ -86,8 +76,6 @@ access for people to the services and facilities within.
 > D1P2(c) does not apply to threshold ramps, except D1P2(c)(i)(A) applies to threshold ramps provided for people with a disability.
 
 ### D1P3 Fall prevention barriers
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A barrier must be provided where people could fall—
 
@@ -118,8 +106,6 @@ access for people to the services and facilities within.
 
 ### D1P4 Exits
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Exits must be provided from a building to allow occupants to evacuate safely, with their number, location and dimensions being appropriate to—
 
 - (a) the travel distance; and
@@ -129,8 +115,6 @@ access for people to the services and facilities within.
 - (e) whether the exit is from above or below ground level.
 
 ### D1P5 Fire-isolated exits
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** To protect evacuating occupants from a fire in the building exits must be fire-isolated, to the degree necessary, appropriate to—
 
@@ -142,8 +126,6 @@ access for people to the services and facilities within.
 
 ### D1P6 Paths of travel to exits
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** So that occupants can safely evacuate the building, paths of travel to exits must have dimensions appropriate to—
 
 - (a) the number, mobility and other characteristics of occupants; and
@@ -154,8 +136,6 @@ access for people to the services and facilities within.
 > D1P6 does not apply to the internal parts of a sole-occupancy unit in a Class 2 or 3 building or Class 4 part of a building.
 
 ### D1P7 Evacuation lifts
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Where a lift is intended to be used in addition to the required exits to assist occupants to evacuate a building safely, the type, number, location and fire-isolation must be appropriate to—
 
@@ -170,8 +150,6 @@ access for people to the services and facilities within.
 
 ### D1P8 Carparking for people with a disability
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Carparking spaces for use by people with a disability must be—
 
 - (a) provided, to the degree necessary, to give equitable access for carparking; and
@@ -185,8 +163,6 @@ access for people to the services and facilities within.
 > - (b) direct access to any carparking spaces by the general public or occupants is not available.
 
 ### D1P9 Communication systems for people with hearing impairment
-
-*[XML building applicability: Class 1a, Class 1b, Class 4, Class 10a, Class 10b, Class 10c]*
 
 **(1)** An inbuilt communication system for entry, information, entertainment, or for the provision of a service, must be suitable for occupants who are deaf or hearing impaired.
 
@@ -206,8 +182,6 @@ access for people to the services and facilities within.
 
 > **TAS variation - D1P10 varies the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > > **TAS variation — varies subclause (1)**
 > >
 > > **(1)** A building or part of a building must be accessible in accordance with the requirements of a Standard made under the Disability Discrimination Act 1992 (Cth).
@@ -215,8 +189,6 @@ access for people to the services and facilities within.
 ## Verification Methods
 
 ### D1V1 Wire barriers
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Compliance with D1P3(2)(c) and (d) for wire barriers is verified when the wire barrier passes the test described below:
 
@@ -254,8 +226,6 @@ access for people to the services and facilities within.
 
 ### D1V2 Access to and within a building
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Compliance with D1P1, D1P2, D1P6, E3P4 and/or F4P1, for access, is verified when it is determined that the proposed building provides an equivalent level of access as a reference building when using the following process:
 
 - (a) A performance-based design brief is completed to define the following:
@@ -276,8 +246,6 @@ access for people to the services and facilities within.
 - (d) The proposed solution’s level of access is assessed by modelling occupant performance using characteristics, whereby the proposed building provides for equivalent access appropriate to the needs of each occupant profile.
 
 ### D1V3 Ramp gradient, crossfall, surface profile and slip resistance for ramps used by wheelchairs
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Compliance with Performance Requirement D1P2, relating to gradient, crossfall, surface profile and slip resistance of a ramp for the use of wheelchairs is verified when—
 
@@ -359,7 +327,5 @@ $N_{1},N_{2}$ = the normal force between wheelchair wheels and ramp surface, for
 | 1:8 | 1:100 | 0.5 | P5/R12 |
 
 ### D1V4 Fire Safety Verification Method
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Compliance with D1P4, D1P5, D1P6 and D1P7 is verified when a building is designed in accordance with C1V4.

@@ -8,19 +8,13 @@ This Part is intended to address several factors which impact on health and amen
 
 ### H4O1 Wet areas
 
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10b]*
-
 **(1)** The Objective is to safeguard the occupants from illness or injury and protect the building from damage caused by the accumulation of internal moisture arising from the use of wet areas in a building.
 
 ### H4O2 Room heights
 
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10b]*
-
 **(1)** The Objective is to safeguard the occupants from injury or loss of amenity caused by inadequate height of a room or space.
 
 ### H4O3 Facilities
-
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10b]*
 
 **(1)** The Objective is to—
 
@@ -32,8 +26,6 @@ This Part is intended to address several factors which impact on health and amen
 
 ### H4O4 Light
 
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10b]*
-
 **(1)** The Objective is to safeguard occupants from injury, illness or loss of amenity due to—
 
 - (a) isolation from natural light; and
@@ -41,19 +33,13 @@ This Part is intended to address several factors which impact on health and amen
 
 ### H4O5 Ventilation
 
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10b]*
-
 **(1)** The Objective is to safeguard occupants from illness or loss of amenity due to lack of air freshness.
 
 ### H4O6 Sound insulation
 
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10b, Class 10c]*
-
 **(1)** The Objective is to safeguard occupants from illness or loss of amenity as a result of undue sound being transmitted between adjoining dwellings.
 
 ### H4O7 Condensation and water vapour management
-
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** The Objective is to reduce the likelihood of condensation or water vapour build-up causing illness, injury or loss of amenity for building occupants.
 
@@ -65,8 +51,6 @@ This Part is intended to address several factors which impact on health and amen
 
 ### H4F1 Wet areas
 
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10b]*
-
 **(1)** A building is to be constructed to avoid the likelihood of—
 
 - (a) the creation of any unhealthy or dangerous conditions; or
@@ -76,13 +60,9 @@ caused by dampness or water overflow from bathrooms, laundries and the like.
 
 ### H4F2 Room heights
 
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10b]*
-
 **(1)** A building is to be constructed to provide height in a room or space suitable for the intended use.
 
 ### H4F3 Facilities
-
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A building is to be provided with suitable—
 
@@ -98,27 +78,19 @@ caused by dampness or water overflow from bathrooms, laundries and the like.
 
 ### H4F4 Light
 
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10b]*
-
 **(1)** A habitable room within a building is to be provided with openings to admit adequate natural light consistent with its function or use.
 
 **(2)** A space within a building used by occupants is to be provided with artificial lighting consistent with its function or use which, when activated in the absence of suitable natural light, will enable safe movement.
 
 ### H4F5 Ventilation
 
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10b]*
-
 **(1)** A space used by occupants within a building is to be provided with adequate ventilation consistent with its function or use.
 
 ### H4F6 Sound insulation
 
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10b, Class 10c]*
-
 **(1)** A building element which separates dwellings is to be constructed to prevent undue sound transmission between those dwellings.
 
 ### H4F7 Condensation and water vapour management
-
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Building elements in areas subject to water vapour or condensation must be constructed to reduce risks to the health of building occupants.
 
@@ -129,8 +101,6 @@ caused by dampness or water overflow from bathrooms, laundries and the like.
 ## Performance Requirements
 
 ### H4P1 Wet areas
-
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10b]*
 
 **(1)** To protect the structure of the building and to maintain the amenity of the occupants, water must be prevented from penetrating—
 
@@ -147,13 +117,9 @@ of sanitary facilities, bathrooms, laundries and the like.
 
 ### H4P2 Room heights
 
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10b]*
-
 **(1)** A room or space must be of a height that does not unduly interfere with its intended function.
 
 ### H4P3 Personal hygiene and other facilities
-
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Suitable sanitary facilities for personal hygiene must be provided in a convenient location within or associated with a building, appropriate to its function or use.
 
@@ -177,8 +143,6 @@ of sanitary facilities, bathrooms, laundries and the like.
 
 ### H4P4 Lighting
 
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10b]*
-
 **(1)** A habitable room must be provided with windows, where appropriate to the function or use of that part of the building, so that natural light, when available, provides an average daylight factor of not less than 2%.
 
 **(2)** Artificial lighting must be installed to provide an illuminance of not less than 20 lux appropriate to the function or use of the building to enable safe movement by occupants.
@@ -198,8 +162,6 @@ of sanitary facilities, bathrooms, laundries and the like.
 
 ### H4P5 Ventilation
 
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10b]*
-
 **(1)** A space within a building used by occupants must be provided with means of ventilation with outdoor air which will maintain adequate air quality.
 
 **(2)** A mechanical air-handling system installed in a building must control—
@@ -211,8 +173,6 @@ of sanitary facilities, bathrooms, laundries and the like.
 
 ### H4P6 Sound insulation
 
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10b, Class 10c]*
-
 **(1)** Walls separating dwellings must, to provide insulation against the transmission of airborne sound, have a weighted standardised level difference with spectrum adaptation term (D<sub>nT</sub>,<sub>w</sub>+C<sub>tr</sub>) not less than 45.
 
 **(2)** Walls separating a bathroom, sanitary compartment, laundry or kitchen in a dwelling from a habitable room (other than a kitchen) in an adjoining dwelling, must provide insulation against impact generated sound sufficient to prevent illness or loss of amenity to the occupants.
@@ -221,15 +181,11 @@ of sanitary facilities, bathrooms, laundries and the like.
 
 > **NT variation - H4P6 replaces the national provision**
 >
-> *[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10b, Class 10c]*
->
 > **(1)** Walls separating dwellings must provide insulation against the transmission of airborne and impact generated sound sufficient to prevent illness or loss of amenity to the occupants.
 >
 > **(2)** The required sound insulation of walls must not be compromised by the incorporation or penetration of a pipe or other service element.
 
 ### H4P7 Condensation and water vapour management
-
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Risks associated with water vapour and condensation must be managed to minimise their impact on the health of occupants.
 
@@ -240,8 +196,6 @@ of sanitary facilities, bathrooms, laundries and the like.
 ## Verification Methods
 
 ### H4V1 Room or space height
-
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10b]*
 
 **(1)** Compliance with H4P2 is verified where the height of a room or space provides an appropriate activity support level that does not unduly interfere with its intended function.
 
@@ -285,8 +239,6 @@ of sanitary facilities, bathrooms, laundries and the like.
 
 ### H4V2 Verification of suitable natural light
 
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Compliance with H4P4(1) is verified for the provision of natural light in all habitable rooms when the average daylight factor for each window is determined in accordance with the following formula: $Average Daylight Factor = \frac{W}{A}\frac{Tθ}{(1 − R^{2})}$, where—
 
 - (a) $W$ = the net area of the light transmitting area of the window (m²); and
@@ -300,8 +252,6 @@ of sanitary facilities, bathrooms, laundries and the like.
 > H4V2 is equivalent to F6V3 in NCC Volume One. Guidance on the use of F6V3 can be found in the Guide to NCC Volume One, and is applicable to the use of H4V2.
 
 ### H4V3 Verification of indoor air quality
-
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** For a Class 1 building, compliance with H4P5(1) and H4P5(2)(a) is verified when it is determined that the building under typical conditions in use is provided with sufficient ventilation with outdoor air such that contaminant levels do not exceed the limits specified in Table H4V3.
 
@@ -331,8 +281,6 @@ of sanitary facilities, bathrooms, laundries and the like.
 
 ### H4V4 Sound insulation
 
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10b, Class 10c]*
-
 **(1)** Compliance with H4P6(1) and (3) to insulate against transmission of airborne sound through walls separating dwellings is verified when it is measured in-situ that the wall has a weighted standardised level difference with spectrum adaptation term (D<sub>nT</sub>,<sub>w</sub> + C<sub>tr</sub>) not less than 45 when determined under AS ISO 717.1.
 
 > **NT variation - clause deleted in NT**
@@ -341,8 +289,6 @@ of sanitary facilities, bathrooms, laundries and the like.
 > This clause has deliberately been left blank.
 
 ### H4V5 Verification of condensation management
-
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Compliance with Performance Requirement H4P7 is verified for a roof or external wall assembly when it is determined that a mould index of greater than 3, as defined by Section 6 of AIRAH DA07, does not occur on—
 
@@ -358,21 +304,15 @@ of sanitary facilities, bathrooms, laundries and the like.
 
 ### H4D1 Deemed-to-Satisfy Provisions
 
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10b]*
-
 **(1)** Where a Deemed-to-Satisfy Solution is proposed, Performance Requirements H4P1 to H4P7 are satisfied by complying with H4D2 to H4D9.
 
 **(2)** Where a Performance Solution is proposed, the relevant Performance Requirements must be determined in accordance with A2G2(3) and A2G4(3) as applicable.
 
 ### H4D2 Wet areas
 
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10b]*
-
 **(1)** Compliance with AS 3740 or Part 10.2 of the ABCB Housing Provisions satisfies Performance Requirement H4P1 for wet areas provided the wet areas are protected in accordance with the appropriate requirements of 10.2.1 to 10.2.6 and 10.2.12 of the ABCB Housing Provisions.
 
 ### H4D3 Materials and installation of wet area components and systems
-
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10b]*
 
 **(1)** Performance RequirementH4P1 is satisfied for materials and the installation of wet area components and systems if—
 
@@ -391,13 +331,9 @@ of sanitary facilities, bathrooms, laundries and the like.
 
 ### H4D4 Room heights
 
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10b]*
-
 **(1)** Compliance with Part 10.3 of the ABCB Housing Provisions satisfies Performance Requirement H4P2 for room heights.
 
 ### H4D5 Facilities
-
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10b]*
 
 **(1)** Compliance with Part 10.4 of the ABCB Housing Provisions satisfies Performance Requirement H4P3 for facilities.
 
@@ -415,13 +351,9 @@ of sanitary facilities, bathrooms, laundries and the like.
 
 ### H4D6 Light
 
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10b]*
-
 **(1)** Compliance with Part 10.5 of the ABCB Housing Provisions satisfies Performance Requirement H4P4 for lighting.
 
 ### H4D7 Ventilation
-
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10b]*
 
 **(1)** Except for an exhaust fan from a sanitary compartment, laundry, kitchen or bathroom, Performance Requirement H4P5 is satisfied for a mechanical ventilation system if it is installed in accordance with AS 1668.2.
 
@@ -432,13 +364,9 @@ of sanitary facilities, bathrooms, laundries and the like.
 
 ### H4D8 Sound insulation
 
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Compliance with Part 10.7 of the ABCB Housing Provisions satisfies Performance Requirement H4P6 for sound insulation.
 
 ### H4D9 Condensation management
-
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Compliance with Part 10.8 of the ABCB Housing Provisions satisfies Performance Requirement H4P7 for condensation management.
 

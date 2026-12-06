@@ -10,25 +10,17 @@ NSW Part I5 contains Deemed-to-Satisfy Provisions for temporary structures used 
 
 > **NSW variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** This Part applies to temporary structures used as entertainment venues.
 
 > **NSW variation - I3D18 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** In this Part, a reference to an entrance or exit does not include a reference to an entrance or exit provided for persons or animals performing in a temporary structure.
 
 > **NSW variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Exits must be so provided and arranged as to afford a ready means of egress from all parts of a temporary structure.
 
 > **NSW variation - I3D18 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Without limiting the generality of NSW I5D3—
 >
@@ -57,25 +49,17 @@ NSW Part I5 contains Deemed-to-Satisfy Provisions for temporary structures used 
 
 > **NSW variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Every part of an entrance or exit must provide a minimum unobstructed height of 2000 mm and, where the entrance or exit is beneath a stepped seating platform, infilled risers or other approved overhead protection must be provided above the entrance or exit.
 
 > **NSW variation - I3D18 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** A flap or curtain used to cover an exit must be so designed that, when it is secured, it will not obstruct or impede egress.
 
 > **NSW variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Curtains and blinds for use in a temporary structure must comply with NSW Table S7C7.
 
 > **NSW variation - I3D18 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Fabric that is used in the construction of a temporary structure must have—
 >
@@ -85,8 +69,6 @@ NSW Part I5 contains Deemed-to-Satisfy Provisions for temporary structures used 
 > - (b) a Flammability Index of not more than 25 in any other case.
 
 > **NSW variation - I3D18 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** A rigid guardrail must be provided at each end of a stepped or inclined platform, at least 750 mm high above the floor of the platform, and must extend—
 >
@@ -99,31 +81,21 @@ NSW Part I5 contains Deemed-to-Satisfy Provisions for temporary structures used 
 
 > **NSW variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Seating must be provided in accordance with NSW I4D18, NSW I4D19, NSW I4D20(b), NSW I4D22(a) and (c), NSW I4D23(a) and NSW I4D25(a), (b), (c) and (d).
 
 > **NSW variation - I3D18 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Suitable sanitary accommodation must be provided at a location convenient to the temporary structure.
 
 > **NSW variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Any projection suite must comply with NSW I4D47 and NSW I4D48.
 
 > **NSW variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** No fireplace or other form of heating equipment may be installed in a temporary structure, without the consent of the approval authority.
 
 > **NSW variation - I3D18 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Electrical services connected to the local supply authority’s mains, to a generating plant or to a battery supply must comply with—
 >
@@ -134,19 +106,13 @@ NSW Part I5 contains Deemed-to-Satisfy Provisions for temporary structures used 
 
 > **NSW variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Artificial lighting must be provided, and must comply with NSW I4D54 and NSW I4D55.
 
 > **NSW variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Emergency lighting must be provided to the areas provided with artificial lighting under NSW I5D15 and must include a sufficient number of lamps to give a minimum illumination of 0.2 lux at floor level.
 
 > **NSW variation - I3D18 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Where emergency lighting is provided, the capacity of the battery and charging system must be sufficient to provide the illumination required by NSW I5D16 for—
 >
@@ -155,13 +121,9 @@ NSW Part I5 contains Deemed-to-Satisfy Provisions for temporary structures used 
 
 > **NSW variation - I3D18 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Exit signs must be provided above all exits and in such other locations as may be required by NSW E4D6 and must comply with E4D5 and E4D8.
 
 > **NSW variation - I3D18 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Fire-fighting services and appliances must be so provided as to afford adequate protection and must be so located as the approving authority, on the advice of the Commissioner of Fire and Rescue NSW, may require.
 >

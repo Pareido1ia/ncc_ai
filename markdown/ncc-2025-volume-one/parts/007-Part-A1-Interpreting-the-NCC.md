@@ -8,8 +8,6 @@ This Part explains important concepts on how the NCC must be interpreted and app
 
 ### A1G1 Scope of NCC Volume One
 
-*[XML building applicability: Class 1a, Class 10c]*
-
 **(1)** NCC Volume One contains the requirements for—
 
 - (a) all Class 2 to 9 buildings; and
@@ -17,8 +15,6 @@ This Part explains important concepts on how the NCC must be interpreted and app
 - (c) certain Class 10b structures including access requirements for people with a disability in Class 10b swimming pools.
 
 ### A1G2 Scope of NCC Volume Two
-
-*[XML building applicability: Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9c, Class 9b]*
 
 **(1)** NCC Volume Two contains the requirements for—
 

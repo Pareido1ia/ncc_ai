@@ -133,8 +133,6 @@ This Part sets out the requirements for any part of an on-site wastewater manage
 
 ### C3D1 Deemed-to-Satisfy Provisions
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Performance Requirements C3P1 to C3P9 are satisfied by complying with C3D2 to C3D7.
 
 **(2)** Where a Performance Solution is proposed, the relevant Performance Requirements must be determined in accordance with A2G2(3) and A2G4(3) as applicable.

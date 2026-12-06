@@ -8,8 +8,6 @@ This Part contains Deemed-to-Satisfy Provisions for Part C1. Its sets out Types 
 
 ### C2D1 Deemed-to-Satisfy Provisions
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Where a Deemed-to-Satisfy Solution is proposed, Performance Requirements C1P1 to C1P9 are satisfied by complying with—
 
 - (a) C2D2 to C2D15, C3D2 to C3D15 and C4D2 to C4D17; and
@@ -33,8 +31,6 @@ This Part contains Deemed-to-Satisfy Provisions for Part C1. Its sets out Types 
 **(2)** Where a Performance Solution is proposed, the relevant Performance Requirements must be determined in accordance with A2G2(3) and A2G4(3) as applicable.
 
 ### C2D2 Type of construction required
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** The minimum Type of fire-resisting construction of a building must be determined in accordance with Table C2D2, except as allowed for—
 
@@ -78,8 +74,6 @@ This Part contains Deemed-to-Satisfy Provisions for Part C1. Its sets out Types 
 
 ### C2D3 Calculation of rise in storeys
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** The rise in storeys is the sum of the greatest number of storeys at any part of the external walls of the building and any storeys within the roof space—
 
 - (a) above the finished ground next to that part; or
@@ -102,8 +96,6 @@ This Part contains Deemed-to-Satisfy Provisions for Part C1. Its sets out Types 
 
 ### C2D4 Buildings of multiple classification
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** In a building of multiple classifications, the Type of construction required for the building is the most fire-resisting Type resulting from the application of Table C2D2 on the basis that the classification applying to the top storey applies to all storeys.
 
 **(2)** In a building containing a Class 4 part on the top storey, for the purpose of (1), the classification applying to the top storey must be—
@@ -113,13 +105,9 @@ This Part contains Deemed-to-Satisfy Provisions for Part C1. Its sets out Types 
 
 ### C2D5 Mixed types of construction
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** A building may be of mixed Types of construction where it is separated in accordance with C3D8 and the Type of construction is determined in accordance with C2D2 or C2D4.
 
 ### C2D6 Two storey Class 2, 3 or 9c buildings
-
-*[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A building having a rise in storeys of 2 may be of Type C construction if—
 
@@ -130,21 +118,15 @@ This Part contains Deemed-to-Satisfy Provisions for Part C1. Its sets out Types 
 
 ### C2D7 Class 4 parts of buildings
 
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
-
 **(1)** For the Type of construction required by C2D4, a Class 4 part of a building requires the same FRL for building elements and the same construction separating the Class 4 part from the remainder of the building as a Class 2 part in the same Type of construction.
 
 ### C2D8 Open spectator stands and indoor sports stadiums
-
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** An open spectator stand or indoor sports stadium may be of Type C construction and need not comply with the other provisions of this Part if it contains not more than one tier of seating, is of non-combustible construction, and has only changing rooms, sanitary facilities or the like below the tiered seating.
 
 **(2)** In (1), one tier of seating means numerous rows of tiered seating incorporating cross-overs but within one viewing level.
 
 ### C2D9 Lightweight construction
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Lightweight construction must comply with Specification 6 if it is used in a wall system—
 
@@ -157,8 +139,6 @@ This Part contains Deemed-to-Satisfy Provisions for Part C1. Its sets out Types 
 - (b) the column is liable to be damaged from the movement of vehicles, materials or equipment, then the covering must be protected by steel or other suitable material.
 
 ### C2D10 Non-combustible building elements
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** In a building required to be of Type A or B construction, the following building elements and their components must be non-combustible:
 
@@ -247,8 +227,6 @@ This Part contains Deemed-to-Satisfy Provisions for Part C1. Its sets out Types 
 > C4D15 is a provision that necessitates the installation of fire-protective materials and components referred to in C2D10(4)(q).
 
 ### C2D11 Fire hazard properties
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** The fire hazard properties of the following internal linings, materials and assemblies within a Class 2 to 9 building must comply with Specification 7:
 
@@ -375,13 +353,9 @@ This Part contains Deemed-to-Satisfy Provisions for Part C1. Its sets out Types 
 
 ### C2D12 Performance of external walls in fire
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Concrete external walls that could collapse as complete panels (e.g. tilt-up and pre-cast concrete), in a building having a rise in storeys of not more than 2, must comply with Specification 8.
 
 ### C2D13 Fire-protected timber: Concession
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Fire-protected timber may be used wherever an element is required to be non-combustible, provided—
 
@@ -396,8 +370,6 @@ This Part contains Deemed-to-Satisfy Provisions for Part C1. Its sets out Types 
 - (e) cavity barriers are provided in accordance with Specification 9.
 
 ### C2D14 Ancillary elements
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** An ancillary element must not be fixed, installed, attached to or supported by the concealed internal parts or external face of an external wall that is required to be non-combustible unless it is one of the following:
 
@@ -440,8 +412,6 @@ This Part contains Deemed-to-Satisfy Provisions for Part C1. Its sets out Types 
 > Ancillary elements fixed, installed or attached to the internal face or lining of an external wall may be subject to other provisions such as C2D11.
 
 ### C2D15 Fixing of bonded laminated cladding panels
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** In a building required to be of Type A or B construction, externally located bonded laminated cladding panels must have all layers of cladding mechanically supported or restrained to the supporting frame.
 

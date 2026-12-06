@@ -313,23 +313,17 @@ This Part contains additional requirements for food premises.
 
 > **TAS variation - S48C2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** The objective of this Part is to facilitate the safe manufacture, preparation, storage and packing of food for sale for human consumption.
 
 ### Functional Statements
 
 > **TAS variation - S48C2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Each building or part of a building constructed as a food premise must be able to be used in such a manner that minimises opportunities for food contamination.
 
 ### Performance Requirements
 
 > **TAS variation - S48C2 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** TAS I4P2 to TAS I4P13 applies to any premises where food intended for human consumption is manufactured, processed, prepared, packed, stored or sold and to which the following apply—
 >
@@ -366,8 +360,6 @@ This Part contains additional requirements for food premises.
 
 > **TAS variation - S48C2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** The design and construction of food premises must—
 >
 > - (a) be appropriate for the activities for which the premises are used; and
@@ -381,8 +373,6 @@ This Part contains additional requirements for food premises.
 
 > **TAS variation - S48C2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Food premises must have an adequate supply of water if water is to be used at the food premises for any of the activities conducted on the food premises.
 >
 > **(2)** A food premises must use potable water for all activities that use water that are conducted on the food premises.
@@ -393,16 +383,12 @@ This Part contains additional requirements for food premises.
 
 > **TAS variation - S48C2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Food premises must have a sewage and waste water disposal system that—
 >
 > - (a) will effectively dispose of all sewage and waste water; and
 > - (b) is constructed and located so that there is no likelihood of the sewage and waste water polluting the water supply or contaminating food.
 
 > **TAS variation - S48C2 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Food premises must have facilities for the storage of garbage and recyclable matter that—
 >
@@ -412,19 +398,13 @@ This Part contains additional requirements for food premises.
 
 > **TAS variation - S48C2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Food premises must have sufficient natural or mechanical ventilation to remove fumes, smoke and vapours from the food premises.
 
 > **TAS variation - S48C2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Food premises must have lighting systems that provide sufficient natural or artificial light for the activities conducted on the food premises.
 
 > **TAS variation - S48C2 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Floors must be designed and constructed in a way that is appropriate for the activities conducted on the food premises.
 >
@@ -452,8 +432,6 @@ This Part contains additional requirements for food premises.
 
 > **TAS variation - S48C2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Walls and ceilings—
 >
 > - (a) must be designed and constructed in a way that is appropriate for the activities conducted on the food premises; and
@@ -476,8 +454,6 @@ This Part contains additional requirements for food premises.
 
 > **TAS variation - S48C2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Food premises must have hand washing facilities that are located where they can be easily accessed by food handlers—
 >
 > - (a) within areas where food handlers work if their hands are likely to be a source of contamination of food; and
@@ -491,8 +467,6 @@ This Part contains additional requirements for food premises.
 > - (d) clearly designated for the sole purpose of washing hands, arms and face.
 
 > **TAS variation - S48C2 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Fixtures, fittings and equipment must—
 >
@@ -510,16 +484,12 @@ This Part contains additional requirements for food premises.
 
 > **TAS variation - S48C2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Food premises must have adequate storage facilities—
 >
 > - (a) for the storage of items that are likely to be the source of contamination of food, including chemicals, clothing and personal belongings; and
 > - (b) located where there is no likelihood of stored items contaminating food or food contact surfaces.
 
 > **TAS variation - S48C2 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** All refrigerated and cooling chambers must be constructed so that the stored products will not be contaminated.
 
@@ -560,13 +530,9 @@ This Part contains additional requirements for food premises.
 
 > **TAS variation - S48C2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Performance RequirementsTAS I4P1 to TAS I4P13 are satisfied by complying with the relevant provisions of TAS I4D3 to TAS I4D18.
 
 > **TAS variation - S48C2 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** The provision of—
 >
@@ -608,13 +574,9 @@ This Part contains additional requirements for food premises.
 
 > **TAS variation - S48C2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Premises where customers are served outside the premises through an opening, that has an appliance for the elimination of flies and mechanical ventilation adequate to exhaust air through the opening at a rate of not less than 5 litres per second for each square metre of opening, satisfies TAS I4P2(d).
 
 > **TAS variation - S48C2 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Premises satisfy TAS I4P4 where—
 >
@@ -622,8 +584,6 @@ This Part contains additional requirements for food premises.
 > - (b) as far as is practicable, service pipes are concealed beneath the surface of walls, floors or ceilings, or are fixed clear of the wall, floor or ceiling, at such distance as to facilitate cleaning.
 
 > **TAS variation - S48C2 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Where offensive material or trade waste is stored, a separate area or room which—
 >
@@ -635,13 +595,9 @@ This Part contains additional requirements for food premises.
 
 > **TAS variation - S48C2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** A mechanical ventilating exhaust system complying with the requirements of AS/NZS 1668.1 and AS 1668.2 satisfies TAS I4P6.
 
 > **TAS variation - S48C2 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** A lighting system that—
 >
@@ -654,15 +610,11 @@ This Part contains additional requirements for food premises.
 
 > **TAS variation - S48C2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Floors, walls and ceilings constructed in accordance with Section 3 of AS 4674, satisfy TAS I4P8 and TAS I4P9.
 >
 > **(2)** The wall and ceiling provisions of (1) do not apply to areas in which all food for sale is completely enclosed and otherwise protected from contamination by processing plants, other appliances or other means.
 
 > **TAS variation - S48C2 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** A room where food for sale is processed, manufactured, prepared, deposited, treated, stored or packed, that does not have direct communication with a room containing sanitary facilities, living quarters, laundry, bathroom or garage or a room where animals are housed, satisfies TAS I4P9(b).
 >
@@ -671,8 +623,6 @@ This Part contains additional requirements for food premises.
 > **(3)** Access between the areas referred to in (2) via another room, a hallway, or an airlock, satisfies TAS I4P9(b).
 
 > **TAS variation - S48C2 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Premises or places for preparation or storage of food for sale provided with not less than one washbasin complying with (2) within five metres of any activities where hands are likely to be a source of contamination of food, satisfies TAS I4P10.
 >
@@ -684,8 +634,6 @@ This Part contains additional requirements for food premises.
 > - (d) be in a position that is not obstructed.
 
 > **TAS variation - S48C2 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Where equipment and utensils are required to be manually cleaned and sanitised, or food preparation requires a sink, premises that are provided with a suitably sized double bowl sink for equipment washing and a separate suitably sized sink for food preparation of stainless steel supplied with—
 >
@@ -702,8 +650,6 @@ This Part contains additional requirements for food premises.
 
 > **TAS variation - S48C2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** The provision of fixtures, fittings and equipment designed, constructed and installed in accordance with clause 4.2 and clause 4.3 of AS 4674 satisfies TAS I4P11.
 >
 > **(2)** The provision of—
@@ -715,21 +661,15 @@ This Part contains additional requirements for food premises.
 
 > **TAS variation - S48C2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Separate areas for the storage of fuel, cleaning compounds and general maintenance equipment provided so as to prevent contamination of the product in the event of a spillage of any other form of breakdown, satisfies TAS I4P12.
 >
 > **(2)** A separate area for the storage of staff clothing and personal effects, satisfies TAS I4P12.
 
 > **TAS variation - S48C2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** An eating house provided with a dry-food store, satisfies TAS I4P12.
 
 > **TAS variation - S48C2 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Premises used for the preparation or sale of red meat, other than those licensed under the Primary Produce Safety Act 2011, that comply with—
 >
@@ -738,16 +678,12 @@ This Part contains additional requirements for food premises.
 
 > **TAS variation - S48C2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Definition:
 >
 > - (a) Dairy produce products include milk, colostrum, liquid milk products, cream and thickened cream, butter, butter concentrate, buttermilk, concentrated buttermilk, dairy blend, ghee, anhydrous milk fat (butter oil), casein, caseinate, cheese, whey, whey cream, concentrated whey cream, cultured milk, yoghurt, ice cream, ice cream mix, buttermilk powder, lactose powder, milk sugar, powdered milk, skim milk powder, whey powder, milk protein powder and other milk concentrates.
 > - (b) Premises designed and constructed in compliance with the Export Control (Milk and Dairy) Orders, satisfy the special requirements of this code for premises to be used for the manufacture of dairy produce.
 
 > **TAS variation - S48C2 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** The construction of a refrigerated chamber or cooling chamber installed in premises for storage of food complying with the requirements for that premises, satisfies TAS I4P13 where they have—
 >
@@ -786,23 +722,17 @@ This Part contains additional requirements for dining rooms and bar rooms.
 
 > **TAS variation - S48C2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** This Part applies to all dining rooms and bar rooms (excluding bar service areas) on licensed premises covered by the Liquor Licensing Act 1990.
 >
 > **(2)** Dining rooms and bar rooms must provide for the comfort, convenience and health of customers.
 
 > **TAS variation - S48C2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Separate sanitary facilities for male sand females must be provided in close proximity to each dining room and bar room in licensed premises.
 >
 > **(2)** Where the sanitary facilities are not accessed from within the dining room or bar room, reasonable fixed protection from the elements must be provided.
 
 > **TAS variation - S48C2 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** A dining room must not have a direct opening to living quarters, a laundry, bathroom or garage or a room where animals are housed.
 
@@ -816,8 +746,6 @@ This Part contains additional requirements for meat premises.
 
 > **TAS variation - S48C2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** This Part is applicable to—
 >
 > - (a) meat premises processing animals, including game and poultry, and producing meat and meat products for human consumption; and
@@ -830,8 +758,6 @@ This Part contains additional requirements for meat premises.
 > - (c) ensures the wholesomeness of meat and meat products.
 
 > **TAS variation - S48C2 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Premises used for the processing of animals and meat for human consumption must comply with the relevant Parts and Sections of the Australian Standards listed below:
 >
@@ -854,15 +780,11 @@ This Part contains additional requirements for farm dairy premises.
 
 > **TAS variation - S48C2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** This Part is applicable to every farm dairy as covered by the Dairy Industry Act 1994.
 >
 > **(2)** Dairies must be constructed in such a manner that contamination of milk can be avoided.
 
 > **TAS variation - S48C2 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** The walls (including the walls of a pit of a herringbone design milking shed) must be non-absorbent and easy to clean.
 >
@@ -882,8 +804,6 @@ This Part contains additional requirements for farm dairy premises.
 > - (d) artificial lighting is designed to comply with AS 1680.
 
 > **TAS variation - S48C2 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** A Milk Receiving Area and Milk Storage Room must—
 >
@@ -906,8 +826,6 @@ This Part contains additional requirements for farm dairy premises.
 
 > **TAS variation - S48C2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** An adequate and suitable supply of water must be available for plant sanitation, teat washing, milk cooling and vat rinsing.
 
 ## TAS Part I8 Pharmacies
@@ -920,21 +838,15 @@ This Part contains additional requirements for pharmacies.
 
 > **TAS variation - S48C2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** This Part applies to all pharmacy business premises registered under the Pharmacy Control Act.
 >
 > **(2)** Pharmacies must be able to be secured against entry and the interior must be able to be supervised by a pharmacist.
 
 > **TAS variation - S48C2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** In this Part the term “dispensary” means the room or area within a pharmacy or other premises which a registered pharmaceutical chemist uses for the compounding or dispensing of prescriptions, medicines or drugs.
 
 > **TAS variation - S48C2 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Each premises used as a pharmacy must have—
 >
@@ -946,8 +858,6 @@ This Part contains additional requirements for pharmacies.
 > **(2)** A pharmacy may have one area set aside for retailing merchandise that is not compounded or dispensed.
 
 > **TAS variation - S48C2 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** A dispensary must be located—
 >
@@ -961,8 +871,6 @@ This Part contains additional requirements for pharmacies.
 > - (c) space for a dispensing bench with a working area not less than 1.4 m².
 
 > **TAS variation - S48C2 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Every dispensary and enclosure set aside for the storage of narcotic substances and poisons must be able to be secured against entry.
 >
@@ -978,8 +886,6 @@ This Part contains additional requirements for health service establishments.
 
 > **TAS variation - S48C2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** This Part applies to health service establishments as defined in the Health Service Establishment Act 2006 including—
 >
 > - (a) a day procedure centre; or
@@ -989,8 +895,6 @@ This Part contains additional requirements for health service establishments.
 > **(2)** Health service establishments must be able to be easily cleaned and must have adequate space for patients.
 
 > **TAS variation - S48C2 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Every health service establishment must be constructed and maintained in accordance with the Australasian Health Facility Guidelines.
 
@@ -1004,15 +908,11 @@ This Part contains additional requirements for mortuaries.
 
 > **TAS variation - S48C2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** This Part applies to any premises used for the storage or preparation for burial, cremation or disposal by other means, of bodies of deceased persons.
 >
 > **(2)** Mortuaries must be constructed in a manner that will ensure the health of staff and the general public.
 
 > **TAS variation - S48C2 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** A mortuary may be integral with the remainder of a building but must be separated physically from all public areas of that building.
 >
@@ -1026,8 +926,6 @@ This Part contains additional requirements for mortuaries.
 > **(4)** Access to toilet and shower facilities from any other part of the mortuary premises must be only by way of an air lock.
 
 > **TAS variation - S48C2 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** The floor must be—
 >
@@ -1049,8 +947,6 @@ This Part contains additional requirements for mortuaries.
 
 > **TAS variation - S48C2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Each mortuary with a body preparation room must be connected to—
 >
 > - (a) a permanent water supply with a physical discontinuity, provided by a registered break tank or reduced pressure zone device, between the water supply and all equipment, appliances, fittings and areas in the mortuary; and
@@ -1066,15 +962,11 @@ This Part contains additional requirements for foundries.
 
 > **TAS variation - S48C2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** This Part is applicable to every building or premises on which foundry operations are undertaken.
 >
 > **(2)** Foundries must provide for the comfort and safety of workers on the premises.
 
 > **TAS variation - S48C2 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Every floor in a foundry must be level and, in places other than where molten metal is poured, must be composed or similar material or wooden blocks.
 >
@@ -1084,8 +976,6 @@ This Part contains additional requirements for foundries.
 > - (b) where a ceiling is not provided, measured from the floor to the lowest part of the roof.
 
 > **TAS variation - S48C2 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** The floors of cupola charging platforms must be—
 >
@@ -1104,16 +994,12 @@ This Part contains additional requirements for foundries.
 
 > **TAS variation - S48C2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Deep moulds or pits, for permanent use—
 >
 > - (a) must be lined with bricks, concrete, or other suitable material in such a manner as to provide adequate reinforcement and to keep the pit or mould in a dry condition; and
 > - (b) must be securely fenced by means of a wall of adequate construction, railings or chains and stanchions raised, in each case, to a height not less than 1 m above the surface of the surrounding floor.
 
 > **TAS variation - S48C2 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Where pot furnaces are below ground level, the pit must be covered by a substantial grating at the point at which metal is removed from the furnace, and must at all other times be securely fenced as in TAS I11D4(b)
 
@@ -1127,13 +1013,9 @@ This Part contains additional requirements for premises used for the manufacture
 
 > **TAS variation - S48C2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** The walls and floors of areas to be used for hand laminating and spray depositing must be constructed of non-combustible materials.
 
 > **TAS variation - S48C2 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** This Part is applicable to every building in which glass reinforced plastics are manufactured or processed.
 >
@@ -1144,8 +1026,6 @@ This Part contains additional requirements for premises used for the manufacture
 
 > **TAS variation - S48C2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** A building for the manufacture or processing of glass reinforced plastics must be—
 >
 > - (a) separated from other buildings or parts of an occupancy by means of impervious walls with FRL at least 120/120/120; or
@@ -1153,13 +1033,9 @@ This Part contains additional requirements for premises used for the manufacture
 
 > **TAS variation - S48C2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10a, Class 10c]*
->
 > **(1)** The building must be of single storey construction.
 
 > **TAS variation - S48C2 replaces the national provision**
->
-> *[XML building applicability: Class 1b, Class 1a, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** The floor area of any building or fire-separated section must not exceed the relevant maximum floor area set out in Table TAS I12D4.
 >
@@ -1172,15 +1048,11 @@ This Part contains additional requirements for premises used for the manufacture
 
 > **TAS variation - S48C2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Each fire-separated section of a building which is a work place must have at least two exits for escape purposes and the number and location of exits must be such that any point on the floor is not further than 20 m from one of the exits.
 >
 > **(2)** Only exits with vertically hinged swinging doors may be considered as exits for the purposes of this clause.
 
 > **TAS variation - S48C2 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Mechanical or natural ventilation must be via low-level, exhaust ducting in a wall and a fixed, open, floor-level, fresh-air inlet ducting in the opposite wall such as to ensure a cross flow of the ventilation over the complete working area.
 >
@@ -1192,8 +1064,6 @@ This Part contains additional requirements for premises used for the manufacture
 > - (b) vent the exhaust air to the atmosphere so as to prevent recirculation of that exhaust air.
 
 > **TAS variation - S48C2 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Each fire-separated section must be provided with automatic smoke and heat roof vents.
 
@@ -1207,8 +1077,6 @@ This Part contains additional requirements for premises used for the production 
 
 > **TAS variation - S48C2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** This Part is applicable to every building in which isocyanate production or processing is undertaken.
 >
 > **(2)** Premises for production or processing of isocyanates must—
@@ -1217,8 +1085,6 @@ This Part contains additional requirements for premises used for the production 
 > - (b) be constructed in a manner that will avoid the spread of fire within the building and to other buildings.
 
 > **TAS variation - S48C2 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Work places in which an isocyanate industry is carried out must be divided into the following divisional areas:
 >
@@ -1232,8 +1098,6 @@ This Part contains additional requirements for premises used for the production 
 
 > **TAS variation - S48C2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Each of the divisional areas required by TAS I13D2 other than the administration and staff amenities building, must be—
 >
 > - (a) separated from each of the other divisional areas by means of an impervious wall with an FRL of not less than 120/120/120; or
@@ -1243,19 +1107,13 @@ This Part contains additional requirements for premises used for the production 
 
 > **TAS variation - S48C2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** The building must be of single storey construction.
 
 > **TAS variation - S48C2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** The floor area of any building or fire-separated section must not exceed the area shown in Table TAS I12D4.
 
 > **TAS variation - S48C2 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Every building and divisional area of a work place must have not less than 2 exits for escape purposes.
 >
@@ -1264,8 +1122,6 @@ This Part contains additional requirements for premises used for the production 
 > **(3)** Only exits with vertically hinged swinging doors may be considered as exits for the purposes of this clause.
 
 > **TAS variation - S48C2 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** A bulk store for polyols must be constructed from non-combustible materials and have a smooth impervious concrete floor and it must protect the polyols from direct exposure to the sun’s radiation.
 >
@@ -1277,8 +1133,6 @@ This Part contains additional requirements for premises used for the production 
 > **(3)** The area around both a polyol bulk store and an isocyanate bulk store must be bunded, the bund or bunds must ensure separation of the polyol and isocyanate areas and each bund must have a capacity of 10% more than the storage capacity of the largest tank it protects.
 
 > **TAS variation - S48C2 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** The curing room for the storage of newly produced flexible polyurethane foam must be constructed of non-combustible materials with a smooth impervious concrete floor and fitted automatic fire vents in the roof.
 
@@ -1292,8 +1146,6 @@ This Part contains additional requirements for premises used for electro-plating
 
 > **TAS variation - S48C2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** This Part is applicable to every building where any of the processes of electro-plating, electro-polishing, anodising or etching are undertaken.
 >
 > **(2)** Premises for electro-plating, electro-polishing, anodising or etching must—
@@ -1302,8 +1154,6 @@ This Part contains additional requirements for premises used for electro-plating
 > - (b) be constructed in a manner that will prevent the escape of liquids and atmospheric contaminants to other areas of the building.
 
 > **TAS variation - S48C2 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** The floor of every plating area must be—
 >
@@ -1314,8 +1164,6 @@ This Part contains additional requirements for premises used for electro-plating
 
 > **TAS variation - S48C2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Every part of a plating area must be not less than 2.7 m in height—
 >
 > - (a) measured from the floor to the ceiling if a ceiling is provided; or
@@ -1323,13 +1171,9 @@ This Part contains additional requirements for premises used for electro-plating
 
 > **TAS variation - S48C2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** In every plating area there must be not less than 14 m³ of air space for each person employed and, in the calculation of such space, the height taken into account must not exceed 4.2 m.
 
 > **TAS variation - S48C2 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** The ceiling of a plating area must be so constructed as to prevent, so far as is practicable, atmospheric contaminants from escaping into rooms or work places, situated above the level of the ceiling.
 
@@ -1343,8 +1187,6 @@ This Part contains additional requirements for premises used for lead processing
 
 > **TAS variation - S48C2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** This Part is applicable to every building in which lead processes are used.
 >
 > **(2)** Premises used for lead processing must—
@@ -1353,8 +1195,6 @@ This Part contains additional requirements for premises used for lead processing
 > - (b) be constructed in a manner that will minimise the lodgement of dust and must be capable of being flushed with water.
 
 > **TAS variation - S48C2 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** The floor of every work place where a lead process is used must be—
 >
@@ -1365,8 +1205,6 @@ This Part contains additional requirements for premises used for lead processing
 
 > **TAS variation - S48C2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Every part of a lead processing area must be not less than 2.7 m in height—
 >
 > - (a) where a ceiling is provided, measured from the floor to the ceiling; or
@@ -1374,15 +1212,11 @@ This Part contains additional requirements for premises used for lead processing
 
 > **TAS variation - S48C2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** In every lead processing area there must be not less than 14 m³ of air space for each person employed therein, and in the calculation of such space the maximum height taken must be not greater than 4.2 m.
 >
 > **(2)** The total floor space for the persons employed in such area, exclusive of space used for storage, must be not less than 3.3 m² for each person so employed.
 
 > **TAS variation - S48C2 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** The inner surfaces of the walls of every lead processing area must be of a smooth material impervious to fluids and must not contain any projections on which dust may lodge.
 >
@@ -1390,13 +1224,9 @@ This Part contains additional requirements for premises used for lead processing
 
 > **TAS variation - S48C2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Any areas in which dust-forming lead particles are manipulated, moved or treated must be served by a mechanical exhaust ventilation system capable of safely and effectively collecting all dust.
 
 > **TAS variation - S48C2 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Where any process of pasting of electric accumulator plates or drying of paste plates, or melting down of pasted plates or of formation with tacking in the electric accumulator industry or of manipulation of dry oxide or lead, is to be carried out in the same room as any other lead process, the process of pasting, drying, melting, formation or manipulation must be isolated from one another and from any other lead process—
 >
@@ -1405,13 +1235,9 @@ This Part contains additional requirements for premises used for lead processing
 
 > **TAS variation - S48C2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** The racks or shelves provided in any drying room must be not more than 2.6 m from the floor nor more than 650 mm in width except that, in the case of racks or shelves set or drawn from both sides, the total width must not exceed 1.3 m.
 
 > **TAS variation - S48C2 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Washing facilities served with running hot and cold water for the use of all employees engaged in a lead process must be provided consisting of—
 >
@@ -1419,8 +1245,6 @@ This Part contains additional requirements for premises used for lead processing
 > - (b) one shower bath for each 8 employees, or part thereof.
 
 > **TAS variation - S48C2 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** In every work place in which lead is processed there must be provided two suitable furnished change rooms for the use of employees as follows—
 >
@@ -1439,23 +1263,17 @@ This Part contains additional requirements for early childhood centres and schoo
 
 > **TAS variation - S48C2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** The Objective of this Part is to regulate the physical specification of early childhood centres and school age care facilities at which education and care is provided.
 
 ### Functional Statements
 
 > **TAS variation - S48C2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** An early childhood centre and school age care facility must be designed and constructed to provide a safe environment and provide for the health, safety and well-being of the children, parents and staff using the centre.
 
 ### Performance Requirements
 
 > **TAS variation - S48C2 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** The design and construction of an early childhood centre and school age care facility must to the degree necessary, provide an environment that is spacious enough to prevent overcrowding, and supports a range of daily activities and routines including—
 >
@@ -1468,8 +1286,6 @@ This Part contains additional requirements for early childhood centres and schoo
 > > TAS I16P1 applies to early childhood centres and school age care facilities approved under the Education and Care Services National Law (Application) Act 2011 or licensed under the Child Care Act 2001.
 
 > **TAS variation - S48C2 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** An early childhood centre and school age care facility, must to the degree necessary, have sufficient space and facilities to ensure a healthy, safe and comfortable environment for children, staff and parents including—
 >
@@ -1492,8 +1308,6 @@ This Part contains additional requirements for early childhood centres and schoo
 
 > **TAS variation - S48C2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** An early childhood centre and school age care facility must to the degree necessary, have fencing around the perimeter of any outdoor play space, and any identified hazard isolated by fences, barriers and gates.
 >
 > > **Note**
@@ -1504,13 +1318,9 @@ This Part contains additional requirements for early childhood centres and schoo
 
 > **TAS variation - S48C2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** This Part applies to early childhood centres and school age care facilities approved under the Education and Care Services National Law (Application) Act 2011 or licensed under the Child Care Act 2001.
 
 > **TAS variation - S48C2 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Performance RequirementTAS I16P1 is satisfied by complying with the relevant provisions of the Early Childhood Centre and School Age Care Facilities Code.
 >
@@ -1528,13 +1338,9 @@ This Part contains additional requirements for premises where work is undertaken
 
 > **TAS variation - S48C2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** This Part is applicable to every building where work is undertaken on gas-fuelled vehicles.
 
 > **TAS variation - S48C2 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** The working area of a building where work is undertaken on a gas-fuelled vehicle is to be designed and constructed to comply with the requirements for premises in AS 2746 Working areas for gas-fuelled vehicles.
 
@@ -1548,8 +1354,6 @@ This Part contains additional requirements for temporary structures.
 
 > **TAS variation - S48C2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** TAS I18P2 to TAS I18P16 only apply to a temporary structure that—
 >
 > - (a) is used by the public as a place of assembly as described in the Public Health Act 1997; and
@@ -1557,19 +1361,13 @@ This Part contains additional requirements for temporary structures.
 
 > **TAS variation - S48C2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** A temporary structure must, to the degree necessary, be capable of sustaining at an acceptable level of safety and serviceability the most adverse combination of loads and other actions to which it may reasonably be expected to be subjected.
 
 > **TAS variation - S48C2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** The material used in a temporary structure must, to the degree necessary, be capable of resisting the spread of fire to limit the generation of smoke and heat, and any toxic gases likely to be produced.
 
 > **TAS variation - S48C2 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Access must be provided, to the degree necessary, to enable safe, equitable and dignified movement of people to and within a temporary structure.
 >
@@ -1585,8 +1383,6 @@ This Part contains additional requirements for temporary structures.
 
 > **TAS variation - S48C2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Exits must be provided to the degree necessary, from a temporary structure to enable the safe evacuation of occupants, with their number, location and dimensions being appropriate to the—
 >
 > - (a) travel distances to exits; and
@@ -1600,8 +1396,6 @@ This Part contains additional requirements for temporary structures.
 
 > **TAS variation - S48C2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Where a person could fall 1 m or more, due to a sudden change of level within or associated with a temporary structure, a barrier must to the degree necessary, be provided which must be—
 >
 > - (a) continuous and extend for the full extent of the hazard; and
@@ -1612,8 +1406,6 @@ This Part contains additional requirements for temporary structures.
 
 > **TAS variation - S48C2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** A level of illumination for safe evacuation from a temporary structure in an emergency must be provided, to the degree necessary, appropriate to the—
 >
 > - (a) function or use of the structure; and
@@ -1621,8 +1413,6 @@ This Part contains additional requirements for temporary structures.
 > - (c) distance of travel to an exit.
 
 > **TAS variation - S48C2 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** To facilitate evacuation from a temporary structure suitable signs or other means of identification must, to the degree necessary—
 >
@@ -1633,16 +1423,12 @@ This Part contains additional requirements for temporary structures.
 
 > **TAS variation - S48C2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Fire equipment must be installed in a temporary structure to the degree necessary, to allow the occupants to undertake initial attack on a fire appropriate to the—
 >
 > - (a) function or use of the structure; and
 > - (b) fire hazard.
 
 > **TAS variation - S48C2 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Sanitary facilities for personal hygiene must be provided in a convenient location associated with a temporary structure, to the degree necessary, appropriate to the—
 >
@@ -1652,15 +1438,11 @@ This Part contains additional requirements for temporary structures.
 
 > **TAS variation - S48C2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** A temporary structure must be provided with natural or artificial lighting to enable the safe use and movement of people using the structure.
 >
 > **(2)** Lighting must be installed to the degree necessary, to provide a level of illumination appropriate to the function or use of a temporary structure to enable safe use and movement by the occupants.
 
 > **TAS variation - S48C2 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** A temporary structure must be provided with a means of ventilation which will maintain adequate air quality.
 >
@@ -1668,13 +1450,9 @@ This Part contains additional requirements for temporary structures.
 
 > **TAS variation - S48C2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Electrical services must be installed to the degree necessary, to provide a level of safety appropriate to the environment and function or use of a temporary structure by the occupants.
 
 > **TAS variation - S48C2 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Where provided for a temporary structure, a heating appliance and its associated components must be installed to the degree necessary—
 >
@@ -1687,13 +1465,9 @@ This Part contains additional requirements for temporary structures.
 
 > **TAS variation - S48C2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** A temporary structure of tiered seating must be designed and constructed to the degree necessary, to provide for the safety of occupants and orderly means of evacuation in an emergency.
 
 > **TAS variation - S48C2 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** A temporary structure must, to the degree necessary, be a safe and hazard free environment for the people using the structure.
 
@@ -1701,16 +1475,12 @@ This Part contains additional requirements for temporary structures.
 
 > **TAS variation - S48C2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** This Part only applies to a temporary structure that—
 >
 > - (a) is used by the public as a place of assembly as described in the Public Health Act 1997; and
 > - (b) is a temporary structure as described in the Building Act 2016.
 
 > **TAS variation - S48C2 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Performance RequirementsTAS I18P1 to TAS I18P16 are satisfied by complying with the provisions of the ABCB Temporary Structures Standard, except for the following:
 >
@@ -1721,8 +1491,6 @@ This Part contains additional requirements for temporary structures.
 > - (e) Heating appliance requirements, which are included in TAS I18D7.
 
 > **TAS variation - S48C2 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** Access for people with disabilities must be provided to and within a temporary structure by means of a continuous path of travel.
 >
@@ -1741,8 +1509,6 @@ This Part contains additional requirements for temporary structures.
 
 > **TAS variation - S48C2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Natural or artificial lighting must be provided to all enclosed areas in a temporary structure.
 >
 > **(2)** Natural lighting must as far as practicable be not less than 10% of the floor area of the enclosed area.
@@ -1759,13 +1525,9 @@ This Part contains additional requirements for temporary structures.
 
 > **TAS variation - S48C2 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** All electrical installations in a temporary structure must be installed in accordance with AS/NZS 3000.
 
 > **TAS variation - S48C2 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** The installation of a stove, heater or similar appliance in a temporary structure must as far as practicable comply with the following standards:
 >

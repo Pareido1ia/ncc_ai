@@ -301,3 +301,54 @@ test("figure links survive shortened excerpts and resolve to the image and its s
     await client.close();
   }
 });
+
+test("search and source reads omit unsupported applicability labels while raw metadata remains separate", async () => {
+  const env = { ASSETS: {
+    async fetch(request) {
+      return new Response(await readFile(new URL(new URL(request.url).pathname.slice(1), site)));
+    },
+  } };
+  const client = new Client({ name: "applicability-regression-check", version: "1" });
+  const transport = new StreamableHTTPClientTransport(new URL("https://test.example/mcp"), {
+    fetch: (input, init) => worker.fetch(new Request(input, init), env),
+  });
+  try {
+    await client.connect(transport);
+    const search = await client.callTool({ name: "search_ncc", arguments: { query: "A7G1", volume: volumeOne, max_results: 1 } });
+    assert.ok(!search.isError);
+    const { results: [hit] } = JSON.parse(search.content[0].text);
+    assert.equal(hit.heading, "A7G1 United buildings");
+    assert.ok(!hit.excerpt.includes("XML building applicability:"));
+    const read = await client.callTool({ name: "read_ncc_file", arguments: { path: hit.path } });
+    assert.ok(!read.isError);
+    const page = JSON.parse(read.content[0].text);
+    assert.match(page.text, /A7G1 only applies to Class 2 to 9 buildings/);
+    assert.ok(!page.text.includes("XML building applicability:"));
+    assert.ok(!page.text.includes("XML climate applicability:"));
+    assert.match(page.guidance, /not XML building\/climate labels/);
+    const metadata = JSON.parse(await readFile(new URL(`raw/${volumeOne}/source-metadata.json`, site), "utf8"));
+    const raw = metadata.records.find(({ element, reference }) => element === "clause" && reference === "A7G1");
+    assert.equal(raw.attributes.building, "Class 1a,Class 1b,Class 10a,Class 10b,Class 10c");
+    assert.ok(!Object.hasOwn(raw, "applicability"));
+
+    // Issue #5: the same unsupported label appeared throughout Specification 21.
+    const specSearch = await client.callTool({ name: "search_ncc", arguments: { query: "S21C2", volume: volumeOne, max_results: 1 } });
+    assert.ok(!specSearch.isError);
+    const { results: [spec] } = JSON.parse(specSearch.content[0].text);
+    assert.equal(spec.heading, "S21C2 Smoke exhaust capacity");
+    assert.ok(!spec.excerpt.includes("XML building applicability:"));
+    const specRead = await client.callTool({ name: "read_ncc_file", arguments: { path: spec.path, max_lines: 200 } });
+    assert.ok(!specRead.isError);
+    const specPage = JSON.parse(specRead.content[0].text);
+    assert.match(specPage.text, /S21C1 Scope/);
+    assert.match(specPage.text, /S21C2 Smoke exhaust capacity/);
+    assert.ok(!specPage.text.includes("XML building applicability:"));
+    assert.ok(specPage.figures.some(({ url }) => url.endsWith("image-S21C2-smoke-exhaust-rate.svg")));
+    for (const reference of ["S21C1", "S21C2", "S21C3", "S21C4"]) {
+      const record = metadata.records.find((entry) => entry.element === "clause" && entry.reference === reference);
+      assert.equal(record.attributes.building, "Class 1a,Class 1b,Class 10a,Class 10b,Class 10c");
+    }
+  } finally {
+    await client.close();
+  }
+});

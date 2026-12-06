@@ -8,8 +8,6 @@ This Part is intended to provide a minimum level of visibility in evacuation rou
 
 ### E4O1 Objective
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** The Objective of this Part is, in an emergency, to safeguard occupants from injury by—
 
 - (a) having adequate visibility; and
@@ -19,8 +17,6 @@ This Part is intended to provide a minimum level of visibility in evacuation rou
 ## Functional Statements
 
 ### E4F1 Visibility in an emergency, exit signs and warning systems
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A building is to be provided with—
 
@@ -33,8 +29,6 @@ This Part is intended to provide a minimum level of visibility in evacuation rou
 ## Performance Requirements
 
 ### E4P1 Visibility in an emergency
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** To facilitate safe evacuation in an emergency, a building must be provided with a system that—
 
@@ -50,8 +44,6 @@ This Part is intended to provide a minimum level of visibility in evacuation rou
 
 ### E4P2 Identification of exits
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** To facilitate evacuation, suitable signs or other means of identification must, to the degree necessary—
 
 - (a) be provided to identify the location of exits; and
@@ -65,8 +57,6 @@ This Part is intended to provide a minimum level of visibility in evacuation rou
 
 ### E4P3 Emergency warning and intercom systems
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** To warn occupants of an emergency and assist evacuation of a building, an emergency warning and intercom system must be provided, to the degree necessary, appropriate to—
 
 - (a) the floor area of the building; and
@@ -76,8 +66,6 @@ This Part is intended to provide a minimum level of visibility in evacuation rou
 ## Verification Methods
 
 ### E4V1 Emergency lighting
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Compliance with E4P1 is verified for the level of visibility for safe evacuation in an emergency and instantaneous activation, when an emergency lighting system satisfies the requirements of (2) to (5).
 
@@ -102,15 +90,11 @@ This Part is intended to provide a minimum level of visibility in evacuation rou
 
 ### E4V2 Fire Safety Verification Method
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Compliance with E4P1, E4P2 and E4P3 is verified when a building is designed in accordance with C1V4.
 
 ## Deemed-to-Satisfy Provisions
 
 ### E4D1 Deemed-to-Satisfy Provisions
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Where a Deemed-to-Satisfy Solution is proposed, Performance Requirements E4P1 to E4P3 are satisfied by complying with—
 
@@ -138,8 +122,6 @@ This Part is intended to provide a minimum level of visibility in evacuation rou
 **(2)** Where a Performance Solution is proposed, the relevant Performance Requirements must be determined in accordance with A2G2(3) and A2G4(3) as applicable.
 
 ### E4D2 Emergency lighting requirements
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** An emergency lighting system must be installed—
 
@@ -170,19 +152,13 @@ This Part is intended to provide a minimum level of visibility in evacuation rou
 
 ### E4D3 Measurement of distance
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Distances, other than vertical rise, must be measured along the shortest path of travel whether by straight lines, curves or a combination of both.
 
 ### E4D4 Design and operation of emergency lighting
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Every required emergency lighting system must comply with AS/NZS 2293.1.
 
 ### E4D5 Exit signs
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** An exit sign must be clearly visible to persons approaching the exit, and must be installed on, above or adjacent to each—
 
@@ -196,13 +172,9 @@ This Part is intended to provide a minimum level of visibility in evacuation rou
 
 ### E4D6 Direction signs
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** If an exit is not readily apparent to persons occupying or visiting the building then exit signs must be installed in appropriate positions in corridors, hallways, lobbies, and the like, indicating the direction to a required exit.
 
 > **NSW variation - E4D6 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** If an exit is not readily apparent to persons occupying or visiting the building, then exit signs must be installed—
 >
@@ -210,8 +182,6 @@ This Part is intended to provide a minimum level of visibility in evacuation rou
 > - (b) in a Class 9b building used as an entertainment venue — in any external egress path to a road where the exit does not open directly onto a road.
 
 ### E4D7 Class 2 and 3 buildings and Class 4 parts: exemptions
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** E4D5 does not apply to—
 
@@ -222,8 +192,6 @@ This Part is intended to provide a minimum level of visibility in evacuation rou
 
 ### E4D8 Design and operation of exit signs
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Every required exit sign must—
 
 - (a) comply with—
@@ -233,8 +201,6 @@ This Part is intended to provide a minimum level of visibility in evacuation rou
 - (b) be clearly visible at all times when the building is occupied by any person having the right of legal entry to the building.
 
 ### E4D9 Emergency warning and intercom systems
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** An emergency warning and intercom system complying, where applicable, with AS 1670.4 must be installed—
 

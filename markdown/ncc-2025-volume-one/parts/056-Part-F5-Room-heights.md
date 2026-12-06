@@ -8,15 +8,11 @@ This Part is intended to prevent the construction of rooms or other spaces with 
 
 ### F5O1 Objective
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** The Objective of this Part is to safeguard occupants from injury or loss of amenity caused by inadequate height of a room or space.
 
 ## Functional Statements
 
 ### F5F1 Room or space heights
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A building is to be constructed to provide height in a room or space suitable for the intended use.
 
@@ -24,21 +20,15 @@ This Part is intended to prevent the construction of rooms or other spaces with 
 
 ### F5P1 Room or space heights
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** A habitable room or space must have sufficient height that does not unduly interfere with its intended function.
 
 > **VIC variation - F5P1 replaces the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > **(1)** A habitable room or space must have sufficient size to enable the room or space to fulfil its intended function.
 
 ## Verification Methods
 
 ### F5V1 Room or space heights
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Compliance with F5P1 is verified where the height of a habitable room or space provides an appropriate activity support level that does not unduly interfere with its intended function.
 
@@ -59,8 +49,6 @@ This Part is intended to prevent the construction of rooms or other spaces with 
 
 ### F5D1 Deemed-to-Satisfy Provisions
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Where a Deemed-to-Satisfy Solution is proposed, Performance Requirement F5P1 is satisfied by complying with—
 
 - (a) F5D2; and
@@ -76,13 +64,9 @@ This Part is intended to prevent the construction of rooms or other spaces with 
 
 > **VIC variation - F5D1 replaces the national provision**
 >
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
->
 > **(1)** Where a Deemed-to-Satisfy Solution is proposed, Performance Requirement VIC F5P1 is satisfied by complying with F5D2 and VIC F5D3.
 
 ### F5D2 Height of rooms and other spaces
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** The height of rooms and other spaces in a Class 2 or 3 building or Class 4 part of a building must be not less than—
 
@@ -131,8 +115,6 @@ This Part is intended to prevent the construction of rooms or other spaces with 
 - (d) for a required accessible adult change facility — 2.4 m.
 
 > **VIC variation - F5D2 varies the national provision**
->
-> *[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 >
 > > **VIC variation — varies subclause (1)**
 > >

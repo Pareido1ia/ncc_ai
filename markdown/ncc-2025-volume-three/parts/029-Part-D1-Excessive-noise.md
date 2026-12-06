@@ -8,8 +8,6 @@ This Part sets out the requirements to prevent excessive noise being generated f
 
 ### D1O1 Objective
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** The Objective of this Part is to—
 
 - (a) safeguard people from illness, injury or loss (including loss of amenity) due to excessive noise of a plumbing and drainage system; and
@@ -28,8 +26,6 @@ This Part sets out the requirements to prevent excessive noise being generated f
 **(1)** A plumbing and drainage system must not create undue noise.
 
 ### D1P2 Excessive noise
-
-*[XML building applicability: Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 10b, Class 10c]*
 
 **(1)** A plumbing and drainage system must reduce the transmission of airborne and/or impact generated sound which may cause illness or loss of amenity to occupants.
 
@@ -82,8 +78,6 @@ This Part sets out the requirements to prevent excessive noise being generated f
 - (g) C2D4 for sanitary drainage systems.
 
 ### D1D3 Sound insulation
-
-*[XML building applicability: Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 10b, Class 10c]*
 
 **(1)** If a plumbing or drainage system serves or passes through more than one sole-occupancy unit in a Class 2, Class 3 or Class 9c building, it must be separated from the rooms of any other sole-occupancy unit by construction with an R<sub>w</sub> + C<sub>tr</sub>(airborne) not less than—
 

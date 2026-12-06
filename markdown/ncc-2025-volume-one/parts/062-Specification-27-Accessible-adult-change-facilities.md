@@ -4,13 +4,9 @@
 
 ## S27C1 Scope
 
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 7a, Class 7b, Class 8, Class 9a, Class 9c, Class 10a, Class 10b, Class 10c]*
-
 **(1)** This Specification contains the requirements for accessible adult change facilities.
 
 ## S27C2 General requirements
-
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 7a, Class 7b, Class 8, Class 9a, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Each accessible adult change facility must—
 
@@ -57,8 +53,6 @@
 
 ## S27C3 Hoist
 
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 7a, Class 7b, Class 8, Class 9a, Class 9c, Class 10a, Class 10b, Class 10c]*
-
 **(1)** The hoist must—
 
 - (a) provide a constant charge in-line room coverage hoist system (also known as an “XY” system or gantry) including 2 parallel fixed rails and a moving traverse rail; and
@@ -68,8 +62,6 @@
 - (e) have a minimum lifting height of 2100 mm.
 
 ## S27C4 Toilet pan, seat, backrest and grabrails
-
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 7a, Class 7b, Class 8, Class 9a, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** The toilet pan must be of the centrally located ("peninsula-type") design.
 
@@ -120,8 +112,6 @@
 
 ## S27C5 Washbasin and tap
 
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 7a, Class 7b, Class 8, Class 9a, Class 9c, Class 10a, Class 10b, Class 10c]*
-
 **(1)** The washbasin must be installed so that the rim of the basin is between 800 mm and 830 mm above finished floor level.
 
 **(2)** Exposed heated water supply pipes must be insulated or located so as not to pose a hazard.
@@ -137,8 +127,6 @@
 **(7)** Heated water must be provided and temperature controlled in accordance with Part B2 of NCC Volume Three.
 
 ## S27C6 Fixtures and fittings
-
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 7a, Class 7b, Class 8, Class 9a, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A vertical mirror must be provided at the washbasin, with a reflective surface that—
 
@@ -178,8 +166,6 @@
 
 ## S27C7 Change table
 
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 7a, Class 7b, Class 8, Class 9a, Class 9c, Class 10a, Class 10b, Class 10c]*
-
 **(1)** The change table must be—
 
 - (a) permanently installed, with one of the long edges up against a wall and with a retractable safety rail on the opposite side; and
@@ -198,8 +184,6 @@
 
 ## S27C8 Changing rails
 
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 7a, Class 7b, Class 8, Class 9a, Class 9c, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Changing rails must be installed as two horizontal and parallel rails fixed to a wall, not less than 800 mm long, each with a diameter between 30 mm and 40 mm, and—
 
 - (a) the lower rail must be installed between 800 mm and 810 mm above finished floor level; and
@@ -207,8 +191,6 @@
 - (c) the rails must be able to withstand a force of not less than 1100 N in any direction.
 
 ## S27C9 Door and door controls
-
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 7a, Class 7b, Class 8, Class 9a, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** The entrance door and associated door controls must be automated and must comply with the following:
 
@@ -242,8 +224,6 @@
 
 ## S27C10 Signage
 
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 7a, Class 7b, Class 8, Class 9a, Class 9c, Class 10a, Class 10b, Class 10c]*
-
 **(1)** External signage must incorporate—
 
 - (a) the symbol shown in Figure S27C10; and
@@ -258,8 +238,6 @@
 **Figure: Accessible adult change facility symbol**
 
 ## S27C11 Operating instructions
-
-*[XML building applicability: Class 1a, Class 1b, Class 2, Class 3, Class 4, Class 5, Class 7a, Class 7b, Class 8, Class 9a, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Signage provided within the facility must include the following information for the hoist and change table:
 

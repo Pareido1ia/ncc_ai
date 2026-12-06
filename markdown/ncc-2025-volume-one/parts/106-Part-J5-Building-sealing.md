@@ -15,8 +15,6 @@ This Part contains Deemed-to-Satisfy Provisions for compliance with Part J1. It 
 
 ### J5D1 Deemed-to-Satisfy Provisions
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Where a Deemed-to-Satisfy Solution is proposed, Performance Requirements J1P1 to J1P4 are satisfied by complying with—
 
 - (a) J2D2; and
@@ -46,8 +44,6 @@ This Part contains Deemed-to-Satisfy Provisions for compliance with Part J1. It 
 
 ### J5D2 Application of Part
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** The Deemed-to-Satisfy Provisions of this Part apply to—
 
 - (a) elements forming the envelope of a Class 3, 5, 6, 7, 8 or 9 building; and
@@ -70,13 +66,9 @@ This Part contains Deemed-to-Satisfy Provisions for compliance with Part J1. It 
 
 ### J5D3 Chimneys and flues
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** The chimney or flue of an open solid-fuel burning appliance must be provided with a damper or flap that can be closed to seal the chimney or flue.
 
 ### J5D4 Roof lights
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A roof light must be sealed, or capable of being sealed, with—
 
@@ -85,8 +77,6 @@ This Part contains Deemed-to-Satisfy Provisions for compliance with Part J1. It 
 - (c) a shutter system readily operated either manually, mechanically or electronically by the occupant.
 
 ### J5D5 Windows and doors
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** A door, openable window or the like must be sealed.
 
@@ -115,13 +105,9 @@ This Part contains Deemed-to-Satisfy Provisions for compliance with Part J1. It 
 
 ### J5D6 Exhaust fans
 
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
-
 **(1)** An exhaust fan must be fitted with a sealing device such as a self-closing damper or the like unless it is necessary for the fan to operate continuously.
 
 ### J5D7 Construction of roofs, ceilings, walls and floors
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Ceilings, walls, floors and any opening such as a window frame, door frame, roof light frame, ventilation opening frame or the like must be constructed to minimise air leakage.
 
@@ -135,7 +121,5 @@ This Part contains Deemed-to-Satisfy Provisions for compliance with Part J1. It 
 **(3)** The requirements of (1) do not apply to openings, grilles, louvres or the like required for smoke hazard management.
 
 ### J5D8 Evaporative coolers
-
-*[XML building applicability: Class 1a, Class 1b, Class 10a, Class 10b, Class 10c]*
 
 **(1)** An evaporative cooler must be fitted with a self-closing damper or the like in climate zones 4, 5, 6, 7 and 8.

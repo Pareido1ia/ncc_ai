@@ -4,13 +4,9 @@
 
 ## S23C1 Scope
 
-*[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
-
 **(1)** This Specification describes the requirements for residential fire safety systems referenced in Specification 18.
 
 ## S23C2 Application
-
-*[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Clauses S23C3 to S23C7—
 
@@ -20,8 +16,6 @@
 **(2)** Clauses S23C8 and S23C9 describe requirements for connecting residential sprinkler systems in Class 2 and 3 buildings, or a residential care building, to a fire station or other approved monitoring service.
 
 ## S23C3 General requirements
-
-*[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** The installation of a residential local fire alarm system must consist of a system of smoke alarms powered either—
 
@@ -57,8 +51,6 @@
 
 ## S23C4 Local fire indicator panel
 
-*[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
-
 **(1)** The local fire indicator panel must be located in a central area, such as a reception area, so that it is readily accessible by staff at all times.
 
 **(2)** The local fire indicator panel must be fixed wired.
@@ -86,8 +78,6 @@
 
 ## S23C5 Smoke alarms
 
-*[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Extra-low voltage smoke alarms must be compatible with the local fire indicator panel.
 
 **(2)** Low voltage smoke alarms must be configured to send an output alarm signal to the local fire indicator panel.
@@ -95,8 +85,6 @@
 **(3)** Unless there is internal isolation of the signal output conductors, they must at all times be treated as low voltage conductors.
 
 ## S23C6 Signal isolation interface units
-
-*[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Signal isolation interface units must isolate any low voltage connected to the smoke alarms from the local fire indicator panel.
 
@@ -111,8 +99,6 @@
 **Isolate power supply before removing cover**
 
 ## S23C7 Wiring
-
-*[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** Smoke alarms and associated equipment must be fixed wired for low voltage or extra-low voltage wiring systems, as applicable.
 
@@ -150,8 +136,6 @@
 
 ## S23C8 Connection to monitoring service
 
-*[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
-
 **(1)** Connection of a residential sprinkler system to a fire station or other approved monitoring service must be via a sprinkler alarm switch, connected to alarm signalling equipment.
 
 **(2)** The connection from the alarm signalling equipment must be in accordance with AS 1670.3.
@@ -163,7 +147,5 @@
 - (c) not more than 500 mm from the system flow switch.
 
 ## S23C9 Indication at the fire indicator panel
-
-*[XML building applicability: Class 1a, Class 1b, Class 4, Class 5, Class 6, Class 7a, Class 7b, Class 8, Class 9a, Class 9b, Class 9c, Class 10a, Class 10b, Class 10c]*
 
 **(1)** The fire signal from the alarm signalling equipment must be mimicked by an audible and visible signal at the fire indicator panel.
