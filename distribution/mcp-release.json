@@ -1,7 +1,8 @@
 {
-  "version": "1.3.1",
-  "date": "2026-12-06",
+  "version": "1.3.2",
+  "date": "2026-12-11",
   "changes": [
+    "MCP guidance asks assistants to include the XML source package version when citing converted NCC content.",
     "Browse volumes from the homepage, then navigate sections, parts and clauses from the reader sidebar.",
     "Removed misleading XML building/climate applicability labels. Determine applicability from the provisions and refresh older downloads.",
     "MCP search and source reads now include direct figure links and links to each figure in context.",
@@ -9,6 +10,15 @@
     "Fixed malformed dashes in converted multi-row table headings."
   ],
   "history": [
+    {
+      "version": "1.3.1",
+      "date": "2026-12-06",
+      "changes": [
+        "Removed misleading XML building/climate applicability labels. Determine applicability from the provisions and refresh older downloads.",
+        "Raw XML attributes are preserved separately for provenance; no inclusion/exclusion meaning is inferred.",
+        "Fixed malformed dashes in converted multi-row table headings."
+      ]
+    },
     {
       "version": "1.3.0",
       "date": "2026-12-06",

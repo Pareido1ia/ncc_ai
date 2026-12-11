@@ -26,6 +26,7 @@
   ],
   "answer_requirements": [
     "Give the direct answer first. Cite the volume and precise clause, subclause, table or figure for every NCC requirement, and include source links or file paths where supported. Clause numbers recur across volumes, so always name the volume.",
+    "When citing converted NCC content, include the XML source package version for each cited volume when available. Use list_ncc_volumes to retrieve it if it is not already in context; do not confuse the XML source package version with the NCC edition or MCP service release.",
     "Distinguish mandatory Performance Requirements and Deemed-to-Satisfy Provisions from Explanatory Information. Explain how Notes, Applications, Limitations and exemptions qualify the provision rather than treating all supporting material as having the same status.",
     "Use a purposive, contextual reading grounded in the retrieved text, including the relevant Performance Requirement and any stated intent. Identify conclusions that depend on interpretation. Do not invent additional requirements, override mandatory text with assumed intent, or treat explanatory guidance as binding.",
     "Never present a state-specific rule as national. State material assumptions about jurisdiction, building class, project details, edition and source coverage.",
