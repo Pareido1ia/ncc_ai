@@ -31,6 +31,15 @@ This clause has deliberately been left blank.
 
 ## Part C2 Fire resistance and stability
 
+- C2D1.1: replace subclause
+Where a Deemed-to-Satisfy Solution is proposed, Performance Requirements C1P1 to C1P9 are satisfied by complying with—
+
+- (a) C2D2 to C2D15, C3D2 to C3D15, SA C3D16 and C4D2 to C4D17; and
+- (b) in a building containing an atrium, Part G3; and
+- (c) for a building containing an occupiable outdoor area, Part G6; and
+- (d) for additional requirements for Class 9b buildings, Part I1; and
+- (e) for bulk grain storage facilities, Part SA I4.
+
 - C2D2.1: replace subclause
 The minimum Type of fire-resisting construction of a building must be determined in accordance with Table C2D2, except as allowed for—
 
@@ -594,9 +603,6 @@ A single water supply with the minimum water quantity outlined in Table SA I3D9 
 
 - I3D14: replace clause
 **(1)** In a farm building, if an exit is not readily apparent to persons occupying or visiting the building, exit signs complying with SA I3D15 must installed in appropriate positions in corridors, hallways, lobbies and the like, indicating the direction to a required exit.
-
-- I3D14.1: replace subclause
-In a farm building, if an exit is not readily apparent to persons occupying or visiting the building, exit signs complying with SA I3D15 must installed in appropriate positions in corridors, hallways, lobbies and the like, indicating the direction to a required exit.
 
 - I3D15: replace clause
 **(1)** In a farm building, each required exit sign provided under E4D5, SA I3D13 and SA I3D14 need not comply with E4D8 if—

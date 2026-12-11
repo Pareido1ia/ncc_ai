@@ -275,7 +275,7 @@ This Part is intended to minimise the risk of water leaking into or accumulating
 > - (b) For the purposes of Section F, the plane of the floor or substrate is taken to mean the predominant fall of the surface in question, typically perpendicular to bounding walls and is not a reference to the diagonal intersection between planes.
 > - (c) For the purposes of this Part, a tile bed, screed, topping or similar component is not considered a structural substrate except within planter boxes where it can be used to achieve the minimum fall of 1:80.
 > - (d) F1D4(d) does not prevent penetration of a hob for the provision of overflow.
-> - (e) The minimum 70 mm step down reference in F1D4(c) is not intended to refer to the minimum waterproofing termination heigh specified in AS 4654.2. Where AS 4654.2 requires a termination heigh greater than 70 mm, the waterproof membrane termination can be extended by suitable means above the 70 mm concrete set down.
+> - (e) The minimum 70 mm step down reference in F1D4(c) is not intended to refer to the minimum waterproofing termination height specified in AS 4654.2. Where AS 4654.2 requires a termination height greater than 70 mm, the waterproof membrane termination can be extended by suitable means above the 70 mm concrete set down.
 
 > **Note**
 >

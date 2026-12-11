@@ -229,7 +229,7 @@ This Part sets out the requirements for any part of a heated water service of a 
 
 **(3)** Where a Performance Solution is proposed, the relevant Performance Requirements must be determined in accordance with A2G2(3) and A2G4(3) as applicable.
 
-**(4)** Where it is proposed to use a warm water system, Performance Requirement B2P6 must be complied with.
+**(4)** Where it is proposed to use a warm water system, Performance Requirement B2P7 must be complied with.
 
 > **Note**
 >

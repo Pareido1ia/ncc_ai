@@ -504,7 +504,7 @@ Examples of evidence to be prepared and retained include certificates, reports, 
 
 > **Note**
 >
-> Until adoption of the next edition of the NCC determination need not be undertaken by an Accredited Testing Laboratory.
+> Until adoption of the next edition of the NCC, determination need not be undertaken by an Accredited Testing Laboratory.
 
 > **NSW variation - A5G6 replaces the national provision**
 >

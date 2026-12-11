@@ -33,13 +33,12 @@ This Part contains Deemed-to-Satisfy Provisions for compliance with Part J1. It 
 > Where a Deemed-to-Satisfy Solution is proposed, Performance Requirements NSW J1P1 and NSW J1P4 are satisfied by complying with—
 >
 > - (a) NSW J2D2; and
->
-> - (a) NSW J4D2 to J4D7; and
-> - (b) NSW J5D2 to J5D8; and
-> - (c) J6D2 to J6D13; and
-> - (d) J7D2 to J7D9; and
-> - (e) NSW J8D2 to J8D5; and
-> - (f) NSW J9D2 to J9D5.
+> - (b) NSW J4D2 to J4D7; and
+> - (c) NSW J5D2 to J5D8; and
+> - (d) J6D2 to J6D13; and
+> - (e) J7D2 to J7D9; and
+> - (f) NSW J8D2 to J8D5; and
+> - (g) NSW J9D2 to J9D5.
 
 **(2)** Where a Performance Solution is proposed, the relevant Performance Requirements must be determined in accordance with A2G2(3) and A2G4(3) as applicable.
 
@@ -228,6 +227,9 @@ This Part contains Deemed-to-Satisfy Provisions for compliance with Part J1. It 
   - (i) $n_{minroof}$= the minimumrequiredsystem static efficiency for installation type A or C or the minimumrequiredsystem total efficiency for installation type B or D; and
   - (ii) $P$= the electrical input power of the fan (kW) at peak efficiency point, including any integrated motor control equipment; and
   - (iii) $In$= natural logarithm; and
+- (b) where the electrical input power of the fan at peak efficiency point, including any integrated motor control equipment, is greater than 30 kW—
+  - (i) have a peak system static efficiency of not less than 56% for installation type A or C; or
+  - (ii) a peak system total efficiency of not less than 56% for installation type B or D.
 
 **(4)** Subject to (6), fans must either—
 

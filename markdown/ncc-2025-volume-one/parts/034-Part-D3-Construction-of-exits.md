@@ -854,7 +854,7 @@ must not permit a 300 mm sphere to pass through it.
 
 **(4)** The floor level descriptor required by (3)(e)(ii) must—
 
-- (a) for floor level above the ground floor, be numbered sequentially beginning with”1”, and
+- (a) for floor levels above the ground floor, be numbered sequentially beginning with”1”, and
 - (b) for basement levels below the ground floor, be numbered sequentially beginning with “1”.
 
 **(5)** Where a storey in a Class 2 or Class 3 building contains more than one sole-occupancy unit, sole-occupancy unit indicator signs must be provided that state the direction to sole-occupancy units accessed on that storey.

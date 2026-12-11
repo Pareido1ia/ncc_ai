@@ -202,7 +202,7 @@ This Part focuses on minimising risk of illness, injury or loss of life due to f
 
 > **Note**
 >
-> Until adoption of the next edition of the NCC EW performance testing need not be undertaken by an Accredited Testing Laboratory.
+> Until adoption of the next edition of the NCC, EW performance testing need not be undertaken by an Accredited Testing Laboratory.
 
 > **NSW variation - C1V3 replaces the national provision**
 >

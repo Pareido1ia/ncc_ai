@@ -2,7 +2,7 @@
 
 *NCC 2025 Volume One - Building Code of Australia Class 2 to 9 buildings › J Energy efficiency*
 
-> This specification has been deliberately left blank. Specification 44 of the ABCB Housing Provisions 2025 does not apply in NSW.
+This specification has been deliberately left blank. Specification 44 of the ABCB Housing Provisions 2025 does not apply in NSW.
 
 ## S44C1 Scope
 

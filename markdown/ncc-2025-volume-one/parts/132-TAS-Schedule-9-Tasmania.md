@@ -1003,6 +1003,10 @@ This Part contains additional requirements for foundries.
 >
 > **(1)** Where pot furnaces are below ground level, the pit must be covered by a substantial grating at the point at which metal is removed from the furnace, and must at all other times be securely fenced as in TAS I11D4(b)
 
+> **TAS variation - S48C2 replaces the national provision**
+>
+> **(1)** The walls and floors of areas to be used for hand laminating and spray depositing must be constructed of non-combustible materials.
+
 ## TAS Part I12 Premises for manufacture or processing of glass reinforced plastics
 
 **TAS variation — insert part I12**
@@ -1010,10 +1014,6 @@ This Part contains additional requirements for foundries.
 This Part contains additional requirements for premises used for the manufacture or processing of glass reinforced plastics.
 
 ### Deemed-to-Satisfy Provisions
-
-> **TAS variation - S48C2 replaces the national provision**
->
-> **(1)** The walls and floors of areas to be used for hand laminating and spray depositing must be constructed of non-combustible materials.
 
 > **TAS variation - S48C2 replaces the national provision**
 >

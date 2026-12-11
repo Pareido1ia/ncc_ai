@@ -85,8 +85,8 @@ The Standards and other documents listed in this Schedule are referenced in the 
 | AS 2441 | 2005 | Installation of fire hose reels (incorporating amendment 1) | E1D3 | N/A | N/A | B4D5 |
 | AS 2444 | 2001 | Portable fire extinguishers and fire blankets — Selection and location | E1D3, E1D14, I3D11 | N/A | N/A | N/A |
 | AS 2665 | 2001 | Smoke/heat venting systems — Design, installation and commissioning | Spec 22, Spec 31 | N/A | N/A | N/A |
-| AS 2699 Part 1 | 2020 | Built-in components for masonry construction — Wall ties | C2D10 | N/A | 5.6.5 | N/A |
-| AS 2699 Part 3 | 2020 | Built-in components for masonry construction — Lintels and shelf angles (durability requirements) | C2D10 | N/A | 5.6.7 | N/A |
+| AS/NZS 2699 Part 1 | 2020 | Built-in components for masonry construction — Wall ties | C2D10 | N/A | 5.6.5 | N/A |
+| AS/NZS 2699 Part 3 | 2020 | Built-in components for masonry construction — Lintels and shelf angles (durability requirements) | C2D10 | N/A | 5.6.7 | N/A |
 | AS 2870 | 2011 | Residential slabs and footings | F1D7 | H1D4, H1D5 | 3.4.2, 4.2.2, 4.2.6, 4.2.8, 4.2.11, 4.2.14, 4.2.15, 10.2.9 | N/A |
 | AS/NZS 2890 Part 6 | 2009 | Parking facilities — Offstreet parking for people with disabilities | D4D6 | N/A | N/A | N/A |
 | AS/NZS 2904 | 1995 | Damp-proof courses and flashings (incorporating amendments 1 and 2) | F1D6 | N/A | 5.7.3, 7.5.6, 12.3.3 | N/A |

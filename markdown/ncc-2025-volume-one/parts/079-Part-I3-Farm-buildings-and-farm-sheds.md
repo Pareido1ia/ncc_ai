@@ -235,12 +235,6 @@ This Part provides additional Deemed-to-Satisfy Provisions for Class 7 and Class
 
 **(1)** In a farm building or a farm shed, if an exit is not readily apparent to persons occupying or visiting the building, exit signs complying with I3D15 must be installed in appropriate positions in corridors, hallways, lobbies and the like, indicating the direction to a required exit.
 
-> **SA variation — replaces subclause (1)**
->
-> *[XML variation position: middle]*
->
-> In a farm building, if an exit is not readily apparent to persons occupying or visiting the building, exit signs complying with SA I3D15 must installed in appropriate positions in corridors, hallways, lobbies and the like, indicating the direction to a required exit.
-
 > **SA variation - I3D14 replaces the national provision**
 >
 > **(1)** In a farm building, if an exit is not readily apparent to persons occupying or visiting the building, exit signs complying with SA I3D15 must installed in appropriate positions in corridors, hallways, lobbies and the like, indicating the direction to a required exit.

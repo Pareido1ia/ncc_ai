@@ -323,7 +323,7 @@ This Part focuses on reducing risk of illness and loss of amenity due to inadequ
 **(12)** All gender sanitary facilities may be provided in lieu of sanitary facilities for males and females provided in accordance with (1) in accordance with the following:
 
 - (a) Where (1) requires in total 1 closet pan for males and 1 closet pan for females — all required closet pans and washbasins may be provided in all gender facilities.
-- (b) Where (1) requires in total 3 closet pans or urinals — 1 closet pan may be provided in an all-gender facility where 1 closet pan is provided for use by males and 1 closet plan is provided for use by females.
+- (b) Where (1) requires in total 3 closet pans or urinals — 1 closet pan may be provided in an all-gender facility where 1 closet pan is provided for use by males and 1 closet pan is provided for use by females.
 - (c) Where (1) requires in total 4 or more closet pans or urinals — up to half of required closet pans or urinals for use by males and up to half of required closet pans for use by females may be provided in all gender facilities where the proportion of facilities deducted from males and the proportion of facilities deducted from females is equal.
 - (d) Where (c) is applied, the number of washbasins required by (1) for use by males and females may be reduced by the proportion applied to closet pans and urinals
 

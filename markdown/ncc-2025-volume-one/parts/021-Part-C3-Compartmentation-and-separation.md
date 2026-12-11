@@ -220,7 +220,7 @@ See C3D6 for maximum size of compartments in patient care areas in Class 9a heal
   - (ii) the lower roof if it has an FRL not less than that of the fire wall and no openings closer than 3 m to any wall above the lower roof; or
   - (iii) the lower roof if its covering is non-combustible and the lower part has a sprinkler system (other than a FPAA101D or FPAA101H system) complying with Specification 17.
 
-**(3)** Separation of fire compartments — A part of a building separated from the remainder of the building by a fire wall may be treated as a separate fire compartment if it is constructed in accordance with (a) and the fire wall extends to the underside of—
+**(3)** Separation of fire compartments — A part of a building separated from the remainder of the building by a fire wall may be treated as a separate fire compartment if it is constructed in accordance with (1) and the fire wall extends to the underside of—
 
 - (a) a floor having an FRL required for a fire wall; or
 - (b) the roof covering.

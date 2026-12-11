@@ -10,10 +10,6 @@ This Part contains additional requirements for premises used for the manufacture
 
 > **TAS variation - I3D18 replaces the national provision**
 >
-> **(1)** The walls and floors of areas to be used for hand laminating and spray depositing must be constructed of non-combustible materials.
-
-> **TAS variation - I3D18 replaces the national provision**
->
 > **(1)** This Part is applicable to every building in which glass reinforced plastics are manufactured or processed.
 >
 > **(2)** Premises for manufacture or processing of glass reinforced plastic must—

@@ -50,3 +50,7 @@ This Part contains additional requirements for foundries.
 > **TAS variation - I3D18 replaces the national provision**
 >
 > **(1)** Where pot furnaces are below ground level, the pit must be covered by a substantial grating at the point at which metal is removed from the furnace, and must at all other times be securely fenced as in TAS I11D4(b)
+
+> **TAS variation - I3D18 replaces the national provision**
+>
+> **(1)** The walls and floors of areas to be used for hand laminating and spray depositing must be constructed of non-combustible materials.

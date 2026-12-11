@@ -60,6 +60,8 @@
 
 **FED**: Fractional Effective Dose
 
+**FDCIE**: Fire detection control and indicating equipment
+
 **FI**: Fire brigade intervention
 
 **FRL**: Fire Resistance Level
@@ -734,7 +736,7 @@ This map is approximate only and altitude above Australian Height Datum must be 
 
 > **Note**
 >
-> Until the adoption of the next edition of the NCC determination need not be undertaken by an Accredited Testing Laboratory.
+> Until the adoption of the next edition of the NCC, determination need not be undertaken by an Accredited Testing Laboratory.
 
 > **VIC variation — definition**
 >
@@ -777,7 +779,7 @@ This map is approximate only and altitude above Australian Height Datum must be 
 
 > **Note**
 >
-> Until the adoption of the next edition of the NCC determination need not be undertaken by an Accredited Testing Laboratory.
+> Until the adoption of the next edition of the NCC, determination need not be undertaken by an Accredited Testing Laboratory.
 
 **Cross-connection**: Any actual or potential connection between a water supply and any contaminant.
 
@@ -1089,7 +1091,7 @@ and includes both active and passive systems.
 
 > **Note**
 >
-> Until the adoption of the next edition of the NCC determination need not be undertaken by an Accredited Testing Laboratory.
+> Until the adoption of the next edition of the NCC, determination need not be undertaken by an Accredited Testing Laboratory.
 
 **Flashing**: A strip or sleeve of impervious material dressed, fitted or built-in to provide a barrier to water movement, or to divert the travel of water, or to cover a joint where water would otherwise penetrate to the interior of a building, and includes the following:
 
@@ -1389,7 +1391,7 @@ and includes both active and passive systems.
 
 > **Note**
 >
-> Until the adoption of the next edition of the NCC determination need not be undertaken by an Accredited Testing Laboratory.
+> Until the adoption of the next edition of the NCC, determination need not be undertaken by an Accredited Testing Laboratory.
 
 **Non-drinking water**: Water which is not intended primarily for human consumption.
 
@@ -1815,13 +1817,13 @@ In Volume Two a separating wall may also be known as a party wall and typically 
 
 > **Note**
 >
-> Until the adoption of the next edition of the NCC determination need not be undertaken by an Accredited Testing Laboratory.
+> Until the adoption of the next edition of the NCC, determination need not be undertaken by an Accredited Testing Laboratory.
 
 **Smoke development rate**: The development rate for smoke as determined by an Accredited Testing Laboratory testing flooring materials in accordance with AS ISO 9239.1.
 
 > **Note**
 >
-> Until the adoption of the next edition of the NCC determination need not be undertaken by an Accredited Testing Laboratory.
+> Until the adoption of the next edition of the NCC, determination need not be undertaken by an Accredited Testing Laboratory.
 
 **Smoke growth rate index (SMOGRA)** (SMOGRA<sub>RC</sub>): The index number for smoke used in the regulation of fire hazard properties and applied to materials used as a finish, surface, lining or attachment to a wall or ceiling.
 
@@ -1866,7 +1868,7 @@ In Volume Two a separating wall may also be known as a party wall and typically 
 
 > **Note**
 >
-> Until the adoption of the next edition of the NCC determination need not be undertaken by an Accredited Testing Laboratory.
+> Until the adoption of the next edition of the NCC, determination need not be undertaken by an Accredited Testing Laboratory.
 
 **Sprinkler alarm switch**: For the purposes of Specification 23, a device capable of sending an electrical signal to activate an alarm when a residential sprinkler head is activated (e.g. a flow switch).
 

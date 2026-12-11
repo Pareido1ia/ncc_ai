@@ -178,7 +178,7 @@ This Part contains Deemed-to-Satisfy Provisions for Part C1. Its sets out Types 
 - (j) Waterproofing materials applied to the external face, used below ground level and up to 250 mm above ground level.
 - (k) Joint trims and joint reinforcing tape and mesh of a width not greater than 50 mm.
 - (l) Weather sealing materials, applied to gaps not wider than 50 mm, used within and between concrete elements.
-- (m) Wall ties and other masonry components complying with AS 2699 Part 1 and Part 3 as appropriate, and associated with masonry wall construction.
+- (m) Wall ties and other masonry components complying with AS/NZS 2699 Part 1 and Part 3 as appropriate, and associated with masonry wall construction.
 - (n) Reinforcing bars and associated minor elements that are wholly or predominately encased in concrete or grout.
 - (o) A paint, lacquer or a similar finish or coating.
 - (p) Adhesives, including tapes, associated with stiffeners for cladding systems.

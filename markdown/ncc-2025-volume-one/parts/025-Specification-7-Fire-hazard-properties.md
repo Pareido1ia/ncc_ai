@@ -57,7 +57,7 @@
 
 > **Note**
 >
-> Until adoption of the next edition of the NCC determination need not be undertaken by an Accredited Testing Laboratory.
+> Until adoption of the next edition of the NCC, determination need not be undertaken by an Accredited Testing Laboratory.
 
 **Table: Wall and ceiling lining materials (material groups permitted)**
 

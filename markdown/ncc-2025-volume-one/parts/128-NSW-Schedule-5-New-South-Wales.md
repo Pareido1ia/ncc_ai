@@ -897,7 +897,25 @@ In addition to the Deemed-to-Satisfy Provisions of E2D3 to E2D13, the following 
 > Smoke hazard management provisions for an assembly building used for multiple purposes must comply with all the relevant provisions of NSW E2D16, NSW E2D17, NSW E2D18 and NSW E2D19 according to usage.
 
 - E2D19: replace clause
-This clause has deliberately been left blank.
+**(1)** Unless otherwise described in (2), in a building or part of a building used as an assembly building (not being a night club, discotheque or the like; or an exhibition hall, museum or art gallery) where the floor area of the Class 9b part of a fire compartment is more than 2000 m², the Class 9b building or part must be provided with—
+
+- (a) an automatic smoke exhaust system complying with Specification 21; or
+- (b) roof mounted automatic smoke-and-heat vents complying with Specification 22, in a single storey building or the top storey of a multi storey building; or
+- (c) if the floor area of the fire compartment is not more than 5000 m² and the building has a rise in storeys of not more than 2—
+  - (i) an automatic smoke detection and alarm system complying with Specification 20; or
+  - (ii) a sprinkler system (other than a FPAA101D or FPAA101H system) complying with Specification 17.
+
+**(2)** The following buildings are exempt from the provisions of (1):
+
+- (a) Sporting complexes, (including sports halls, gymnasiums, swimming pools, ice and roller rinks, and the like) other than indoor sports stadiums with total spectator seating for more than 1000 persons.
+- (b) Churches and other places used solely for religious worship.
+- (c) School classrooms.
+
+**(3)** A building containing a Class 9b early childhood centre must be provided with an automatic smoke detection and alarm system complying with Specification 20 throughout the whole building, including any part of another Class.
+
+> **Note**
+>
+> Smoke hazard management provisions for an assembly building used for multiple purposes must comply with all the relevant provisions of NSW E2D16, NSW E2D17, NSW E2D18 and NSW E2D19 according to usage.
 
 - E2D20: delete clause
 This clause has deliberately been left blank.
@@ -2216,13 +2234,12 @@ Where a Deemed-to-Satisfy Solution is proposed, Performance Requirements NSW J1P
 Where a Deemed-to-Satisfy Solution is proposed, Performance Requirements NSW J1P1 and NSW J1P4 are satisfied by complying with—
 
 - (a) NSW J2D2; and
-
-- (a) NSW J4D2 to J4D7; and
-- (b) NSW J5D2 to J5D8; and
-- (c) J6D2 to J6D13; and
-- (d) J7D2 to J7D9; and
-- (e) NSW J8D2 to J8D5; and
-- (f) NSW J9D2 to J9D5.
+- (b) NSW J4D2 to J4D7; and
+- (c) NSW J5D2 to J5D8; and
+- (d) J6D2 to J6D13; and
+- (e) J7D2 to J7D9; and
+- (f) NSW J8D2 to J8D5; and
+- (g) NSW J9D2 to J9D5.
 
 - J6D3.5: replace subclause
 The requirements of (3) and (4) do not apply to—

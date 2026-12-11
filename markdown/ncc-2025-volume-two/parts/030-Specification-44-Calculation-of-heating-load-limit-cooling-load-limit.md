@@ -2,7 +2,7 @@
 
 *NCC 2025 Volume Two - Building Code of Australia Class 1 and 10 buildings › H Class 1 and 10 buildings*
 
-> This specification has been deliberately left blank. Specification 44 of the ABCB Housing Provisions 2025 does not apply in NSW.
+This specification has been deliberately left blank. Specification 44 of the ABCB Housing Provisions 2025 does not apply in NSW.
 
 ## S44C1 Scope
 
