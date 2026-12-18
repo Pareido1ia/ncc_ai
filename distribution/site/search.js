@@ -1,13 +1,15 @@
 const clauseId = String.raw`(?:\d+(?:\.\d+)+[a-z]?|[a-z]+\d+[a-z]+\d+[a-z]?)`;
 const clauseReference = String.raw`(?:(act|nsw|nt|qld|sa|tas|vic|wa)\s+)?(${clauseId})`;
-const clauseQuery = new RegExp(String.raw`^(?:clause\s+)?${clauseReference}(?:\s*\([^()]+\))*\.?$`, "i");
+const clauseQuery = new RegExp(String.raw`\b(?:clause\s+)?${clauseReference}(?:\s*\([^()]+\))*\b`, "i");
 const clauseHeading = new RegExp(String.raw`^${clauseReference}(?=\s|$)`, "i");
 
 export function prepareSearch(query) {
   const text = query.trim().toLowerCase();
   const match = text.match(clauseQuery);
   const clause = match ? { jurisdiction: match[1], id: match[2] } : null;
-  const keywordText = clause?.id ?? text;
+  // Keep topic words for relevance scoring, while allowing exact clause
+  // headings within a longer query to receive the same priority as bare IDs.
+  const keywordText = text;
   const terms = [...new Set(keywordText.match(/[\p{L}\p{N}_]+/gu) ?? [])];
   return { clause, terms, text: keywordText };
 }
